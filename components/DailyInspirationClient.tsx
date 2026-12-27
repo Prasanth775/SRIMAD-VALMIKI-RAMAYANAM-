@@ -5,8 +5,6 @@ import { SanskritThreeScriptDisplay } from "@/components/SanskritThreeScriptDisp
 import Link from "next/link";
 import {
   Sun,
-  Bookmark,
-  BookmarkCheck,
   Share2,
   BookOpen,
   Sparkles,
@@ -419,14 +417,6 @@ export const DailyInspirationClient: React.FC = () => {
                   {t("daily.backToToday")}
                 </button>
               )}
-              <button
-                type="button"
-                onClick={() => setShowSavedPanel((prev) => !prev)}
-                className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#FFFDF7] border border-[#B89550]/45 text-xs font-serif font-semibold text-maroon-900 hover:bg-[#F5EBD6] transition-colors"
-              >
-                <Bookmark className="w-3.5 h-3.5 text-[#8C6A18]" />
-                <span>{t("daily.savedCount", { count: savedList.length })}</span>
-              </button>
             </div>
           </div>
 
@@ -545,28 +535,6 @@ export const DailyInspirationClient: React.FC = () => {
 
               <button
                 type="button"
-                onClick={handleToggleSave}
-                className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-full border text-xs font-cinzel font-bold transition-colors ${
-                  isCurrentSaved
-                    ? "bg-[#F3E9D2] border-[#B89550] text-maroon-900"
-                    : "bg-[#FAF5E9] hover:bg-[#F3E9D2] border-[#B89550]/50 text-maroon-900"
-                }`}
-              >
-                {isCurrentSaved ? (
-                  <>
-                    <BookmarkCheck className="w-3.5 h-3.5 text-[#8C6A18]" />
-                    <span>{t("daily.saved")}</span>
-                  </>
-                ) : (
-                  <>
-                    <Bookmark className="w-3.5 h-3.5 text-[#8C6A18]" />
-                    <span>{t("daily.save")}</span>
-                  </>
-                )}
-              </button>
-
-              <button
-                type="button"
                 onClick={() => setShareOpen(true)}
                 className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#FAF5E9] hover:bg-[#F3E9D2] border border-[#B89550]/50 text-xs font-cinzel font-bold text-maroon-900 transition-colors"
               >
@@ -583,12 +551,6 @@ export const DailyInspirationClient: React.FC = () => {
               </Link>
             </div>
           </div>
-
-          {saveNotice && (
-            <p className="text-xs font-serif font-semibold text-[#8C6A18] bg-[#FAF5E9] border border-[#B89550]/35 rounded-xl px-4 py-2">
-              {saveNotice}
-            </p>
-          )}
 
           {/* 3. ORIGINAL SANSKRIT SHLOKA + SYNCED CARD TRANSLATION */}
           <section className="rounded-2xl bg-[#FAF5E9]/75 border border-[#B89550]/35 p-6 sm:p-8 text-center space-y-4">

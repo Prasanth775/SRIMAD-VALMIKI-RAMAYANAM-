@@ -138,6 +138,13 @@ export const Footer: React.FC = () => {
               </svg>
             </div>
           </div>
+
+          <p
+            data-testid="footer-copyright"
+            className="pt-1 text-right text-[10px] sm:text-[11px] font-serif font-bold text-[#008000] tracking-wide"
+          >
+            © DLS Solutions, All Rights Reserved
+          </p>
         </div>
       </div>
     </footer>

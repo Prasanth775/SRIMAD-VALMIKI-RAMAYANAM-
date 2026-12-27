@@ -259,54 +259,6 @@ export default function SettingsAndLibraryPage() {
             </div>
           </section>
         </div>
-
-        {/* 5. Saved Inspirations & Bookmarks */}
-        <section className="rounded-3xl bg-[#FFFDF7] border border-[#B89550]/35 p-6 shadow-xs space-y-4">
-          <div className="flex items-center gap-2.5 text-[#8C6A18]">
-            <Bookmark className="w-5 h-5" />
-            <h2 className="font-cinzel text-lg font-bold text-maroon-900">
-              {t("settings.bookmarksTitle")} ({bookmarks.length})
-            </h2>
-          </div>
-          {bookmarks.length === 0 ? (
-            <p className="font-serif text-sm text-maroon-800/75">{t("settings.noBookmarks")}</p>
-          ) : (
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-              {bookmarks.map((bm) => (
-                <div
-                  key={bm.id}
-                  className="rounded-2xl bg-[#FAF5E9]/70 border border-[#B89550]/30 p-4 flex items-start justify-between gap-3"
-                >
-                  <div className="min-w-0">
-                    <p className="font-cinzel text-xs font-bold text-[#8C6A18]">{bm.ref || bm.id}</p>
-                    <p className="font-serif text-sm text-maroon-900 truncate">{bm.title || bm.id}</p>
-                  </div>
-                  <button
-                    type="button"
-                    onClick={() => removeBookmark(bm.id)}
-                    aria-label={t("settings.remove")}
-                    className="p-1.5 rounded-lg text-maroon-800/70 hover:text-maroon-950"
-                  >
-                    <Trash2 className="w-4 h-4" />
-                  </button>
-                </div>
-              ))}
-            </div>
-          )}
-        </section>
-
-        {/* 6. About Shrimad Valmiki Ramayana */}
-        <section className="rounded-3xl bg-[#FAF5E9]/85 border border-[#B89550]/35 p-6 shadow-xs space-y-2">
-          <div className="flex items-center gap-2.5 text-[#8C6A18]">
-            <Info className="w-5 h-5" />
-            <h2 className="font-cinzel text-lg font-bold text-maroon-900">
-              {t("settings.aboutTitle")}
-            </h2>
-          </div>
-          <p className="font-serif text-sm text-maroon-900/85 leading-relaxed">
-            {t("settings.aboutDesc")}
-          </p>
-        </section>
       </main>
 
       <Footer />
