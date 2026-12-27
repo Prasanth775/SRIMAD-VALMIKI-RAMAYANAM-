@@ -49,7 +49,7 @@ export const Header: React.FC<HeaderProps> = ({ onMenuToggle, mobileOpen = false
         <div className="max-w-7xl mx-auto px-2.5 sm:px-6 lg:px-8 py-2.5 sm:py-3">
           <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center lg:items-start gap-x-2 gap-y-2 sm:gap-y-2.5 lg:gap-x-6 lg:gap-y-2">
             {/* ROW 1 LEFT: Menu (Mobile/Tablet) + Circular Logo + Single-Line Title + Subtitle */}
-            <div className="col-span-2 sm:col-span-1 col-start-1 row-start-1 flex items-center gap-1 sm:gap-2.5 min-w-0">
+            <div className="relative min-h-[34px] sm:min-h-0 col-span-2 sm:col-span-1 col-start-1 row-start-1 flex items-center gap-1 sm:gap-2.5 min-w-0">
               {onMenuToggle && (
                 <button
                   type="button"
@@ -57,14 +57,14 @@ export const Header: React.FC<HeaderProps> = ({ onMenuToggle, mobileOpen = false
                   aria-label={t("header.menuToggle")}
                   title={t("header.menuToggle")}
                   data-testid="header-menu-toggle"
-                  className="lg:hidden h-8 w-8 sm:h-9 sm:w-9 inline-flex items-center justify-center rounded-xl border border-[#B89550]/45 bg-[#FAF5E9] dark:bg-[#261B17] text-maroon-900 dark:text-[#F5EFE4] hover:bg-[#F3E9D2] dark:hover:bg-[#33241F] transition-colors shrink-0"
+                  className="lg:hidden relative z-10 h-7 w-7 sm:h-9 sm:w-9 inline-flex items-center justify-center rounded-xl border border-[#B89550]/45 bg-[#FAF5E9] dark:bg-[#261B17] text-maroon-900 dark:text-[#F5EFE4] hover:bg-[#F3E9D2] dark:hover:bg-[#33241F] transition-colors shrink-0"
                 >
                   {mobileOpen ? <X className="w-4 h-4 sm:w-5 sm:h-5" /> : <Menu className="w-4 h-4 sm:w-5 sm:h-5" />}
                 </button>
               )}
 
               <Link href="/" className="flex items-center gap-1 sm:gap-2.5 group min-w-0">
-                <span className="w-6 h-6 sm:w-9 sm:h-9 p-0.5 rounded-full bg-[#FFFDF7] dark:bg-[#261B17] border border-[#B89550]/60 flex items-center justify-center overflow-hidden shrink-0">
+                <span className="relative z-10 w-6 h-6 sm:w-9 sm:h-9 p-0.5 rounded-full bg-[#FFFDF7] dark:bg-[#261B17] border border-[#B89550]/60 flex items-center justify-center overflow-hidden shrink-0">
                   <img
                     src="/images/bala-rama-logo.jpg"
                     alt={t("header.brand")}
@@ -74,20 +74,20 @@ export const Header: React.FC<HeaderProps> = ({ onMenuToggle, mobileOpen = false
                     className="w-full h-full object-contain rounded-full"
                   />
                 </span>
-                <span className="min-w-0">
-                  <span className="flex items-center gap-0.5 sm:gap-1.5">
+                <span className="max-sm:absolute max-sm:left-1/2 max-sm:-translate-x-1/2 max-sm:text-center min-w-0">
+                  <span className="flex items-center justify-center sm:justify-start gap-0.5 sm:gap-1.5">
                     <span
                       aria-hidden="true"
-                      className="font-serif text-[11px] sm:text-base font-semibold text-[#B89550] dark:text-[#E5C55D] leading-none shrink-0"
+                      className="font-serif text-[10px] sm:text-base font-semibold text-[#B89550] dark:text-[#E5C55D] leading-none shrink-0"
                     >
                       ॐ
                     </span>
-                    <span className="font-cinzel text-[clamp(0.72rem,3.3vw,1.05rem)] sm:text-[clamp(0.85rem,3.4vw,1.35rem)] whitespace-nowrap sm:whitespace-normal lg:whitespace-nowrap font-bold tracking-tight sm:tracking-wide text-maroon-900 dark:text-[#F5EFE4] group-hover:text-[#8C6A18] dark:group-hover:text-[#E5C55D] transition-colors leading-tight">
+                    <span className="font-cinzel text-[clamp(0.64rem,2.9vw,1rem)] sm:text-[clamp(0.85rem,3.4vw,1.35rem)] whitespace-nowrap sm:whitespace-normal lg:whitespace-nowrap font-bold tracking-tight sm:tracking-wide text-maroon-900 dark:text-[#F5EFE4] group-hover:text-[#8C6A18] dark:group-hover:text-[#E5C55D] transition-colors leading-tight">
                       {t("header.brand")}
                     </span>
                     <span
                       aria-hidden="true"
-                      className="font-serif text-[11px] sm:text-base font-semibold text-[#B89550] dark:text-[#E5C55D] leading-none shrink-0"
+                      className="font-serif text-[10px] sm:text-base font-semibold text-[#B89550] dark:text-[#E5C55D] leading-none shrink-0"
                     >
                       ॐ
                     </span>

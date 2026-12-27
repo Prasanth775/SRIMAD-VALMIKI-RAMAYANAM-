@@ -400,19 +400,25 @@ export function getVerifiedDailyEntries(): CuratedSeed[] {
       coordKey
     );
 
-    const wordBreakdown: DailyWordBreakdownItem[] = breakdown.words.map((w) => {
-      const hasKnownMeaning =
-        w.confidence !== "unknown" && !/meaning not in local lexicon/i.test(w.meaning);
-      return {
+    const wordBreakdown: DailyWordBreakdownItem[] = breakdown.words
+      .filter((w) => {
+        const hasKnownMeaning =
+          w.confidence !== "unknown" &&
+          w.meaning.trim().length > 0 &&
+          !/meaning not in (local lexicon|curated vocabulary)/i.test(w.meaning);
+        const hasValidIast =
+          w.iast.trim().length > 0 && !/transliteration pending/i.test(w.iast);
+        return hasKnownMeaning && hasValidIast;
+      })
+      .map((w) => ({
         devanagari: w.devanagari,
         iast: w.iast,
         grammaticalRole: w.grammaticalRole,
-        englishMeaning: hasKnownMeaning ? w.meaning : "Meaning unavailable in local lexicon",
-        englishAvailable: hasKnownMeaning,
+        englishMeaning: w.meaning,
+        englishAvailable: true,
         teluguMeaning: null,
         confidence: w.confidence,
-      };
-    });
+      }));
 
     const sourceGroundingStatus: "VERIFIED" | "NEEDS REVIEW" | "REJECTED" =
       bestMatch.score >= 3 && bestMatch.matchedKeywords.length >= 2

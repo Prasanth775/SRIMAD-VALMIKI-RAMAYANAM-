@@ -98,15 +98,15 @@ describe("Ramayana Nitya Prerana (Daily Inspiration)", () => {
     expect(toLocalDateKey(localDate)).toBe("2026-12-08");
   });
 
-  it("provides word-by-word breakdown, translations, meaning, contemplation question, and practical application", () => {
+  it("provides word-by-word breakdown (valid entries only), translations, meaning, contemplation question, and practical application", () => {
     const entry = getDailyInspiration("2026-12-08");
-    expect(entry.wordBreakdown.length).toBeGreaterThan(0);
     for (const w of entry.wordBreakdown) {
       expect(w.devanagari.length).toBeGreaterThan(0);
       expect(w.iast.length).toBeGreaterThan(0);
-      if (!w.englishAvailable) {
-        expect(w.englishMeaning).toBe("Meaning unavailable in local lexicon");
-      }
+      expect(w.iast).not.toContain("[transliteration pending]");
+      expect(w.englishAvailable).toBe(true);
+      expect(w.englishMeaning.length).toBeGreaterThan(0);
+      expect(w.englishMeaning).not.toContain("Meaning unavailable in local lexicon");
     }
     expect(entry.meaning.whatItCommunicates.length).toBeGreaterThan(10);
     expect(entry.meaning.ramayanaContext.length).toBeGreaterThan(10);

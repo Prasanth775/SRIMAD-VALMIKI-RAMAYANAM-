@@ -614,11 +614,6 @@ export const DailyInspirationClient: React.FC = () => {
                     <span className="font-cinzel text-[11px] font-bold uppercase tracking-wider text-[#8C6A18]">
                       {cardLang === "te" ? "తెలుగు అనువాదం" : "English Translation"}
                     </span>
-                    {synced && (
-                      <span className="font-cinzel text-[10px] uppercase px-2 py-0.5 rounded-full bg-[#FFFDF7] border border-[#B89550]/40 text-maroon-900">
-                        {synced.status.toUpperCase()}
-                      </span>
-                    )}
                   </div>
                   {isLoadingSync ? (
                     <p className="font-serif text-sm text-maroon-800/75 italic">
@@ -692,45 +687,56 @@ export const DailyInspirationClient: React.FC = () => {
             </p>
           </section>
 
-          {/* 5. WORD-BY-WORD SANSKRIT BREAKDOWN */}
-          <section className="space-y-3">
-            <div className="flex flex-wrap items-baseline justify-between gap-2">
-              <h2 className="font-cinzel text-xs font-bold uppercase tracking-widest text-[#8C6A18]">
-                {t("daily.wordBreakdown")}
-              </h2>
-              <span className="font-serif text-[11px] text-maroon-800/70">
-                {t("daily.lexiconNote")}
-              </span>
-            </div>
-
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
-              {activeEntry.wordBreakdown.map((word, idx) => (
-                <div
-                  key={`${word.devanagari}-${idx}`}
-                  className="rounded-2xl bg-[#FAF5E9]/80 border border-[#B89550]/30 p-3.5 space-y-1 shadow-2xs"
-                >
-                  <div className="flex items-baseline justify-between gap-2">
-                    <span className="font-sanskrit text-base font-bold text-maroon-950">
-                      {word.devanagari}
-                    </span>
-                    <span className="font-serif italic text-xs text-[#8C6A18]">{word.iast}</span>
-                  </div>
-                  <p
-                    className={`font-serif text-xs leading-snug ${
-                      word.englishAvailable
-                        ? "text-maroon-900/90 dark:text-[#F5EFE4]"
-                        : "text-maroon-800/60 dark:text-[#BEB09C] italic"
-                    }`}
-                  >
-                    {word.englishMeaning}
-                  </p>
-                  {word.teluguMeaning && (
-                    <p className="font-serif text-xs text-maroon-800/85 dark:text-[#D7CBB8]">{word.teluguMeaning}</p>
-                  )}
+          {/* 5. WORD-BY-WORD SANSKRIT BREAKDOWN (only valid, translated entries; hidden if empty) */}
+          {(() => {
+            const validWordBreakdown = activeEntry.wordBreakdown.filter(
+              (word) =>
+                word.englishAvailable &&
+                word.englishMeaning.trim().length > 0 &&
+                !/meaning unavailable|not in (local lexicon|curated vocabulary)/i.test(
+                  word.englishMeaning
+                ) &&
+                word.iast.trim().length > 0 &&
+                !/transliteration pending/i.test(word.iast)
+            );
+            if (validWordBreakdown.length === 0) return null;
+            return (
+              <section className="space-y-3">
+                <div className="flex flex-wrap items-baseline justify-between gap-2">
+                  <h2 className="font-cinzel text-xs font-bold uppercase tracking-widest text-[#8C6A18]">
+                    {t("daily.wordBreakdown")}
+                  </h2>
+                  <span className="font-serif text-[11px] text-maroon-800/70">
+                    {t("daily.lexiconNote")}
+                  </span>
                 </div>
-              ))}
-            </div>
-          </section>
+
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+                  {validWordBreakdown.map((word, idx) => (
+                    <div
+                      key={`${word.devanagari}-${idx}`}
+                      className="rounded-2xl bg-[#FAF5E9]/80 border border-[#B89550]/30 p-3.5 space-y-1 shadow-2xs"
+                    >
+                      <div className="flex items-baseline justify-between gap-2">
+                        <span className="font-sanskrit text-base font-bold text-maroon-950">
+                          {word.devanagari}
+                        </span>
+                        <span className="font-serif italic text-xs text-[#8C6A18]">{word.iast}</span>
+                      </div>
+                      <p className="font-serif text-xs leading-snug text-maroon-900/90 dark:text-[#F5EFE4]">
+                        {word.englishMeaning}
+                      </p>
+                      {word.teluguMeaning && (
+                        <p className="font-serif text-xs text-maroon-800/85 dark:text-[#D7CBB8]">
+                          {word.teluguMeaning}
+                        </p>
+                      )}
+                    </div>
+                  ))}
+                </div>
+              </section>
+            );
+          })()}
 
           {/* 6. TRANSLATION (Synced with Card Toggle & Single Translation State) */}
           <section className="space-y-3" data-testid="daily-section-synced-translation">
@@ -747,11 +753,6 @@ export const DailyInspirationClient: React.FC = () => {
                     <p className="font-cinzel text-[11px] font-bold uppercase tracking-wider text-[#8C6A18]">
                       {cardLang === "te" ? t("shloka.teluguTranslation") : t("shloka.englishTranslation")}
                     </p>
-                    {synced && (
-                      <span className="font-cinzel text-[10px] uppercase px-2 py-0.5 rounded-full bg-[#FFFDF7] border border-[#B89550]/40 text-maroon-900">
-                        {synced.status} · {synced.provider}
-                      </span>
-                    )}
                   </div>
                   {isLoadingSync ? (
                     <p className="font-serif text-sm text-maroon-800/75 italic">

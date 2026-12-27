@@ -206,12 +206,12 @@ function lookupWord(word: string): WordAnalysis {
     }
   }
 
-  // Unknown word
+  // Unknown word — omit placeholder strings
   return {
     devanagari: word,
-    iast: "[transliteration pending]",
+    iast: "",
     grammaticalRole: "unknown",
-    meaning: "[meaning not in curated vocabulary — consult Sanskrit dictionary]",
+    meaning: "",
     confidence: "unknown",
   };
 }
@@ -270,20 +270,21 @@ export function explainShlokaWordByWord(
  * Formats a ShlokaBreakdown into a human-readable string for display.
  */
 export function formatShlokaBreakdown(breakdown: ShlokaBreakdown): string {
+  const knownWords = breakdown.words.filter(
+    (w) => w.confidence !== "unknown" && w.iast.trim().length > 0 && w.meaning.trim().length > 0
+  );
+
   const lines: string[] = [
     `📖 Sanskrit (Devanagari):`,
     `   ${breakdown.fullDevanagari}`,
     ``,
     `🔤 IAST Transliteration:`,
     `   ${breakdown.fullIast}`,
-    ``,
-    `📝 Word-by-Word Analysis (Anvaya):`,
   ];
 
-  for (const w of breakdown.words) {
-    if (w.confidence === "unknown") {
-      lines.push(`   • ${w.devanagari} → [meaning unknown — complex sandhi or rare form]`);
-    } else {
+  if (knownWords.length > 0) {
+    lines.push(``, `📝 Word-by-Word Analysis (Anvaya):`);
+    for (const w of knownWords) {
       const conf = w.confidence === "partial" ? " (approximate)" : "";
       lines.push(`   • ${w.devanagari} [${w.iast}] — ${w.grammaticalRole}: ${w.meaning}${conf}`);
     }
