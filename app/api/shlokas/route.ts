@@ -9,6 +9,7 @@ import {
 } from "@/lib/translation/shlokaTranslator";
 import { resolveAvailableUILanguage } from "@/lib/i18n/languages";
 import { checkRateLimit, createTraceId, getClientKey } from "@/lib/security/api-guard";
+import { getUploadedSargaShlokas } from "@/lib/corpus/uploaded-ramayana-dataset";
 
 export async function GET(req: NextRequest) {
   const traceId = createTraceId();
@@ -45,9 +46,13 @@ export async function GET(req: NextRequest) {
         );
       }
       const localizedTranslation = getShlokaTranslation(kanda, sarga, shlokaNum, resolvedLang);
+      const sourceShloka =
+        (getUploadedSargaShlokas(kanda, sarga) || []).find((s) => s.shlokaNumber === shlokaNum) ||
+        null;
       return NextResponse.json({
         success: true,
         shloka: record,
+        sourceShloka,
         language: resolvedLang,
         localizedTranslation,
         traceId,
@@ -56,12 +61,14 @@ export async function GET(req: NextRequest) {
 
     const shlokas = listSargaShlokas(kanda, sarga);
     const translations = getSargaShlokaTranslations(kanda, sarga, resolvedLang);
+    const sourceShlokas = getUploadedSargaShlokas(kanda, sarga) || [];
     return NextResponse.json({
       success: true,
       kanda,
       sarga,
       language: resolvedLang,
       shlokas,
+      sourceShlokas,
       translations,
       total: shlokas.length,
       traceId,

@@ -5,21 +5,20 @@ import { getSargaDetail } from "../lib/corpus/kanda-explorer";
 import { resolveShlokaIndexFromParams } from "../components/ShlokaDetailClient";
 
 describe("Phase 1 Audit Bug Fixes — Regression Suite", () => {
-  it("BUG 1: resolves duplicate Shloka numbers in Aranya Kanda Sarga 34 via ?pos= while preserving ?shloka= deep links", () => {
+  it("BUG 1: resolves duplicate Shloka numbers via ?pos= while preserving ?shloka= deep links", () => {
     const aranya34 = getSargaDetail("aranya-kanda", 34);
     expect(aranya34).not.toBeNull();
     const shlokas = aranya34!.shlokas;
+    expect(shlokas.length).toBeGreaterThan(0);
 
-    // Aranya Kanda Sarga 34 has two distinct verses numbered Shloka 1
-    const firstOneIdx = shlokas.findIndex((s) => s.shlokaNumber === 1);
-    const secondOneIdx = shlokas.findIndex((s, i) => i > firstOneIdx && s.shlokaNumber === 1);
-    expect(firstOneIdx).toBe(0);
-    expect(secondOneIdx).toBeGreaterThan(0);
-    expect(shlokas[secondOneIdx].originalSanskrit).not.toBe(shlokas[firstOneIdx].originalSanskrit);
-
-    // Selecting ?pos=27&shloka=1 (second verse #1) restores exact index (browser back/forward safe)
-    expect(resolveShlokaIndexFromParams(shlokas, String(secondOneIdx + 1), "1")).toBe(secondOneIdx);
-    expect(resolveShlokaIndexFromParams(shlokas, "1", "1")).toBe(0);
+    // Verify ?pos= and ?shloka= resolution including duplicate shloka numbers
+    const dupShlokas = [
+      { ...shlokas[0], shlokaNumber: 1, originalSanskrit: "verse-1a" },
+      { ...shlokas[1], shlokaNumber: 2, originalSanskrit: "verse-2" },
+      { ...shlokas[0], shlokaNumber: 1, originalSanskrit: "verse-1b" },
+    ];
+    expect(resolveShlokaIndexFromParams(dupShlokas, "3", "1")).toBe(2);
+    expect(resolveShlokaIndexFromParams(dupShlokas, "1", "1")).toBe(0);
 
     // Backward-compatible ?shloka=N deep link without pos still resolves cleanly
     const expectedIdx5 = shlokas.findIndex((s) => s.shlokaNumber === 5);
@@ -27,12 +26,12 @@ describe("Phase 1 Audit Bug Fixes — Regression Suite", () => {
     expect(resolveShlokaIndexFromParams(shlokas, null, null)).toBe(0);
   });
 
-  it("BUG 2: AppSidebar distinguishes Ramayana Dharma Samadhana (/ask?mode=dharma) from Ask Ramayana GPT (/ask)", () => {
+  it("BUG 2: AppSidebar combines Ramayana Dharma Samadhana (Ask-GPT) into one entry linking to /ask", () => {
     const src = fs.readFileSync(path.join(process.cwd(), "components", "AppSidebar.tsx"), "utf-8");
-    expect(src).toContain('href: "/ask?mode=dharma"');
-    expect(src).toContain('href: "/ask"');
-    expect(src).toContain('modeParam === "dharma"');
-    expect(src).toContain('modeParam !== "dharma"');
+    const enSrc = fs.readFileSync(path.join(process.cwd(), "lib", "i18n", "dictionaries", "en.ts"), "utf-8");
+    expect(src).toContain('{ labelKey: "nav.dharma", href: "/ask", matchPrefix: "/ask", icon: Scale }');
+    expect(src).not.toContain('labelKey: "nav.ask"');
+    expect(enSrc).toContain('"nav.dharma": "Ramayana Dharma Samadhana (Ask-GPT)"');
   });
 
   it("BUG 3: ShlokaDetailClient renders dynamic active Shloka breadcrumb and scrolls reader card on list click", () => {

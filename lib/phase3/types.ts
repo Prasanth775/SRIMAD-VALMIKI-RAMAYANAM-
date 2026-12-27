@@ -134,6 +134,29 @@ export interface Phase3FinalGuidance {
   teluguSummary?: string;
 }
 
+export interface Phase3DefaultStory {
+  rank: number;
+  incidentId: string;
+  titleEn: string;
+  titleTe: string;
+  kandaName: string;
+  sargaNumber: string;
+  exactShlokaRef: string;
+  narrativeEn: string;
+  narrativeTe: string;
+  originalSanskritShloka: string;
+  englishMeaning: string;
+  teluguMeaning: string;
+  lifeLessonEn: string;
+  lifeLessonTe: string;
+}
+
+export interface Phase3DefaultStoriesFallback {
+  noticeEn: string;
+  noticeTe: string;
+  stories: Phase3DefaultStory[];
+}
+
 export interface Phase3Answer {
   responseType: Phase3ResponseType;
   detectedLanguage: QueryLanguage;
@@ -152,6 +175,8 @@ export interface Phase3Answer {
   /** Honest no-match / abstention message */
   noMatchMessage?: string;
   abstentionCategory?: "OUT_OF_DOMAIN" | "NOT_FOUND_IN_VALMIKI_SOURCE" | "INSUFFICIENT_EVIDENCE" | "NO_MATCH";
+  /** Default 3 verified Valmiki Ramayana stories shown when no sufficiently relevant incident exists */
+  defaultStoriesFallback?: Phase3DefaultStoriesFallback;
   /** Phase 5: Non-empty general guidance fallback clearly separated from Valmiki Ramayana evidence */
   generalGuidanceFallback?: {
     notice: string;

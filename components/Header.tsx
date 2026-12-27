@@ -1,20 +1,30 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import Link from "next/link";
+import dynamic from "next/dynamic";
 import {
   Globe,
   Sun,
   Moon,
-  Volume2,
-  Settings,
+  Scale,
   Menu,
   X,
 } from "lucide-react";
 import { useI18n } from "@/lib/i18n/I18nContext";
 import { useTheme } from "@/lib/theme/ThemeContext";
-import { LanguageModal } from "./LanguageModal";
-import { VoiceAssistantModal } from "./VoiceAssistantModal";
+import { GlobalSearchBar } from "./GlobalSearchBar";
+
+const LanguageModal = dynamic(
+  () => import("./LanguageModal").then((mod) => mod.LanguageModal),
+  { ssr: false }
+);
+const VoiceAssistantModal = dynamic(
+  () => import("./VoiceAssistantModal").then((mod) => mod.VoiceAssistantModal),
+  { ssr: false }
+);
+
+export const OPEN_VOICE_ASSISTANT_EVENT = "rgpt:open-voice-assistant";
 
 interface HeaderProps {
   onMenuToggle?: () => void;
@@ -27,138 +37,131 @@ export const Header: React.FC<HeaderProps> = ({ onMenuToggle, mobileOpen = false
   const [langModalOpen, setLangModalOpen] = useState(false);
   const [voiceModalOpen, setVoiceModalOpen] = useState(false);
 
+  useEffect(() => {
+    const handleOpenVoice = () => setVoiceModalOpen(true);
+    window.addEventListener(OPEN_VOICE_ASSISTANT_EVENT, handleOpenVoice);
+    return () => window.removeEventListener(OPEN_VOICE_ASSISTANT_EVENT, handleOpenVoice);
+  }, []);
+
   return (
     <>
       <header className="sticky top-0 z-40 backdrop-blur-md bg-[#FFFDF7]/95 dark:bg-[#1A1310]/95 border-b border-[#B89550]/35 shadow-sm transition-colors">
-        <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-2.5 sm:py-3">
-          <div className="flex flex-col md:grid md:grid-cols-[1fr_auto_1fr] items-center gap-2.5 md:gap-4">
-            {/* Left slot: Mobile menu button + desktop lotus emblem */}
-            <div className="w-full md:w-auto flex items-center justify-between md:justify-start">
-              <div className="flex items-center gap-2">
-                {onMenuToggle && (
-                  <button
-                    type="button"
-                    onClick={onMenuToggle}
-                    aria-label={t("header.menuToggle")}
-                    title={t("header.menuToggle")}
-                    className="lg:hidden inline-flex items-center justify-center p-2 rounded-xl border border-[#B89550]/45 bg-[#FAF5E9] dark:bg-[#261B17] text-maroon-900 dark:text-[#F5EFE4] hover:bg-[#F3E9D2] transition-colors"
-                  >
-                    {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
-                  </button>
-                )}
-                <Link
-                  href="/"
-                  className="hidden lg:inline-flex items-center justify-center w-9 h-9 rounded-full bg-[#FAF5E9] dark:bg-[#261B17] border border-[#B89550]/50 shadow-2xs hover:scale-105 transition-transform"
-                  aria-label={t("nav.home")}
-                  title={t("nav.home")}
-                >
-                  <span className="text-base text-[#B89550]">🪷</span>
-                </Link>
-              </div>
-
-              {/* Mobile-only compact controls */}
-              <div className="flex md:hidden items-center gap-1.5">
+        <div className="max-w-7xl mx-auto px-2.5 sm:px-6 lg:px-8 py-2.5 sm:py-3">
+          <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center lg:items-start gap-x-2 gap-y-2.5 lg:gap-x-6 lg:gap-y-2">
+            {/* ROW 1 LEFT: Menu (Mobile/Tablet) + Circular Logo + Single-Line Title + Subtitle */}
+            <div className="col-start-1 row-start-1 flex items-center gap-1.5 sm:gap-2.5 min-w-0">
+              {onMenuToggle && (
                 <button
                   type="button"
-                  onClick={() => setLangModalOpen(true)}
-                  aria-label={t("header.languageLabel")}
-                  title={t("header.languageLabel")}
-                  className="h-9 px-2.5 inline-flex items-center gap-1.5 rounded-xl bg-[#FAF5E9] dark:bg-[#261B17] border border-[#B89550]/45 text-xs font-serif font-semibold text-maroon-900 dark:text-[#F5EFE4]"
+                  onClick={onMenuToggle}
+                  aria-label={t("header.menuToggle")}
+                  title={t("header.menuToggle")}
+                  data-testid="header-menu-toggle"
+                  className="lg:hidden h-9 w-9 inline-flex items-center justify-center rounded-xl border border-[#B89550]/45 bg-[#FAF5E9] dark:bg-[#261B17] text-maroon-900 dark:text-[#F5EFE4] hover:bg-[#F3E9D2] dark:hover:bg-[#33241F] transition-colors shrink-0"
                 >
-                  <Globe className="w-3.5 h-3.5 text-[#8C6A18] dark:text-[#E5C55D]" />
-                  <span className="max-w-[70px] truncate">{languageOption.nativeName}</span>
+                  {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
                 </button>
+              )}
 
+              <Link href="/" className="flex items-center gap-1.5 sm:gap-2.5 group min-w-0">
+                <span className="w-7 h-7 sm:w-9 sm:h-9 p-0.5 rounded-full bg-[#FFFDF7] dark:bg-[#261B17] border border-[#B89550]/60 flex items-center justify-center overflow-hidden shrink-0">
+                  <img
+                    src="/images/bala-rama-logo.jpg"
+                    alt={t("header.brand")}
+                    width={36}
+                    height={36}
+                    decoding="async"
+                    className="w-full h-full object-contain rounded-full"
+                  />
+                </span>
+                <span className="min-w-0">
+                  <span className="flex items-center gap-1 sm:gap-1.5">
+                    <span
+                      aria-hidden="true"
+                      className="font-serif text-xs sm:text-base font-semibold text-[#B89550] dark:text-[#E5C55D] leading-none shrink-0"
+                    >
+                      ॐ
+                    </span>
+                    <span className="font-cinzel text-[clamp(0.85rem,3.4vw,1.35rem)] lg:whitespace-nowrap font-bold tracking-wide text-maroon-900 dark:text-[#F5EFE4] group-hover:text-[#8C6A18] dark:group-hover:text-[#E5C55D] transition-colors leading-tight">
+                      {t("header.brand")}
+                    </span>
+                    <span
+                      aria-hidden="true"
+                      className="font-serif text-xs sm:text-base font-semibold text-[#B89550] dark:text-[#E5C55D] leading-none shrink-0"
+                    >
+                      ॐ
+                    </span>
+                  </span>
+                  <span className="block font-serif italic text-[10px] sm:text-[11px] font-medium text-[#8C6A18] dark:text-[#E5C55D] leading-snug">
+                    {t("header.subtitle")}
+                  </span>
+                </span>
+              </Link>
+            </div>
+
+            {/* Unified Right Controls Group:
+                - Mobile/Tablet (<lg): `contents` places Theme+Language on Row 1 Right, and Dharma+Nitya on Row 2 full-width.
+                - Desktop (lg+): `lg:flex` places Dharma+Nitya + Theme+Language together in Row 1 Right. */}
+            <div className="contents lg:flex lg:items-center lg:gap-2 lg:col-start-2 lg:row-start-1">
+              {/* ROW 1 RIGHT (Mobile/Tablet): Theme Switch + Language Selector */}
+              <div className="col-start-2 row-start-1 lg:order-2 flex items-center justify-end gap-1.5 sm:gap-2 shrink-0">
                 <button
                   type="button"
                   onClick={toggleTheme}
                   aria-label={theme === "light" ? t("header.themeDark") : t("header.themeLight")}
                   title={theme === "light" ? t("header.themeDark") : t("header.themeLight")}
-                  className="h-9 w-9 inline-flex items-center justify-center rounded-xl bg-[#FAF5E9] dark:bg-[#261B17] border border-[#B89550]/45 text-maroon-900 dark:text-[#E5C55D]"
+                  data-testid="header-theme-toggle"
+                  className="h-9 w-9 inline-flex items-center justify-center rounded-xl bg-[#FAF5E9] dark:bg-[#261B17] border border-[#B89550]/45 text-maroon-900 dark:text-[#E5C55D] hover:bg-[#F3E9D2] dark:hover:bg-[#33241F] transition-colors shrink-0"
                 >
                   {theme === "light" ? <Moon className="w-4 h-4" /> : <Sun className="w-4 h-4" />}
                 </button>
 
                 <button
                   type="button"
-                  onClick={() => setVoiceModalOpen(true)}
-                  aria-label={t("header.voiceSpeak")}
-                  title={t("header.voiceSpeak")}
-                  className="h-9 w-9 inline-flex items-center justify-center rounded-xl bg-[#FAF5E9] dark:bg-[#261B17] border border-[#B89550]/45 text-maroon-900 dark:text-[#E5C55D]"
+                  onClick={() => setLangModalOpen(true)}
+                  aria-label={t("header.languageLabel")}
+                  title={t("header.languageLabel")}
+                  data-testid="header-language-button"
+                  className="min-h-[36px] px-2 sm:px-3 py-1.5 inline-flex items-center gap-1 sm:gap-1.5 rounded-xl bg-[#FAF5E9] dark:bg-[#261B17] border border-[#B89550]/45 text-[11px] sm:text-xs font-serif font-semibold text-maroon-900 dark:text-[#F5EFE4] hover:border-[#B89550] hover:bg-[#F3E9D2] dark:hover:bg-[#33241F] transition-colors shrink-0"
                 >
-                  <Volume2 className="w-4 h-4" />
+                  <Globe className="w-3.5 h-3.5 text-[#8C6A18] dark:text-[#E5C55D] shrink-0" />
+                  <span>{languageOption.nativeName}</span>
                 </button>
+              </div>
+
+              {/* ROW 2 (Mobile/Tablet): Ramayana Dharma Samadhana + Ramayana Nitya Prerana */}
+              <div className="col-span-2 row-start-2 lg:order-1 grid grid-cols-2 lg:flex items-center gap-2 w-full lg:w-auto">
+                <Link
+                  href="/ask"
+                  aria-label={t("header.shortcutDharma")}
+                  title={t("header.shortcutDharma")}
+                  data-testid="header-shortcut-dharma"
+                  className="min-h-[38px] px-2.5 py-1.5 inline-flex items-center justify-center lg:flex-col gap-1.5 lg:gap-0.5 rounded-xl bg-[#FAF5E9] dark:bg-[#261B17] border border-[#B89550]/45 text-maroon-900 dark:text-[#F5EFE4] hover:border-[#B89550] hover:bg-[#F3E9D2] dark:hover:bg-[#33241F] transition-colors"
+                >
+                  <Scale className="w-3.5 h-3.5 text-[#8C6A18] dark:text-[#E5C55D] shrink-0" />
+                  <span className="text-[11px] lg:text-[10px] font-serif font-semibold leading-tight text-center">
+                    {t("header.shortcutDharma")}
+                  </span>
+                </Link>
 
                 <Link
-                  href="/library"
-                  aria-label={t("header.settings")}
-                  title={t("header.settings")}
-                  className="h-9 w-9 inline-flex items-center justify-center rounded-xl bg-[#FAF5E9] dark:bg-[#261B17] border border-[#B89550]/45 text-maroon-900 dark:text-[#F5EFE4]"
+                  href="/daily"
+                  aria-label={t("header.shortcutNitya")}
+                  title={t("header.shortcutNitya")}
+                  data-testid="header-shortcut-nitya"
+                  className="min-h-[38px] px-2.5 py-1.5 inline-flex items-center justify-center lg:flex-col gap-1.5 lg:gap-0.5 rounded-xl bg-[#FAF5E9] dark:bg-[#261B17] border border-[#B89550]/45 text-maroon-900 dark:text-[#F5EFE4] hover:border-[#B89550] hover:bg-[#F3E9D2] dark:hover:bg-[#33241F] transition-colors"
                 >
-                  <Settings className="w-4 h-4" />
+                  <Sun className="w-3.5 h-3.5 text-[#8C6A18] dark:text-[#E5C55D] shrink-0" />
+                  <span className="text-[11px] lg:text-[10px] font-serif font-semibold leading-tight text-center">
+                    {t("header.shortcutNitya")}
+                  </span>
                 </Link>
               </div>
             </div>
 
-            {/* Center Prominent Branding */}
-            <Link href="/" className="text-center group px-2">
-              <span className="block font-cinzel text-lg sm:text-xl lg:text-[24px] font-bold tracking-wider text-maroon-900 dark:text-[#F5EFE4] group-hover:text-[#8C6A18] dark:group-hover:text-[#E5C55D] transition-colors leading-tight">
-                {t("header.brand")}
-              </span>
-              <span className="mt-0.5 flex items-center justify-center gap-2">
-                <span className="hidden sm:inline-block h-[1px] w-6 bg-[#B89550]/70" />
-                <span className="font-serif italic text-[11px] sm:text-xs font-medium tracking-wide text-[#8C6A18] dark:text-[#E5C55D]">
-                  {t("header.subtitle")}
-                </span>
-                <span className="hidden sm:inline-block h-[1px] w-6 bg-[#B89550]/70" />
-              </span>
-            </Link>
-
-            {/* Right slot: Desktop & Tablet Controls */}
-            <div className="hidden md:flex items-center justify-end gap-2">
-              {/* 1. Language Modal Trigger Button */}
-              <button
-                type="button"
-                onClick={() => setLangModalOpen(true)}
-                aria-label={t("header.languageLabel")}
-                title={t("header.languageLabel")}
-                className="h-9 px-3 inline-flex items-center gap-1.5 rounded-xl bg-[#FAF5E9] dark:bg-[#261B17] border border-[#B89550]/45 text-xs font-serif font-semibold text-maroon-900 dark:text-[#F5EFE4] hover:border-[#B89550] hover:bg-[#F3E9D2] dark:hover:bg-[#33241F] transition-colors"
-              >
-                <Globe className="w-3.5 h-3.5 text-[#8C6A18] dark:text-[#E5C55D]" />
-                <span>{languageOption.nativeName}</span>
-              </button>
-
-              {/* 2. Light / Dark Mode Toggle */}
-              <button
-                type="button"
-                onClick={toggleTheme}
-                aria-label={theme === "light" ? t("header.themeDark") : t("header.themeLight")}
-                title={theme === "light" ? t("header.themeDark") : t("header.themeLight")}
-                className="h-9 w-9 inline-flex items-center justify-center rounded-xl bg-[#FAF5E9] dark:bg-[#261B17] border border-[#B89550]/45 text-maroon-900 dark:text-[#E5C55D] hover:bg-[#F3E9D2] dark:hover:bg-[#33241F] transition-colors"
-              >
-                {theme === "light" ? <Moon className="w-4 h-4" /> : <Sun className="w-4 h-4" />}
-              </button>
-
-              {/* 3. Interactive Voice Assistant Modal Trigger */}
-              <button
-                type="button"
-                onClick={() => setVoiceModalOpen(true)}
-                aria-label={t("header.voiceSpeak")}
-                title={t("header.voiceSpeak")}
-                className="h-9 w-9 inline-flex items-center justify-center rounded-xl bg-[#FAF5E9] dark:bg-[#261B17] border border-[#B89550]/45 text-maroon-900 dark:text-[#E5C55D] hover:bg-[#F3E9D2] dark:hover:bg-[#33241F] transition-colors"
-              >
-                <Volume2 className="w-4 h-4" />
-              </button>
-
-              {/* 4. Settings Button */}
-              <Link
-                href="/library"
-                aria-label={t("header.settings")}
-                title={t("header.settings")}
-                className="h-9 w-9 inline-flex items-center justify-center rounded-xl bg-[#FAF5E9] dark:bg-[#261B17] border border-[#B89550]/45 text-maroon-900 dark:text-[#F5EFE4] hover:bg-[#F3E9D2] dark:hover:bg-[#33241F] transition-colors"
-              >
-                <Settings className="w-4 h-4" />
-              </Link>
+            {/* ROW 3 (Mobile/Tablet) & ROW 2 LEFT (Desktop): Global Search Bar below heading, aligned with title */}
+            <div className="col-span-2 row-start-3 lg:col-span-1 lg:col-start-1 lg:row-start-2 lg:pl-[46px] w-full lg:max-w-2xl min-w-0">
+              <GlobalSearchBar variant="desktop" />
             </div>
           </div>
         </div>

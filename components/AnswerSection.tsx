@@ -1,8 +1,10 @@
 "use client";
 
 import React, { useState } from "react";
+import { SanskritThreeScriptDisplay } from "@/components/SanskritThreeScriptDisplay";
 import { RamayanaAnswer } from "@/lib/validation";
 import { BookOpen, Sparkles, Scroll, HeartHandshake, Check, Copy, ArrowLeft, ShieldAlert, CheckCircle2, BookmarkCheck, FileText } from "lucide-react";
+import { useI18n } from "@/lib/i18n/I18nContext";
 
 interface AnswerSectionProps {
   answer: RamayanaAnswer;
@@ -11,9 +13,10 @@ interface AnswerSectionProps {
 
 export const AnswerSection: React.FC<AnswerSectionProps> = ({ answer, onAskAnother }) => {
   const [copied, setCopied] = useState(false);
+  const { t } = useI18n();
 
   const handleCopy = () => {
-    const fullText = `SHRIMAD VALMIKI RAMAYANA GPT — COMPREHENSIVE SCRIPTURAL GUIDANCE
+    const fullText = `SRIMAD VALMIKI RAMAYANAM GPT — COMPREHENSIVE SCRIPTURAL GUIDANCE
 ======================================================================
 A. UNDERSTANDING THE QUESTION:
 ${answer.sectionA_Understanding || answer.question}
@@ -54,17 +57,17 @@ ${answer.sectionH_SourceReference || answer.sources.join(" • ")}
             🪷
           </div>
           <h3 className="font-cinzel text-xl font-bold text-maroon-900 mb-2">
-            Authentic Scriptural Boundary Notice
+            {t("answer.boundaryNotice")}
           </h3>
           <p className="font-serif text-lg text-maroon-800 leading-relaxed mb-6">
             {answer.slokaMeaning}
           </p>
           <div className="text-left bg-white/70 p-5 rounded-2xl border border-amber-400/30 mb-6 text-sm text-maroon-950 font-serif space-y-2">
-            <p className="font-bold text-maroon-900">General Ethical Guidance:</p>
+            <p className="font-bold text-maroon-900">{t("answer.generalEthical")}</p>
             <p>{answer.lifeLesson}</p>
           </div>
           <p className="text-xs text-maroon-700/80 mb-6">
-            Valmiki Ramayana GPT answers questions exclusively using verified incidents from the Seven Kandas. When an exact incident is unavailable, we refuse to hallucinate scripture.
+            {t("answer.boundaryDesc")}
           </p>
           {onAskAnother && (
             <button
@@ -72,7 +75,7 @@ ${answer.sectionH_SourceReference || answer.sources.join(" • ")}
               className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-maroon-800 hover:bg-maroon-900 text-cream-50 font-serif font-medium text-sm transition-colors shadow"
             >
               <ArrowLeft className="w-4 h-4" />
-              Ask Another Question
+              {t("answer.askAnother")}
             </button>
           )}
         </div>
@@ -89,7 +92,7 @@ ${answer.sectionH_SourceReference || answer.sources.join(" • ")}
           <div>
             <div className="flex items-center gap-2 text-gold-300 text-xs font-semibold uppercase tracking-wider mb-1">
               <Scroll className="w-4 h-4 text-gold-400" />
-              <span>Valmiki Ramayana Scripture &amp; Life Guidance</span>
+              <span>{t("answer.guidanceHeading")}</span>
               {answer.groupName && (
                 <span className="hidden sm:inline-block px-2 py-0.5 rounded-full bg-gold-500/20 text-gold-300 text-[10px] border border-gold-400/30">
                   {answer.groupName}
@@ -108,7 +111,7 @@ ${answer.sectionH_SourceReference || answer.sources.join(" • ")}
               className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-cream-50/10 hover:bg-cream-50/20 text-cream-100 text-xs font-medium border border-gold-400/40 transition-colors"
             >
               {copied ? <Check className="w-3.5 h-3.5 text-emerald-400" /> : <Copy className="w-3.5 h-3.5 text-gold-300" />}
-              <span>{copied ? "Copied All" : "Copy Guidance"}</span>
+              <span>{copied ? t("daily.copied") : t("daily.copy")}</span>
             </button>
             {onAskAnother && (
               <button
@@ -116,7 +119,7 @@ ${answer.sectionH_SourceReference || answer.sources.join(" • ")}
                 className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-gold-500 hover:bg-gold-600 text-maroon-950 text-xs font-bold transition-colors shadow"
               >
                 <ArrowLeft className="w-3.5 h-3.5" />
-                <span>New Question</span>
+                <span>{t("answer.newQuestion")}</span>
               </button>
             )}
           </div>
@@ -215,27 +218,10 @@ ${answer.sectionH_SourceReference || answer.sources.join(" • ")}
               </h3>
             </div>
 
-            {/* Original Sanskrit Shloka */}
-            <div className="bg-white/70 p-4 rounded-xl border border-gold-500/30">
-              <p className="text-[10px] uppercase font-bold tracking-wider text-maroon-700 mb-1">
-                Original Sanskrit Shloka (Devanagari):
-              </p>
-              <div className="font-sanskrit text-lg sm:text-xl text-maroon-950 leading-relaxed font-semibold whitespace-pre-line tracking-wide">
-                {answer.sectionC_SanskritShloka || answer.sloka.split("\n\n[IAST]:")[0]}
-              </div>
-            </div>
-
-            {/* IAST Transliteration */}
-            {(answer.sectionD_Transliteration || answer.sloka.includes("[IAST]:")) && (
-              <div className="bg-cream-50/80 p-3.5 rounded-xl border border-gold-400/20">
-                <p className="text-[10px] uppercase font-bold tracking-wider text-maroon-700 mb-1">
-                  IAST Transliteration:
-                </p>
-                <p className="font-mono text-sm text-maroon-900 italic">
-                  {answer.sectionD_Transliteration || answer.sloka.split("[IAST]:")[1]?.trim() || ""}
-                </p>
-              </div>
-            )}
+            <SanskritThreeScriptDisplay
+              sanskrit={answer.sectionC_SanskritShloka || answer.sloka.split("\n\n[IAST]:")[0]}
+              compact
+            />
           </div>
 
           {/* Section E: Shloka Meaning (English + Simple Telugu) */}
@@ -307,7 +293,7 @@ ${answer.sectionH_SourceReference || answer.sources.join(" • ")}
             <BookmarkCheck className="w-5 h-5 text-maroon-800 flex-shrink-0 mt-0.5" />
             <div>
               <p className="text-xs uppercase font-bold tracking-wider text-maroon-800 mb-0.5">
-                H. Verified Source Reference
+                H. Source Reference
               </p>
               <p className="text-sm text-maroon-950 font-serif">
                 {answer.sectionH_SourceReference || answer.sources.join(" • ")}

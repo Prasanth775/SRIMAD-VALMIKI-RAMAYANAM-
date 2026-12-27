@@ -190,7 +190,7 @@ export default function ExplorePage() {
         <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6">
           <div>
             <h1 className="font-cinzel text-3xl font-bold text-maroon-900">
-              Valmiki Ramayana Scripture Explorer
+              Srimad Valmiki Ramayanam Scripture Explorer
             </h1>
             <p className="text-sm text-maroon-700 mt-1">
               Explore all 7 Kandas, Sargas, Shlokas, Characters, Relationships, and Chronological Incidents.

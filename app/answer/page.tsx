@@ -57,7 +57,7 @@ function AnswerContent() {
         <div className="py-24 text-center">
           <Loader2 className="w-10 h-10 animate-spin text-gold-600 mx-auto mb-4" />
           <p className="font-serif text-lg text-maroon-800">
-            Consulting the Valmiki Ramayana dataset...
+            Consulting the Srimad Valmiki Ramayanam dataset...
           </p>
         </div>
       )}

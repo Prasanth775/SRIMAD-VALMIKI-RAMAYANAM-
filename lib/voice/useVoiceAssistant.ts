@@ -36,18 +36,27 @@ export function selectCompatibleVoice(
   };
 }
 
+export const VOICE_GREETING_LANGUAGES = new Set<SupportedLanguage>(["en", "te", "hi"]);
+
+export function hasVoiceGreetingSupport(lang: SupportedLanguage): boolean {
+  return VOICE_GREETING_LANGUAGES.has(lang);
+}
+
 export function getGreetingForLanguage(lang: SupportedLanguage): {
   locale: string;
   text: string;
   englishName: string;
   nativeName: string;
+  supported: boolean;
 } {
   const found = getLanguageOption(lang);
+  const supported = hasVoiceGreetingSupport(lang);
   return {
     locale: found.locale,
-    text: found.voiceGreeting,
+    text: supported ? found.voiceGreeting : "",
     englishName: found.englishName,
     nativeName: found.nativeName,
+    supported,
   };
 }
 
@@ -362,6 +371,9 @@ export function useVoiceAssistant(language: SupportedLanguage) {
   const speakWelcome = useCallback(
     (unavailableTemplate?: string) => {
       const greeting = getGreetingForLanguage(language);
+      if (!greeting.supported || !greeting.text) {
+        return false;
+      }
       return speakText(greeting.text, unavailableTemplate);
     },
     [language, speakText]

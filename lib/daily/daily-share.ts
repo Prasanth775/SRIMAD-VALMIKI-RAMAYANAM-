@@ -123,7 +123,7 @@ export function resolveExportCardContent(
   return {
     language: "en",
     headerBanner: "ॐ  RAMAYANA NITYA PRERANA  ·  DAILY INSPIRATION",
-    brandTitle: "Shrimad Valmiki Ramayana",
+    brandTitle: "SRIMAD VALMIKI RAMAYANAM",
     translationHeading: `TRANSLATION${statusSuffix}`,
     translationText,
     translationAvailable,
@@ -132,7 +132,7 @@ export function resolveExportCardContent(
     practicalHeading: "TODAY'S LIFE LESSON",
     practicalApplication: enPractical || "Practical life lesson is unavailable.",
     practicalAvailable: Boolean(enPractical),
-    footerText: "Shrimad Valmiki Ramayana GPT  ·  Verified Local Seven-Kanda Corpus",
+    footerText: "SRIMAD VALMIKI RAMAYANAM GPT  ·  Verified Local Seven-Kanda Corpus",
   };
 }
 
@@ -142,7 +142,7 @@ export function buildShareText(
 ): string {
   const resolved = resolveExportCardContent(entry, options);
   const parts: string[] = [
-    `🪷 Shrimad Valmiki Ramayana GPT — Ramayana Nitya Prerana`,
+    `🪷 SRIMAD VALMIKI RAMAYANAM GPT — Ramayana Nitya Prerana`,
     `${entry.referenceLabel} · ${entry.displayDate}`,
     ``,
     `📜 Sanskrit Shloka:`,
@@ -169,7 +169,7 @@ export function buildShareText(
     parts.push(``, `🌿 ${resolved.practicalHeading}:`, resolved.practicalApplication);
   }
 
-  parts.push(``, `— Shrimad Valmiki Ramayana GPT`);
+  parts.push(``, `— SRIMAD VALMIKI RAMAYANAM GPT`);
 
   return parts.join("\n");
 }

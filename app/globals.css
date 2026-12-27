@@ -4,14 +4,36 @@
 @tailwind components;
 @tailwind utilities;
 
+html {
+  scroll-behavior: smooth;
+}
+
 :root {
   --background: #FCFBF7;
   --foreground: #2B0608;
+  --rgpt-bg-page: #FCFBF7;
+  --rgpt-bg-surface: #FFFDF7;
+  --rgpt-bg-elevated: #FAF5E9;
+  --rgpt-bg-hover: #F3E9D2;
+  --rgpt-text-primary: #2B0608;
+  --rgpt-text-secondary: #541215;
+  --rgpt-text-muted: #66564B;
+  --rgpt-text-gold: #8C6A18;
+  --rgpt-border-subtle: rgba(184, 149, 80, 0.4);
 }
 
 html.dark {
   --background: #140F0D;
   --foreground: #F5EFE4;
+  --rgpt-bg-page: #140F0D;
+  --rgpt-bg-surface: #1E1613;
+  --rgpt-bg-elevated: #261B17;
+  --rgpt-bg-hover: #31231E;
+  --rgpt-text-primary: #F5EFE4;
+  --rgpt-text-secondary: #D7CBB8;
+  --rgpt-text-muted: #BEB09C;
+  --rgpt-text-gold: #E5C55D;
+  --rgpt-border-subtle: rgba(212, 175, 55, 0.35);
   color-scheme: dark;
 }
 
@@ -23,18 +45,28 @@ body {
 
 /* Devotional Dark Mode overrides for existing ivory/parchment/maroon utility classes */
 html.dark body {
-  background-color: #140F0D !important;
-  color: #F5EFE4 !important;
+  background-color: var(--rgpt-bg-page) !important;
+  color: var(--rgpt-text-primary) !important;
 }
 
 html.dark .bg-\[\#FFFDF7\],
 html.dark .bg-\[\#FFFDF7\]\/95,
+html.dark .bg-\[\#FFFDF7\]\/92,
 html.dark .bg-\[\#FFFDF7\]\/90,
+html.dark .bg-\[\#FFFDF7\]\/85,
+html.dark .bg-\[\#FFFDF7\]\/80,
+html.dark .bg-\[\#FFFDF7\]\/70,
 html.dark .bg-\[\#FFFDF7\]\/60,
+html.dark .bg-\[\#fffaf0\],
 html.dark .bg-white,
+html.dark .bg-white\/95,
+html.dark .bg-white\/90,
+html.dark .bg-white\/80,
+html.dark .bg-white\/70,
 html.dark .bg-cream-50,
+html.dark .bg-cream-50\/95,
 html.dark .bg-cream-50\/90 {
-  background-color: #1E1613 !important;
+  background-color: var(--rgpt-bg-surface) !important;
 }
 
 html.dark .bg-\[\#FAF5E9\],
@@ -43,37 +75,166 @@ html.dark .bg-\[\#FAF5E9\]\/90,
 html.dark .bg-\[\#FAF5E9\]\/85,
 html.dark .bg-\[\#FAF5E9\]\/80,
 html.dark .bg-\[\#FAF5E9\]\/75,
+html.dark .bg-\[\#FAF5E9\]\/70,
 html.dark .bg-\[\#FAF5E9\]\/65,
+html.dark .bg-\[\#FAF5E9\]\/60,
+html.dark .bg-\[\#F5EBD6\],
+html.dark .bg-\[\#F3E9D2\],
 html.dark .bg-cream-100,
-html.dark .bg-cream-200 {
-  background-color: #261B17 !important;
+html.dark .bg-cream-100\/90,
+html.dark .bg-cream-100\/50,
+html.dark .bg-cream-200,
+html.dark .bg-maroon-800\/10 {
+  background-color: var(--rgpt-bg-elevated) !important;
 }
 
+html.dark .hover\:bg-\[\#FFFDF7\]:hover,
+html.dark .hover\:bg-\[\#FFFDF7\]\/70:hover,
+html.dark .hover\:bg-\[\#FAF5E9\]:hover,
+html.dark .hover\:bg-\[\#FAF5E9\]\/85:hover,
+html.dark .hover\:bg-\[\#FAF5E9\]\/80:hover,
+html.dark .hover\:bg-\[\#F3E9D2\]:hover,
+html.dark .hover\:bg-\[\#F5EBD6\]:hover,
+html.dark .hover\:bg-cream-100:hover,
+html.dark .hover\:bg-white:hover {
+  background-color: var(--rgpt-bg-hover) !important;
+}
+
+/* Gradient stop overrides in Dark Mode (solid surfaces only; preserve translucent image scrims) */
+html.dark .from-\[\#FAF5E9\],
+html.dark .from-\[\#FAF5E9\]\/90,
+html.dark .from-\[\#FAF5E9\]\/75,
+html.dark .from-\[\#FFFDF7\],
+html.dark .from-\[\#F5EBD6\],
+html.dark .from-cream-100,
+html.dark .from-amber-50 {
+  --tw-gradient-from: #261B17 var(--tw-gradient-from-position) !important;
+  --tw-gradient-to: rgb(38 27 23 / 0) var(--tw-gradient-to-position) !important;
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to) !important;
+}
+
+html.dark .via-\[\#FFFDF7\],
+html.dark .via-\[\#FAF5E9\],
+html.dark .via-cream-50,
+html.dark .via-cream-100 {
+  --tw-gradient-to: rgb(30 22 19 / 0) var(--tw-gradient-to-position) !important;
+  --tw-gradient-stops: var(--tw-gradient-from), #1E1613 var(--tw-gradient-via-position), var(--tw-gradient-to) !important;
+}
+
+html.dark .to-\[\#FAF5E9\],
+html.dark .to-\[\#FFFDF7\],
+html.dark .to-cream-50,
+html.dark .to-amber-50 {
+  --tw-gradient-to: #1E1613 var(--tw-gradient-to-position) !important;
+}
+
+/* Semantic status surfaces in Dark Mode */
+html.dark .bg-amber-50,
+html.dark .bg-amber-50\/80,
+html.dark .bg-amber-100 {
+  background-color: #2D2212 !important;
+}
+
+html.dark .bg-red-50,
+html.dark .bg-red-50\/80 {
+  background-color: #2E1517 !important;
+}
+
+html.dark .bg-emerald-50,
+html.dark .bg-emerald-50\/80 {
+  background-color: #13281E !important;
+}
+
+/* Text colors in Dark Mode */
 html.dark .text-maroon-950,
 html.dark .text-maroon-950\/90,
 html.dark .text-maroon-950\/85,
+html.dark .text-maroon-950\/80,
+html.dark .text-maroon-950\/75,
 html.dark .text-maroon-900,
 html.dark .text-maroon-900\/90,
 html.dark .text-maroon-900\/85,
 html.dark .text-maroon-900\/80,
+html.dark .text-maroon-900\/75,
+html.dark .text-\[\#4A2520\],
+html.dark .text-\[\#5a2d0c\],
 html.dark .text-gray-900,
 html.dark .text-slate-900 {
-  color: #F5EFE4 !important;
+  color: var(--rgpt-text-primary) !important;
 }
 
 html.dark .text-maroon-800,
+html.dark .text-maroon-800\/90,
 html.dark .text-maroon-800\/85,
 html.dark .text-maroon-800\/80,
 html.dark .text-maroon-800\/75,
+html.dark .text-maroon-800\/70,
+html.dark .text-maroon-800\/60,
 html.dark .text-maroon-700,
+html.dark .text-maroon-700\/80,
 html.dark .text-maroon-700\/70,
+html.dark .text-\[\#6E2028\],
+html.dark .text-\[\#66564B\],
+html.dark .text-\[\#6b5344\],
 html.dark .text-gray-700,
 html.dark .text-gray-600 {
-  color: #D7CBB8 !important;
+  color: var(--rgpt-text-secondary) !important;
 }
 
-html.dark .text-\[\#8C6A18\] {
-  color: #E5C55D !important;
+html.dark .text-maroon-900\/40 {
+  color: rgba(215, 203, 184, 0.45) !important;
+}
+
+html.dark .text-\[\#8C6A18\],
+html.dark .text-\[\#8C6A18\]\/90,
+html.dark .text-gold-700 {
+  color: var(--rgpt-text-gold) !important;
+}
+
+html.dark .text-amber-950,
+html.dark .text-amber-900,
+html.dark .text-amber-800,
+html.dark .text-amber-700 {
+  color: #F3D078 !important;
+}
+
+html.dark .text-red-900,
+html.dark .text-red-800 {
+  color: #FCA5A5 !important;
+}
+
+html.dark .text-emerald-900,
+html.dark .text-emerald-800 {
+  color: #6EE7B7 !important;
+}
+
+html.dark .hover\:text-maroon-950:hover,
+html.dark .hover\:text-maroon-900:hover,
+html.dark .hover\:text-\[\#6E2028\]:hover {
+  color: #FFFDF7 !important;
+}
+
+html.dark .hover\:text-\[\#8C6A18\]:hover {
+  color: #F0D782 !important;
+}
+
+/* Borders in Dark Mode */
+html.dark .border-\[\#D9C18B\],
+html.dark .border-\[\#e6d5b8\],
+html.dark .border-maroon-700\/30 {
+  border-color: var(--rgpt-border-subtle) !important;
+}
+
+html.dark .border-amber-200,
+html.dark .border-amber-300,
+html.dark .border-amber-400,
+html.dark .border-amber-400\/30 {
+  border-color: rgba(243, 208, 120, 0.35) !important;
+}
+
+html.dark .border-red-200,
+html.dark .border-red-300 {
+  border-color: rgba(252, 165, 165, 0.35) !important;
 }
 
 html.dark input,
@@ -82,6 +243,12 @@ html.dark select {
   background-color: #1A1310 !important;
   color: #F5EFE4 !important;
   border-color: rgba(212, 175, 55, 0.35) !important;
+}
+
+html.dark input::placeholder,
+html.dark textarea::placeholder,
+html.dark .placeholder-maroon-900\/40::placeholder {
+  color: rgba(215, 203, 184, 0.55) !important;
 }
 
 .font-cinzel {
@@ -97,6 +264,147 @@ html.dark select {
   background: linear-gradient(135deg, #B38F28 0%, #D4AF37 50%, #8C6A18 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
+}
+
+/* Ramayana Dharma Samadhana Floating Launcher — Golden Flame Animations */
+@keyframes dharma-entrance {
+  0% {
+    opacity: 0;
+    transform: scale(0.7) translateY(10px);
+  }
+  70% {
+    opacity: 1;
+    transform: scale(1.06) translateY(-1px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes dharma-flame-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes dharma-flame-pulse {
+  0%,
+  100% {
+    opacity: 0.55;
+    transform: scale(0.96);
+  }
+  50% {
+    opacity: 0.92;
+    transform: scale(1.08);
+  }
+}
+
+@keyframes dharma-spark-flicker {
+  0%,
+  100% {
+    opacity: 0.35;
+    transform: scale(0.85);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+}
+
+.dharma-launcher-enter {
+  animation: dharma-entrance 0.75s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.dharma-flame-ring {
+  background: conic-gradient(
+    from 0deg,
+    transparent 0deg,
+    rgba(229, 197, 93, 0.85) 55deg,
+    rgba(245, 158, 11, 0.95) 115deg,
+    rgba(255, 253, 247, 0.95) 145deg,
+    rgba(184, 149, 80, 0.85) 195deg,
+    transparent 250deg,
+    rgba(245, 158, 11, 0.75) 310deg,
+    transparent 360deg
+  );
+  animation: dharma-flame-spin 8s linear infinite;
+}
+
+.group:hover .dharma-flame-ring {
+  animation-duration: 4.5s;
+}
+
+.dharma-flame-glow {
+  animation: dharma-flame-pulse 3.2s ease-in-out infinite;
+}
+
+.dharma-spark {
+  animation: dharma-spark-flicker 2.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dharma-launcher-enter,
+  .dharma-flame-ring,
+  .dharma-flame-glow,
+  .dharma-spark,
+  .question-gateway-glow,
+  .question-gateway-shimmer,
+  .question-om-pulse {
+    animation: none !important;
+  }
+}
+
+/* Premium Devotional Question Gateway Animations */
+@keyframes question-glow-breathe {
+  0%,
+  100% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
+
+@keyframes question-border-shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+@keyframes question-om-breathe {
+  0%,
+  100% {
+    opacity: 0.72;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.question-gateway-glow {
+  animation: question-glow-breathe 5.5s ease-in-out infinite;
+}
+
+.question-gateway-shimmer {
+  background: linear-gradient(
+    115deg,
+    transparent 25%,
+    rgba(212, 175, 55, 0.28) 50%,
+    transparent 75%
+  );
+  background-size: 220% 100%;
+  animation: question-border-shimmer 7.5s linear infinite;
+}
+
+.question-om-pulse {
+  animation: question-om-breathe 4.5s ease-in-out infinite;
 }
 
 /* Regal Maroon Gradient text */
@@ -120,7 +428,439 @@ html.dark select {
   background: #F7F3E9;
 }
 
+html.dark .divine-scroll-bar::-webkit-scrollbar-track {
+  background: #1A1310;
+}
+
 .divine-scroll-bar::-webkit-scrollbar-thumb {
   background: #D4AF37;
   border-radius: 4px;
+}
+
+/* ==========================================================================
+   Digital Scripture Book (Sarga Parayana Punya Phala)
+   Always warm cream paper with maroon & antique-gold ink (Light & Dark Mode)
+   ========================================================================== */
+
+.parayana-book-stage {
+  perspective: 2200px;
+}
+
+.parayana-book-cover {
+  transform-style: preserve-3d;
+  transform-origin: left center;
+  background:
+    radial-gradient(circle at 50% 28%, rgba(212, 175, 55, 0.16), transparent 62%),
+    linear-gradient(145deg, #5A1216 0%, #3E0A0D 55%, #2B0608 100%);
+  box-shadow:
+    0 24px 50px -12px rgba(27, 6, 8, 0.48),
+    0 8px 20px -6px rgba(184, 149, 80, 0.25),
+    inset 0 0 0 1px rgba(229, 197, 93, 0.35);
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.55s ease;
+}
+
+.parayana-book-cover-opening {
+  transform: rotateY(-102deg) scale(0.95);
+  opacity: 0;
+}
+
+.parayana-book-binding {
+  background: linear-gradient(90deg, #3D0A0D 0%, #581216 12%, #470D10 50%, #581216 88%, #3D0A0D 100%);
+  box-shadow:
+    0 22px 48px -12px rgba(27, 6, 8, 0.45),
+    0 6px 16px -4px rgba(184, 149, 80, 0.22);
+}
+
+.parayana-page-edges-left {
+  background: repeating-linear-gradient(
+    90deg,
+    #E6D6B0 0px,
+    #F9F2DF 2px,
+    #DFC99B 3px
+  );
+}
+
+.parayana-page-edges-right {
+  background: repeating-linear-gradient(
+    90deg,
+    #DFC99B 0px,
+    #F9F2DF 2px,
+    #E6D6B0 3px
+  );
+}
+
+.parayana-book-paper {
+  background-color: #FCF7EA;
+  background-image:
+    radial-gradient(ellipse at top left, rgba(212, 175, 55, 0.08), transparent 55%),
+    radial-gradient(ellipse at bottom right, rgba(139, 90, 43, 0.06), transparent 55%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(184, 149, 80, 0.018) 0px,
+      rgba(184, 149, 80, 0.018) 1px,
+      transparent 1px,
+      transparent 28px
+    ),
+    linear-gradient(180deg, #FDF9EE 0%, #F8F0DC 100%);
+  color: #2B0608;
+}
+
+.parayana-paper-card {
+  background-color: #FFFDF7;
+  color: #2B0608;
+}
+
+.parayana-paper-elevated {
+  background-color: #F6ECD4;
+  color: #2B0608;
+}
+
+.parayana-spine-left {
+  box-shadow:
+    inset -22px 0 28px -18px rgba(64, 14, 17, 0.28),
+    inset -4px 0 8px -4px rgba(64, 14, 17, 0.16);
+}
+
+.parayana-spine-right {
+  box-shadow:
+    inset 22px 0 28px -18px rgba(64, 14, 17, 0.28),
+    inset 4px 0 8px -4px rgba(64, 14, 17, 0.16);
+}
+
+@keyframes parayanaLeafFoldNext {
+  0% {
+    transform: rotateY(0deg) skewY(0deg) scaleX(1) translateZ(0px);
+    opacity: 0.98;
+  }
+  25% {
+    transform: rotateY(-42deg) skewY(-2deg) scaleX(0.98) translateZ(14px);
+    opacity: 0.98;
+  }
+  50% {
+    transform: rotateY(-92deg) skewY(0deg) scaleX(0.96) translateZ(24px);
+    opacity: 0.96;
+  }
+  78% {
+    transform: rotateY(-148deg) skewY(1.5deg) scaleX(0.98) translateZ(10px);
+    opacity: 0.92;
+  }
+  100% {
+    transform: rotateY(-180deg) skewY(0deg) scaleX(1) translateZ(0px);
+    opacity: 0;
+  }
+}
+
+@keyframes parayanaLeafFoldPrev {
+  0% {
+    transform: rotateY(0deg) skewY(0deg) scaleX(1) translateZ(0px);
+    opacity: 0.98;
+  }
+  25% {
+    transform: rotateY(42deg) skewY(2deg) scaleX(0.98) translateZ(14px);
+    opacity: 0.98;
+  }
+  50% {
+    transform: rotateY(92deg) skewY(0deg) scaleX(0.96) translateZ(24px);
+    opacity: 0.96;
+  }
+  78% {
+    transform: rotateY(148deg) skewY(-1.5deg) scaleX(0.98) translateZ(10px);
+    opacity: 0.92;
+  }
+  100% {
+    transform: rotateY(180deg) skewY(0deg) scaleX(1) translateZ(0px);
+    opacity: 0;
+  }
+}
+
+@keyframes parayanaLeafShadowSweep {
+  0% {
+    opacity: 0.14;
+  }
+  45% {
+    opacity: 0.36;
+  }
+  80% {
+    opacity: 0.2;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+.parayana-turning-leaf-next {
+  transform-style: preserve-3d;
+  transform-origin: left center;
+  animation: parayanaLeafFoldNext 1s cubic-bezier(0.32, 0.08, 0.24, 1) forwards;
+}
+
+.parayana-turning-leaf-prev {
+  transform-style: preserve-3d;
+  transform-origin: right center;
+  animation: parayanaLeafFoldPrev 1s cubic-bezier(0.32, 0.08, 0.24, 1) forwards;
+}
+
+.parayana-turning-leaf-face {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  background-image:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.24) 0%, transparent 18%, transparent 85%, rgba(84, 18, 21, 0.09) 100%),
+    linear-gradient(180deg, #FDF9EE 0%, #F8F0DC 100%);
+}
+
+.parayana-turning-leaf-back {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  transform: rotateY(180deg);
+  background-image:
+    linear-gradient(270deg, rgba(255, 255, 255, 0.2) 0%, transparent 20%, transparent 82%, rgba(84, 18, 21, 0.12) 100%),
+    linear-gradient(180deg, #FAF3E2 0%, #F3E7CC 100%);
+}
+
+.parayana-leaf-shadow {
+  animation: parayanaLeafShadowSweep 1s ease-out forwards;
+}
+
+@keyframes parayanaGoldGlow {
+  0%,
+  100% {
+    box-shadow:
+      0 6px 20px -4px rgba(184, 149, 80, 0.45),
+      0 0 0 1px rgba(184, 149, 80, 0.35);
+  }
+  50% {
+    box-shadow:
+      0 10px 28px -2px rgba(212, 175, 55, 0.7),
+      0 0 18px rgba(229, 197, 93, 0.45);
+  }
+}
+
+.parayana-read-normally-btn {
+  background: linear-gradient(135deg, #F7E8BC 0%, #E5C168 48%, #B89550 100%);
+  color: #2B0608;
+  animation: parayanaGoldGlow 3.2s ease-in-out infinite;
+}
+
+/* Palm Leaf Manuscript (Tadapatra / తాళపత్ర గ్రంథం) */
+.phalastuthi-palm-leaf {
+  --leaf-base-start: #FFE6C2;
+  --leaf-base-mid: #FFD194;
+  --leaf-base-end: #F8B663;
+  --leaf-edge-stroke: #C26D1F;
+  --leaf-vein-color: rgba(154, 72, 16, 0.14);
+  --leaf-hole-fill: #4A2108;
+  --leaf-hole-rim: #A85717;
+  --leaf-cord-color: #6B320C;
+  filter: drop-shadow(0 12px 20px rgba(124, 45, 18, 0.24)) drop-shadow(0 3px 6px rgba(124, 45, 18, 0.14));
+}
+
+.dark .phalastuthi-palm-leaf {
+  --leaf-base-start: #4A250B;
+  --leaf-base-mid: #381B07;
+  --leaf-base-end: #291304;
+  --leaf-edge-stroke: #B45309;
+  --leaf-vein-color: rgba(251, 146, 60, 0.13);
+  --leaf-hole-fill: #140902;
+  --leaf-hole-rim: #C26D1F;
+  --leaf-cord-color: #7C2D12;
+  filter: drop-shadow(0 14px 24px rgba(0, 0, 0, 0.65)) drop-shadow(0 3px 8px rgba(0, 0, 0, 0.45));
+}
+
+.phalastuthi-palm-fibers {
+  background-image:
+    repeating-linear-gradient(
+      1deg,
+      rgba(104, 74, 30, 0.05) 0px,
+      rgba(104, 74, 30, 0.05) 1px,
+      transparent 1px,
+      transparent 5px
+    ),
+    repeating-linear-gradient(
+      -0.6deg,
+      rgba(130, 96, 44, 0.04) 0px,
+      rgba(130, 96, 44, 0.04) 1px,
+      transparent 1px,
+      transparent 9px
+    );
+}
+
+.dark .phalastuthi-palm-fibers {
+  background-image:
+    repeating-linear-gradient(
+      1deg,
+      rgba(224, 186, 108, 0.045) 0px,
+      rgba(224, 186, 108, 0.045) 1px,
+      transparent 1px,
+      transparent 5px
+    ),
+    repeating-linear-gradient(
+      -0.6deg,
+      rgba(180, 140, 72, 0.03) 0px,
+      rgba(180, 140, 72, 0.03) 1px,
+      transparent 1px,
+      transparent 9px
+    );
+}
+
+/* =========================================================
+   Stotra Digital Books — Sri Rama (Light Blue) & Hanuman (Light Orange)
+   ========================================================= */
+.stotra-book-cover-rama {
+  transform-style: preserve-3d;
+  transform-origin: left center;
+  background:
+    radial-gradient(circle at 50% 26%, rgba(147, 197, 253, 0.24), transparent 62%),
+    linear-gradient(145deg, #1E4E79 0%, #123558 55%, #0A2138 100%);
+  box-shadow:
+    0 24px 50px -12px rgba(10, 33, 56, 0.45),
+    0 8px 20px -6px rgba(125, 211, 252, 0.28),
+    inset 0 0 0 1px rgba(186, 230, 253, 0.35);
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.55s ease;
+}
+
+.stotra-book-cover-hanuman {
+  transform-style: preserve-3d;
+  transform-origin: left center;
+  background:
+    radial-gradient(circle at 50% 26%, rgba(253, 186, 116, 0.24), transparent 62%),
+    linear-gradient(145deg, #B44112 0%, #872C0B 55%, #5C1B06 100%);
+  box-shadow:
+    0 24px 50px -12px rgba(92, 27, 6, 0.45),
+    0 8px 20px -6px rgba(251, 146, 60, 0.28),
+    inset 0 0 0 1px rgba(254, 215, 170, 0.35);
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.55s ease;
+}
+
+.stotra-book-binding-rama {
+  background: linear-gradient(90deg, #123558 0%, #1E4E79 12%, #153E66 50%, #1E4E79 88%, #123558 100%);
+  box-shadow:
+    0 22px 48px -12px rgba(12, 74, 110, 0.35),
+    0 6px 16px -4px rgba(56, 189, 248, 0.2);
+}
+
+.stotra-book-binding-hanuman {
+  background: linear-gradient(90deg, #6B2309 0%, #9A3412 12%, #7C2D12 50%, #9A3412 88%, #6B2309 100%);
+  box-shadow:
+    0 22px 48px -12px rgba(124, 45, 18, 0.35),
+    0 6px 16px -4px rgba(251, 146, 60, 0.22);
+}
+
+.stotra-book-paper-rama {
+  background-color: #F4F9FF;
+  background-image:
+    radial-gradient(ellipse at top left, rgba(125, 211, 252, 0.14), transparent 55%),
+    radial-gradient(ellipse at bottom right, rgba(186, 230, 253, 0.14), transparent 55%),
+    linear-gradient(180deg, #F8FBFF 0%, #EDF5FE 100%);
+  color: #0F2942;
+}
+
+.dark .stotra-book-paper-rama {
+  background-color: #132030;
+  background-image:
+    radial-gradient(ellipse at top left, rgba(56, 189, 248, 0.08), transparent 55%),
+    linear-gradient(180deg, #162436 0%, #101B29 100%);
+  color: #E8F1FA;
+}
+
+.stotra-book-paper-hanuman {
+  background-color: #FFF7EE;
+  background-image:
+    radial-gradient(ellipse at top left, rgba(253, 186, 116, 0.16), transparent 55%),
+    radial-gradient(ellipse at bottom right, rgba(254, 215, 170, 0.16), transparent 55%),
+    linear-gradient(180deg, #FFFBF5 0%, #FFF2E2 100%);
+  color: #431407;
+}
+
+.dark .stotra-book-paper-hanuman {
+  background-color: #21150F;
+  background-image:
+    radial-gradient(ellipse at top left, rgba(251, 146, 60, 0.08), transparent 55%),
+    linear-gradient(180deg, #261811 0%, #1C110C 100%);
+  color: #FCECE0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stotra-book-cover-rama,
+  .stotra-book-cover-hanuman,
+  .parayana-book-cover,
+  .parayana-book-cover-opening,
+  .parayana-turning-leaf-next,
+  .parayana-turning-leaf-prev,
+  .parayana-leaf-shadow,
+  .parayana-read-normally-btn,
+  .phalastuthi-palm-leaf {
+    animation: none !important;
+    transition: opacity 0.15s ease !important;
+    transform: none !important;
+  }
+}
+
+/* Global responsive & safe-area foundations */
+html,
+body {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+body {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+/* Fluid clamp() typography helpers for headings & long Sanskrit/Telugu lines */
+.rgpt-fluid-h1 {
+  font-size: clamp(1.375rem, 3.2vw, 2.25rem);
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.rgpt-fluid-h2 {
+  font-size: clamp(1.125rem, 2.4vw, 1.625rem);
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.rgpt-wrap-safe {
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+
+.rgpt-shloka-text {
+  font-size: clamp(1rem, 3.4vw, 1.25rem);
+  line-height: 1.85;
+  overflow-wrap: anywhere;
+}
+
+/* Subtle devotional entrance and card hover transitions */
+@keyframes rgptFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.rgpt-fade-in {
+  animation: rgptFadeIn 240ms ease-out both;
+}
+
+.rgpt-card-hover {
+  transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+}
+
+.rgpt-card-hover:hover {
+  transform: translateY(-2px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rgpt-fade-in {
+    animation: none !important;
+  }
+  .rgpt-card-hover,
+  .rgpt-card-hover:hover {
+    transition: none !important;
+    transform: none !important;
+  }
 }

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 21,
+  "totalQueued": 0,
+  "batchSize": 50,
+  "totalGlobalBatches": 0,
+  "totalKandaBatches": 0,
+  "kandaBatches": [],
+  "queue": []
+}

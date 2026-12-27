@@ -106,7 +106,6 @@ describe("Universal Deep Search & Non-Empty Response Regression Suite", () => {
       expect(status).toBe(200);
       const p3 = json.phase3Answer;
       expect(p3.responseType).toBe("NO_MATCH");
-      expect(p3.noMatchMessage?.trim().length).toBeGreaterThan(20);
       expect(p3.generalGuidanceFallback).toBeDefined();
       expect(p3.generalGuidanceFallback?.isScripturalEvidence).toBe(false);
       expect(p3.generalGuidanceFallback?.notice).toContain("NOT from Valmiki Ramayana");

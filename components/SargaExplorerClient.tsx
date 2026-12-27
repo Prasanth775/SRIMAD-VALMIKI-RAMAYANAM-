@@ -2,22 +2,19 @@
 
 import React, { useMemo, useState } from "react";
 import Link from "next/link";
-import { Search, ChevronLeft, ChevronRight, ArrowRight, ArrowLeft, BookOpen } from "lucide-react";
+import { Search, ChevronRight, ArrowRight, ArrowLeft, BookOpen } from "lucide-react";
 import type { KandaMetadata, SargaSummary } from "@/lib/corpus/kanda-explorer";
 import { useI18n } from "@/lib/i18n/I18nContext";
+import type { TranslationKey } from "@/lib/i18n/translations";
 
 interface SargaExplorerClientProps {
   kanda: KandaMetadata;
   sargas: SargaSummary[];
 }
 
-const PAGE_SIZE = 30;
-
 export const SargaExplorerClient: React.FC<SargaExplorerClientProps> = ({ kanda, sargas }) => {
   const { t } = useI18n();
   const [search, setSearch] = useState("");
-  const [showAll, setShowAll] = useState(true);
-  const [page, setPage] = useState(1);
 
   const filtered = useMemo(() => {
     const q = search.trim().toLowerCase();
@@ -29,16 +26,10 @@ export const SargaExplorerClient: React.FC<SargaExplorerClientProps> = ({ kanda,
     });
   }, [sargas, search]);
 
-  const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
-  const safePage = Math.min(page, totalPages);
-  const visible = showAll
-    ? filtered
-    : filtered.slice((safePage - 1) * PAGE_SIZE, safePage * PAGE_SIZE);
-
   return (
     <div className="space-y-6">
       {/* Breadcrumb */}
-      <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-2 text-xs sm:text-sm font-serif text-maroon-800">
+      <nav aria-label={t("kandas.breadcrumbLabel")} className="flex flex-wrap items-center gap-2 text-xs sm:text-sm font-serif text-maroon-800">
         <Link href="/" className="hover:text-[#B89550] transition-colors">
           {t("kandas.breadcrumbHome")}
         </Link>
@@ -47,7 +38,7 @@ export const SargaExplorerClient: React.FC<SargaExplorerClientProps> = ({ kanda,
           {t("kandas.breadcrumbKandas")}
         </Link>
         <ChevronRight className="w-3.5 h-3.5 text-[#B89550]" />
-        <span className="font-semibold text-maroon-900">{kanda.name}</span>
+        <span className="font-semibold text-maroon-900">{t(`kanda.${kanda.kandaNumber}.name` as TranslationKey)}</span>
       </nav>
 
       {/* Kanda Header */}
@@ -58,7 +49,7 @@ export const SargaExplorerClient: React.FC<SargaExplorerClientProps> = ({ kanda,
               {t("kandas.sargaExplorerLabel", { num: kanda.kandaNumber })}
             </p>
             <h1 className="font-cinzel text-2xl sm:text-3xl font-bold text-maroon-900 mt-1">
-              {kanda.name}
+              {t(`kanda.${kanda.kandaNumber}.name` as TranslationKey)}
             </h1>
             <p className="text-sm text-maroon-800/85 mt-0.5">
               <span className="font-sanskrit font-medium">{kanda.sanskritName}</span> ·{" "}
@@ -73,7 +64,7 @@ export const SargaExplorerClient: React.FC<SargaExplorerClientProps> = ({ kanda,
           </Link>
         </div>
         <p className="font-serif text-sm sm:text-base text-maroon-950/85 leading-relaxed">
-          {kanda.description}
+          {t(`kanda.${kanda.kandaNumber}.desc` as TranslationKey)}
         </p>
         <div className="flex flex-wrap gap-3 text-xs font-semibold text-[#8C6A18] pt-1">
           <span className="px-3 py-1 rounded-full bg-[#FAF5E9] border border-[#B89550]/30">
@@ -92,10 +83,7 @@ export const SargaExplorerClient: React.FC<SargaExplorerClientProps> = ({ kanda,
           <input
             type="text"
             value={search}
-            onChange={(e) => {
-              setSearch(e.target.value);
-              setPage(1);
-            }}
+            onChange={(e) => setSearch(e.target.value)}
             placeholder={t("kandas.searchPlaceholder")}
             aria-label={t("kandas.searchPlaceholder")}
             className="w-full pl-10 pr-4 py-2 rounded-xl bg-[#FFFDF7] border border-[#B89550]/40 text-sm font-serif text-maroon-950 focus:outline-none focus:border-[#B89550]"
@@ -104,79 +92,56 @@ export const SargaExplorerClient: React.FC<SargaExplorerClientProps> = ({ kanda,
 
         <div className="flex items-center gap-2 text-xs font-serif">
           <span className="text-maroon-800">
-            {t("kandas.showingCount", { visible: visible.length, total: filtered.length })}
+            {t("kandas.showingCount", { visible: filtered.length, total: sargas.length })}
           </span>
-          <button
-            type="button"
-            onClick={() => {
-              setShowAll((prev) => !prev);
-              setPage(1);
-            }}
-            className="px-3 py-1.5 rounded-lg bg-[#FFFDF7] border border-[#B89550]/45 text-maroon-900 font-semibold hover:bg-[#F3E9D2] transition-colors"
-          >
-            {showAll ? t("kandas.paginate") : t("kandas.showAll", { count: filtered.length })}
-          </button>
         </div>
       </div>
 
       {/* Empty State */}
-      {visible.length === 0 ? (
+      {filtered.length === 0 ? (
         <div className="rounded-2xl bg-[#FFFDF7] border border-[#B89550]/35 p-8 text-center font-serif text-maroon-800">
-          {t("kandas.noMatch", { query: search, kanda: kanda.name })}
+          {t("kandas.noMatch", { query: search, kanda: t(`kanda.${kanda.kandaNumber}.name` as TranslationKey) })}
         </div>
       ) : (
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          {visible.map((s) => (
+          {filtered.map((s) => (
             <Link
               key={s.sargaNumber}
               href={`/kandas/${kanda.slug}/${s.sargaNumber}`}
-              className="group rounded-2xl bg-[#FFFDF7]/95 hover:bg-[#FAF5E9] border border-[#B89550]/35 p-4 shadow-xs hover:shadow transition-all flex items-center justify-between gap-3"
+              data-testid={`sarga-card-${s.sargaNumber}`}
+              className="group rounded-2xl bg-[#FFFDF7]/95 hover:bg-[#FAF5E9] border border-[#B89550]/35 p-4 sm:p-5 shadow-xs hover:shadow transition-all flex items-start justify-between gap-3"
             >
-              <div className="space-y-1 min-w-0">
-                <div className="flex items-center gap-2">
-                  <span className="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#FAF5E9] border border-[#B89550]/45 font-cinzel text-xs font-bold text-maroon-900">
+              <div className="space-y-2 min-w-0 flex-1">
+                <div className="flex items-center gap-2.5">
+                  <span className="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#FAF5E9] border border-[#B89550]/45 font-cinzel text-xs font-bold text-maroon-900 shrink-0">
                     {s.sargaNumber}
                   </span>
-                  <h3 className="font-cinzel text-sm font-bold text-maroon-900 group-hover:text-[#8C6A18] transition-colors">
-                    {t("kandas.sargaTitle", { num: s.sargaNumber })}
-                  </h3>
+                  <div className="min-w-0">
+                    <h3 className="font-cinzel text-sm font-bold text-maroon-900 group-hover:text-[#8C6A18] transition-colors">
+                      {t("kandas.sargaTitle", { num: s.sargaNumber })}
+                    </h3>
+                    <p className="font-serif text-[11px] text-maroon-800/75 flex items-center gap-1">
+                      <BookOpen className="w-3 h-3 text-[#B89550]" />
+                      <span>{t("kandas.shlokasCount", { count: s.shlokaCount })}</span>
+                    </p>
+                  </div>
                 </div>
                 {s.title && (
-                  <p className="font-serif text-xs text-maroon-800 truncate pl-10">{s.title}</p>
+                  <p className="font-serif text-xs font-medium text-maroon-900 truncate">{s.title}</p>
                 )}
-                <p className="font-serif text-xs text-maroon-800/80 pl-10 flex items-center gap-1">
-                  <BookOpen className="w-3 h-3 text-[#B89550]" />
-                  <span>{t("kandas.shlokasCount", { count: s.shlokaCount })}</span>
-                </p>
+                {s.description && (
+                  <p
+                    lang="en"
+                    data-testid={`sarga-card-desc-${s.sargaNumber}`}
+                    className="font-serif text-xs sm:text-[13px] text-maroon-900/80 leading-relaxed line-clamp-3"
+                  >
+                    {s.description}
+                  </p>
+                )}
               </div>
-              <ArrowRight className="w-4 h-4 text-[#B89550] shrink-0 group-hover:translate-x-1 transition-transform" />
+              <ArrowRight className="w-4 h-4 text-[#B89550] shrink-0 mt-2 group-hover:translate-x-1 transition-transform" />
             </Link>
           ))}
-        </div>
-      )}
-
-      {/* Pagination Controls when Paginated */}
-      {!showAll && totalPages > 1 && (
-        <div className="flex items-center justify-center gap-3 pt-2">
-          <button
-            type="button"
-            disabled={safePage <= 1}
-            onClick={() => setPage((p) => Math.max(1, p - 1))}
-            className="inline-flex items-center gap-1 px-3.5 py-2 rounded-xl bg-[#FFFDF7] border border-[#B89550]/40 text-xs font-semibold text-maroon-900 disabled:opacity-40"
-          >
-            <ChevronLeft className="w-4 h-4" /> {t("kandas.prev")}
-          </button>
-          <span className="text-xs font-serif text-maroon-900">
-            {t("kandas.pageOf", { page: safePage, total: totalPages })}
-          </span>
-          <button
-            type="button"
-            disabled={safePage >= totalPages}
-            onClick={() => setPage((p) => Math.min(totalPages, p + 1))}
-            className="inline-flex items-center gap-1 px-3.5 py-2 rounded-xl bg-[#FFFDF7] border border-[#B89550]/40 text-xs font-semibold text-maroon-900 disabled:opacity-40"
-          >
-            {t("kandas.next")} <ChevronRight className="w-4 h-4" />
-          </button>
         </div>
       )}
     </div>

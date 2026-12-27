@@ -1,0 +1,2857 @@
+{
+  "schemaVersion": 1,
+  "totalEntries": 285,
+  "entriesWithCorpusExample": 216,
+  "entries": [
+    {
+      "sanskritWord": "स",
+      "teluguMeaning": "అతడు",
+      "morphologicalInfo": "pronoun",
+      "frequencyInCorpus": 2622,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "स च सर्वगुणोपेत: कौसल्यानन्दवर्धन: । समुद्र इव गाम्भीर्ये धैर्येण हिमवानिव ।।1.1.17।।",
+      "sourceCoordinate": "1.1.17"
+    },
+    {
+      "sanskritWord": "ते",
+      "teluguMeaning": "వారు",
+      "morphologicalInfo": "pronoun",
+      "frequencyInCorpus": 1516,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "ते वनेन वनं गत्वा नदीस्तीर्त्वा बहूदका: ।।1.1.30।। चित्रकूटमनुप्राप्य भरद्वाजस्य शासनात् । रम्यमावसथं कृत्वा रममाणा वने त्रय: ।।1.1.31।। देवगन्धर्वसङ्काशास्तत्र ते न्यवसन् सुखम् ।",
+      "sourceCoordinate": "1.1.30"
+    },
+    {
+      "sanskritWord": "इव",
+      "teluguMeaning": "వలె",
+      "morphologicalInfo": "particle",
+      "frequencyInCorpus": 1175,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "सर्वदाभिगतस्सद्भिस्समुद्र इव सिन्धुभिः । आर्यस्सर्वसमश्चैव सदैकप्रियदर्शनः ।।1.1.16।।",
+      "sourceCoordinate": "1.1.16"
+    },
+    {
+      "sanskritWord": "मे",
+      "teluguMeaning": "నాకు, నా యొక్క",
+      "morphologicalInfo": "pronoun",
+      "frequencyInCorpus": 977,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "एतदिच्छाम्यहं श्रोतुं परं कौतूहलं हि मे । महर्षे त्वं समर्थोऽसि ज्ञातुमेवंविधं नरम् ।।1.1.5।।",
+      "sourceCoordinate": "1.1.5"
+    },
+    {
+      "sanskritWord": "ततः",
+      "teluguMeaning": "అటుపిమ్మట",
+      "morphologicalInfo": "particle",
+      "frequencyInCorpus": 973,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "ततः प्रीतमना रामो विश्वामित्रं महामुनिम्। अभिवाद्य महातेजा गमनायोपचक्रमे।।1.27.26।।",
+      "sourceCoordinate": "1.27.26"
+    },
+    {
+      "sanskritWord": "यथा",
+      "teluguMeaning": "ఏ విధముగా",
+      "morphologicalInfo": "particle",
+      "frequencyInCorpus": 947,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "रामस्य दयिता भार्या नित्यं प्राणसमा हिता ।।1.1.26।। जनकस्य कुले जाता देवमायेव निर्मिता । सर्वलक्षणसम्पन्ना नारीणामुत्तमा वधू: ।।1.1.27।। सीताप्यनुगता रामं शशिनं रोहिणी यथा ।",
+      "sourceCoordinate": "1.1.26"
+    },
+    {
+      "sanskritWord": "तस्य",
+      "teluguMeaning": "అతని యొక్క",
+      "morphologicalInfo": "pronoun",
+      "frequencyInCorpus": 873,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "शिष्यस्तु तस्य ब्रुवतो मुनेर्वाक्यमनुत्तमम् । प्रतिजग्राह संहृष्टस्तस्य तुष्टोऽभवद्गुरु: ।।1.2.19।।",
+      "sourceCoordinate": "1.2.19"
+    },
+    {
+      "sanskritWord": "मम",
+      "teluguMeaning": "నా యొక్క",
+      "morphologicalInfo": "pronoun",
+      "frequencyInCorpus": 803,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "न्यस्यतां कलशस्तात दीयतां वल्कलं मम । इदमेवावगाहिष्ये तमसातीर्थमुत्तमम् ।।1.2.6।।",
+      "sourceCoordinate": "1.2.6"
+    },
+    {
+      "sanskritWord": "तदा",
+      "teluguMeaning": "అప్పుడు",
+      "morphologicalInfo": "particle",
+      "frequencyInCorpus": 760,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "अनादृत्य तु तद्वाक्यं रावण: कालचोदित: ।।1.1.51।। जगाम सह मारीचस्तस्याश्रमपदं तदा ।",
+      "sourceCoordinate": "1.1.51"
+    },
+    {
+      "sanskritWord": "तथा",
+      "teluguMeaning": "ఆ విధముగా",
+      "morphologicalInfo": "particle",
+      "frequencyInCorpus": 728,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "प्रविश्य तु महारण्यं रामो राजीवलोचनः । विराधं राक्षसं हत्वा शरभङ्गं ददर्श ह ।।1.1.41।। सुतीक्ष्णं चाप्यगस्त्यं च अगस्त्यभ्रातरं तथा ।",
+      "sourceCoordinate": "1.1.41"
+    },
+    {
+      "sanskritWord": "दृष्ट्वा",
+      "teluguMeaning": "చూసి",
+      "morphologicalInfo": "verb",
+      "frequencyInCorpus": 715,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "गृध्रं च निहतं दृष्ट्वा हृतां श्रुत्वा च मैथिलीम् ।।1.1.53।। राघवश्शोकसन्तप्तो विललापाकुलेन्द्रिय: ।",
+      "sourceCoordinate": "1.1.53"
+    },
+    {
+      "sanskritWord": "श्रुत्वा",
+      "teluguMeaning": "విని",
+      "morphologicalInfo": "verb",
+      "frequencyInCorpus": 678,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "श्रुत्वा चैतत्ित्रलोकज्ञो वाल्मीकेर्नारदो वच: । श्रूयतामिति चामन्त्त्र्य प्रहृष्टो वाक्यमब्रवीत् ।।1.1.6।।",
+      "sourceCoordinate": "1.1.6"
+    },
+    {
+      "sanskritWord": "तत्र",
+      "teluguMeaning": "అక్కడ",
+      "morphologicalInfo": "particle",
+      "frequencyInCorpus": 664,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "प्रतिज्ञातं च रामेण तदा वालिवधं प्रति ।।1.1.62।। वालिनश्च बलं तत्र कथयामास वानर: ।",
+      "sourceCoordinate": "1.1.62"
+    },
+    {
+      "sanskritWord": "ततो",
+      "teluguMeaning": "అటుపిమ్మట",
+      "morphologicalInfo": "particle",
+      "frequencyInCorpus": 664,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "पादुके चास्य राज्याय न्यासं दत्वा पुन:पुन: । निवर्तयामास ततो भरतं भरताग्रज: ।।1.1.37।।",
+      "sourceCoordinate": "1.1.37"
+    },
+    {
+      "sanskritWord": "तम्",
+      "teluguMeaning": "అతనిని",
+      "morphologicalInfo": "pronoun",
+      "frequencyInCorpus": 632,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "स ऋक्षराजस्तेजस्वीनीलाञ्जनचयोपमः ।।6.99.8।। निष्पत्यसुमहावीर्यस्स्वाद्व्यूहन्मेघसन्निभात् । प्रगृह्यगिरिशृङ्गाभांक्रुद्धस्सविपुलांशिलाम् ।।6.99.9।। अश्वाञ्जघानतरसाबभञ्जतम् स्यन्दनं च तम् ।",
+      "sourceCoordinate": "6.99.8"
+    },
+    {
+      "sanskritWord": "मया",
+      "teluguMeaning": "నా చేత",
+      "morphologicalInfo": "pronoun",
+      "frequencyInCorpus": 631,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "तस्यैवं  ब्रुवतश्चिन्ता बभूव हृदि वीक्षतः । शोकार्तेनास्य शकुने: किमिदं व्याहृतं मया ।।1.2.16।।",
+      "sourceCoordinate": "1.2.16"
+    },
+    {
+      "sanskritWord": "तत्",
+      "teluguMeaning": "అది",
+      "morphologicalInfo": "pronoun",
+      "frequencyInCorpus": 607,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "कश्चिन्न दुष्टस्तत्रासीत्परदाररतो नर: । प्रशान्तं सर्वमेवासीद्राष्ट्रं पुरवरं च तत् ।।1.7.13।।",
+      "sourceCoordinate": "1.7.13"
+    },
+    {
+      "sanskritWord": "सर्वे",
+      "teluguMeaning": "అందరూ",
+      "morphologicalInfo": "pronoun",
+      "frequencyInCorpus": 601,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "सर्वे नराश्च नार्यश्च धर्मशीलास्सुसंयता: । उदिताश्शीलवृत्ताभ्यां महर्षय इवामला: ।।1.6.9।।",
+      "sourceCoordinate": "1.6.9"
+    },
+    {
+      "sanskritWord": "अहम्",
+      "teluguMeaning": "నేను",
+      "morphologicalInfo": "pronoun",
+      "frequencyInCorpus": 594,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "सा",
+      "teluguMeaning": "ఆమె",
+      "morphologicalInfo": "pronoun",
+      "frequencyInCorpus": 583,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "तामुवाच ततो राम: परुषं जनसंसदि । अमृष्यमाणा सा सीता विवेश ज्वलनं सती ।।1.1.82।।",
+      "sourceCoordinate": "1.1.82"
+    },
+    {
+      "sanskritWord": "त्वम्",
+      "teluguMeaning": "నీవు",
+      "morphologicalInfo": "pronoun",
+      "frequencyInCorpus": 484,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "एवम्",
+      "teluguMeaning": "ఈ విధముగా",
+      "morphologicalInfo": "particle",
+      "frequencyInCorpus": 473,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "तव",
+      "teluguMeaning": "నీ యొక్క",
+      "morphologicalInfo": "pronoun",
+      "frequencyInCorpus": 462,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "सनत्कुमारो भगवान्पूर्वं कथितवान्कथाम्। ऋषीणां सन्निधौ राजन् तव पुत्रागमं प्रति।।1.9.2।।",
+      "sourceCoordinate": "1.9.2"
+    },
+    {
+      "sanskritWord": "इदम्",
+      "teluguMeaning": "ఇది",
+      "morphologicalInfo": "pronoun",
+      "frequencyInCorpus": 455,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "अब्रवीत्",
+      "teluguMeaning": "చెప్పెను",
+      "morphologicalInfo": "verb",
+      "frequencyInCorpus": 434,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "त्वया",
+      "teluguMeaning": "నీ చేత",
+      "morphologicalInfo": "pronoun",
+      "frequencyInCorpus": 415,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "बहवो दुर्लभाश्चैव ये त्वया कीर्तिता गुणा: । मुने वक्ष्याम्यहं बुद्ध्वा तैर्युक्तश्श्रूयतान्नर: ।।1.1.7।।",
+      "sourceCoordinate": "1.1.7"
+    },
+    {
+      "sanskritWord": "तं",
+      "teluguMeaning": "అతనిని",
+      "morphologicalInfo": "pronoun",
+      "frequencyInCorpus": 415,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "तं व्रजन्तं प्रियो भ्राता लक्ष्मणोऽनुजगाम ह । स्नेहाद्विनयसम्पन्नस्सुमित्रानन्दवर्धन: ।।1.1.25।। भ्रातरं दयितो भ्रातुस्सौभ्रात्रमनुदर्शयन् ।",
+      "sourceCoordinate": "1.1.25"
+    },
+    {
+      "sanskritWord": "माम्",
+      "teluguMeaning": "నన్ను",
+      "morphologicalInfo": "pronoun",
+      "frequencyInCorpus": 396,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "तदेवं प्राञ्जलिः प्रह्वो याचते त्वां दशाननः । भर्तुर्भर्ता विधाता च त्रैलोक्यस्य भजस्व माम् ।। 7.26.28 ।।",
+      "sourceCoordinate": "7.26.28"
+    },
+    {
+      "sanskritWord": "अथ",
+      "teluguMeaning": "అటుపిమ్మట",
+      "morphologicalInfo": "particle",
+      "frequencyInCorpus": 393,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "अथ हृष्टो दशरथस्सुमन्त्रं प्रत्यभाषत। यथर्श्यशृङ्गस्त्वानीतो विस्तरेण त्वयोच्यताम्।।1.9.19।।",
+      "sourceCoordinate": "1.9.19"
+    },
+    {
+      "sanskritWord": "तेन",
+      "teluguMeaning": "అతని చేత",
+      "morphologicalInfo": "pronoun",
+      "frequencyInCorpus": 376,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "तेन तत्रैव वसता जनस्थाननिवासिनी । विरूपिता शूर्पणखा राक्षसी कामरूपिणी ।।1.1.46।।",
+      "sourceCoordinate": "1.1.46"
+    },
+    {
+      "sanskritWord": "नाम",
+      "teluguMeaning": "పేరుగల",
+      "morphologicalInfo": "particle",
+      "frequencyInCorpus": 368,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "इक्ष्वाकुवंशप्रभवो रामो नाम जनैश्श्रुत: । नियतात्मा महावीर्यो द्युतिमान्धृतिमान् वशी ।।1.1.8।।",
+      "sourceCoordinate": "1.1.8"
+    },
+    {
+      "sanskritWord": "यदि",
+      "teluguMeaning": "ఒకవేళ",
+      "morphologicalInfo": "particle",
+      "frequencyInCorpus": 359,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "रहस्यं च प्रकाशं च यद्वृत्तं तस्य धीमत: । रामस्य सहसौमित्रेः राक्षसानां च सर्वश: ।।1.2.33।। वैदेह्याश्चैव यद्वृत्तं प्रकाशं यदि वा रह: । तच्चाप्यविदितं सर्वं विदितं ते भविष्यति ।।1.2.34।।",
+      "sourceCoordinate": "1.2.33"
+    },
+    {
+      "sanskritWord": "उवाच",
+      "teluguMeaning": "పలికెను",
+      "morphologicalInfo": "verb",
+      "frequencyInCorpus": 357,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "दृष्ट्वा तु रूपसम्पन्नौ तावुभौ नियतस्तथा। उवाच लक्ष्मणं रामश्शत्रुघ्नं भरतं तदा।।1.4.26।।",
+      "sourceCoordinate": "1.4.26"
+    },
+    {
+      "sanskritWord": "वै",
+      "teluguMeaning": "నిశ్చయముగా",
+      "morphologicalInfo": "particle",
+      "frequencyInCorpus": 344,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "तं शोणितपरीताङ्गं वेष्टमानं महीतले । भार्या तु निहतं दृष्ट्वा रुराव करुणां गिरम् ।।1.2.11।। वियुक्ता पतिना तेन द्विजेन सहचारिणा । ताम्रशीर्षेण मत्तेन पत्रिणा सहितेन वै ।।1.2.12।।",
+      "sourceCoordinate": "1.2.11"
+    },
+    {
+      "sanskritWord": "ताम्",
+      "teluguMeaning": "ఆమెను",
+      "morphologicalInfo": "pronoun",
+      "frequencyInCorpus": 340,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "तमेवमुक्त्वारुदतींसीतांमयामयीं च ताम् ।।6.81.29।। शितधारेणखङ्गेननिजघानेन्द्रजित्स्वयम् ।",
+      "sourceCoordinate": "6.81.29"
+    },
+    {
+      "sanskritWord": "वाक्यम्",
+      "teluguMeaning": "మాటలు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 339,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "ह",
+      "teluguMeaning": "నిశ్చయముగా",
+      "morphologicalInfo": "particle",
+      "frequencyInCorpus": 318,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "तं व्रजन्तं प्रियो भ्राता लक्ष्मणोऽनुजगाम ह । स्नेहाद्विनयसम्पन्नस्सुमित्रानन्दवर्धन: ।।1.1.25।। भ्रातरं दयितो भ्रातुस्सौभ्रात्रमनुदर्शयन् ।",
+      "sourceCoordinate": "1.1.25"
+    },
+    {
+      "sanskritWord": "पुनः",
+      "teluguMeaning": "మరల",
+      "morphologicalInfo": "particle",
+      "frequencyInCorpus": 317,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "न मे परं किञ्चिदितस्त्वया पुनः प्रियं प्रियार्हे सुवचं वचःपरम्। तथा ह्यवोचस्त्वमतः प्रियोत्तरं वरं परं ते प्रददामि तं वृणु।।2.7.36।।",
+      "sourceCoordinate": "2.7.36"
+    },
+    {
+      "sanskritWord": "कृत्वा",
+      "teluguMeaning": "చేసి",
+      "morphologicalInfo": "verb",
+      "frequencyInCorpus": 316,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "ते वनेन वनं गत्वा नदीस्तीर्त्वा बहूदका: ।।1.1.30।। चित्रकूटमनुप्राप्य भरद्वाजस्य शासनात् । रम्यमावसथं कृत्वा रममाणा वने त्रय: ।।1.1.31।। देवगन्धर्वसङ्काशास्तत्र ते न्यवसन् सुखम् ।",
+      "sourceCoordinate": "1.1.30"
+    },
+    {
+      "sanskritWord": "वचनम्",
+      "teluguMeaning": "మాట",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 303,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "अद्य",
+      "teluguMeaning": "ఈ రోజు",
+      "morphologicalInfo": "particle",
+      "frequencyInCorpus": 296,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "कं च ते परमं कामं करोमि किमु हर्षित: ।।1.18.51।। पात्रभूतोऽसि मे ब्रह्मन्दिष्टया प्राप्ताऽसि कौशिक । अद्य मे सफलं जन्म जीवितं च सुजीवितम्।।1.18.52।।",
+      "sourceCoordinate": "1.18.51"
+    },
+    {
+      "sanskritWord": "ददर्श",
+      "teluguMeaning": "చూసెను",
+      "morphologicalInfo": "verb",
+      "frequencyInCorpus": 290,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "प्रविश्य तु महारण्यं रामो राजीवलोचनः । विराधं राक्षसं हत्वा शरभङ्गं ददर्श ह ।।1.1.41।। सुतीक्ष्णं चाप्यगस्त्यं च अगस्त्यभ्रातरं तथा ।",
+      "sourceCoordinate": "1.1.41"
+    },
+    {
+      "sanskritWord": "तौ",
+      "teluguMeaning": "వారిద్దరు",
+      "morphologicalInfo": "pronoun",
+      "frequencyInCorpus": 282,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "पाठ्ये गेये च मधुरं प्रमाणैस्त्रिभिरन्वितम्। जातिभिस्सप्तभिर्बद्धं तन्त्रीलयसमन्वितम्।।1.4.8।। रसैश्शृङ्गारकारुण्यहास्यवीरभयानकै:। रौद्रादिभिश्च संयुक्तं काव्यमेतदगायताम्।।1.4.9।। तौ तु गान्धर्वतत्त्वज्ञौ मूर्छनास्थानकोविदौ। भ्रातरौ स्वरसम्पन्नौ गन्धर्वाविव रूपिणौ।।1.4.10।। रूपलक्षणसम्पन्नौ मधुरस्वरभाषिणौ। बिम्बादिवोद्धृतौ बिम्बौ रामदेहात्तथाऽपरौ।।1.4.11।।",
+      "sourceCoordinate": "1.4.8"
+    },
+    {
+      "sanskritWord": "किम्",
+      "teluguMeaning": "ఏమిటి",
+      "morphologicalInfo": "pronoun",
+      "frequencyInCorpus": 267,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "किं नु वक्ष्यामि मुनिषु कर्म वा सत्कृतं च किम् । कस्मिंश्चित् कारणे त्यक्ता राघवेण महात्मना ।। 7.48.7 ।।",
+      "sourceCoordinate": "7.48.7"
+    },
+    {
+      "sanskritWord": "वचः",
+      "teluguMeaning": "మాట",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 260,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "रामस्य तु वचः शृत्वा मुनिवेशधरं च तम्। समीक्ष्य सह भार्याभी राजा विगतचेतनः।।2.39.1।। नैनं दुःखेन सन्तप्तः प्रत्यवैक्षत राघवम्। न चैनमभिसम्प्रेक्ष्य प्रत्यभाषत दुर्मनाः।।2.39.2।।",
+      "sourceCoordinate": "2.39.1"
+    },
+    {
+      "sanskritWord": "एष",
+      "teluguMeaning": "ఇతడు",
+      "morphologicalInfo": "pronoun",
+      "frequencyInCorpus": 248,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "एष विग्रहवान् धर्म एष वीर्यवतां वर:। एष बुध्याऽधिको लोके तपसश्च परायणम्।।1.21.10।।",
+      "sourceCoordinate": "1.21.10"
+    },
+    {
+      "sanskritWord": "इह",
+      "teluguMeaning": "ఇక్కడ",
+      "morphologicalInfo": "particle",
+      "frequencyInCorpus": 242,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "इह भूम्यां मलं दत्वा दत्वा कारूशमेव च। शरीरजं महेन्द्रस्य ततो हर्षं प्रपेदिरे।।1.24.20।।",
+      "sourceCoordinate": "1.24.20"
+    },
+    {
+      "sanskritWord": "अयम्",
+      "teluguMeaning": "ఇతడు",
+      "morphologicalInfo": "pronoun",
+      "frequencyInCorpus": 238,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "सो",
+      "teluguMeaning": "అతడు",
+      "morphologicalInfo": "pronoun",
+      "frequencyInCorpus": 238,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "अभिनन्दाम ते सर्वे संश्रुत्येन्द्रजितो वधम् । सो ऽवध्यः सर्वभूतानां महामायाधरो युधि ।। 7.1.30 ।।",
+      "sourceCoordinate": "7.1.30"
+    },
+    {
+      "sanskritWord": "त्वं",
+      "teluguMeaning": "నీవు",
+      "morphologicalInfo": "pronoun",
+      "frequencyInCorpus": 232,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "एतदिच्छाम्यहं श्रोतुं परं कौतूहलं हि मे । महर्षे त्वं समर्थोऽसि ज्ञातुमेवंविधं नरम् ।।1.1.5।।",
+      "sourceCoordinate": "1.1.5"
+    },
+    {
+      "sanskritWord": "त्वाम्",
+      "teluguMeaning": "నిన్ను",
+      "morphologicalInfo": "pronoun",
+      "frequencyInCorpus": 218,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "रणे",
+      "teluguMeaning": "యుద్ధములో",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 201,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "क्षुद्र धिक्त्वां तु हीनार्थं मृत्युमन्वेषसे ध्रुवम्। रणे प्राप्स्यसे सन्तिष्ठ न मे जीवन् गमिष्यासि।।3.3.10।।",
+      "sourceCoordinate": "3.3.10"
+    },
+    {
+      "sanskritWord": "भविष्यति",
+      "teluguMeaning": "అవుతుంది",
+      "morphologicalInfo": "verb",
+      "frequencyInCorpus": 201,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "रहस्यं च प्रकाशं च यद्वृत्तं तस्य धीमत: । रामस्य सहसौमित्रेः राक्षसानां च सर्वश: ।।1.2.33।। वैदेह्याश्चैव यद्वृत्तं प्रकाशं यदि वा रह: । तच्चाप्यविदितं सर्वं विदितं ते भविष्यति ।।1.2.34।।",
+      "sourceCoordinate": "1.2.33"
+    },
+    {
+      "sanskritWord": "मां",
+      "teluguMeaning": "నన్ను",
+      "morphologicalInfo": "pronoun",
+      "frequencyInCorpus": 201,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "स राज्ञो दर्शनाकाङ्क्षी द्वाराध्यक्षानुवाच ह।।1.18.38।। शीघ्रमाख्यात मां प्राप्तं कौशिकं गाधिनस्सुतम्।",
+      "sourceCoordinate": "1.18.38"
+    },
+    {
+      "sanskritWord": "प्रति",
+      "teluguMeaning": "వైపు",
+      "morphologicalInfo": "particle",
+      "frequencyInCorpus": 199,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "ततो वानरराजेन वैरानुकथनं प्रति ।।1.1.61।। रामायावेदितं सर्वं प्रणयाद्दु:खितेन च ।",
+      "sourceCoordinate": "1.1.61"
+    },
+    {
+      "sanskritWord": "रावणः",
+      "teluguMeaning": "రావణుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 185,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "ततो ज्ञातिवधं श्रुत्वा रावणः क्रोधमूर्छितः ।।1.1.49।। सहायं वरयामास मारीचं नाम राक्षसम् ।",
+      "sourceCoordinate": "1.1.49"
+    },
+    {
+      "sanskritWord": "गत्वा",
+      "teluguMeaning": "వెళ్లి",
+      "morphologicalInfo": "verb",
+      "frequencyInCorpus": 179,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "ते वनेन वनं गत्वा नदीस्तीर्त्वा बहूदका: ।।1.1.30।। चित्रकूटमनुप्राप्य भरद्वाजस्य शासनात् । रम्यमावसथं कृत्वा रममाणा वने त्रय: ।।1.1.31।। देवगन्धर्वसङ्काशास्तत्र ते न्यवसन् सुखम् ।",
+      "sourceCoordinate": "1.1.30"
+    },
+    {
+      "sanskritWord": "रावणस्य",
+      "teluguMeaning": "రావణుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 171,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "शूर्पणख्याश्च संवादं विरूपकरणं तथा । वधं खरत्रिशिरसोरुत्थानं रावणस्य च ।।1.3.20।।",
+      "sourceCoordinate": "1.3.20"
+    },
+    {
+      "sanskritWord": "हनुमान्",
+      "teluguMeaning": "హనుమంతుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 153,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "वचो विज्ञाय हनुमान् सुग्रीवस्य महात्मनः। पर्वतादृश्यमूकात्तु पुप्लुवे यत्र राघवौ।।4.3.1।।",
+      "sourceCoordinate": "4.3.1"
+    },
+    {
+      "sanskritWord": "राक्षस",
+      "teluguMeaning": "రాక్షసుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 140,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "जनस्थाने हतस्थाने तव राक्षस मच्छरैः। निर्भया विचरिष्यन्ति सर्वतो मुनयो वने।।3.30.9।।",
+      "sourceCoordinate": "3.30.9"
+    },
+    {
+      "sanskritWord": "अत्र",
+      "teluguMeaning": "ఇక్కడ",
+      "morphologicalInfo": "particle",
+      "frequencyInCorpus": 138,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "अत्र ते प्रतिमोक्ष्यामि मालां कुब्जे हिरण्मयीम्।।2.9.47।। अभिषिक्ते च भरते राघवे च वनं गते।",
+      "sourceCoordinate": "2.9.47"
+    },
+    {
+      "sanskritWord": "रावणो",
+      "teluguMeaning": "రావణుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 138,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "भगवन्त्वत्प्रसादेन रावणो नाम राक्षस:। सर्वान्नो बाधते वीर्याच्छासितुं तं न शक्नुम:।।1.15.6।।",
+      "sourceCoordinate": "1.15.6"
+    },
+    {
+      "sanskritWord": "वानर",
+      "teluguMeaning": "వానరుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 132,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "हा वानर महाराज हा नाथ मम वत्सल4.25.39।। हा महार्ह महाबाहो हा मम प्रिय पश्य माम्। जनं न पश्यसीमं त्वं कस्माच्छोकाभिपीडितम्।4.25.40।।",
+      "sourceCoordinate": "4.25.39"
+    },
+    {
+      "sanskritWord": "रावणं",
+      "teluguMeaning": "రావణుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 109,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "एवमुक्तास्सुरास्सर्वे प्रत्यूचुर्विष्णुमव्ययम्। मानुषीं तनुमास्थाय रावणं जहि संयुगे।।1.16.3।।",
+      "sourceCoordinate": "1.16.3"
+    },
+    {
+      "sanskritWord": "सुग्रीवः",
+      "teluguMeaning": "సుగ్రీవుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 103,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "चिन्तयित्वा स धर्मात्मा विमृश्य गुरुलाघवम्। सुग्रीवः परमोद्विग्नस्सर्वैरनुचरैस्सह4.2.4।।",
+      "sourceCoordinate": "4.2.4"
+    },
+    {
+      "sanskritWord": "राक्षसः",
+      "teluguMeaning": "రాక్షసుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 103,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "तच्छ्रुत्वा राघवेणोक्तं राक्षसः प्रश्रितं वचः। इदं प्रोवाच काकुत्थ्सं विराधः पुरुषर्षभम्।।3.4.13।।",
+      "sourceCoordinate": "3.4.13"
+    },
+    {
+      "sanskritWord": "युद्धे",
+      "teluguMeaning": "యుద్ధము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 100,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "ये गताऽभिमुखं विष्णुमक्षयं पुरुषोत्तमम्। सम्पिष्टास्ते तदा युद्धे विष्णुना प्रभविष्णुना।।1.45.42।।",
+      "sourceCoordinate": "1.45.42"
+    },
+    {
+      "sanskritWord": "सुग्रीवो",
+      "teluguMeaning": "సుగ్రీవుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 91,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "सुग्रीवश्शङ्कितश्चासीन्नित्यं वीर्येण राघवे ।।1.1.63।। राघवप्रत्ययार्थं तु दुन्दुभे: कायमुत्तमम् । दर्शयामास सुग्रीवो महापर्वतसन्निभम् ।।1.1.64।।",
+      "sourceCoordinate": "1.1.63"
+    },
+    {
+      "sanskritWord": "भरतः",
+      "teluguMeaning": "భరతుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 90,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "इदं त्विदानीं सम्पश्य केनोपायेन मन्थरे। भरतः प्राप्नुयाद्राज्यं न तु रामः कथञ्चन।।2.9.3।।",
+      "sourceCoordinate": "2.9.3"
+    },
+    {
+      "sanskritWord": "रावणम्",
+      "teluguMeaning": "రావణుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 86,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "हृतामवाप्य वैदेहीं क्षिप्रं हत्वा च रावणम् । समृद्धार्थस्समृद्धार्थमयोध्यां प्रतियास्यसि ।।6.4.45।।",
+      "sourceCoordinate": "6.4.45"
+    },
+    {
+      "sanskritWord": "अस्ति",
+      "teluguMeaning": "ఉన్నది",
+      "morphologicalInfo": "verb",
+      "frequencyInCorpus": 84,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "अस्ति मूलं फलञ्चैव निषादैस्समुपाहृतम्। आर्द्रं च मांसं शुष्कं च वन्यं चोच्चावचं महत्।।2.84.17।।",
+      "sourceCoordinate": "2.84.17"
+    },
+    {
+      "sanskritWord": "कौसल्या",
+      "teluguMeaning": "కౌసల్య",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 83,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "कौसल्या तं हयं तत्र परिचर्य समन्तत:। कृपाणैर्विशशासैनं त्रिभि: परमया मुदा ।।1.14.31।।",
+      "sourceCoordinate": "1.14.31"
+    },
+    {
+      "sanskritWord": "सुग्रीवम्",
+      "teluguMeaning": "సుగ్రీవుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 82,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "रावण",
+      "teluguMeaning": "రావణుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 79,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "वार्यमाणस्सुबहुशो मारीचेन स रावणः ।।1.1.50।। न विरोधो बलवता क्षमो रावण तेन ते ।",
+      "sourceCoordinate": "1.1.50"
+    },
+    {
+      "sanskritWord": "विभीषणः",
+      "teluguMeaning": "విభీషణుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 79,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "राघवस्यवचःश्रुत्वावाक्यंवाक्यविशारद. । यत्तत्पुनरिदंवाक्यंबभाषे स विभीषणः ।।6.85.4।।",
+      "sourceCoordinate": "6.85.4"
+    },
+    {
+      "sanskritWord": "लङ्कां",
+      "teluguMeaning": "లంక",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 77,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "तत्र लङ्कां समासाद्य पुरीं रावणपालिताम् । ददर्श सीतां ध्यायन्तीमशोकवनिकां गताम् ।।1.1.73।।",
+      "sourceCoordinate": "1.1.73"
+    },
+    {
+      "sanskritWord": "सुग्रीव",
+      "teluguMeaning": "సుగ్రీవుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 71,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "ततस्तु राघवो वाक्यं सुग्रीवमिदमब्रवीत्4.6.23।। ब्रूहि सुग्रीव कं देशं ह्रियन्ती लक्षिता त्वया। रक्षसा रौद्ररूपेण मम प्राणैः प्रिया प्रिया4.6.24।।",
+      "sourceCoordinate": "4.6.23"
+    },
+    {
+      "sanskritWord": "आसीत्",
+      "teluguMeaning": "ఉండెను",
+      "morphologicalInfo": "verb",
+      "frequencyInCorpus": 66,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "आसीत् क्रुद्धस्तु काकुत्स्थो विवशस्तेन मोहितः। अथावतस्थे संभ्रान्तश्चायामाश्रित्य शाद्वले।।3.44.9।।",
+      "sourceCoordinate": "3.44.9"
+    },
+    {
+      "sanskritWord": "अग्नि",
+      "teluguMeaning": "అగ్ని",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 65,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "नदीम्",
+      "teluguMeaning": "నది",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 64,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "ततो ऽनुभ्रान्तशकुनां स्वभावोपरमे स्थिताम् । निर्विकाराङ्गनाभासामपश्यद्रावणो नदीम् ।। 7.32.10 ।।",
+      "sourceCoordinate": "7.32.10"
+    },
+    {
+      "sanskritWord": "स्थितः",
+      "teluguMeaning": "నిలిచియున్నాడు",
+      "morphologicalInfo": "verb",
+      "frequencyInCorpus": 64,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "सोऽहं वनमिदं प्राप्तो निर्जनं लक्ष्मणान्वितः। सीतया चाप्रतिद्वन्द्व स्सत्यवादे स्थितः पितुः।।2.107.8।।",
+      "sourceCoordinate": "2.107.8"
+    },
+    {
+      "sanskritWord": "लङ्का",
+      "teluguMeaning": "లంక",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 63,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "अपि त्वामीश्वरं प्राप्य कामवृत्तं निरङ्कुशम्। न विनश्येत्पुरी लङ्का त्वया सह सराक्षसा।।3.37.6।।",
+      "sourceCoordinate": "3.37.6"
+    },
+    {
+      "sanskritWord": "ऋषि",
+      "teluguMeaning": "ఋషి",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 63,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "सूर्य",
+      "teluguMeaning": "సూర్యుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 57,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "शून्यचत्वरवेश्मान्तां संवृतापणदेवताम्। क्लान्तदुर्बलदुःखार्तां नात्याकीर्णमहापथाम्।।2.42.23।। तामवेक्ष्य पुरीं सर्वां राममेवानुचिन्तयन्। विलपन् प्राविशद्राजा गृहं सूर्य इवाम्बुदम्।।2.42.24।।",
+      "sourceCoordinate": "2.42.23"
+    },
+    {
+      "sanskritWord": "भरत",
+      "teluguMeaning": "భరతుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 55,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "एवं पृष्टस्तु कैकेय्या प्रियं पार्थिवनन्दनः। आचष्ट भरत स्सर्वं मात्रे राजीवलोचनः।।2.72.7।।",
+      "sourceCoordinate": "2.72.7"
+    },
+    {
+      "sanskritWord": "भरतं",
+      "teluguMeaning": "భరతుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 55,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "पादुके चास्य राज्याय न्यासं दत्वा पुन:पुन: । निवर्तयामास ततो भरतं भरताग्रज: ।।1.1.37।।",
+      "sourceCoordinate": "1.1.37"
+    },
+    {
+      "sanskritWord": "भरतस्य",
+      "teluguMeaning": "భరతుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 53,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "भरतस्य कुमारस्य शत्रुघ्नस्य च धीमत:। वरयामस्सुते राजन् तयोरर्थे महात्मनो:।।1.72.6।।",
+      "sourceCoordinate": "1.72.6"
+    },
+    {
+      "sanskritWord": "शर",
+      "teluguMeaning": "బాణము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 52,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "भरतो",
+      "teluguMeaning": "భరతుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 51,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "भरतो नाम कैकेय्यां जज्ञे सत्यपराक्रम:।।1.18.12।। साक्षाद्विष्णोश्चतुर्भागस्सर्वैस्समुदितो गुणै:।",
+      "sourceCoordinate": "1.18.12"
+    },
+    {
+      "sanskritWord": "भरतम्",
+      "teluguMeaning": "భరతుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 51,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "राक्षसम्",
+      "teluguMeaning": "రాక్షసుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 49,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "ततश्शूर्पणखावाक्यादुद्युक्तान्सर्वराक्षसान् । खरं त्रिशिरसं चैव दूषणं चैव राक्षसम् ।।1.1.47।। निजघान वने रामस्तेषां चैव पदानुगान् ।",
+      "sourceCoordinate": "1.1.47"
+    },
+    {
+      "sanskritWord": "पर्वत",
+      "teluguMeaning": "పర్వతము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 49,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "तमतिक्रम्य शैलेन्द्रं काञ्चनान्तरनिर्दरः। पर्वत स्सर्वसौवर्णो धाराप्रस्रवणायुतः।।4.42.33।।",
+      "sourceCoordinate": "4.42.33"
+    },
+    {
+      "sanskritWord": "चन्द्र",
+      "teluguMeaning": "చంద్రుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 49,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "बभूव जलदं नीलं भित्त्वा चन्द्र इवोदितः। सुललाटं सुकेशान्तं पद्मगर्भाभमव्रणम्।।3.52.19।। शुक्लैस्सुविमलैर्दन्तै प्रभावद्भिरलङ्कृतम्। तस्यास्तद्विमलं वक्त्रमाकाशे रावणाङ्कगम्।।3.52.20।। रुदितं व्यपमृष्टास्रं चन्द्रवत्प्रियदर्शनम्। सुनासं चारुताम्रोष्ठमाकाशे हाटकप्रभम्।।3.52.21।।",
+      "sourceCoordinate": "3.52.19"
+    },
+    {
+      "sanskritWord": "नदी",
+      "teluguMeaning": "నది",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 49,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "सुमागधी नदी रम्या मगधान् विश्रुताययौ। पञ्चानां शैलमुख्यानां मध्ये मालेव शोभते।।1.32.9।।",
+      "sourceCoordinate": "1.32.9"
+    },
+    {
+      "sanskritWord": "सुग्रीवस्य",
+      "teluguMeaning": "సుగ్రీవుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 48,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "वचो विज्ञाय हनुमान् सुग्रीवस्य महात्मनः। पर्वतादृश्यमूकात्तु पुप्लुवे यत्र राघवौ।।4.3.1।।",
+      "sourceCoordinate": "4.3.1"
+    },
+    {
+      "sanskritWord": "पापम्",
+      "teluguMeaning": "పాపము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 47,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "वचो",
+      "teluguMeaning": "మాట",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 46,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "एह्येहि शबले क्षिप्रं श्रृणु चापि वचो मम। सबलस्यास्य राजर्षे:कर्तुं व्यवसितोऽस्म्यहम्।।1.52.21।। भोजनेन महार्हेण सत्कारं संविधत्स्व मे।",
+      "sourceCoordinate": "1.52.21"
+    },
+    {
+      "sanskritWord": "सुग्रीवेण",
+      "teluguMeaning": "సుగ్రీవుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 45,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "पम्पातीरे हनुमता सङ्गतो वानरेण ह ।।1.1.58।। हनुमद्वचनाच्चैव सुग्रीवेण समागत: ।",
+      "sourceCoordinate": "1.1.58"
+    },
+    {
+      "sanskritWord": "पाप",
+      "teluguMeaning": "పాపము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 42,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "भावो मयि तवात्यर्थं पाप एव निवेशितः। विनष्टे भ्रातरि प्राप्तुं न च त्वं मामवाप्स्यसि।।3.59.17।।",
+      "sourceCoordinate": "3.59.17"
+    },
+    {
+      "sanskritWord": "दशरथो",
+      "teluguMeaning": "దశరథుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 42,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "तां तु राजा दशरथो महाराष्ट्रविवर्धन: । पुरीमावासयामास दिवं देवपतिर्यथा ।।1.5.9।।",
+      "sourceCoordinate": "1.5.9"
+    },
+    {
+      "sanskritWord": "समुद्रस्य",
+      "teluguMeaning": "సముద్రము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 41,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "﻿सङ्गमं च समुद्रेण नलसेतोश्च बन्धनम् । प्रतारं च समुद्रस्य रात्रौ लङ्कावरोधनम् ।।1.3.34।।",
+      "sourceCoordinate": "1.3.34"
+    },
+    {
+      "sanskritWord": "भवति",
+      "teluguMeaning": "ఉంటుంది, అవుతుంది",
+      "morphologicalInfo": "verb",
+      "frequencyInCorpus": 41,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "जातरूपमिति ख्यातं तदा प्रभृति राघव। सुवर्णं पुरुषव्याघ्र हुताशनसमप्रभम्।।1.37.22।। तृणवृक्षलतागुल्मं सर्वं भवति काञ्चनम्।",
+      "sourceCoordinate": "1.37.22"
+    },
+    {
+      "sanskritWord": "दशरथः",
+      "teluguMeaning": "దశరథుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 37,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "प्रातस्त्वामभिषेक्ता हि यौवराज्ये नराधिपः। पिता दशरथः प्रीत्या ययातिं नहुषो यथा।।2.5.10।।",
+      "sourceCoordinate": "2.5.10"
+    },
+    {
+      "sanskritWord": "वृक्ष",
+      "teluguMeaning": "చెట్టు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 37,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "दशरथस्य",
+      "teluguMeaning": "దశరథుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 37,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "तत: कैश्चिदहोरात्रैरुपयाता महीक्षित:।।1.13.31।। बहूनि रत्नान्यादाय राज्ञो दशरथस्य वै।",
+      "sourceCoordinate": "1.13.31"
+    },
+    {
+      "sanskritWord": "पर्वतम्",
+      "teluguMeaning": "పర్వతము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 37,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "शलभा इव केदारं मशका इव पर्वतम् । यथामृतघटं दंशा मकरा इव चार्णवम् ।। 7.7.3 ।।",
+      "sourceCoordinate": "7.7.3"
+    },
+    {
+      "sanskritWord": "कौसल्याम्",
+      "teluguMeaning": "కౌసల్య",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 36,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "गुरु",
+      "teluguMeaning": "గురువు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 36,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "यथैव ते पुत्र पिता तथाऽहं गुरु स्स्वधर्मेण सुहृत्तया च। न त्वाऽनुजानामि न मां विहाय सुदुःखितामर्हसि गन्तुमेवम्।।2.21.51।।",
+      "sourceCoordinate": "2.21.51"
+    },
+    {
+      "sanskritWord": "पर्वतः",
+      "teluguMeaning": "పర్వతము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 36,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "मम प्राणैः प्रियतरं पुत्रं पुत्रमिवौरसम्। मया हीनमहीनार्थं पर्वतः परिपालय4.22.9।।",
+      "sourceCoordinate": "4.22.9"
+    },
+    {
+      "sanskritWord": "युद्धं",
+      "teluguMeaning": "యుద్ధము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 36,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "एवमुक्त्वा पुनः प्रोचुरालोक्य च परस्परम्।।3.24.22।। चतुर्दश सहस्राणि रक्षसां भीमकर्मणाम्। एकश्च रामो धर्मात्मा कथं युद्धं भविष्यति।।3.24.23।।",
+      "sourceCoordinate": "3.24.22"
+    },
+    {
+      "sanskritWord": "सुग्रीवं",
+      "teluguMeaning": "సుగ్రీవుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 33,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "वानरेन्द्रं महेन्द्राभमिन्द्रो वालिनमूर्जितम्। सुग्रीवं जनयामास तपनस्तपतां वर:।।1.17.9।।",
+      "sourceCoordinate": "1.17.9"
+    },
+    {
+      "sanskritWord": "शत्रु",
+      "teluguMeaning": "శత్రువు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 31,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "राक्षसं",
+      "teluguMeaning": "రాక్షసుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 31,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "प्रविश्य तु महारण्यं रामो राजीवलोचनः । विराधं राक्षसं हत्वा शरभङ्गं ददर्श ह ।।1.1.41।। सुतीक्ष्णं चाप्यगस्त्यं च अगस्त्यभ्रातरं तथा ।",
+      "sourceCoordinate": "1.1.41"
+    },
+    {
+      "sanskritWord": "विभीषणम्",
+      "teluguMeaning": "విభీషణుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 29,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "अभिषिच्य च लङ्कायां राक्षसेन्द्रं विभीषणम् । कृतकृत्यस्तदा रामो विज्वर: प्रमुमोद ह ।।1.1.85।।",
+      "sourceCoordinate": "1.1.85"
+    },
+    {
+      "sanskritWord": "अयोध्याम्",
+      "teluguMeaning": "అయోధ్య",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 29,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "अग्निम्",
+      "teluguMeaning": "అగ్ని",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 27,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "बाण",
+      "teluguMeaning": "బాణము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 27,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "ततस्तस्यैव वचनादुपेत्य परितप्यतः। स मया सहसा बाण उधृतो मर्मतस्तदा।।2.64.18।।",
+      "sourceCoordinate": "2.64.18"
+    },
+    {
+      "sanskritWord": "शरम्",
+      "teluguMeaning": "బాణము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 27,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "ब्राह्मेणास्त्रेणसंयोज्यब्रह्मदण्डनिभम् शरम् । संयोज्यधनुषिश्रेष्ठविचकर्षमहाबलः ।।6.22.5।।",
+      "sourceCoordinate": "6.22.5"
+    },
+    {
+      "sanskritWord": "दशरथ",
+      "teluguMeaning": "దశరథుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 26,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "रामस्य वचनं श्रुत्वा राजा दशरथ स्सुतम्। बाहुभ्यां सम्परिष्वज्य मूर्ध्नि चाघ्राय राघवम्।।1.77.5।। गतो राम इति श्रुत्वा हृष्ट: प्रमुदितो नृप:। पुनर्जातं तदा मेने पुत्रमात्मानमेव च।।1.77.6।।",
+      "sourceCoordinate": "1.77.5"
+    },
+    {
+      "sanskritWord": "वायु",
+      "teluguMeaning": "వాయువు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 25,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "रजः प्रशान्तं सहिमोऽद्य वायु र्निदाघदोषप्रसराः प्रशान्ताः। स्थिता हि यात्रा वसुधाधिपानां प्रवासिनो यान्ति नरास्स्वदेशान्4.28.15।।",
+      "sourceCoordinate": "4.28.15"
+    },
+    {
+      "sanskritWord": "राक्षसो",
+      "teluguMeaning": "రాక్షసుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 25,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "स हि देवांश्च गन्धर्वान्सिद्धांश्च मुनिसत्तमान्। राक्षसो रावणो मूर्खो वीर्योत्सेकेन बाधते।।1.15.21।।",
+      "sourceCoordinate": "1.15.21"
+    },
+    {
+      "sanskritWord": "पुण्य",
+      "teluguMeaning": "పుణ్యము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 25,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "पृथिवी",
+      "teluguMeaning": "భూమి",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 24,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "तैरियं पृथिवी शूरैस्सपर्वतवनार्णवा। कीर्णा विविधसंस्थानैर्नानाव्यञ्जनलक्षणै:।।1.17.34।।",
+      "sourceCoordinate": "1.17.34"
+    },
+    {
+      "sanskritWord": "राक्षसस्य",
+      "teluguMeaning": "రాక్షసుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 24,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "सा तस्य गर्जितं श्रुत्वा राक्षसस्य महाचमूः।।3.23.25।। प्रहर्षमतुलं लेभे मृत्युपाशावपाशिता।",
+      "sourceCoordinate": "3.23.25"
+    },
+    {
+      "sanskritWord": "समुद्रम्",
+      "teluguMeaning": "సముద్రము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 23,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "वानरम्",
+      "teluguMeaning": "వానరుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 23,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "हनूमन्तं च सुग्रीवमङ्गदंगन्धमादनम् । जाम्बवन्तंसुषेणं च वेगदर्शिनमेव च ।।6.73.62।। मैन्दं च द्विविदंनीलंगवाक्षंगजगोमुभौ । केसरिंहरिलोमानंविद्युद्धंष्ट्रं च वानरम् ।।6.73.63।। सूर्याननंज्योतिमुखंतथादधिमुखंहरिम् । पावकाक्षनळंचैवकुमुदंचैववानरम् ।।6.73.64।। प्रसैश्शूलैश्शितैर्बाणैरिन्द्रजिन्मन्त्रसम्हितैः । विव्याधहरिशार्दूलान् सर्वांस्तान्राक्षसोत्तमः ।।6.73.65।।",
+      "sourceCoordinate": "6.73.62"
+    },
+    {
+      "sanskritWord": "स्थितो",
+      "teluguMeaning": "నిలిచియున్నాడు",
+      "morphologicalInfo": "verb",
+      "frequencyInCorpus": 23,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "स मातरं चैव विसंज्ञकल्पा मार्तं च सौमित्रिमभिप्रतप्तम्। धर्मे स्थितो धर्म्यमुवाच वाक्यं यथा स एवार्हति तत्र वक्तुम्।।2.21.54।।",
+      "sourceCoordinate": "2.21.54"
+    },
+    {
+      "sanskritWord": "गच्छति",
+      "teluguMeaning": "వెళుతున్నాడు",
+      "morphologicalInfo": "verb",
+      "frequencyInCorpus": 23,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "अहं हि नैवास्तरणानि न स्रजो न चन्दनं नाञ्जनपानभोजनम्। न किञ्चिदिच्छामि न चेह जीवितं न चेदितो गच्छति राघवो वनम्।।2.9.64।।",
+      "sourceCoordinate": "2.9.64"
+    },
+    {
+      "sanskritWord": "भरते",
+      "teluguMeaning": "భరతుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 22,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "गते तु भरते श्रीमान् सत्यसन्धो जितेन्द्रिय: ।।1.1.39।। रामस्तु पुनरालक्ष्य नागरस्य जनस्य च । तत्रागमनमेकाग्रो दण्डकान्प्रविवेश ह ।।1.1.40।।",
+      "sourceCoordinate": "1.1.39"
+    },
+    {
+      "sanskritWord": "पृथिवीम्",
+      "teluguMeaning": "భూమి",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 22,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "वायुः",
+      "teluguMeaning": "వాయువు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 21,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "प्रकृत्या शीतलस्पर्शो हिमविद्धश्च साम्प्रतम्। प्रवाति पश्चिमो वायुः काले द्विगुणशीतलः।।3.16.15।।",
+      "sourceCoordinate": "3.16.15"
+    },
+    {
+      "sanskritWord": "युद्धम्",
+      "teluguMeaning": "యుద్ధము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 21,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "युद्ध",
+      "teluguMeaning": "యుద్ధము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 20,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "युद्धाय",
+      "teluguMeaning": "యుద్ధము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 20,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "तमेवमुक्त्वा सङ्कृद्धो मालामुत्क्षिप्य काञ्चनीम्। पित्रा दत्तां महेन्द्रेण युद्धाय व्यवतिष्ठत4.11.39।।",
+      "sourceCoordinate": "4.11.39"
+    },
+    {
+      "sanskritWord": "पश्यति",
+      "teluguMeaning": "చూస్తున్నాడు",
+      "morphologicalInfo": "verb",
+      "frequencyInCorpus": 19,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "﻿तत: पश्यति धर्मात्मा तत्सर्वं योगमास्थित: । पुरा यत्तत्र निर्वृत्तं पाणावामलकं यथा ।।1.3.6।।",
+      "sourceCoordinate": "1.3.6"
+    },
+    {
+      "sanskritWord": "ऋषिः",
+      "teluguMeaning": "ఋషి",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 19,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "तं ऋषिः पुरुषव्याघ्रं प्राञ्जलिं प्रेक्ष्य चाऽगतम्। हुताग्निहोत्रो भरतं भरद्वाजोऽभ्यभाषत।।2.92.2।।",
+      "sourceCoordinate": "2.92.2"
+    },
+    {
+      "sanskritWord": "अयोध्या",
+      "teluguMeaning": "అయోధ్య",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 19,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "अयोध्या नाम नगरी तत्रासील्लोकविश्रुता । मनुना मानवेन्द्रेण या पुरी निर्मिता स्वयम् ।।1.5.6।।",
+      "sourceCoordinate": "1.5.6"
+    },
+    {
+      "sanskritWord": "गुरुः",
+      "teluguMeaning": "గురువు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 18,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "गुरुः क्रियावान्वृद्धश्च राजा प्रेतः पितेतिच। तातं न परिगर्हेयं दैवतं चेति संसदि।।2.106.11।।",
+      "sourceCoordinate": "2.106.11"
+    },
+    {
+      "sanskritWord": "अयोध्यां",
+      "teluguMeaning": "అయోధ్య",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 18,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "देवताभ्यो वरं प्राप्य समुत्थाप्य च वानरान् । अयोध्यां प्रस्थितो राम: पुष्पकेण सुहृद्वृत: ।।1.1.86।।",
+      "sourceCoordinate": "1.1.86"
+    },
+    {
+      "sanskritWord": "पृथिवीं",
+      "teluguMeaning": "భూమి",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 18,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "श्रूयते हि पुरा शक्रो विरोचनसुतां नृप। पृथिवीं हन्तुमिच्छन्तीं मन्थरामभ्यसूदयत्।।1.25.19।।",
+      "sourceCoordinate": "1.25.19"
+    },
+    {
+      "sanskritWord": "लङ्काम्",
+      "teluguMeaning": "లంక",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 18,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "समुद्र",
+      "teluguMeaning": "సముద్రము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 17,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "स च सर्वगुणोपेत: कौसल्यानन्दवर्धन: । समुद्र इव गाम्भीर्ये धैर्येण हिमवानिव ।।1.1.17।।",
+      "sourceCoordinate": "1.1.17"
+    },
+    {
+      "sanskritWord": "पुण्यम्",
+      "teluguMeaning": "పుణ్యము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 17,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "तत्त्वम्",
+      "teluguMeaning": "అది నీవు",
+      "morphologicalInfo": "compound_noun",
+      "frequencyInCorpus": 17,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "करोति",
+      "teluguMeaning": "చేస్తున్నాడు",
+      "morphologicalInfo": "verb",
+      "frequencyInCorpus": 17,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "मृगीवोत्फुल्लनयना मृदुशीला तपस्वीनी। अपकारं कमिह ते करोति जनकात्मजा।।2.38.9।।",
+      "sourceCoordinate": "2.38.9"
+    },
+    {
+      "sanskritWord": "शरेण",
+      "teluguMeaning": "బాణము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 16,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "शरेण निहतस्याद्य मया क्रुद्धेन रक्षसः। विराधस्य गतासोर्हि मही पास्यति शोणितम्।।3.2.24।।",
+      "sourceCoordinate": "3.2.24"
+    },
+    {
+      "sanskritWord": "मित्र",
+      "teluguMeaning": "మిత్రుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 16,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "हा तात हा पुत्रक कान्त मित्र हा जीवितं भोगयुतं सुपुण्यम्। रक्षोभिरेवं बहुधा ब्रुवद्भि श्शब्दः कृतो घोरतरस्सुभीमः।।5.54.40।।",
+      "sourceCoordinate": "5.54.40"
+    },
+    {
+      "sanskritWord": "पापं",
+      "teluguMeaning": "పాపము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 16,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "तस्यायमाश्रम: पुण्यस्तस्येमे मुनय: पुरा। शिष्या धर्मपरा नित्यं तेषां पापं न विद्यते।।1.23.15।।",
+      "sourceCoordinate": "1.23.15"
+    },
+    {
+      "sanskritWord": "पुनःपुनः",
+      "teluguMeaning": "మరల మరల",
+      "morphologicalInfo": "compound_noun",
+      "frequencyInCorpus": 16,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "अभिदुद्राववेगेनगदांतस्यमहात्मनः । गृहीत्वातांगदांभीमामाविध्य च पुनःपुनः ।।6.70.64।। मत्तानीकंमहात्मानंजघानरणमूर्धनि ।",
+      "sourceCoordinate": "6.70.64"
+    },
+    {
+      "sanskritWord": "ऋषिभिः",
+      "teluguMeaning": "ఋషి",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 15,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "मुहूर्ताल्लब्धसञ्ज्ञस्तु पुनस्तस्थौ धृतायुधः । शत्रुघ्नो वै पुरद्वारि ऋषिभिः सम्प्रपूजितः ।। 7.69.16 ।।",
+      "sourceCoordinate": "7.69.16"
+    },
+    {
+      "sanskritWord": "दशरथम्",
+      "teluguMeaning": "దశరథుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 15,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "सुग्रीवे",
+      "teluguMeaning": "సుగ్రీవుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 15,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "सुग्रीवे चाङ्गदे चैव विधत्स्व मतिमुत्तमाम्। त्वं हि शास्ता च गोप्ता च कार्याकार्यविधौ स्थितः4.18.54।।",
+      "sourceCoordinate": "4.18.54"
+    },
+    {
+      "sanskritWord": "विभीषणवचः",
+      "teluguMeaning": "విభీషణుడు మాట",
+      "morphologicalInfo": "compound_noun",
+      "frequencyInCorpus": 15,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "विभीषणवचः श्रुत्वा रावणो राक्षसेश्वरः। रोषेण महताविष्टो वाक्यमुत्तरमब्रवीत्।।5.52.10।।",
+      "sourceCoordinate": "5.52.10"
+    },
+    {
+      "sanskritWord": "विभीषण",
+      "teluguMeaning": "విభీషణుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 14,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "विभीषण त्वया वत्स धर्मसंहितबुद्धिना । परितुष्टो ऽस्मि धर्मात्मन्वरं वरय सुव्रत ।। 7.10.28 ।।",
+      "sourceCoordinate": "7.10.28"
+    },
+    {
+      "sanskritWord": "वानरो",
+      "teluguMeaning": "వానరుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 14,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "धनदस्य सुतश्श्रीमान् वानरो गन्धमादन:। विश्वकर्मात्वजनयन्नलं नाम महाहरिम्।।1.17.11।।",
+      "sourceCoordinate": "1.17.11"
+    },
+    {
+      "sanskritWord": "वानरं",
+      "teluguMeaning": "వానరుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 14,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "युवाभ्यां सह धर्मात्मा सुग्रीवस्सख्यमिच्छति। तस्य मां सचिवं वित्तं वानरं पवनात्मजम्4.3.22।। भिक्षुरूपप्रतिच्छन्नं सुग्रीवप्रियकाम्यया। ऋष्यमूकादिह प्राप्तं कामगं कामरूपिणम्4.3.23।।",
+      "sourceCoordinate": "4.3.22"
+    },
+    {
+      "sanskritWord": "सूर्यः",
+      "teluguMeaning": "సూర్యుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 13,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "तताप न हि तं सूर्यः प्लवन्तं वानरोत्तमम्। सिषेवे च तदा वायू रामकार्यार्थसिद्धये।।5.1.84।।",
+      "sourceCoordinate": "5.1.84"
+    },
+    {
+      "sanskritWord": "पर्वते",
+      "teluguMeaning": "పర్వతము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 13,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "तस्य वर्षसहस्रं तु घोरं तप उपासत:। उत्तरे पर्वते राम देवतानामभूद्भयम्।।1.63.15।।",
+      "sourceCoordinate": "1.63.15"
+    },
+    {
+      "sanskritWord": "पर्वतस्य",
+      "teluguMeaning": "పర్వతము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 13,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "अध्यर्धमिक्ष्वाकुचमूर्योजनं पर्वतस्य सा। पार्श्वे न्यविशदावृत्य गजवाजिरथाकुला।।2.97.30।।",
+      "sourceCoordinate": "2.97.30"
+    },
+    {
+      "sanskritWord": "पापे",
+      "teluguMeaning": "పాపము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 13,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "नृशंसे दुष्टचारित्रे कुलस्यास्य विनाशिनि।।2.12.7।। किं कृतं तव रामेण पापं पापे मयापि वा।",
+      "sourceCoordinate": "2.12.7"
+    },
+    {
+      "sanskritWord": "पापस्य",
+      "teluguMeaning": "పాపము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 13,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "अवश्यं लभते जन्तुः फलं पापस्य कर्मणः। घोरं पर्यागते काले द्रुमाः पुष्पमिवार्तवम्।।3.29.8।।",
+      "sourceCoordinate": "3.29.8"
+    },
+    {
+      "sanskritWord": "मित्रम्",
+      "teluguMeaning": "మిత్రుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 13,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "नदीः",
+      "teluguMeaning": "నది",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 12,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "काननानि सुरम्याणि नदीः प्रस्रवणानि च। चरन्न रतिमाप्नोति त्वामपश्यन्नृपात्मजे।।5.35.47।।",
+      "sourceCoordinate": "5.35.47"
+    },
+    {
+      "sanskritWord": "एषो",
+      "teluguMeaning": "ఇతడు",
+      "morphologicalInfo": "pronoun",
+      "frequencyInCorpus": 12,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "सूर्यो",
+      "teluguMeaning": "సూర్యుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 12,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "स दर्शनीयो बहुधा विकीर्णः काञ्चनध्वजः। जगाम धरणीं सूर्यो देवतानामिवाज्ञया।।3.28.23।।",
+      "sourceCoordinate": "3.28.23"
+    },
+    {
+      "sanskritWord": "भरताय",
+      "teluguMeaning": "భరతుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 12,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "भरताय महाराजो यौवराज्यं प्रयच्छति। मां पुनर्दण्डकारण्ये विवासयति तापसम्।।2.20.30।।",
+      "sourceCoordinate": "2.20.30"
+    },
+    {
+      "sanskritWord": "किष्किन्धाम्",
+      "teluguMeaning": "కిష్కింధ",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 12,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "विभीषणो",
+      "teluguMeaning": "విభీషణుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 12,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "अधर्ममूलं बहुदोषयुक्तमनार्यजुष्टं वचनं निशम्य। उवाच वाक्यं परमार्थतत्त्वं विभीषणो बुद्धिमतां वरिष्ठः।।5.52.12।।",
+      "sourceCoordinate": "5.52.12"
+    },
+    {
+      "sanskritWord": "ऋषिम्",
+      "teluguMeaning": "ఋషి",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 11,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "पुण्ये",
+      "teluguMeaning": "పుణ్యము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 11,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "तस्मिन् राज्यं समावेश्य दिलीपे रघुनन्दन। हिमवच्छिखरे पुण्ये तपस्तेपे सुदारुणम्।।1.42.3।।",
+      "sourceCoordinate": "1.42.3"
+    },
+    {
+      "sanskritWord": "शरः",
+      "teluguMeaning": "బాణము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 11,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "यथा राघवनिर्मुक्तः शरः श्वसनविक्रमः। गच्छेत्तद्वद्गमिष्यामि लङ्कां रावणपालिताम्।।5.1.39।।",
+      "sourceCoordinate": "5.1.39"
+    },
+    {
+      "sanskritWord": "नदीं",
+      "teluguMeaning": "నది",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 11,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "आचम्य च यथाशास्त्रं नदीं तां सह सीतया। प्राणमत्प्रीतिसंहृष्टो लक्ष्मणश्चामितप्रभः।।2.52.79।।",
+      "sourceCoordinate": "2.52.79"
+    },
+    {
+      "sanskritWord": "सूर्यम्",
+      "teluguMeaning": "సూర్యుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 10,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "रावणे",
+      "teluguMeaning": "రావణుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 10,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "अत्यर्थं सक्तमनसो रावणे ता वरस्त्रियः। अस्वतन्त्राः सपत्नीनां प्रियमेवाऽचरंस्तदा।।5.9.59।।",
+      "sourceCoordinate": "5.9.59"
+    },
+    {
+      "sanskritWord": "विभीषणस्य",
+      "teluguMeaning": "విభీషణుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 10,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "अथ मेघप्रतीकाशं कुम्भकर्णनिवेशनम्। विभीषणस्य च तदा पुप्लुवे स महाकपिः।।5.6.18।।",
+      "sourceCoordinate": "5.6.18"
+    },
+    {
+      "sanskritWord": "वानरेण",
+      "teluguMeaning": "వానరుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 9,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "पम्पातीरे हनुमता सङ्गतो वानरेण ह ।।1.1.58।। हनुमद्वचनाच्चैव सुग्रीवेण समागत: ।",
+      "sourceCoordinate": "1.1.58"
+    },
+    {
+      "sanskritWord": "सुग्रीवाय",
+      "teluguMeaning": "సుగ్రీవుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 9,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "सुग्रीवाय च तत्सर्वं शंसद्रामो महाबल: ।।1.1.59।। आदितस्तद्यथावृत्तं सीतायाश्च विशेषत: ।",
+      "sourceCoordinate": "1.1.59"
+    },
+    {
+      "sanskritWord": "अग्निः",
+      "teluguMeaning": "అగ్ని",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 9,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "कीर्तिः",
+      "teluguMeaning": "కీర్తి",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 9,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "सूर्यस्यापि भवेत्सूर्यो ह्यग्नेरग्नि प्रभोः प्रभुः। श्रियः श्रीश्च भवेदग्र्या कीर्तिः कीर्त्याः क्षमाक्षमा।।2.44.15।। दैवतं दैवतानां च भूतानां भूतसत्तमः। तस्य के ह्यगुणा देवि वने वाप्यथवा पुरे।।2.44.16।।",
+      "sourceCoordinate": "2.44.15"
+    },
+    {
+      "sanskritWord": "सूर्ये",
+      "teluguMeaning": "సూర్యుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 9,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "उदिते विमले सूर्ये पुष्ये चाभ्यागतेऽहनि। लग्ने कर्कटके प्राप्ते जन्म रामस्य च स्थिते।।2.15.3।। अभिषेकाय रामस्य द्विजेन्द्रैरुपकल्पितम्।",
+      "sourceCoordinate": "2.15.3"
+    },
+    {
+      "sanskritWord": "राक्षसे",
+      "teluguMeaning": "రాక్షసుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 9,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "अथ तौ भ्रातरौ दीप्तं शरवर्षं ववर्षतुः। विराधे राक्षसे तस्मिन् कालान्तकयमोपमे।।3.3.16।।",
+      "sourceCoordinate": "3.3.16"
+    },
+    {
+      "sanskritWord": "समुद्रे",
+      "teluguMeaning": "సముద్రము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 9,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "कोटिं तत्र समुद्रे तु काञ्चनीं शतयोजनाम्।।4.42.19।। दुर्दर्शां  पारियात्रस्य गतां द्रक्ष्यथ वानराः।",
+      "sourceCoordinate": "4.42.19"
+    },
+    {
+      "sanskritWord": "शत्रुं",
+      "teluguMeaning": "శత్రువు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 9,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "न चाहं कामयेऽत्यर्थं यस्स्याच्छत्रुर्मतो मम।।2.23.31।। असिना तीक्ष्णधारेण विद्युच्चलितवर्चसा। प्रगृहीतेन वै शत्रुं वज्रिणं वा न कल्पये।।2.23.32।।",
+      "sourceCoordinate": "2.23.31"
+    },
+    {
+      "sanskritWord": "समुद्रः",
+      "teluguMeaning": "సముద్రము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 8,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "अपगच्छतु ते दु:खं माभूर्बाष्पपरिप्लुतः। न हि क्षुभ्यति दुर्धर्षः समुद्रः सरितां पतिः।।2.34.46।।",
+      "sourceCoordinate": "2.34.46"
+    },
+    {
+      "sanskritWord": "शत्रुम्",
+      "teluguMeaning": "శత్రువు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 8,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "शत्रुः",
+      "teluguMeaning": "శత్రువు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 8,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "शत्रुः पतिप्रवादेन मात्रेव हितकाम्यया। आशीविष इवाङ्केन बाले परिधृतस्त्वया।।2.7.27।।",
+      "sourceCoordinate": "2.7.27"
+    },
+    {
+      "sanskritWord": "सूर्यस्य",
+      "teluguMeaning": "సూర్యుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 8,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "पुरा राम महाबाहो महाबलपराक्रम। रूपमासीन्ममा चिन्त्यं त्रिषु लोकेषु विश्रुतम्।।3.71.1।। यथा सोमस्य शक्रस्य सूर्यस्य च यथा वपुः।",
+      "sourceCoordinate": "3.71.1"
+    },
+    {
+      "sanskritWord": "रावणाय",
+      "teluguMeaning": "రావణుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 8,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "तं मत्तमिव मातङ्गं बद्धं कपिवरोत्तमम्। राक्षसा राक्षसेन्द्राय रावणाय न्यवेदयन्।।5.48.54।।",
+      "sourceCoordinate": "5.48.54"
+    },
+    {
+      "sanskritWord": "अथो",
+      "teluguMeaning": "అటుపిమ్మట",
+      "morphologicalInfo": "particle",
+      "frequencyInCorpus": 7,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "अथो पुनरिदं वाक्यं प्राजापत्यो नरोऽब्रवीत्। राजन्नर्चयता देवानद्य प्राप्तमिदं त्वया।।1.16.18।।",
+      "sourceCoordinate": "1.16.18"
+    },
+    {
+      "sanskritWord": "प्रीतिः",
+      "teluguMeaning": "ప్రేమ",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 7,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "वृक्षम्",
+      "teluguMeaning": "చెట్టు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 7,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "समुद्रं",
+      "teluguMeaning": "సముద్రము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 7,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "ततस्सुग्रीवसहितो गत्वा तीरं महोदधे: । समुद्रं क्षोभयामास शरैरादित्यसन्निभै: ।।1.1.79।।",
+      "sourceCoordinate": "1.1.79"
+    },
+    {
+      "sanskritWord": "पुण्यः",
+      "teluguMeaning": "పుణ్యము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 6,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "चैत्रश्श्रीमानयं मासः पुण्यः पुष्पितकाननः। यौवराज्याय रामस्य सर्वमेवोपकल्प्यताम्।।2.3.4।। राज्ञस्तूपरते वाक्ये जनघोषो महानभूत्।",
+      "sourceCoordinate": "2.3.4"
+    },
+    {
+      "sanskritWord": "आनन्द",
+      "teluguMeaning": "ఆనందము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 6,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "कौसल्यां",
+      "teluguMeaning": "కౌసల్య",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 6,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "उपस्थितः प्रयुञ्जानस्त्वयि सान्त्वमनर्थकम्। अर्थेनैवाद्य ते भर्ता कौसल्यां योजयिष्यति।।2.7.25।।",
+      "sourceCoordinate": "2.7.25"
+    },
+    {
+      "sanskritWord": "गुरुम्",
+      "teluguMeaning": "గురువు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 6,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "जगत्सृष्ट्यन्तकर्तारमजमव्यक्तरूपिणम् । आधारं सर्वलोकानामाराध्यं परमं गुरुम् ।। 7.6.2 ।।",
+      "sourceCoordinate": "7.6.2"
+    },
+    {
+      "sanskritWord": "किष्किन्धां",
+      "teluguMeaning": "కిష్కింధ",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 6,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "तत: प्रीतमनास्तेन विश्वस्तस्स महाकपि: । किष्किन्धां रामसहितो जगाम च गुहां तदा ।।1.1.67।।",
+      "sourceCoordinate": "1.1.67"
+    },
+    {
+      "sanskritWord": "तत्तस्य",
+      "teluguMeaning": "అది అతని యొక్క",
+      "morphologicalInfo": "compound_noun",
+      "frequencyInCorpus": 6,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "तत्तस्य वाक्यं निपुणं निशम्य प्रहृष्टरूपः पवनात्मजः कपिः। मनस्समाधाय जयोपपत्तौ सख्यं तदा कर्तुमियेष ताभ्याम्4.3.39।।",
+      "sourceCoordinate": "4.3.39"
+    },
+    {
+      "sanskritWord": "विभीषणं",
+      "teluguMeaning": "విభీషణుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 6,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "अब्रवीच्छतदारामःसुग्रीवंप्रत्यनन्तरम् । विभीषणं च धर्मात्माहनूमन्तं च वानरम् ।।6.94.37।। जाम्बवन्तंहरिश्रेष्ठंमैन्दंद्विविदमेव च । एतदस्त्रबलंदिव्यंममवात्ऱ्यम्बकस्यवा ।।6.94.38।।",
+      "sourceCoordinate": "6.94.37"
+    },
+    {
+      "sanskritWord": "दशरथं",
+      "teluguMeaning": "దశరథుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 5,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "ऊचुश्च परमप्रीतास्सर्वे दशरथं वच:। सम्भारास्सम्भ्रियन्तां ते तुरगश्च विमुच्यताम्।।1.8.11।।",
+      "sourceCoordinate": "1.8.11"
+    },
+    {
+      "sanskritWord": "तत्तथा",
+      "teluguMeaning": "అది ఆ విధముగా",
+      "morphologicalInfo": "compound_noun",
+      "frequencyInCorpus": 5,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "यज्ञच्छिद्रं भवत्येतत्सर्वेषामशिवाय न:। तत्तथा क्रियतां राजन् यथाऽच्छिद्र: क्रतुर्भवेत्।।1.39.10।।",
+      "sourceCoordinate": "1.39.10"
+    },
+    {
+      "sanskritWord": "चन्द्रेण",
+      "teluguMeaning": "చంద్రుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 5,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "आदित्यस्सह चन्द्रेण यथा भूतधरां शुभाम्।।2.14.50।। बोधयत्यद्य पृथिवीं तथा त्वां बोधयाम्यहम्।",
+      "sourceCoordinate": "2.14.50"
+    },
+    {
+      "sanskritWord": "चन्द्रम्",
+      "teluguMeaning": "చంద్రుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 5,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "पुण्यं",
+      "teluguMeaning": "పుణ్యము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 5,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "इदं पवित्रं पापघ्नं पुण्यं वेदैश्च सम्मितम् । य: पठेद्रामचरितं सर्वपापै: प्रमुच्यते ।।1.1.98।।",
+      "sourceCoordinate": "1.1.98"
+    },
+    {
+      "sanskritWord": "पर्वतं",
+      "teluguMeaning": "పర్వతము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 5,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "ते गत्वा पर्वतं राम कैलासं धातुमण्डितम्। अग्निं नियोजयामासु: पुत्रार्थं सर्वदेवता:।।1.37.10।।",
+      "sourceCoordinate": "1.37.10"
+    },
+    {
+      "sanskritWord": "शरो",
+      "teluguMeaning": "బాణము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 5,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "इमं हि सालं सहित स्त्वया शरो न संशयोऽत्रास्ति विदारयिष्यति। अलं विमर्शेन मम प्रियं ध्रुवं कुरुष्व राजात्मज शापितो मया4.11.92।।",
+      "sourceCoordinate": "4.11.92"
+    },
+    {
+      "sanskritWord": "वृक्षं",
+      "teluguMeaning": "చెట్టు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 5,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "स तं वृक्षं समासाद्य सन्ध्यामन्वास्यपश्चिमाम्। रामो रमयतां श्रेष्ठ इति होवाच लक्ष्मणम्।।2.53.1।।",
+      "sourceCoordinate": "2.53.1"
+    },
+    {
+      "sanskritWord": "शरं",
+      "teluguMeaning": "బాణము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 5,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "योजयस्व धनुश्श्रेष्ठे शरं परपुरञ्जयम्। यदि शक्नोषि काकुत्स्थ द्वन्द्वं दास्यामि ते तत:।।1.75.28।।",
+      "sourceCoordinate": "1.75.28"
+    },
+    {
+      "sanskritWord": "दशरथे",
+      "teluguMeaning": "దశరథుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 4,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "एवमुक्त्वा नरश्रेष्ठे राज्ञां मध्ये महात्मनाम्।।1.70.18।। तूष्णींभूते दशरथे वसिष्ठो भगवानृषि:। उवाच वाक्यं वाक्यज्ञो वैदेहं सपुरोधसम्।।1.70.19।।",
+      "sourceCoordinate": "1.70.18"
+    },
+    {
+      "sanskritWord": "तत्तदा",
+      "teluguMeaning": "అది అప్పుడు",
+      "morphologicalInfo": "compound_noun",
+      "frequencyInCorpus": 4,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "नभःस्थाने दुन्दुभयो देवानां प्राणदंस्तदा । वाक्यं चैवान्तरिक्षे च साधु साध्विति तत्तदा ।। 7.9.36 ।।",
+      "sourceCoordinate": "7.9.36"
+    },
+    {
+      "sanskritWord": "तत्त्वया",
+      "teluguMeaning": "అది నీ చేత",
+      "morphologicalInfo": "compound_noun",
+      "frequencyInCorpus": 4,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "किमिदं चिन्तितं पापे त्वया परमदारुणम्।।2.12.15।। अथ जिज्ञाससे मां त्वं भरतस्य प्रियाप्रिये। अस्तु यत्तत्त्वया पूर्वं व्याहृतं राघवं प्रति।।2.12.16।। स मे ज्येष्ठस्सुत श्रीमान्धर्मज्येष्ठ इतीव मे। तत्त्वया प्रियवादिन्या सेवार्थं कथितं भवेत्।।2.12.17।।",
+      "sourceCoordinate": "2.12.15"
+    },
+    {
+      "sanskritWord": "पापो",
+      "teluguMeaning": "పాపము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 4,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "नगरस्थो वनस्थो वा पापो वा यदि वा शुभः। यासां स्त्रीणां प्रियो भर्ता तासां लोका महोदयाः।।2.117.22।।",
+      "sourceCoordinate": "2.117.22"
+    },
+    {
+      "sanskritWord": "चन्द्रं",
+      "teluguMeaning": "చంద్రుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 4,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "क्षिप्रमाज्ञाप्यतां राजन्राघवस्याभिषेचनम्। यथा ह्यपालाः पशवो यथा सेना ह्यनायका।।2.14.56।। यथा चन्द्रं विना रात्रिर्यथा गावो विना वृषम्। एवं हि भविता राष्ट्रं यत्र राजा न दृश्यते।।2.14.57।।",
+      "sourceCoordinate": "2.14.56"
+    },
+    {
+      "sanskritWord": "पापः",
+      "teluguMeaning": "పాపము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 4,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "तथा भृशार्तां बहुचैव भाषिणीं विलापपूर्वं करुणं च भामिनीम्। जहार पापः करुणं विचेष्टतीं नृपात्मजामागतगात्रवेपथुम्।।3.53.26।।",
+      "sourceCoordinate": "3.53.26"
+    },
+    {
+      "sanskritWord": "वृक्षेण",
+      "teluguMeaning": "చెట్టు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 4,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "किष्किन्धा",
+      "teluguMeaning": "కిష్కింధ",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 4,
+      "confidence": 0.9,
+      "provenance": "local_sanskrit_lexicon",
+      "exampleOccurrence": "किष्किन्धा ह्यद्य शून्याऽसीत्स्वर्गते वानराधिपे। उद्यानानि च शून्यानि पर्वताः काननानि च4.22.26।। हते प्लवगशार्दूले निष्प्रभा वानराः कृताः।",
+      "sourceCoordinate": "4.22.26"
+    },
+    {
+      "sanskritWord": "शत्रुभिः",
+      "teluguMeaning": "శత్రువు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 4,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "शृणु राम कथावृत्तं तस्य तेजोबलं महत् । जघान शत्रून्येनासौ न च वध्यः स शत्रुभिः ।। 7.2.2 ।।",
+      "sourceCoordinate": "7.2.2"
+    },
+    {
+      "sanskritWord": "वानरस्य",
+      "teluguMeaning": "వానరుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 4,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "यदि वाचं प्रदास्यामि द्विजातिरिव संस्कृताम्। रावणं मन्यमाना मां सीता भीता भविष्यति।।5.30.18।। वानरस्य विशेषेण कथं स्यादभिभाषणम्।",
+      "sourceCoordinate": "5.30.18"
+    },
+    {
+      "sanskritWord": "समुद्रेण",
+      "teluguMeaning": "సముద్రము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 3,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "﻿सङ्गमं च समुद्रेण नलसेतोश्च बन्धनम् । प्रतारं च समुद्रस्य रात्रौ लङ्कावरोधनम् ।।1.3.34।।",
+      "sourceCoordinate": "1.3.34"
+    },
+    {
+      "sanskritWord": "प्रतिमाम्",
+      "teluguMeaning": "వైపు నన్ను",
+      "morphologicalInfo": "compound_noun",
+      "frequencyInCorpus": 3,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "ममम्",
+      "teluguMeaning": "నా యొక్క",
+      "morphologicalInfo": "pronoun",
+      "frequencyInCorpus": 3,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "तत्ते",
+      "teluguMeaning": "అది వారు",
+      "morphologicalInfo": "compound_noun",
+      "frequencyInCorpus": 3,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "किमायासेन ते भीरु उत्तिष्ठोत्तिष्ठ शोभने। तत्त्वं मे ब्रूहि कैकेयि यतस्ते भयमागतम्।।2.10.39।। तत्ते व्यपनयिष्यामि नीहारमिव रश्मिवान्।",
+      "sourceCoordinate": "2.10.39"
+    },
+    {
+      "sanskritWord": "सूर्येण",
+      "teluguMeaning": "సూర్యుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 3,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "विनाऽपि सूर्येण भवेत्प्रवृत्तिरवर्षता वज्रधरेण वाऽपि। रामं तु गच्छन्तमित स्समीक्ष्य जीवेन्न कश्चित्त्विति चेतना मे।।2.12.106।।",
+      "sourceCoordinate": "2.12.106"
+    },
+    {
+      "sanskritWord": "वृक्षः",
+      "teluguMeaning": "చెట్టు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 3,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "पीडया पीडितं सर्वं जगदस्य जगत्पतेः। मूलस्येवोपघातेन वृक्षः पुष्पफलोपगः।।2.33.14।।",
+      "sourceCoordinate": "2.33.14"
+    },
+    {
+      "sanskritWord": "वृक्षो",
+      "teluguMeaning": "చెట్టు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 3,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "तस्याश्रमपदाभ्याशे ववुर्वातास्सुगन्धिनः। वृक्षो वापुष्पितः कश्चिदफलो वा न विद्यते।।4.60.12।।",
+      "sourceCoordinate": "4.60.12"
+    },
+    {
+      "sanskritWord": "बाणम्",
+      "teluguMeaning": "బాణము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 3,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "अग्निं",
+      "teluguMeaning": "అగ్ని",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 3,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "तस्यैवं वर्तमानस्य कालस्समभिवर्तत । अग्निं शुश्रूषमाणस्य पितरं च यशस्विनम्।।1.9.6।।",
+      "sourceCoordinate": "1.9.6"
+    },
+    {
+      "sanskritWord": "बाणस्य",
+      "teluguMeaning": "బాణము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 3,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "बाणस्य तु महातेजा अनरण्य: प्रतापवान्। अनरण्यात्पृथुर्जज्ञे त्रिशङ्कुस्तु पृथोस्सुत:।।1.70.24।।",
+      "sourceCoordinate": "1.70.24"
+    },
+    {
+      "sanskritWord": "बाणः",
+      "teluguMeaning": "బాణము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 3,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "विकुक्षेस्तु महातेजा बाणः पुत्र प्रतापवान्। बाणस्य तु महाबाहुरनरण्यो महात‌पा:।।2.110.9।।",
+      "sourceCoordinate": "2.110.9"
+    },
+    {
+      "sanskritWord": "वृक्षे",
+      "teluguMeaning": "చెట్టు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 3,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "वृक्षे वृक्षे च पश्यामि चीरकृष्णाजिनाम्बरम्। गृहीतधनुषं रामं पाशहस्तमिवान्तकम्।।3.39.14।।",
+      "sourceCoordinate": "3.39.14"
+    },
+    {
+      "sanskritWord": "पर्वतो",
+      "teluguMeaning": "పర్వతము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 3,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "एवमुक्तस्तु रामेण पर्वतो मैथिलीं प्रति। शंसन्निव ततस्सीतां नादर्शयत राघवे।।3.64.32।।",
+      "sourceCoordinate": "3.64.32"
+    },
+    {
+      "sanskritWord": "चन्द्रे",
+      "teluguMeaning": "చంద్రుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 3,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "चन्द्रे लक्ष्मीः प्रभा सूर्ये गतिर्वायौ भुवि क्षमा। एतत्तु नियतं सर्वं त्वयि चानुत्तमं यशः।।3.65.5।।",
+      "sourceCoordinate": "3.65.5"
+    },
+    {
+      "sanskritWord": "बाणो",
+      "teluguMeaning": "బాణము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 3,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "हृष्टः कथय विस्रब्धो यावदारोप्यते धनुः। सृष्टश्च हि मया बाणो निरस्तश्च रिपुस्तव4.8.44।।",
+      "sourceCoordinate": "4.8.44"
+    },
+    {
+      "sanskritWord": "मित्रस्य",
+      "teluguMeaning": "మిత్రుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 3,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "धर्मलोपो महांस्तावत्कृते ह्यप्रतिकुर्वतः। अर्थलोपश्च मित्रस्य नाशे गुणवतो महान्।।4.33.47।।",
+      "sourceCoordinate": "4.33.47"
+    },
+    {
+      "sanskritWord": "समुद्रो",
+      "teluguMeaning": "సముద్రము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 3,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "हनुमान्नाम",
+      "teluguMeaning": "హనుమంతుడు పేరుగల",
+      "morphologicalInfo": "compound_noun",
+      "frequencyInCorpus": 3,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "प्राप्तोऽहं प्रेषितस्तेन सुग्रीवेण महात्मना। राज्ञा वानरमुख्यानां हनुमान्नाम वानरः4.3.21।।",
+      "sourceCoordinate": "4.3.21"
+    },
+    {
+      "sanskritWord": "मित्रो",
+      "teluguMeaning": "మిత్రుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 3,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "तमेव कालं मित्रो ऽपि वरुणत्वमकारयत् । क्षीरोदेन सहोपेतः पूज्यमानः सुरोत्तमैः ।। 7.56.12 ।।",
+      "sourceCoordinate": "7.56.12"
+    },
+    {
+      "sanskritWord": "अब्रवीत्तत्र",
+      "teluguMeaning": "చెప్పెను అక్కడ",
+      "morphologicalInfo": "compound_noun",
+      "frequencyInCorpus": 3,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "तं क्रुद्धो भगवान्नन्दी शङ्करस्यापरा तनुः । अब्रवीत्तत्र तद्रक्षो दशाननमुपस्थितम् ।। 7.16.15 ।।",
+      "sourceCoordinate": "7.16.15"
+    },
+    {
+      "sanskritWord": "तत्त्वं",
+      "teluguMeaning": "అది నీవు",
+      "morphologicalInfo": "compound_noun",
+      "frequencyInCorpus": 3,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "किमायासेन ते भीरु उत्तिष्ठोत्तिष्ठ शोभने। तत्त्वं मे ब्रूहि कैकेयि यतस्ते भयमागतम्।।2.10.39।। तत्ते व्यपनयिष्यामि नीहारमिव रश्मिवान्।",
+      "sourceCoordinate": "2.10.39"
+    },
+    {
+      "sanskritWord": "राक्षसाय",
+      "teluguMeaning": "రాక్షసుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 2,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "सन्तुष्ट: प्रददौ तस्मै राक्षसाय वरं प्रभु:। 04 नानाविधेभ्यो भूतेभ्यो भयं नान्यत्र मानुषात्।।1.16.5।। अवज्ञाता: पुरा तेन वरदाने हि मानवा:। 105",
+      "sourceCoordinate": "1.16.5"
+    },
+    {
+      "sanskritWord": "प्रतिमे",
+      "teluguMeaning": "వైపు నాకు",
+      "morphologicalInfo": "compound_noun",
+      "frequencyInCorpus": 2,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "ऋषिं",
+      "teluguMeaning": "ఋషి",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 2,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "ऋषिं वसिष्ठं सन्दिश्य मातृ़र्मे शीघ्रमानय। इति त्वरितमग्रे स जगाम गुरुवत्सलः।।2.99.2।।",
+      "sourceCoordinate": "2.99.2"
+    },
+    {
+      "sanskritWord": "पुण्यो",
+      "teluguMeaning": "పుణ్యము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 2,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "ततो वायुः शुभः पुण्यो दिव्यगन्धो मनोरमः । तज्जनौघं सुरश्रेष्ठो ह्लादयामास सर्वतः ।। 7.97.12 ।।",
+      "sourceCoordinate": "7.97.12"
+    },
+    {
+      "sanskritWord": "वानरे",
+      "teluguMeaning": "వానరుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 2,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "अभिषिक्ते तु सुग्रीवे प्रविष्टे वानरे गुहाम्। आजगाम सह भ्रात्रा रामः प्रस्रवणं गिरिम्4.27.1।।",
+      "sourceCoordinate": "4.27.1"
+    },
+    {
+      "sanskritWord": "युद्धस्य",
+      "teluguMeaning": "యుద్ధము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 2,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "अवकाशो नसान्त्वस्य राक्षसेष्वभिगम्यते। न दानस्य न भेदस्य नैव युद्धस्य दृश्यते।।5.2.29।।",
+      "sourceCoordinate": "5.2.29"
+    },
+    {
+      "sanskritWord": "मित्रं",
+      "teluguMeaning": "మిత్రుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 2,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "अहं हि मतिसाचिव्यं करिष्यामि नरर्षभ।।3.71.19।। मित्रं चैवोपदेक्ष्यामि युवाभ्यां संस्कृतोऽग्निना।",
+      "sourceCoordinate": "3.71.19"
+    },
+    {
+      "sanskritWord": "दशरथाय",
+      "teluguMeaning": "దశరథుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 2,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "स रामाय नमस्कृत्य राज्ञे दशरथाय च। विसृष्टस्तेन वीरेण प्रतिपेदे स्वमालयम्।।5.38.38।।",
+      "sourceCoordinate": "5.38.38"
+    },
+    {
+      "sanskritWord": "सूर्यं",
+      "teluguMeaning": "సూర్యుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 2,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "तिष्ठेल्लोको विना सूर्यं शस्यं वा सलिलं विना।।2.12.13।। न तु रामं विना देहे तिष्ठेत्तु मम जीवितम्।",
+      "sourceCoordinate": "2.12.13"
+    },
+    {
+      "sanskritWord": "गुरुं",
+      "teluguMeaning": "గురువు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 2,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "श्रुत्वा दशरथस्यैतद्भरत: कैकयीसुत:।।1.77.20।। अभिवाद्य गुरुं रामं परिष्वज्य च लक्ष्मणम्। गमनायाभिचक्राम शत्रुघ्नसहितस्तदा।।1.77.21।।",
+      "sourceCoordinate": "1.77.20"
+    },
+    {
+      "sanskritWord": "मित्रः",
+      "teluguMeaning": "మిత్రుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 2,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "उर्वशी त्वगमत्तत्र मित्रो वै यत्र देवता । तां तु मित्रः सुसङ्क्रम्य उर्वशीमिदमब्रवीत् ।। 7.56.22 ।।",
+      "sourceCoordinate": "7.56.22"
+    },
+    {
+      "sanskritWord": "राक्षसत्वम्",
+      "teluguMeaning": "రాక్షసుడు నీవు",
+      "morphologicalInfo": "compound_noun",
+      "frequencyInCorpus": 1,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "तस्यम्",
+      "teluguMeaning": "అతని యొక్క",
+      "morphologicalInfo": "pronoun",
+      "frequencyInCorpus": 1,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "चन्द्रस्य",
+      "teluguMeaning": "చంద్రుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 1,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "प्रजासुखत्त्वे चन्द्रस्य वसुधायाः क्षमागुणैः। बुद्ध्या बृहस्पतेस्तुल्यो वीर्ये साक्षाच्छचीपतेः।।2.2.30।।",
+      "sourceCoordinate": "2.2.30"
+    },
+    {
+      "sanskritWord": "अत्रते",
+      "teluguMeaning": "ఇక్కడ వారు",
+      "morphologicalInfo": "compound_noun",
+      "frequencyInCorpus": 1,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "यदिः",
+      "teluguMeaning": "ఒకవేళ",
+      "morphologicalInfo": "particle",
+      "frequencyInCorpus": 1,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "सात्वम्",
+      "teluguMeaning": "ఆమె నీవు",
+      "morphologicalInfo": "compound_noun",
+      "frequencyInCorpus": 1,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "अद्यम्",
+      "teluguMeaning": "ఈ రోజు",
+      "morphologicalInfo": "particle",
+      "frequencyInCorpus": 1,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "बाणे",
+      "teluguMeaning": "బాణము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 1,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "तस्मिन्निपतिते बाणे वागभूत्तत्र मानुषी। कथमस्मद्विधे शस्त्रं निपतेत्तु तपस्विनि।।2.63.28।।",
+      "sourceCoordinate": "2.63.28"
+    },
+    {
+      "sanskritWord": "आनन्दम्",
+      "teluguMeaning": "ఆనందము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 1,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "मित्रे",
+      "teluguMeaning": "మిత్రుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 1,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "गाश्च स्पृशतु पादेन गुरून्परिवदेत्स्वयम्। मित्रे द्रुह्येत सोऽत्यन्तं यस्याऽर्योऽनुमते गतः।।2.75.31।।",
+      "sourceCoordinate": "2.75.31"
+    },
+    {
+      "sanskritWord": "अग्निभिः",
+      "teluguMeaning": "అగ్ని",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 1,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "मयायथा",
+      "teluguMeaning": "నా చేత ఏ విధముగా",
+      "morphologicalInfo": "compound_noun",
+      "frequencyInCorpus": 1,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "मेम्",
+      "teluguMeaning": "నాకు, నా యొక్క",
+      "morphologicalInfo": "pronoun",
+      "frequencyInCorpus": 1,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "राक्षसताम्",
+      "teluguMeaning": "రాక్షసుడు ఆమెను",
+      "morphologicalInfo": "compound_noun",
+      "frequencyInCorpus": 1,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "वृक्षस्य",
+      "teluguMeaning": "చెట్టు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 1,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "वाक्यम्तम्",
+      "teluguMeaning": "మాటలు అతనిని",
+      "morphologicalInfo": "compound_noun",
+      "frequencyInCorpus": 1,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "अस्तित्वम्",
+      "teluguMeaning": "ఉన్నది నీవు",
+      "morphologicalInfo": "compound_noun",
+      "frequencyInCorpus": 1,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "सूर्याय",
+      "teluguMeaning": "సూర్యుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 1,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "स सूर्याय महेन्द्राय पवनाय स्वयंभुवे। भूतेभ्यश्चाञ्जलिं कृत्वा चकार गमने मतिम्।।5.1.8।।",
+      "sourceCoordinate": "5.1.8"
+    },
+    {
+      "sanskritWord": "चन्द्रो",
+      "teluguMeaning": "చంద్రుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 1,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "विनष्टशीताम्बुतुषारपङ्को महाग्रहग्राहविनष्टपङ्कः। प्रकाशलक्ष्म्याश्रयनिर्मलाङ्क: रराज चन्द्रो भगवान् शशाङ्कः।।5.5.6।।",
+      "sourceCoordinate": "5.5.6"
+    },
+    {
+      "sanskritWord": "चन्द्रः",
+      "teluguMeaning": "చంద్రుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 1,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "स्थितः ककुद्मानिव तीक्ष्णशृङ्गो महाचलः श्वेत इवोच्चशृङ्गः। हस्तीव जाम्बूनदबद्धशृङ्गो रराज चन्द्रः परिपूर्णशृङ्गः।।5.5.5।।",
+      "sourceCoordinate": "5.5.5"
+    },
+    {
+      "sanskritWord": "प्रतिसूर्य",
+      "teluguMeaning": "వైపు సూర్యుడు",
+      "morphologicalInfo": "compound_noun",
+      "frequencyInCorpus": 1,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "आरुह्य गिरिसङ्काशं प्रासादं हरियूथपः। बभौ स सुमहातेजाः प्रतिसूर्य इवोदितः।।5.43.4।।",
+      "sourceCoordinate": "5.43.4"
+    },
+    {
+      "sanskritWord": "सामया",
+      "teluguMeaning": "ఆమె నా చేత",
+      "morphologicalInfo": "compound_noun",
+      "frequencyInCorpus": 1,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "मित्रत्वं",
+      "teluguMeaning": "మిత్రుడు నీవు",
+      "morphologicalInfo": "compound_noun",
+      "frequencyInCorpus": 1,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "मयाः",
+      "teluguMeaning": "నా చేత",
+      "morphologicalInfo": "pronoun",
+      "frequencyInCorpus": 1,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "अब्रवीत्तम्",
+      "teluguMeaning": "చెప్పెను అతనిని",
+      "morphologicalInfo": "compound_noun",
+      "frequencyInCorpus": 1,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "एषः",
+      "teluguMeaning": "ఇతడు",
+      "morphologicalInfo": "pronoun",
+      "frequencyInCorpus": 1,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "ददर्शं",
+      "teluguMeaning": "చూసెను",
+      "morphologicalInfo": "verb",
+      "frequencyInCorpus": 1,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "बाणं",
+      "teluguMeaning": "బాణము",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 1,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "विभीषणाय",
+      "teluguMeaning": "విభీషణుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 1,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "विभीषणे",
+      "teluguMeaning": "విభీషణుడు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 1,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": null,
+      "sourceCoordinate": null
+    },
+    {
+      "sanskritWord": "नदीभिः",
+      "teluguMeaning": "నది",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 1,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "नदीभिः स्यन्दमानाभिः स्फटिकप्रतिमं जलम् । फणाभिश्चलजिह्वाभिरनन्तमिव विष्ठितम् ।। 7.31.17 ।।",
+      "sourceCoordinate": "7.31.17"
+    },
+    {
+      "sanskritWord": "तथास्य",
+      "teluguMeaning": "ఆ విధముగా",
+      "morphologicalInfo": "particle",
+      "frequencyInCorpus": 1,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "तथास्य धावतो रूपमैरावतजिघृक्षया । मुहूर्तमभवद्घोरमिन्द्राग्न्योरिव भास्वरम् ।। 7.35.45 ।।",
+      "sourceCoordinate": "7.35.45"
+    },
+    {
+      "sanskritWord": "वायुं",
+      "teluguMeaning": "వాయువు",
+      "morphologicalInfo": "noun",
+      "frequencyInCorpus": 1,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "भित्त्वा वेलां समुद्रस्य लोकानाप्लावयेद्विभुः। वेगं वापि समुद्रस्य वायुं वा विधमेच्छरैः।।3.31.25।।",
+      "sourceCoordinate": "3.31.25"
+    },
+    {
+      "sanskritWord": "तदास्य",
+      "teluguMeaning": "అప్పుడు",
+      "morphologicalInfo": "particle",
+      "frequencyInCorpus": 1,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "उदारवृत्तार्थपदैर्मनोरमैः तदास्य रामस्य चकारकीर्तिमान् । समाक्षरैश्श्लोकशतैर्यशस्विनो यशस्करं काव्यमुदारधीर्मुनि: ।।1.2.42।।",
+      "sourceCoordinate": "1.2.42"
+    },
+    {
+      "sanskritWord": "वचःश्रुत्वा",
+      "teluguMeaning": "మాట విని",
+      "morphologicalInfo": "compound_noun",
+      "frequencyInCorpus": 1,
+      "confidence": 0.75,
+      "provenance": "sanskrit_morphology_analyzer",
+      "exampleOccurrence": "विनयावनतो भूत्वा राजा त्वां द्रष्टुमिच्छति । भरतस्तु वचःश्रुत्वा द्वाःस्थाद्रामसमीरितम् ।। 7.44.7 ।।",
+      "sourceCoordinate": "7.44.7"
+    }
+  ]
+}

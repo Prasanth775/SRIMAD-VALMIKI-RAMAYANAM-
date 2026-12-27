@@ -3,9 +3,9 @@ import { DailyInspirationClient } from "@/components/DailyInspirationClient";
 import { Footer } from "@/components/Footer";
 
 export const metadata = {
-  title: "Ramayana Nitya Prerana (Daily Inspiration) | Shrimad Valmiki Ramayana GPT",
+  title: "Ramayana Nitya Prerana (Daily Inspiration) | Srimad Valmiki Ramayanam GPT",
   description:
-    "Daily source-verified Sanskrit Shloka, transliteration, word-by-word breakdown, translation, dharma explanation, contemplation question, and practical application.",
+    "Daily Sanskrit Shloka, transliteration, word-by-word breakdown, translation, dharma explanation, and practical application.",
 };
 
 export default function DailyInspirationPage() {

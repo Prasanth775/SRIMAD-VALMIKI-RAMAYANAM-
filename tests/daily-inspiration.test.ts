@@ -138,7 +138,7 @@ describe("Ramayana Nitya Prerana (Daily Inspiration)", () => {
 
     const shareText = buildShareText(okJson.entry);
     expect(shareText).toContain(okJson.entry.referenceLabel);
-    expect(shareText).toContain("Shrimad Valmiki Ramayana GPT");
+    expect(shareText).toContain("SRIMAD VALMIKI RAMAYANAM GPT");
     expect(shareText).toContain("TODAY'S LIFE LESSON:");
     expect(shareText).not.toContain("💡 Meaning:");
     expect(shareText).not.toContain("MEANING & CONTEXT");
@@ -211,7 +211,11 @@ describe("Ramayana Nitya Prerana (Daily Inspiration)", () => {
         // Verify no drawn line overflows below the footer margin
         const maxTextY = Math.max(
           ...drawnTexts
-            .filter((d) => !d.text.includes("Shrimad Valmiki Ramayana GPT"))
+            .filter(
+              (d) =>
+                !d.text.includes("SRIMAD VALMIKI RAMAYANAM GPT") &&
+                !d.text.includes("Shrimad Valmiki Ramayana GPT")
+            )
             .map((d) => d.y)
         );
         expect(maxTextY).toBeLessThan(renderCanvas.height - 80);

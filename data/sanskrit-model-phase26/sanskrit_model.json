@@ -1,0 +1,9982 @@
+{
+  "version": "phase26-sanskrit-v1",
+  "generatedAt": "2026-12-17T07:04:23.560Z",
+  "trainShlokas": 18140,
+  "valShlokas": 2271,
+  "testShlokas": 2270,
+  "trainTokensTotal": 210717,
+  "knownTrainVocabSize": 11316,
+  "suffixRuleCount": 1994,
+  "suffixModel": {
+    "ाय": {
+      "tag": "participle|v0|none",
+      "confidence": 0.788,
+      "support": 872
+    },
+    "याय": {
+      "tag": "participle|v0|none",
+      "confidence": 0.706,
+      "support": 68
+    },
+    "तं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.722,
+      "support": 1480
+    },
+    "रतं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.909,
+      "support": 55
+    },
+    "वी": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 152
+    },
+    "्वी": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 67
+    },
+    "ां": {
+      "tag": "noun|v2|none",
+      "confidence": 0.633,
+      "support": 3010
+    },
+    "दां": {
+      "tag": "noun|v2|none",
+      "confidence": 0.86,
+      "support": 43
+    },
+    "म्": {
+      "tag": "noun|v2|none",
+      "confidence": 0.739,
+      "support": 28800
+    },
+    "रम्": {
+      "tag": "noun|v2|none",
+      "confidence": 0.8,
+      "support": 2100
+    },
+    "दं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.774,
+      "support": 412
+    },
+    "रदं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "्छ": {
+      "tag": "verb|v0|Lot",
+      "confidence": 0.708,
+      "support": 65
+    },
+    "च्छ": {
+      "tag": "verb|v0|Lot",
+      "confidence": 0.708,
+      "support": 65
+    },
+    "िः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.966,
+      "support": 2474
+    },
+    "किः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 14
+    },
+    "वम्": {
+      "tag": "noun|v2|none",
+      "confidence": 0.351,
+      "support": 1749
+    },
+    "न्": {
+      "tag": "noun|v2|none",
+      "confidence": 0.436,
+      "support": 4257
+    },
+    "िन्": {
+      "tag": "pronoun|v7|none",
+      "confidence": 0.996,
+      "support": 225
+    },
+    "के": {
+      "tag": "noun|v7|none",
+      "confidence": 0.902,
+      "support": 244
+    },
+    "ोके": {
+      "tag": "noun|v7|none",
+      "confidence": 0.977,
+      "support": 128
+    },
+    "ान्": {
+      "tag": "noun|v2|none",
+      "confidence": 0.57,
+      "support": 3238
+    },
+    "्च": {
+      "tag": "noun|v1|none",
+      "confidence": 0.455,
+      "support": 55
+    },
+    "श्च": {
+      "tag": "pronoun|v1|none",
+      "confidence": 0.45,
+      "support": 20
+    },
+    "ञः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.834,
+      "support": 151
+    },
+    "्ञः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.833,
+      "support": 150
+    },
+    "यो": {
+      "tag": "noun|v1|none",
+      "confidence": 0.695,
+      "support": 262
+    },
+    "्यो": {
+      "tag": "noun|v1|none",
+      "confidence": 0.672,
+      "support": 131
+    },
+    "तः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.59,
+      "support": 5279
+    },
+    "रतः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.841,
+      "support": 271
+    },
+    "ेण": {
+      "tag": "noun|v3|none",
+      "confidence": 0.785,
+      "support": 1200
+    },
+    "रेण": {
+      "tag": "noun|v3|none",
+      "confidence": 0.774,
+      "support": 477
+    },
+    "्तः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.685,
+      "support": 739
+    },
+    "षु": {
+      "tag": "noun|v7|none",
+      "confidence": 0.756,
+      "support": 841
+    },
+    "ेषु": {
+      "tag": "noun|v7|none",
+      "confidence": 0.815,
+      "support": 712
+    },
+    "ितः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.901,
+      "support": 1167
+    },
+    "थः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.933,
+      "support": 252
+    },
+    "्थः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.866,
+      "support": 127
+    },
+    "नः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.81,
+      "support": 1892
+    },
+    "शनः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 53
+    },
+    "धः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.773,
+      "support": 299
+    },
+    "ोधः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.909,
+      "support": 11
+    },
+    "कः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.964,
+      "support": 276
+    },
+    "यकः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.75,
+      "support": 8
+    },
+    "्य": {
+      "tag": "participle|v0|none",
+      "confidence": 0.573,
+      "support": 8431
+    },
+    "स्य": {
+      "tag": "participle|v0|none",
+      "confidence": 0.442,
+      "support": 4242
+    },
+    "ति": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.595,
+      "support": 3155
+    },
+    "यति": {
+      "tag": "verb|v0|Lrt",
+      "confidence": 0.774,
+      "support": 738
+    },
+    "ाः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.936,
+      "support": 6093
+    },
+    "वाः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.947,
+      "support": 342
+    },
+    "गे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.861,
+      "support": 173
+    },
+    "ुगे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.989,
+      "support": 91
+    },
+    "मि": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.547,
+      "support": 1142
+    },
+    "ामि": {
+      "tag": "verb|v0|Lrt",
+      "confidence": 0.503,
+      "support": 965
+    },
+    "हम्": {
+      "tag": "pronoun|v1|none",
+      "confidence": 0.649,
+      "support": 771
+    },
+    "ुम्": {
+      "tag": "noun|v2|none",
+      "confidence": 0.699,
+      "support": 774
+    },
+    "लम्": {
+      "tag": "noun|v2|none",
+      "confidence": 0.849,
+      "support": 795
+    },
+    "षे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.551,
+      "support": 207
+    },
+    "्षे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.518,
+      "support": 141
+    },
+    "सि": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.75,
+      "support": 1001
+    },
+    "असि": {
+      "tag": "verb|v0|Lat",
+      "confidence": 1,
+      "support": 84
+    },
+    "धम्": {
+      "tag": "noun|v2|none",
+      "confidence": 0.88,
+      "support": 267
+    },
+    "वा": {
+      "tag": "participle|v0|none",
+      "confidence": 0.931,
+      "support": 2839
+    },
+    "्वा": {
+      "tag": "participle|v0|none",
+      "confidence": 0.942,
+      "support": 2808
+    },
+    "ेः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 288
+    },
+    "केः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "दो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 44
+    },
+    "चः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.959,
+      "support": 317
+    },
+    "वचः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 275
+    },
+    "ाम्": {
+      "tag": "noun|v2|none",
+      "confidence": 0.694,
+      "support": 5738
+    },
+    "र्य": {
+      "tag": "participle|v0|none",
+      "confidence": 0.675,
+      "support": 308
+    },
+    "यम्": {
+      "tag": "noun|v2|none",
+      "confidence": 0.684,
+      "support": 2677
+    },
+    "त्": {
+      "tag": "verb|v0|Lan",
+      "confidence": 0.244,
+      "support": 3347
+    },
+    "ीत्": {
+      "tag": "verb|v0|Lan",
+      "confidence": 0.987,
+      "support": 607
+    },
+    "वो": {
+      "tag": "noun|v1|none",
+      "confidence": 0.872,
+      "support": 242
+    },
+    "हवो": {
+      "tag": "adjective|v1|none",
+      "confidence": 1,
+      "support": 31
+    },
+    "भाः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 99
+    },
+    "या": {
+      "tag": "pronoun|v3|none",
+      "confidence": 0.517,
+      "support": 1757
+    },
+    "वया": {
+      "tag": "pronoun|v3|none",
+      "confidence": 0.997,
+      "support": 350
+    },
+    "ता": {
+      "tag": "noun|v1|none",
+      "confidence": 0.625,
+      "support": 1150
+    },
+    "िता": {
+      "tag": "noun|v1|none",
+      "confidence": 0.713,
+      "support": 230
+    },
+    "णाः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 219
+    },
+    "ने": {
+      "tag": "noun|v7|none",
+      "confidence": 0.93,
+      "support": 783
+    },
+    "ुने": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 16
+    },
+    "ैः": {
+      "tag": "noun|v3|none",
+      "confidence": 0.83,
+      "support": 3458
+    },
+    "तैः": {
+      "tag": "noun|v3|none",
+      "confidence": 0.691,
+      "support": 524
+    },
+    "रः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.962,
+      "support": 1636
+    },
+    "नरः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 121
+    },
+    "कु": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 27
+    },
+    "ाकु": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 27
+    },
+    "ंश": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 11
+    },
+    "वंश": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 11
+    },
+    "भवो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "मो": {
+      "tag": "noun|v1|none",
+      "confidence": 0.975,
+      "support": 365
+    },
+    "ामो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 295
+    },
+    "ाम": {
+      "tag": "noun|v8|none",
+      "confidence": 0.449,
+      "support": 976
+    },
+    "नाम": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 0.986,
+      "support": 296
+    },
+    "नैः": {
+      "tag": "noun|v3|none",
+      "confidence": 0.721,
+      "support": 262
+    },
+    "ुतः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.861,
+      "support": 208
+    },
+    "शी": {
+      "tag": "adjective|v1|none",
+      "confidence": 0.833,
+      "support": 6
+    },
+    "वशी": {
+      "tag": "adjective|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "मः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.942,
+      "support": 1239
+    },
+    "समः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 36
+    },
+    "गः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 263
+    },
+    "ंगः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "णः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.962,
+      "support": 1041
+    },
+    "्णः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 79
+    },
+    "षणः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 156
+    },
+    "्धः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.682,
+      "support": 211
+    },
+    "ते": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.573,
+      "support": 2582
+    },
+    "िते": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.921,
+      "support": 239
+    },
+    "्नः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 121
+    },
+    "चिः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 29
+    },
+    "यः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.873,
+      "support": 1512
+    },
+    "्यः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.834,
+      "support": 610
+    },
+    "पति": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.848,
+      "support": 33
+    },
+    "दनः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 107
+    },
+    "्व": {
+      "tag": "adjective|v0|none",
+      "confidence": 0.347,
+      "support": 213
+    },
+    "स्व": {
+      "tag": "adjective|v0|none",
+      "confidence": 0.871,
+      "support": 85
+    },
+    "ेद": {
+      "tag": "verb|v0|Lit",
+      "confidence": 0.563,
+      "support": 64
+    },
+    "वेद": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 26
+    },
+    "र्": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 0.241,
+      "support": 399
+    },
+    "ुर्": {
+      "tag": "noun|v6|none",
+      "confidence": 0.388,
+      "support": 188
+    },
+    "दे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.897,
+      "support": 116
+    },
+    "ेदे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.889,
+      "support": 18
+    },
+    "शाः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.665,
+      "support": 206
+    },
+    "ियः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.81,
+      "support": 137
+    },
+    "ुः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.62,
+      "support": 1656
+    },
+    "धुः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 25
+    },
+    "दा": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 0.914,
+      "support": 838
+    },
+    "वदा": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 1,
+      "support": 13
+    },
+    "गतः": {
+      "tag": "participle|v1|none",
+      "confidence": 0.693,
+      "support": 323
+    },
+    "भिः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.931,
+      "support": 908
+    },
+    "्र": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 0.677,
+      "support": 1285
+    },
+    "द्र": {
+      "tag": "noun|v1|none",
+      "confidence": 0.724,
+      "support": 127
+    },
+    "िय": {
+      "tag": "participle|v0|none",
+      "confidence": 0.951,
+      "support": 122
+    },
+    "रिय": {
+      "tag": "participle|v0|none",
+      "confidence": 0.967,
+      "support": 120
+    },
+    "ेतः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 16
+    },
+    "ल्य": {
+      "tag": "participle|v0|none",
+      "confidence": 0.66,
+      "support": 53
+    },
+    "धनः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 42
+    },
+    "ये": {
+      "tag": "noun|v7|none",
+      "confidence": 0.767,
+      "support": 1146
+    },
+    "्ये": {
+      "tag": "noun|v7|none",
+      "confidence": 0.758,
+      "support": 769
+    },
+    "येण": {
+      "tag": "noun|v3|none",
+      "confidence": 0.887,
+      "support": 80
+    },
+    "नि": {
+      "tag": "noun|v1|none",
+      "confidence": 0.774,
+      "support": 1485
+    },
+    "्नि": {
+      "tag": "noun|v1|none",
+      "confidence": 0.648,
+      "support": 88
+    },
+    "शः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.609,
+      "support": 504
+    },
+    "ृशः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 27
+    },
+    "धे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.934,
+      "support": 228
+    },
+    "ेन": {
+      "tag": "noun|v3|none",
+      "confidence": 0.646,
+      "support": 2766
+    },
+    "येन": {
+      "tag": "noun|v3|none",
+      "confidence": 0.499,
+      "support": 373
+    },
+    "तिः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.957,
+      "support": 465
+    },
+    "्या": {
+      "tag": "noun|v1|none",
+      "confidence": 0.452,
+      "support": 549
+    },
+    "ेवी": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 70
+    },
+    "नम्": {
+      "tag": "noun|v2|none",
+      "confidence": 0.828,
+      "support": 2180
+    },
+    "त्य": {
+      "tag": "participle|v0|none",
+      "confidence": 0.846,
+      "support": 662
+    },
+    "ात्": {
+      "tag": "noun|v5|none",
+      "confidence": 0.692,
+      "support": 1086
+    },
+    "जा": {
+      "tag": "noun|v1|none",
+      "confidence": 0.909,
+      "support": 624
+    },
+    "ाजा": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 405
+    },
+    "शेन": {
+      "tag": "noun|v3|none",
+      "confidence": 0.889,
+      "support": 36
+    },
+    "यतः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.919,
+      "support": 123
+    },
+    "तम्": {
+      "tag": "noun|v2|none",
+      "confidence": 0.684,
+      "support": 3710
+    },
+    "मम्": {
+      "tag": "noun|v2|none",
+      "confidence": 0.86,
+      "support": 1042
+    },
+    "रथः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 91
+    },
+    "गाम": {
+      "tag": "verb|v0|Lit",
+      "confidence": 0.979,
+      "support": 188
+    },
+    "ीरः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.98,
+      "support": 99
+    },
+    "याः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.924,
+      "support": 659
+    },
+    "ियो": {
+      "tag": "noun|v1|none",
+      "confidence": 0.615,
+      "support": 13
+    },
+    "ाता": {
+      "tag": "noun|v1|none",
+      "confidence": 0.89,
+      "support": 154
+    },
+    "मणः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.877,
+      "support": 244
+    },
+    "नय": {
+      "tag": "participle|v0|none",
+      "confidence": 0.941,
+      "support": 17
+    },
+    "त्र": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 0.781,
+      "support": 1114
+    },
+    "तुः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.521,
+      "support": 351
+    },
+    "यन्": {
+      "tag": "participle|v0|none",
+      "confidence": 0.803,
+      "support": 365
+    },
+    "ाण": {
+      "tag": "noun|v1|none",
+      "confidence": 0.65,
+      "support": 40
+    },
+    "राण": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 14
+    },
+    "ले": {
+      "tag": "noun|v7|none",
+      "confidence": 0.928,
+      "support": 457
+    },
+    "ुले": {
+      "tag": "noun|v7|none",
+      "confidence": 0.949,
+      "support": 59
+    },
+    "ेव": {
+      "tag": "noun|v8|none",
+      "confidence": 0.632,
+      "support": 228
+    },
+    "देव": {
+      "tag": "noun|v8|none",
+      "confidence": 0.804,
+      "support": 179
+    },
+    "ूः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 22
+    },
+    "प्य": {
+      "tag": "participle|v0|none",
+      "confidence": 0.948,
+      "support": 286
+    },
+    "था": {
+      "tag": "noun|v1|none",
+      "confidence": 0.952,
+      "support": 1635
+    },
+    "यथा": {
+      "tag": "noun|v1|none",
+      "confidence": 0.978,
+      "support": 784
+    },
+    "रैः": {
+      "tag": "noun|v3|none",
+      "confidence": 0.829,
+      "support": 637
+    },
+    "रा": {
+      "tag": "noun|v1|none",
+      "confidence": 0.56,
+      "support": 532
+    },
+    "्रा": {
+      "tag": "noun|v1|none",
+      "confidence": 0.95,
+      "support": 222
+    },
+    "थेन": {
+      "tag": "noun|v3|none",
+      "confidence": 0.803,
+      "support": 61
+    },
+    "टम्": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 162
+    },
+    "थम्": {
+      "tag": "noun|v2|none",
+      "confidence": 0.72,
+      "support": 547
+    },
+    "वने": {
+      "tag": "noun|v7|none",
+      "confidence": 0.825,
+      "support": 217
+    },
+    "रयः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 66
+    },
+    "र्व": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 25
+    },
+    "खम्": {
+      "tag": "noun|v2|none",
+      "confidence": 0.644,
+      "support": 219
+    },
+    "गते": {
+      "tag": "participle|v0|none",
+      "confidence": 0.662,
+      "support": 77
+    },
+    "मे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.746,
+      "support": 437
+    },
+    "ामे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.64,
+      "support": 89
+    },
+    "ुरः": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 0.582,
+      "support": 55
+    },
+    "तथा": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 778
+    },
+    "गम्": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 195
+    },
+    "तो": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 0.543,
+      "support": 1209
+    },
+    "रतो": {
+      "tag": "noun|v1|none",
+      "confidence": 0.803,
+      "support": 61
+    },
+    "खैः": {
+      "tag": "noun|v3|none",
+      "confidence": 0.974,
+      "support": 38
+    },
+    "जैः": {
+      "tag": "noun|v3|none",
+      "confidence": 0.865,
+      "support": 52
+    },
+    "लः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.647,
+      "support": 465
+    },
+    "बलः": {
+      "tag": "adjective|v1|none",
+      "confidence": 0.863,
+      "support": 190
+    },
+    "रो": {
+      "tag": "noun|v1|none",
+      "confidence": 0.943,
+      "support": 384
+    },
+    "ीरो": {
+      "tag": "noun|v1|none",
+      "confidence": 0.935,
+      "support": 62
+    },
+    "राम": {
+      "tag": "noun|v8|none",
+      "confidence": 0.892,
+      "support": 491
+    },
+    "ृतः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.625,
+      "support": 283
+    },
+    "्ञ": {
+      "tag": "noun|v1|none",
+      "confidence": 0.563,
+      "support": 80
+    },
+    "ज्ञ": {
+      "tag": "noun|v1|none",
+      "confidence": 0.563,
+      "support": 80
+    },
+    "ामः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.949,
+      "support": 550
+    },
+    "पि": {
+      "tag": "noun|v1|none",
+      "confidence": 0.954,
+      "support": 1284
+    },
+    "अपि": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 1085
+    },
+    "ारः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 73
+    },
+    "खः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 57
+    },
+    "ुखः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 54
+    },
+    "ुके": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 14
+    },
+    "सम्": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 262
+    },
+    "ुनः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 373
+    },
+    "ततो": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 0.996,
+      "support": 558
+    },
+    "रत": {
+      "tag": "noun|v1|none",
+      "confidence": 0.688,
+      "support": 64
+    },
+    "भरत": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 43
+    },
+    "जः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 399
+    },
+    "रजः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 36
+    },
+    "श्य": {
+      "tag": "participle|v0|none",
+      "confidence": 0.585,
+      "support": 287
+    },
+    "चनः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 46
+    },
+    "्श": {
+      "tag": "verb|v0|Lit",
+      "confidence": 0.996,
+      "support": 230
+    },
+    "र्श": {
+      "tag": "verb|v0|Lit",
+      "confidence": 0.996,
+      "support": 230
+    },
+    "णम्": {
+      "tag": "noun|v2|none",
+      "confidence": 0.921,
+      "support": 927
+    },
+    "अगः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 43
+    },
+    "ाह": {
+      "tag": "verb|v0|Lit",
+      "confidence": 0.951,
+      "support": 61
+    },
+    "राह": {
+      "tag": "verb|v0|Lit",
+      "confidence": 1,
+      "support": 58
+    },
+    "ीतः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.682,
+      "support": 88
+    },
+    "षय": {
+      "tag": "participle|v0|none",
+      "confidence": 0.741,
+      "support": 27
+    },
+    "्षय": {
+      "tag": "participle|v0|none",
+      "confidence": 0.5,
+      "support": 14
+    },
+    "सतः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 16
+    },
+    "षयः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 81
+    },
+    "वे": {
+      "tag": "noun|v1|none",
+      "confidence": 0.678,
+      "support": 777
+    },
+    "्वे": {
+      "tag": "noun|v1|none",
+      "confidence": 0.899,
+      "support": 555
+    },
+    "धाय": {
+      "tag": "participle|v0|none",
+      "confidence": 0.795,
+      "support": 83
+    },
+    "रति": {
+      "tag": "noun|v1|none",
+      "confidence": 0.882,
+      "support": 289
+    },
+    "ातः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.839,
+      "support": 93
+    },
+    "मेण": {
+      "tag": "noun|v3|none",
+      "confidence": 0.756,
+      "support": 270
+    },
+    "वधः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 12
+    },
+    "ण्य": {
+      "tag": "noun|v1|none",
+      "confidence": 0.553,
+      "support": 38
+    },
+    "तेन": {
+      "tag": "pronoun|v3|none",
+      "confidence": 0.534,
+      "support": 699
+    },
+    "सी": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 43
+    },
+    "षसी": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 41
+    },
+    "ततः": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 0.962,
+      "support": 1146
+    },
+    "णे": {
+      "tag": "noun|v1|none",
+      "confidence": 0.554,
+      "support": 435
+    },
+    "रणे": {
+      "tag": "noun|v1|none",
+      "confidence": 0.794,
+      "support": 199
+    },
+    "वण": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 67
+    },
+    "ावण": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 67
+    },
+    "तत्": {
+      "tag": "pronoun|v1|none",
+      "confidence": 0.983,
+      "support": 524
+    },
+    "वणः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 183
+    },
+    "ीचः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "रम": {
+      "tag": "noun|v0|none",
+      "confidence": 0.863,
+      "support": 51
+    },
+    "्रम": {
+      "tag": "noun|v0|none",
+      "confidence": 0.863,
+      "support": 51
+    },
+    "दम्": {
+      "tag": "noun|v2|none",
+      "confidence": 0.992,
+      "support": 753
+    },
+    "तदा": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 0.997,
+      "support": 755
+    },
+    "ह्य": {
+      "tag": "participle|v0|none",
+      "confidence": 0.493,
+      "support": 270
+    },
+    "ृप": {
+      "tag": "noun|v0|none",
+      "confidence": 0.974,
+      "support": 39
+    },
+    "नृप": {
+      "tag": "noun|v0|none",
+      "confidence": 0.974,
+      "support": 39
+    },
+    "ार": {
+      "tag": "verb|v0|Lit",
+      "confidence": 0.982,
+      "support": 111
+    },
+    "हार": {
+      "tag": "verb|v0|Lit",
+      "confidence": 0.944,
+      "support": 18
+    },
+    "षम्": {
+      "tag": "noun|v2|none",
+      "confidence": 0.815,
+      "support": 271
+    },
+    "ीम्": {
+      "tag": "noun|v2|none",
+      "confidence": 0.975,
+      "support": 952
+    },
+    "वः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.983,
+      "support": 932
+    },
+    "घवः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 235
+    },
+    "ाप": {
+      "tag": "noun|v1|none",
+      "confidence": 0.535,
+      "support": 71
+    },
+    "लाप": {
+      "tag": "verb|v0|Lit",
+      "confidence": 1,
+      "support": 32
+    },
+    "केन": {
+      "tag": "noun|v3|none",
+      "confidence": 0.975,
+      "support": 160
+    },
+    "पेण": {
+      "tag": "noun|v3|none",
+      "confidence": 0.984,
+      "support": 61
+    },
+    "हुः": {
+      "tag": "adjective|v1|none",
+      "confidence": 0.483,
+      "support": 178
+    },
+    "घव": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 225
+    },
+    "ाघव": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 225
+    },
+    "भ्य": {
+      "tag": "participle|v0|none",
+      "confidence": 0.962,
+      "support": 52
+    },
+    "जाः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.564,
+      "support": 181
+    },
+    "रु": {
+      "tag": "verb|v0|Lot",
+      "confidence": 0.462,
+      "support": 169
+    },
+    "्रु": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 21
+    },
+    "रथ": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 26
+    },
+    "शरथ": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 23
+    },
+    "मजः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 156
+    },
+    "रे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.758,
+      "support": 1100
+    },
+    "ीरे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.965,
+      "support": 57
+    },
+    "मता": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 49
+    },
+    "कार": {
+      "tag": "verb|v0|Lit",
+      "confidence": 1,
+      "support": 90
+    },
+    "कम्": {
+      "tag": "noun|v2|none",
+      "confidence": 0.984,
+      "support": 437
+    },
+    "नर": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 116
+    },
+    "ानर": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 113
+    },
+    "जेन": {
+      "tag": "noun|v3|none",
+      "confidence": 0.762,
+      "support": 42
+    },
+    "माय": {
+      "tag": "noun|v4|none",
+      "confidence": 0.978,
+      "support": 46
+    },
+    "िनः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 280
+    },
+    "ीवः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 134
+    },
+    "घवे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 21
+    },
+    "वत": {
+      "tag": "noun|v1|none",
+      "confidence": 0.977,
+      "support": 43
+    },
+    "्वत": {
+      "tag": "noun|v1|none",
+      "confidence": 0.974,
+      "support": 39
+    },
+    "भम्": {
+      "tag": "noun|v2|none",
+      "confidence": 0.951,
+      "support": 224
+    },
+    "ष्य": {
+      "tag": "participle|v0|none",
+      "confidence": 0.985,
+      "support": 341
+    },
+    "्ति": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.699,
+      "support": 954
+    },
+    "टेन": {
+      "tag": "noun|v3|none",
+      "confidence": 0.978,
+      "support": 45
+    },
+    "ेप": {
+      "tag": "verb|v0|Lit",
+      "confidence": 1,
+      "support": 32
+    },
+    "षेप": {
+      "tag": "verb|v0|Lit",
+      "confidence": 1,
+      "support": 32
+    },
+    "्त": {
+      "tag": "adjective|v0|none",
+      "confidence": 0.75,
+      "support": 92
+    },
+    "प्त": {
+      "tag": "adjective|v0|none",
+      "confidence": 0.975,
+      "support": 40
+    },
+    "हा": {
+      "tag": "adjective|v0|none",
+      "confidence": 0.928,
+      "support": 264
+    },
+    "महा": {
+      "tag": "adjective|v0|none",
+      "confidence": 0.992,
+      "support": 247
+    },
+    "िम्": {
+      "tag": "noun|v2|none",
+      "confidence": 0.732,
+      "support": 803
+    },
+    "नाः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 375
+    },
+    "्वः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 185
+    },
+    "पिः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 137
+    },
+    "वरः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 239
+    },
+    "ीवो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 103
+    },
+    "ेम": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 36
+    },
+    "हेम": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 36
+    },
+    "गलः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "देन": {
+      "tag": "noun|v3|none",
+      "confidence": 0.926,
+      "support": 94
+    },
+    "हता": {
+      "tag": "adjective|v3|none",
+      "confidence": 0.822,
+      "support": 129
+    },
+    "ीय": {
+      "tag": "participle|v0|none",
+      "confidence": 0.974,
+      "support": 38
+    },
+    "नीय": {
+      "tag": "participle|v0|none",
+      "confidence": 0.967,
+      "support": 30
+    },
+    "भः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.896,
+      "support": 201
+    },
+    "षभः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 48
+    },
+    "िशः": {
+      "tag": "noun|v2|none",
+      "confidence": 0.705,
+      "support": 88
+    },
+    "षुः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 29
+    },
+    "नक": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 37
+    },
+    "जनक": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 37
+    },
+    "तेः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 98
+    },
+    "ली": {
+      "tag": "noun|v1|none",
+      "confidence": 0.747,
+      "support": 182
+    },
+    "बली": {
+      "tag": "adjective|v1|none",
+      "confidence": 0.836,
+      "support": 55
+    },
+    "विः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 68
+    },
+    "ुवे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.7,
+      "support": 50
+    },
+    "द्य": {
+      "tag": "noun|v1|none",
+      "confidence": 0.438,
+      "support": 708
+    },
+    "ंच": {
+      "tag": "adjective|v0|none",
+      "confidence": 1,
+      "support": 22
+    },
+    "पंच": {
+      "tag": "adjective|v0|none",
+      "confidence": 1,
+      "support": 22
+    },
+    "सेन": {
+      "tag": "noun|v3|none",
+      "confidence": 0.65,
+      "support": 40
+    },
+    "िणः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 189
+    },
+    "ऋते": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 1,
+      "support": 11
+    },
+    "म्य": {
+      "tag": "participle|v0|none",
+      "confidence": 0.706,
+      "support": 572
+    },
+    "यत्": {
+      "tag": "pronoun|v1|none",
+      "confidence": 0.734,
+      "support": 192
+    },
+    "टा": {
+      "tag": "adjective|v0|none",
+      "confidence": 0.933,
+      "support": 89
+    },
+    "्टा": {
+      "tag": "adjective|v0|none",
+      "confidence": 0.933,
+      "support": 89
+    },
+    "ीता": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 242
+    },
+    "वतः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.647,
+      "support": 204
+    },
+    "हवे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.836,
+      "support": 61
+    },
+    "मत्": {
+      "tag": "pronoun|v0|none",
+      "confidence": 0.632,
+      "support": 87
+    },
+    "ाच": {
+      "tag": "verb|v0|Lit",
+      "confidence": 0.99,
+      "support": 484
+    },
+    "वाच": {
+      "tag": "verb|v0|Lit",
+      "confidence": 0.992,
+      "support": 483
+    },
+    "ती": {
+      "tag": "noun|v0|none",
+      "confidence": 0.651,
+      "support": 43
+    },
+    "सती": {
+      "tag": "noun|v0|none",
+      "confidence": 0.966,
+      "support": 29
+    },
+    "णा": {
+      "tag": "noun|v3|none",
+      "confidence": 0.471,
+      "support": 155
+    },
+    "मणा": {
+      "tag": "noun|v3|none",
+      "confidence": 0.839,
+      "support": 87
+    },
+    "ेवः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 24
+    },
+    "मनः": {
+      "tag": "noun|v6|none",
+      "confidence": 0.537,
+      "support": 402
+    },
+    "च्य": {
+      "tag": "participle|v0|none",
+      "confidence": 0.935,
+      "support": 31
+    },
+    "षस": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 106
+    },
+    "्षस": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 106
+    },
+    "केण": {
+      "tag": "noun|v3|none",
+      "confidence": 1,
+      "support": 16
+    },
+    "रमः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.927,
+      "support": 191
+    },
+    "ीव": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 64
+    },
+    "रीव": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 58
+    },
+    "यौ": {
+      "tag": "verb|v0|Lit",
+      "confidence": 0.798,
+      "support": 84
+    },
+    "ययौ": {
+      "tag": "verb|v0|Lit",
+      "confidence": 0.971,
+      "support": 69
+    },
+    "ित्": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 0.337,
+      "support": 291
+    },
+    "षाः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 100
+    },
+    "ताः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.899,
+      "support": 1360
+    },
+    "जम्": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 191
+    },
+    "तवः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 12
+    },
+    "न्य": {
+      "tag": "participle|v0|none",
+      "confidence": 0.967,
+      "support": 60
+    },
+    "ानि": {
+      "tag": "noun|v1|none",
+      "confidence": 0.819,
+      "support": 1295
+    },
+    "ृत": {
+      "tag": "participle|v0|none",
+      "confidence": 0.979,
+      "support": 143
+    },
+    "कृत": {
+      "tag": "participle|v0|none",
+      "confidence": 0.979,
+      "support": 143
+    },
+    "हु": {
+      "tag": "adjective|v0|none",
+      "confidence": 0.992,
+      "support": 129
+    },
+    "बहु": {
+      "tag": "adjective|v0|none",
+      "confidence": 0.992,
+      "support": 129
+    },
+    "कैः": {
+      "tag": "noun|v3|none",
+      "confidence": 0.905,
+      "support": 126
+    },
+    "धि": {
+      "tag": "noun|v7|none",
+      "confidence": 0.586,
+      "support": 145
+    },
+    "िधि": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 23
+    },
+    "्मे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.886,
+      "support": 88
+    },
+    "्ष": {
+      "tag": "noun|v0|none",
+      "confidence": 0.537,
+      "support": 82
+    },
+    "र्ष": {
+      "tag": "noun|v0|none",
+      "confidence": 0.936,
+      "support": 47
+    },
+    "णि": {
+      "tag": "noun|v1|none",
+      "confidence": 0.57,
+      "support": 223
+    },
+    "ाणि": {
+      "tag": "noun|v1|none",
+      "confidence": 0.663,
+      "support": 187
+    },
+    "्म": {
+      "tag": "noun|v0|none",
+      "confidence": 0.374,
+      "support": 471
+    },
+    "ह्म": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 47
+    },
+    "दैः": {
+      "tag": "noun|v3|none",
+      "confidence": 0.965,
+      "support": 57
+    },
+    "पैः": {
+      "tag": "noun|v3|none",
+      "confidence": 0.974,
+      "support": 78
+    },
+    "यते": {
+      "tag": "verb|v0|Lat_Passive",
+      "confidence": 0.785,
+      "support": 619
+    },
+    "क्य": {
+      "tag": "participle|v0|none",
+      "confidence": 0.971,
+      "support": 68
+    },
+    "दः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 292
+    },
+    "रदः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 36
+    },
+    "ास": {
+      "tag": "verb|v0|Lit",
+      "confidence": 0.766,
+      "support": 64
+    },
+    "मास": {
+      "tag": "verb|v0|Lit",
+      "confidence": 0.712,
+      "support": 52
+    },
+    "मा": {
+      "tag": "adjective|v1|none",
+      "confidence": 0.749,
+      "support": 219
+    },
+    "्मा": {
+      "tag": "adjective|v1|none",
+      "confidence": 0.82,
+      "support": 200
+    },
+    "निः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 283
+    },
+    "वत्": {
+      "tag": "verb|v0|Lan",
+      "confidence": 0.397,
+      "support": 262
+    },
+    "षिः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 63
+    },
+    "्तं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.64,
+      "support": 595
+    },
+    "मय": {
+      "tag": "participle|v0|none",
+      "confidence": 1,
+      "support": 11
+    },
+    "नो": {
+      "tag": "noun|v1|none",
+      "confidence": 0.725,
+      "support": 189
+    },
+    "मनो": {
+      "tag": "noun|v1|none",
+      "confidence": 0.81,
+      "support": 63
+    },
+    "ात": {
+      "tag": "noun|v8|none",
+      "confidence": 0.489,
+      "support": 190
+    },
+    "तात": {
+      "tag": "noun|v8|none",
+      "confidence": 1,
+      "support": 93
+    },
+    "्तो": {
+      "tag": "noun|v1|none",
+      "confidence": 0.439,
+      "support": 196
+    },
+    "जो": {
+      "tag": "noun|v1|none",
+      "confidence": 0.975,
+      "support": 80
+    },
+    "ाजो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 37
+    },
+    "ना": {
+      "tag": "adjective|v0|none",
+      "confidence": 0.279,
+      "support": 441
+    },
+    "मना": {
+      "tag": "noun|v3|none",
+      "confidence": 0.927,
+      "support": 109
+    },
+    "नेः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 40
+    },
+    "ोः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.83,
+      "support": 347
+    },
+    "रोः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 28
+    },
+    "दाय": {
+      "tag": "participle|v0|none",
+      "confidence": 0.88,
+      "support": 117
+    },
+    "वतो": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 0.956,
+      "support": 45
+    },
+    "तले": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 107
+    },
+    "षेण": {
+      "tag": "noun|v3|none",
+      "confidence": 0.781,
+      "support": 137
+    },
+    "ानः": {
+      "tag": "participle|v0|none",
+      "confidence": 0.605,
+      "support": 129
+    },
+    "्मो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 14
+    },
+    "िजः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 26
+    },
+    "गमः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 24
+    },
+    "ीः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 102
+    },
+    "तीः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 13
+    },
+    "माः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 312
+    },
+    "धीः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "ूव": {
+      "tag": "verb|v0|Lit",
+      "confidence": 0.985,
+      "support": 132
+    },
+    "भूव": {
+      "tag": "verb|v0|Lit",
+      "confidence": 0.985,
+      "support": 132
+    },
+    "दि": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 0.927,
+      "support": 316
+    },
+    "ृदि": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 20
+    },
+    "षतः": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 0.556,
+      "support": 72
+    },
+    "मया": {
+      "tag": "pronoun|v3|none",
+      "confidence": 0.99,
+      "support": 500
+    },
+    "गवः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 64
+    },
+    "तु": {
+      "tag": "verb|v0|Lot",
+      "confidence": 0.857,
+      "support": 426
+    },
+    "वतु": {
+      "tag": "verb|v0|Lot",
+      "confidence": 1,
+      "support": 24
+    },
+    "ाजः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 41
+    },
+    "शम्": {
+      "tag": "noun|v2|none",
+      "confidence": 0.759,
+      "support": 427
+    },
+    "ठतः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 38
+    },
+    "टः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.902,
+      "support": 193
+    },
+    "्टः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.891,
+      "support": 175
+    },
+    "थाः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.792,
+      "support": 96
+    },
+    "भुः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 75
+    },
+    "ेजा": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 153
+    },
+    "सा": {
+      "tag": "noun|v3|none",
+      "confidence": 0.557,
+      "support": 553
+    },
+    "हसा": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 1,
+      "support": 124
+    },
+    "थाय": {
+      "tag": "participle|v0|none",
+      "confidence": 0.891,
+      "support": 138
+    },
+    "लिः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 104
+    },
+    "थौ": {
+      "tag": "verb|v0|Lit",
+      "confidence": 0.972,
+      "support": 36
+    },
+    "्थौ": {
+      "tag": "verb|v0|Lit",
+      "confidence": 1,
+      "support": 35
+    },
+    "सने": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 42
+    },
+    "षये": {
+      "tag": "noun|v7|none",
+      "confidence": 0.906,
+      "support": 64
+    },
+    "टे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.941,
+      "support": 68
+    },
+    "्टे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.921,
+      "support": 38
+    },
+    "ोक": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 73
+    },
+    "लोक": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 71
+    },
+    "हे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.833,
+      "support": 192
+    },
+    "महे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.935,
+      "support": 62
+    },
+    "नसा": {
+      "tag": "noun|v3|none",
+      "confidence": 0.981,
+      "support": 53
+    },
+    "धो": {
+      "tag": "adjective|v1|none",
+      "confidence": 0.773,
+      "support": 110
+    },
+    "्धो": {
+      "tag": "adjective|v1|none",
+      "confidence": 0.847,
+      "support": 98
+    },
+    "मन्": {
+      "tag": "noun|v8|none",
+      "confidence": 0.563,
+      "support": 48
+    },
+    "्ते": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.611,
+      "support": 470
+    },
+    "ुरु": {
+      "tag": "verb|v0|Lot",
+      "confidence": 0.716,
+      "support": 109
+    },
+    "मतः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.629,
+      "support": 140
+    },
+    "द्": {
+      "tag": "pronoun|v1|none",
+      "confidence": 0.53,
+      "support": 319
+    },
+    "यद्": {
+      "tag": "pronoun|v1|none",
+      "confidence": 0.961,
+      "support": 77
+    },
+    "्रे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.424,
+      "support": 349
+    },
+    "वशः": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 0.855,
+      "support": 62
+    },
+    "यदि": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 0.993,
+      "support": 295
+    },
+    "हः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 293
+    },
+    "रहः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 130
+    },
+    "ृता": {
+      "tag": "verb|v0|none",
+      "confidence": 0.596,
+      "support": 89
+    },
+    "अधः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "यसि": {
+      "tag": "verb|v0|Lrt",
+      "confidence": 0.784,
+      "support": 245
+    },
+    "धिः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 98
+    },
+    "षेः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 21
+    },
+    "शैः": {
+      "tag": "noun|v3|none",
+      "confidence": 0.862,
+      "support": 58
+    },
+    "तद्": {
+      "tag": "pronoun|v1|none",
+      "confidence": 0.966,
+      "support": 89
+    },
+    "दश": {
+      "tag": "adjective|v0|none",
+      "confidence": 0.976,
+      "support": 41
+    },
+    "्दश": {
+      "tag": "adjective|v0|none",
+      "confidence": 0.976,
+      "support": 41
+    },
+    "सः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.93,
+      "support": 502
+    },
+    "रसः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 35
+    },
+    "्तु": {
+      "tag": "verb|v0|Lot",
+      "confidence": 0.783,
+      "support": 254
+    },
+    "षते": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.972,
+      "support": 36
+    },
+    "ूयो": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 1,
+      "support": 32
+    },
+    "मण": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 169
+    },
+    "्मण": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 168
+    },
+    "ञा": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 51
+    },
+    "्ञा": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 51
+    },
+    "री": {
+      "tag": "noun|v1|none",
+      "confidence": 0.789,
+      "support": 147
+    },
+    "्री": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 37
+    },
+    "धेन": {
+      "tag": "noun|v3|none",
+      "confidence": 0.702,
+      "support": 94
+    },
+    "ुण": {
+      "tag": "noun|v0|none",
+      "confidence": 0.696,
+      "support": 56
+    },
+    "गुण": {
+      "tag": "noun|v0|none",
+      "confidence": 0.975,
+      "support": 40
+    },
+    "्थ": {
+      "tag": "noun|v8|none",
+      "confidence": 0.882,
+      "support": 93
+    },
+    "र्थ": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "ुति": {
+      "tag": "verb|v0|Lat",
+      "confidence": 1,
+      "support": 13
+    },
+    "हद्": {
+      "tag": "adjective|v0|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "ाना": {
+      "tag": "adjective|v0|none",
+      "confidence": 0.565,
+      "support": 147
+    },
+    "षः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 249
+    },
+    "ुषः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 52
+    },
+    "थेः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 21
+    },
+    "पम्": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 324
+    },
+    "णेन": {
+      "tag": "noun|v1|none",
+      "confidence": 0.683,
+      "support": 271
+    },
+    "खाः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 64
+    },
+    "खरः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 36
+    },
+    "बरी": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "ूल": {
+      "tag": "noun|v0|none",
+      "confidence": 0.877,
+      "support": 57
+    },
+    "मूल": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 25
+    },
+    "मद्": {
+      "tag": "pronoun|v0|none",
+      "confidence": 0.917,
+      "support": 12
+    },
+    "वेण": {
+      "tag": "noun|v3|none",
+      "confidence": 0.593,
+      "support": 91
+    },
+    "ारा": {
+      "tag": "noun|v0|none",
+      "confidence": 0.886,
+      "support": 44
+    },
+    "का": {
+      "tag": "noun|v1|none",
+      "confidence": 0.827,
+      "support": 81
+    },
+    "्का": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 58
+    },
+    "रौ": {
+      "tag": "noun|v1|none",
+      "confidence": 0.599,
+      "support": 182
+    },
+    "्रौ": {
+      "tag": "noun|v1|none",
+      "confidence": 0.672,
+      "support": 64
+    },
+    "मणि": {
+      "tag": "noun|v0|none",
+      "confidence": 0.971,
+      "support": 34
+    },
+    "क्ष": {
+      "tag": "noun|v1|none",
+      "confidence": 0.943,
+      "support": 35
+    },
+    "यु": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 34
+    },
+    "ायु": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 18
+    },
+    "नोः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 14
+    },
+    "तोः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 42
+    },
+    "पाय": {
+      "tag": "participle|v0|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "िद्": {
+      "tag": "pronoun|v0|none",
+      "confidence": 0.382,
+      "support": 34
+    },
+    "धा": {
+      "tag": "noun|v0|none",
+      "confidence": 0.518,
+      "support": 56
+    },
+    "ुधा": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 29
+    },
+    "तरे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.957,
+      "support": 92
+    },
+    "िर्": {
+      "tag": "noun|v1|none",
+      "confidence": 0.797,
+      "support": 79
+    },
+    "तन्": {
+      "tag": "pronoun|v0|none",
+      "confidence": 0.903,
+      "support": 31
+    },
+    "दौ": {
+      "tag": "verb|v0|Lit",
+      "confidence": 0.657,
+      "support": 108
+    },
+    "ादौ": {
+      "tag": "noun|v0|none",
+      "confidence": 0.944,
+      "support": 36
+    },
+    "ुनि": {
+      "tag": "noun|v0|none",
+      "confidence": 0.948,
+      "support": 58
+    },
+    "तरौ": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 60
+    },
+    "वर": {
+      "tag": "noun|v1|none",
+      "confidence": 0.571,
+      "support": 28
+    },
+    "्वर": {
+      "tag": "noun|v1|none",
+      "confidence": 0.538,
+      "support": 26
+    },
+    "सैः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.646,
+      "support": 99
+    },
+    "चो": {
+      "tag": "noun|v1|none",
+      "confidence": 0.804,
+      "support": 51
+    },
+    "ाचो": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 10
+    },
+    "गमे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.857,
+      "support": 21
+    },
+    "नयः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 33
+    },
+    "्प": {
+      "tag": "noun|v1|none",
+      "confidence": 0.546,
+      "support": 119
+    },
+    "ष्प": {
+      "tag": "noun|v1|none",
+      "confidence": 0.619,
+      "support": 105
+    },
+    "धु": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 0.991,
+      "support": 108
+    },
+    "ाधु": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 0.991,
+      "support": 108
+    },
+    "िति": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.888,
+      "support": 161
+    },
+    "चुः": {
+      "tag": "verb|v0|Lit",
+      "confidence": 0.623,
+      "support": 53
+    },
+    "नसः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 59
+    },
+    "नयो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "लाः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 205
+    },
+    "पः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.833,
+      "support": 360
+    },
+    "तपः": {
+      "tag": "noun|v0|none",
+      "confidence": 0.714,
+      "support": 84
+    },
+    "यैः": {
+      "tag": "noun|v3|none",
+      "confidence": 0.91,
+      "support": 210
+    },
+    "ददौ": {
+      "tag": "verb|v0|Lit",
+      "confidence": 1,
+      "support": 71
+    },
+    "परः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 34
+    },
+    "डम्": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 18
+    },
+    "परे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.961,
+      "support": 51
+    },
+    "दुः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.811,
+      "support": 95
+    },
+    "िना": {
+      "tag": "noun|v1|none",
+      "confidence": 0.661,
+      "support": 62
+    },
+    "सु": {
+      "tag": "noun|v7|none",
+      "confidence": 0.91,
+      "support": 89
+    },
+    "ासु": {
+      "tag": "noun|v7|none",
+      "confidence": 0.907,
+      "support": 75
+    },
+    "श्म": {
+      "tag": "noun|v0|none",
+      "confidence": 0.889,
+      "support": 36
+    },
+    "हणः": {
+      "tag": "adjective|v1|none",
+      "confidence": 0.909,
+      "support": 11
+    },
+    "ीनः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.641,
+      "support": 39
+    },
+    "चने": {
+      "tag": "noun|v7|none",
+      "confidence": 0.96,
+      "support": 25
+    },
+    "टैः": {
+      "tag": "noun|v3|none",
+      "confidence": 0.971,
+      "support": 34
+    },
+    "वैः": {
+      "tag": "noun|v3|none",
+      "confidence": 0.942,
+      "support": 172
+    },
+    "भौ": {
+      "tag": "pronoun|v0|none",
+      "confidence": 0.607,
+      "support": 117
+    },
+    "उभौ": {
+      "tag": "pronoun|v0|none",
+      "confidence": 1,
+      "support": 48
+    },
+    "योः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.688,
+      "support": 189
+    },
+    "सोः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 13
+    },
+    "ंसि": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.971,
+      "support": 70
+    },
+    "रय": {
+      "tag": "participle|v0|none",
+      "confidence": 1,
+      "support": 35
+    },
+    "्रय": {
+      "tag": "participle|v0|none",
+      "confidence": 1,
+      "support": 11
+    },
+    "बभौ": {
+      "tag": "verb|v0|Lit",
+      "confidence": 0.974,
+      "support": 38
+    },
+    "िव": {
+      "tag": "noun|v1|none",
+      "confidence": 0.616,
+      "support": 86
+    },
+    "थिव": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 33
+    },
+    "नौ": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 19
+    },
+    "िनौ": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "शे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.937,
+      "support": 175
+    },
+    "ंशे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "ावः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 38
+    },
+    "गरी": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 17
+    },
+    "ुरी": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 59
+    },
+    "गेण": {
+      "tag": "noun|v3|none",
+      "confidence": 0.8,
+      "support": 30
+    },
+    "यशः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.592,
+      "support": 71
+    },
+    "थो": {
+      "tag": "noun|v1|none",
+      "confidence": 0.912,
+      "support": 113
+    },
+    "रथो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 65
+    },
+    "वि": {
+      "tag": "noun|v8|none",
+      "confidence": 0.503,
+      "support": 191
+    },
+    "िवि": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 22
+    },
+    "घैः": {
+      "tag": "noun|v3|none",
+      "confidence": 0.829,
+      "support": 41
+    },
+    "ेश": {
+      "tag": "verb|v0|Lit",
+      "confidence": 0.792,
+      "support": 96
+    },
+    "देश": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 18
+    },
+    "्न": {
+      "tag": "noun|v0|none",
+      "confidence": 0.433,
+      "support": 90
+    },
+    "त्न": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 39
+    },
+    "मौ": {
+      "tag": "noun|v7|none",
+      "confidence": 0.893,
+      "support": 112
+    },
+    "ूमौ": {
+      "tag": "noun|v7|none",
+      "confidence": 0.99,
+      "support": 101
+    },
+    "गैः": {
+      "tag": "noun|v3|none",
+      "confidence": 0.887,
+      "support": 106
+    },
+    "णैः": {
+      "tag": "noun|v3|none",
+      "confidence": 0.87,
+      "support": 269
+    },
+    "दाः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 92
+    },
+    "मैः": {
+      "tag": "noun|v3|none",
+      "confidence": 0.917,
+      "support": 181
+    },
+    "षि": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 67
+    },
+    "्षि": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 16
+    },
+    "लैः": {
+      "tag": "noun|v3|none",
+      "confidence": 0.862,
+      "support": 181
+    },
+    "परो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 14
+    },
+    "पो": {
+      "tag": "noun|v0|none",
+      "confidence": 0.737,
+      "support": 57
+    },
+    "िषु": {
+      "tag": "adjective|v7|none",
+      "confidence": 0.477,
+      "support": 86
+    },
+    "्रो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 206
+    },
+    "पमः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 32
+    },
+    "वरे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.793,
+      "support": 29
+    },
+    "राः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 708
+    },
+    "ठाः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 18
+    },
+    "धाः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 147
+    },
+    "ल्प": {
+      "tag": "adjective|v0|none",
+      "confidence": 1,
+      "support": 14
+    },
+    "चयः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 35
+    },
+    "तमे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.588,
+      "support": 17
+    },
+    "नीः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "करः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 58
+    },
+    "र्म": {
+      "tag": "noun|v2|none",
+      "confidence": 0.92,
+      "support": 150
+    },
+    "रहे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 20
+    },
+    "नरो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 11
+    },
+    "वता": {
+      "tag": "pronoun|v3|none",
+      "confidence": 0.551,
+      "support": 49
+    },
+    "काः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 175
+    },
+    "ञाः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 20
+    },
+    "ुहा": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 11
+    },
+    "्णा": {
+      "tag": "adjective|v0|none",
+      "confidence": 0.929,
+      "support": 14
+    },
+    "ध्य": {
+      "tag": "participle|v0|none",
+      "confidence": 1,
+      "support": 51
+    },
+    "ृग": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 79
+    },
+    "मृग": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 79
+    },
+    "भैः": {
+      "tag": "noun|v3|none",
+      "confidence": 0.912,
+      "support": 57
+    },
+    "जने": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 53
+    },
+    "ूयः": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 0.903,
+      "support": 72
+    },
+    "ामा": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "शते": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.952,
+      "support": 21
+    },
+    "गत्": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 22
+    },
+    "वुः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.532,
+      "support": 77
+    },
+    "ालः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 57
+    },
+    "्रः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 495
+    },
+    "वौ": {
+      "tag": "noun|v0|none",
+      "confidence": 0.754,
+      "support": 65
+    },
+    "्वौ": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 16
+    },
+    "ऋषि": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 50
+    },
+    "ञो": {
+      "tag": "noun|v1|none",
+      "confidence": 0.874,
+      "support": 95
+    },
+    "्ञो": {
+      "tag": "noun|v1|none",
+      "confidence": 0.872,
+      "support": 94
+    },
+    "तमः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 171
+    },
+    "ेयः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 30
+    },
+    "युः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.791,
+      "support": 153
+    },
+    "ंतः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 15
+    },
+    "ेजः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 32
+    },
+    "िषय": {
+      "tag": "participle|v0|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "डाः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "ुरे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.825,
+      "support": 57
+    },
+    "षा": {
+      "tag": "pronoun|v1|none",
+      "confidence": 0.496,
+      "support": 115
+    },
+    "ुषा": {
+      "tag": "noun|v3|none",
+      "confidence": 0.958,
+      "support": 48
+    },
+    "रमे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.88,
+      "support": 125
+    },
+    "सन्": {
+      "tag": "verb|v0|Lan",
+      "confidence": 1,
+      "support": 13
+    },
+    "ीति": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.778,
+      "support": 36
+    },
+    "गरः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 30
+    },
+    "छत्": {
+      "tag": "verb|v0|Lan",
+      "confidence": 1,
+      "support": 6
+    },
+    "टकः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "थैः": {
+      "tag": "noun|v3|none",
+      "confidence": 0.868,
+      "support": 38
+    },
+    "्कः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 11
+    },
+    "रगः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 14
+    },
+    "वथा": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 1,
+      "support": 46
+    },
+    "से": {
+      "tag": "noun|v7|none",
+      "confidence": 0.911,
+      "support": 336
+    },
+    "यसे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.917,
+      "support": 145
+    },
+    "की": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 33
+    },
+    "िज": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 30
+    },
+    "विज": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 30
+    },
+    "वन्": {
+      "tag": "noun|v1|none",
+      "confidence": 0.652,
+      "support": 181
+    },
+    "नर्": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 1,
+      "support": 84
+    },
+    "ूलः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 15
+    },
+    "वेश": {
+      "tag": "verb|v0|Lit",
+      "confidence": 0.974,
+      "support": 78
+    },
+    "ुत": {
+      "tag": "noun|v0|none",
+      "confidence": 0.783,
+      "support": 23
+    },
+    "सुत": {
+      "tag": "noun|v0|none",
+      "confidence": 0.857,
+      "support": 21
+    },
+    "अति": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 1,
+      "support": 39
+    },
+    "नेन": {
+      "tag": "noun|v3|none",
+      "confidence": 0.705,
+      "support": 224
+    },
+    "यये": {
+      "tag": "noun|v7|none",
+      "confidence": 0.909,
+      "support": 11
+    },
+    "ुरा": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 1,
+      "support": 147
+    },
+    "ाणे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.957,
+      "support": 23
+    },
+    "चरः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 79
+    },
+    "ाति": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.936,
+      "support": 156
+    },
+    "जन्": {
+      "tag": "noun|v8|none",
+      "confidence": 0.981,
+      "support": 106
+    },
+    "तत": {
+      "tag": "verb|v0|Lan",
+      "confidence": 0.5,
+      "support": 10
+    },
+    "्तत": {
+      "tag": "verb|v0|Lan",
+      "confidence": 0.5,
+      "support": 10
+    },
+    "ाले": {
+      "tag": "noun|v7|none",
+      "confidence": 0.973,
+      "support": 147
+    },
+    "ादः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 45
+    },
+    "ितो": {
+      "tag": "noun|v1|none",
+      "confidence": 0.654,
+      "support": 81
+    },
+    "टिः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 34
+    },
+    "ःख": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 18
+    },
+    "ुःख": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 18
+    },
+    "ायः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 40
+    },
+    "ेत्": {
+      "tag": "verb|v0|Vidhilin",
+      "confidence": 0.942,
+      "support": 172
+    },
+    "षो": {
+      "tag": "noun|v1|none",
+      "confidence": 0.573,
+      "support": 82
+    },
+    "ोषो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "पेन": {
+      "tag": "noun|v3|none",
+      "confidence": 0.837,
+      "support": 49
+    },
+    "्गः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 90
+    },
+    "टो": {
+      "tag": "noun|v1|none",
+      "confidence": 0.6,
+      "support": 40
+    },
+    "्टो": {
+      "tag": "noun|v1|none",
+      "confidence": 0.6,
+      "support": 40
+    },
+    "णु": {
+      "tag": "verb|v0|Lot",
+      "confidence": 1,
+      "support": 47
+    },
+    "ृणु": {
+      "tag": "verb|v0|Lot",
+      "confidence": 1,
+      "support": 47
+    },
+    "िध": {
+      "tag": "adjective|v0|none",
+      "confidence": 1,
+      "support": 14
+    },
+    "विध": {
+      "tag": "adjective|v0|none",
+      "confidence": 1,
+      "support": 14
+    },
+    "रुः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.711,
+      "support": 114
+    },
+    "शुः": {
+      "tag": "verb|v0|Lit",
+      "confidence": 0.663,
+      "support": 92
+    },
+    "ूरे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.929,
+      "support": 28
+    },
+    "शने": {
+      "tag": "noun|v7|none",
+      "confidence": 0.949,
+      "support": 39
+    },
+    "ृति": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.973,
+      "support": 37
+    },
+    "्ट": {
+      "tag": "adjective|v0|none",
+      "confidence": 0.969,
+      "support": 32
+    },
+    "ष्ट": {
+      "tag": "adjective|v0|none",
+      "confidence": 0.969,
+      "support": 32
+    },
+    "ुवि": {
+      "tag": "noun|v7|none",
+      "confidence": 0.985,
+      "support": 68
+    },
+    "पे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.743,
+      "support": 109
+    },
+    "ीपे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.95,
+      "support": 20
+    },
+    "मुः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.543,
+      "support": 92
+    },
+    "नाय": {
+      "tag": "participle|v0|none",
+      "confidence": 0.816,
+      "support": 38
+    },
+    "ग्य": {
+      "tag": "participle|v0|none",
+      "confidence": 1,
+      "support": 14
+    },
+    "मै": {
+      "tag": "pronoun|v4|none",
+      "confidence": 0.906,
+      "support": 32
+    },
+    "्मै": {
+      "tag": "pronoun|v4|none",
+      "confidence": 0.935,
+      "support": 31
+    },
+    "स्म": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 1,
+      "support": 149
+    },
+    "साः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 186
+    },
+    "ाने": {
+      "tag": "noun|v7|none",
+      "confidence": 0.972,
+      "support": 109
+    },
+    "ेवो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 24
+    },
+    "िपः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 116
+    },
+    "रसा": {
+      "tag": "noun|v3|none",
+      "confidence": 0.986,
+      "support": 69
+    },
+    "ातो": {
+      "tag": "adjective|v1|none",
+      "confidence": 0.941,
+      "support": 17
+    },
+    "िकः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 45
+    },
+    "रवः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 31
+    },
+    "्मि": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.993,
+      "support": 147
+    },
+    "्ता": {
+      "tag": "noun|v1|none",
+      "confidence": 0.775,
+      "support": 89
+    },
+    "ञम्": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 33
+    },
+    "ठम्": {
+      "tag": "noun|v2|none",
+      "confidence": 0.624,
+      "support": 93
+    },
+    "ुष": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 34
+    },
+    "रुष": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 34
+    },
+    "दूल": {
+      "tag": "noun|v0|none",
+      "confidence": 0.781,
+      "support": 32
+    },
+    "ानय": {
+      "tag": "participle|v0|none",
+      "confidence": 0.909,
+      "support": 11
+    },
+    "ाज": {
+      "tag": "noun|v1|none",
+      "confidence": 0.984,
+      "support": 63
+    },
+    "राज": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 62
+    },
+    "हनः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 16
+    },
+    "अथो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "राय": {
+      "tag": "participle|v0|none",
+      "confidence": 0.742,
+      "support": 66
+    },
+    "मते": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.593,
+      "support": 91
+    },
+    "छ्य": {
+      "tag": "participle|v0|none",
+      "confidence": 0.8,
+      "support": 5
+    },
+    "टाः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.935,
+      "support": 124
+    },
+    "वास": {
+      "tag": "verb|v0|Lit",
+      "confidence": 1,
+      "support": 12
+    },
+    "थे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.832,
+      "support": 167
+    },
+    "ञाय": {
+      "tag": "participle|v0|none",
+      "confidence": 0.957,
+      "support": 93
+    },
+    "मिः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 38
+    },
+    "ृपः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 31
+    },
+    "गाः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.958,
+      "support": 144
+    },
+    "तयः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 41
+    },
+    "रतु": {
+      "tag": "verb|v0|Lot",
+      "confidence": 1,
+      "support": 5
+    },
+    "सरः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 22
+    },
+    "गतो": {
+      "tag": "participle|v1|none",
+      "confidence": 0.887,
+      "support": 53
+    },
+    "ज्य": {
+      "tag": "participle|v0|none",
+      "confidence": 0.673,
+      "support": 245
+    },
+    "गव": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 19
+    },
+    "्गव": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "िदः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 35
+    },
+    "तशः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 30
+    },
+    "क्": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 0.952,
+      "support": 21
+    },
+    "थक्": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 1,
+      "support": 20
+    },
+    "मसु": {
+      "tag": "noun|v7|none",
+      "confidence": 0.929,
+      "support": 14
+    },
+    "ूय": {
+      "tag": "participle|v0|none",
+      "confidence": 0.952,
+      "support": 42
+    },
+    "हूय": {
+      "tag": "participle|v0|none",
+      "confidence": 1,
+      "support": 14
+    },
+    "ठो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 38
+    },
+    "्ठो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 38
+    },
+    "रशः": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 0.707,
+      "support": 75
+    },
+    "ीमि": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.786,
+      "support": 14
+    },
+    "िवी": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 15
+    },
+    "यने": {
+      "tag": "noun|v7|none",
+      "confidence": 0.971,
+      "support": 34
+    },
+    "ठाय": {
+      "tag": "participle|v0|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "ञे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.769,
+      "support": 52
+    },
+    "्ञे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.765,
+      "support": 51
+    },
+    "ीतो": {
+      "tag": "adjective|v1|none",
+      "confidence": 1,
+      "support": 35
+    },
+    "ठः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 83
+    },
+    "्ठः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 80
+    },
+    "शयः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 108
+    },
+    "हो": {
+      "tag": "noun|v8|none",
+      "confidence": 0.664,
+      "support": 119
+    },
+    "अहो": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 1,
+      "support": 34
+    },
+    "हसि": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.922,
+      "support": 179
+    },
+    "वसे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 16
+    },
+    "्णे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.864,
+      "support": 44
+    },
+    "ेधे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "ंति": {
+      "tag": "verb|v0|Lat",
+      "confidence": 1,
+      "support": 11
+    },
+    "यं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.751,
+      "support": 1423
+    },
+    "ायं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.979,
+      "support": 47
+    },
+    "िरे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.882,
+      "support": 144
+    },
+    "धैः": {
+      "tag": "noun|v3|none",
+      "confidence": 1,
+      "support": 90
+    },
+    "हतः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.539,
+      "support": 102
+    },
+    "ुतं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.734,
+      "support": 64
+    },
+    "जते": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.647,
+      "support": 34
+    },
+    "शं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.742,
+      "support": 225
+    },
+    "िशं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "नां": {
+      "tag": "noun|v2|none",
+      "confidence": 0.64,
+      "support": 558
+    },
+    "कशः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 11
+    },
+    "ंः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 464
+    },
+    "संः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 13
+    },
+    "रं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.705,
+      "support": 1066
+    },
+    "्रं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.607,
+      "support": 417
+    },
+    "ूपः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 17
+    },
+    "रये": {
+      "tag": "noun|v7|none",
+      "confidence": 0.929,
+      "support": 14
+    },
+    "मयः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 33
+    },
+    "ैते": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.917,
+      "support": 12
+    },
+    "ञैः": {
+      "tag": "noun|v3|none",
+      "confidence": 0.5,
+      "support": 10
+    },
+    "चन": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 0.54,
+      "support": 63
+    },
+    "ंचन": {
+      "tag": "noun|v0|none",
+      "confidence": 0.675,
+      "support": 40
+    },
+    "षयो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 15
+    },
+    "णतः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "ासः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 55
+    },
+    "ागः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 16
+    },
+    "मणे": {
+      "tag": "noun|v1|none",
+      "confidence": 0.789,
+      "support": 19
+    },
+    "को": {
+      "tag": "noun|v1|none",
+      "confidence": 0.687,
+      "support": 67
+    },
+    "एको": {
+      "tag": "adjective|v1|none",
+      "confidence": 1,
+      "support": 21
+    },
+    "हति": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.976,
+      "support": 85
+    },
+    "लने": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "छतु": {
+      "tag": "verb|v0|Lot",
+      "confidence": 1,
+      "support": 10
+    },
+    "गाय": {
+      "tag": "participle|v0|none",
+      "confidence": 0.6,
+      "support": 5
+    },
+    "नये": {
+      "tag": "noun|v7|none",
+      "confidence": 0.9,
+      "support": 10
+    },
+    "जाय": {
+      "tag": "participle|v0|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "पाप": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 34
+    },
+    "्रत": {
+      "tag": "adjective|v8|none",
+      "confidence": 0.952,
+      "support": 21
+    },
+    "ेति": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.795,
+      "support": 127
+    },
+    "ुता": {
+      "tag": "noun|v0|none",
+      "confidence": 0.882,
+      "support": 34
+    },
+    "हाः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 61
+    },
+    "रसि": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.902,
+      "support": 61
+    },
+    "नतः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 26
+    },
+    "वरो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 24
+    },
+    "छति": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.971,
+      "support": 68
+    },
+    "मति": {
+      "tag": "noun|v1|none",
+      "confidence": 0.542,
+      "support": 24
+    },
+    "पते": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.788,
+      "support": 52
+    },
+    "्षो": {
+      "tag": "noun|v0|none",
+      "confidence": 0.625,
+      "support": 56
+    },
+    "ित": {
+      "tag": "noun|v1|none",
+      "confidence": 0.582,
+      "support": 55
+    },
+    "हित": {
+      "tag": "adjective|v0|none",
+      "confidence": 0.958,
+      "support": 24
+    },
+    "भोः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "जसः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 46
+    },
+    "मरे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.968,
+      "support": 95
+    },
+    "हि": {
+      "tag": "verb|v0|Lot",
+      "confidence": 0.61,
+      "support": 105
+    },
+    "जहि": {
+      "tag": "verb|v0|Lot",
+      "confidence": 1,
+      "support": 31
+    },
+    "सो": {
+      "tag": "noun|v1|none",
+      "confidence": 0.833,
+      "support": 42
+    },
+    "षसो": {
+      "tag": "noun|v1|none",
+      "confidence": 0.957,
+      "support": 23
+    },
+    "णो": {
+      "tag": "noun|v1|none",
+      "confidence": 0.979,
+      "support": 241
+    },
+    "वणो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 104
+    },
+    "धते": {
+      "tag": "verb|v0|Lat",
+      "confidence": 1,
+      "support": 29
+    },
+    "मह": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 13
+    },
+    "ामह": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 13
+    },
+    "ुधि": {
+      "tag": "noun|v7|none",
+      "confidence": 0.955,
+      "support": 89
+    },
+    "ुषे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 15
+    },
+    "णुः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 22
+    },
+    "द्म": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 53
+    },
+    "्षः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 123
+    },
+    "व्य": {
+      "tag": "participle|v0|none",
+      "confidence": 0.978,
+      "support": 45
+    },
+    "्ध": {
+      "tag": "adjective|v0|none",
+      "confidence": 0.672,
+      "support": 58
+    },
+    "द्ध": {
+      "tag": "adjective|v0|none",
+      "confidence": 0.684,
+      "support": 57
+    },
+    "ेपे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "वजः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 23
+    },
+    "साय": {
+      "tag": "participle|v0|none",
+      "confidence": 0.842,
+      "support": 19
+    },
+    "षति": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.96,
+      "support": 25
+    },
+    "सुः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 52
+    },
+    "रण": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 19
+    },
+    "भरण": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 19
+    },
+    "ैल": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 24
+    },
+    "शैल": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 24
+    },
+    "न्त": {
+      "tag": "noun|v1|none",
+      "confidence": 0.955,
+      "support": 22
+    },
+    "्धि": {
+      "tag": "verb|v0|Lot",
+      "confidence": 0.788,
+      "support": 33
+    },
+    "रजा": {
+      "tag": "noun|v0|none",
+      "confidence": 0.808,
+      "support": 26
+    },
+    "जसे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "नभः": {
+      "tag": "noun|v0|none",
+      "confidence": 0.875,
+      "support": 24
+    },
+    "यै": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 13
+    },
+    "ायै": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "तसः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 32
+    },
+    "भूः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "णोः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 22
+    },
+    "ेग": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 20
+    },
+    "वेग": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 20
+    },
+    "जवे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "ीलः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 21
+    },
+    "रभः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 45
+    },
+    "जसा": {
+      "tag": "noun|v3|none",
+      "confidence": 0.75,
+      "support": 116
+    },
+    "ज्र": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 26
+    },
+    "ेय": {
+      "tag": "participle|v0|none",
+      "confidence": 1,
+      "support": 30
+    },
+    "वधे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.966,
+      "support": 29
+    },
+    "मेय": {
+      "tag": "participle|v0|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "ीरा": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 17
+    },
+    "ेवा": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 26
+    },
+    "जुः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 12
+    },
+    "ाग": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 27
+    },
+    "नाग": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 27
+    },
+    "लेन": {
+      "tag": "noun|v3|none",
+      "confidence": 0.932,
+      "support": 148
+    },
+    "गेन": {
+      "tag": "noun|v3|none",
+      "confidence": 0.956,
+      "support": 136
+    },
+    "थुः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 18
+    },
+    "अः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 15
+    },
+    "ाअः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "ांः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 350
+    },
+    "लो": {
+      "tag": "noun|v1|none",
+      "confidence": 0.889,
+      "support": 45
+    },
+    "बलो": {
+      "tag": "noun|v1|none",
+      "confidence": 0.667,
+      "support": 15
+    },
+    "ाली": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 57
+    },
+    "ेघ": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 36
+    },
+    "मेघ": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 36
+    },
+    "ीम": {
+      "tag": "adjective|v0|none",
+      "confidence": 1,
+      "support": 43
+    },
+    "भीम": {
+      "tag": "adjective|v0|none",
+      "confidence": 1,
+      "support": 43
+    },
+    "हाय": {
+      "tag": "participle|v0|none",
+      "confidence": 1,
+      "support": 33
+    },
+    "दशे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "ासे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.879,
+      "support": 33
+    },
+    "िके": {
+      "tag": "noun|v7|none",
+      "confidence": 0.786,
+      "support": 14
+    },
+    "्ने": {
+      "tag": "noun|v7|none",
+      "confidence": 0.925,
+      "support": 53
+    },
+    "्नौ": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "ीरौ": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 52
+    },
+    "्पे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 11
+    },
+    "पाः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 141
+    },
+    "गुः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "भयो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "सवः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 33
+    },
+    "ुलः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 46
+    },
+    "ोत्": {
+      "tag": "verb|v0|Lan",
+      "confidence": 0.944,
+      "support": 18
+    },
+    "्धे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.892,
+      "support": 120
+    },
+    "नुः": {
+      "tag": "noun|v0|none",
+      "confidence": 0.567,
+      "support": 141
+    },
+    "षणे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.938,
+      "support": 32
+    },
+    "मणो": {
+      "tag": "noun|v1|none",
+      "confidence": 0.946,
+      "support": 74
+    },
+    "हिः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 10
+    },
+    "भते": {
+      "tag": "verb|v0|Lat",
+      "confidence": 1,
+      "support": 40
+    },
+    "यदा": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 61
+    },
+    "महः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 34
+    },
+    "तृ": {
+      "tag": "noun|v0|none",
+      "confidence": 0.605,
+      "support": 38
+    },
+    "ितृ": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 23
+    },
+    "धवः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 12
+    },
+    "पदे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 33
+    },
+    "दये": {
+      "tag": "noun|v7|none",
+      "confidence": 0.886,
+      "support": 35
+    },
+    "शा": {
+      "tag": "noun|v0|none",
+      "confidence": 0.81,
+      "support": 21
+    },
+    "िशा": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 17
+    },
+    "पसा": {
+      "tag": "noun|v3|none",
+      "confidence": 1,
+      "support": 63
+    },
+    "ूत्": {
+      "tag": "verb|v0|Lun",
+      "confidence": 0.95,
+      "support": 20
+    },
+    "भो": {
+      "tag": "noun|v8|none",
+      "confidence": 0.738,
+      "support": 61
+    },
+    "रभो": {
+      "tag": "noun|v8|none",
+      "confidence": 0.833,
+      "support": 54
+    },
+    "ूहि": {
+      "tag": "verb|v0|Lot",
+      "confidence": 0.971,
+      "support": 34
+    },
+    "धये": {
+      "tag": "noun|v7|none",
+      "confidence": 0.9,
+      "support": 10
+    },
+    "्मः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 61
+    },
+    "दय": {
+      "tag": "participle|v0|none",
+      "confidence": 0.964,
+      "support": 28
+    },
+    "ृदय": {
+      "tag": "participle|v0|none",
+      "confidence": 0.8,
+      "support": 5
+    },
+    "षत": {
+      "tag": "verb|v0|Lan",
+      "confidence": 0.808,
+      "support": 26
+    },
+    "ाषत": {
+      "tag": "verb|v0|Lan",
+      "confidence": 0.955,
+      "support": 22
+    },
+    "रते": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.578,
+      "support": 45
+    },
+    "ुशः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 16
+    },
+    "तौ": {
+      "tag": "noun|v1|none",
+      "confidence": 0.778,
+      "support": 72
+    },
+    "्तौ": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 26
+    },
+    "घेण": {
+      "tag": "noun|v3|none",
+      "confidence": 1,
+      "support": 17
+    },
+    "ूते": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.944,
+      "support": 18
+    },
+    "चये": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 25
+    },
+    "ाहः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 16
+    },
+    "वति": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.99,
+      "support": 102
+    },
+    "ापः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 24
+    },
+    "वेन": {
+      "tag": "noun|v3|none",
+      "confidence": 0.96,
+      "support": 99
+    },
+    "षसा": {
+      "tag": "noun|v1|none",
+      "confidence": 0.648,
+      "support": 108
+    },
+    "हते": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.548,
+      "support": 73
+    },
+    "गतौ": {
+      "tag": "adjective|v0|none",
+      "confidence": 1,
+      "support": 16
+    },
+    "इमे": {
+      "tag": "pronoun|v0|none",
+      "confidence": 1,
+      "support": 38
+    },
+    "पसि": {
+      "tag": "verb|v0|Lat",
+      "confidence": 1,
+      "support": 11
+    },
+    "छसि": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.929,
+      "support": 85
+    },
+    "स्थ": {
+      "tag": "noun|v8|none",
+      "confidence": 0.976,
+      "support": 84
+    },
+    "दते": {
+      "tag": "verb|v0|Lat",
+      "confidence": 1,
+      "support": 6
+    },
+    "जय": {
+      "tag": "participle|v0|none",
+      "confidence": 0.905,
+      "support": 21
+    },
+    "्जय": {
+      "tag": "participle|v0|none",
+      "confidence": 1,
+      "support": 11
+    },
+    "ष्व": {
+      "tag": "verb|v0|Lot",
+      "confidence": 1,
+      "support": 36
+    },
+    "ेना": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 33
+    },
+    "नया": {
+      "tag": "pronoun|v3|none",
+      "confidence": 0.923,
+      "support": 13
+    },
+    "ैर्": {
+      "tag": "noun|v1|none",
+      "confidence": 0.444,
+      "support": 27
+    },
+    "णिः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 52
+    },
+    "सौ": {
+      "tag": "pronoun|v0|none",
+      "confidence": 0.774,
+      "support": 93
+    },
+    "असौ": {
+      "tag": "pronoun|v0|none",
+      "confidence": 1,
+      "support": 39
+    },
+    "्धा": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 11
+    },
+    "सहे": {
+      "tag": "verb|v0|none",
+      "confidence": 0.813,
+      "support": 32
+    },
+    "ंगव": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 12
+    },
+    "ौलः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 16
+    },
+    "षसः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.786,
+      "support": 140
+    },
+    "लु": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 77
+    },
+    "खलु": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 77
+    },
+    "षसौ": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 15
+    },
+    "लौ": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 24
+    },
+    "बलौ": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 19
+    },
+    "्ठ": {
+      "tag": "verb|v0|Lot",
+      "confidence": 0.449,
+      "support": 89
+    },
+    "ष्ठ": {
+      "tag": "verb|v0|Lot",
+      "confidence": 0.449,
+      "support": 89
+    },
+    "गणः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 10
+    },
+    "खे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.951,
+      "support": 61
+    },
+    "ययः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 27
+    },
+    "पसः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 10
+    },
+    "एषो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "यमे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 12
+    },
+    "भे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.742,
+      "support": 128
+    },
+    "ेभे": {
+      "tag": "verb|v0|Lit",
+      "confidence": 0.714,
+      "support": 42
+    },
+    "यसः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "नने": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 30
+    },
+    "मने": {
+      "tag": "noun|v7|none",
+      "confidence": 0.903,
+      "support": 31
+    },
+    "हणे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "चते": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.979,
+      "support": 48
+    },
+    "ुख": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 49
+    },
+    "सुख": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 49
+    },
+    "ववौ": {
+      "tag": "verb|v0|Lit",
+      "confidence": 1,
+      "support": 13
+    },
+    "ोषः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 38
+    },
+    "ाते": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.654,
+      "support": 78
+    },
+    "रिः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 112
+    },
+    "शो": {
+      "tag": "noun|v2|none",
+      "confidence": 0.457,
+      "support": 70
+    },
+    "िशो": {
+      "tag": "noun|v2|none",
+      "confidence": 0.97,
+      "support": 33
+    },
+    "ारु": {
+      "tag": "adjective|v0|none",
+      "confidence": 1,
+      "support": 36
+    },
+    "णौ": {
+      "tag": "noun|v1|none",
+      "confidence": 0.711,
+      "support": 97
+    },
+    "मणौ": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 64
+    },
+    "िया": {
+      "tag": "noun|v3|none",
+      "confidence": 0.587,
+      "support": 75
+    },
+    "िणे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 10
+    },
+    "समो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 17
+    },
+    "नघ": {
+      "tag": "adjective|v8|none",
+      "confidence": 1,
+      "support": 31
+    },
+    "अनघ": {
+      "tag": "adjective|v8|none",
+      "confidence": 1,
+      "support": 23
+    },
+    "वये": {
+      "tag": "noun|v7|none",
+      "confidence": 0.833,
+      "support": 6
+    },
+    "ला": {
+      "tag": "noun|v1|none",
+      "confidence": 0.515,
+      "support": 33
+    },
+    "बला": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 12
+    },
+    "ेते": {
+      "tag": "verb|v0|Lat",
+      "confidence": 1,
+      "support": 62
+    },
+    "तये": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 17
+    },
+    "दन": {
+      "tag": "noun|v8|none",
+      "confidence": 0.887,
+      "support": 80
+    },
+    "्दन": {
+      "tag": "noun|v8|none",
+      "confidence": 0.884,
+      "support": 43
+    },
+    "ुते": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.934,
+      "support": 61
+    },
+    "एते": {
+      "tag": "pronoun|v1|none",
+      "confidence": 1,
+      "support": 69
+    },
+    "यि": {
+      "tag": "pronoun|v7|none",
+      "confidence": 0.859,
+      "support": 177
+    },
+    "वयि": {
+      "tag": "pronoun|v7|none",
+      "confidence": 1,
+      "support": 75
+    },
+    "ृते": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.553,
+      "support": 123
+    },
+    "ूपे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "तते": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.945,
+      "support": 110
+    },
+    "ुभे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 52
+    },
+    "घवौ": {
+      "tag": "noun|v0|none",
+      "confidence": 0.971,
+      "support": 34
+    },
+    "मेन": {
+      "tag": "noun|v3|none",
+      "confidence": 0.902,
+      "support": 41
+    },
+    "ीर": {
+      "tag": "noun|v8|none",
+      "confidence": 0.981,
+      "support": 154
+    },
+    "वीर": {
+      "tag": "noun|v8|none",
+      "confidence": 0.987,
+      "support": 153
+    },
+    "मले": {
+      "tag": "adjective|v7|none",
+      "confidence": 0.889,
+      "support": 18
+    },
+    "ानो": {
+      "tag": "noun|v1|none",
+      "confidence": 0.523,
+      "support": 44
+    },
+    "वते": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.667,
+      "support": 30
+    },
+    "्दो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 20
+    },
+    "ुभौ": {
+      "tag": "pronoun|v0|none",
+      "confidence": 0.767,
+      "support": 30
+    },
+    "ाकः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 11
+    },
+    "हैः": {
+      "tag": "noun|v3|none",
+      "confidence": 0.875,
+      "support": 24
+    },
+    "सति": {
+      "tag": "verb|v0|Lat",
+      "confidence": 1,
+      "support": 31
+    },
+    "षाय": {
+      "tag": "participle|v0|none",
+      "confidence": 0.8,
+      "support": 5
+    },
+    "चम्": {
+      "tag": "noun|v2|none",
+      "confidence": 0.909,
+      "support": 33
+    },
+    "्दे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.6,
+      "support": 20
+    },
+    "षी": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 11
+    },
+    "्षी": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 10
+    },
+    "तनः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 43
+    },
+    "नी": {
+      "tag": "noun|v0|none",
+      "confidence": 0.479,
+      "support": 121
+    },
+    "्नी": {
+      "tag": "noun|v0|none",
+      "confidence": 0.821,
+      "support": 28
+    },
+    "ाद्": {
+      "tag": "noun|v5|none",
+      "confidence": 0.323,
+      "support": 31
+    },
+    "बम्": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "ेहः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 15
+    },
+    "ताय": {
+      "tag": "participle|v0|none",
+      "confidence": 0.7,
+      "support": 20
+    },
+    "दमः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.697,
+      "support": 33
+    },
+    "पुः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 38
+    },
+    "ोमि": {
+      "tag": "verb|v0|Lat",
+      "confidence": 1,
+      "support": 16
+    },
+    "घेन": {
+      "tag": "noun|v3|none",
+      "confidence": 1,
+      "support": 10
+    },
+    "ोध": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "रोध": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "छेद": {
+      "tag": "verb|v0|Lit",
+      "confidence": 0.973,
+      "support": 37
+    },
+    "ाशे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.964,
+      "support": 56
+    },
+    "गता": {
+      "tag": "verb|v0|none",
+      "confidence": 0.797,
+      "support": 64
+    },
+    "एषा": {
+      "tag": "pronoun|v1|none",
+      "confidence": 1,
+      "support": 57
+    },
+    "बाण": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 25
+    },
+    "ाध": {
+      "tag": "verb|v0|Lit",
+      "confidence": 0.957,
+      "support": 23
+    },
+    "याध": {
+      "tag": "verb|v0|Lit",
+      "confidence": 0.957,
+      "support": 23
+    },
+    "पात": {
+      "tag": "verb|v0|Lit",
+      "confidence": 0.989,
+      "support": 94
+    },
+    "दरः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 41
+    },
+    "शय": {
+      "tag": "participle|v0|none",
+      "confidence": 0.95,
+      "support": 20
+    },
+    "्शय": {
+      "tag": "participle|v0|none",
+      "confidence": 0.929,
+      "support": 14
+    },
+    "तपो": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 42
+    },
+    "वाय": {
+      "tag": "participle|v0|none",
+      "confidence": 0.795,
+      "support": 44
+    },
+    "ेदय": {
+      "tag": "participle|v0|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "ूतः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 50
+    },
+    "हत्": {
+      "tag": "adjective|v0|none",
+      "confidence": 0.917,
+      "support": 24
+    },
+    "ुर": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 39
+    },
+    "सुर": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 39
+    },
+    "िरः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.636,
+      "support": 77
+    },
+    "ाहो": {
+      "tag": "noun|v8|none",
+      "confidence": 0.988,
+      "support": 80
+    },
+    "पने": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "ेजो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 25
+    },
+    "पतः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 19
+    },
+    "लयः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 30
+    },
+    "्थो": {
+      "tag": "noun|v1|none",
+      "confidence": 0.744,
+      "support": 39
+    },
+    "्थे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.833,
+      "support": 108
+    },
+    "कौ": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 11
+    },
+    "ढम्": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 36
+    },
+    "घवो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 66
+    },
+    "इतः": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 1,
+      "support": 27
+    },
+    "ेशः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 33
+    },
+    "छतः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 14
+    },
+    "रमो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 12
+    },
+    "दिः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "्हः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 17
+    },
+    "घ्र": {
+      "tag": "noun|v8|none",
+      "confidence": 1,
+      "support": 16
+    },
+    "ेशे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.82,
+      "support": 50
+    },
+    "ठे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.944,
+      "support": 36
+    },
+    "्ठे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.943,
+      "support": 35
+    },
+    "ीद्": {
+      "tag": "verb|v0|Lan",
+      "confidence": 1,
+      "support": 19
+    },
+    "्दः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 38
+    },
+    "नकः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "ापे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.545,
+      "support": 22
+    },
+    "गर": {
+      "tag": "noun|v0|none",
+      "confidence": 0.875,
+      "support": 24
+    },
+    "ागर": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 21
+    },
+    "पय": {
+      "tag": "participle|v0|none",
+      "confidence": 1,
+      "support": 17
+    },
+    "ापय": {
+      "tag": "participle|v0|none",
+      "confidence": 1,
+      "support": 15
+    },
+    "घः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 31
+    },
+    "ूले": {
+      "tag": "noun|v7|none",
+      "confidence": 0.947,
+      "support": 19
+    },
+    "करे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.824,
+      "support": 17
+    },
+    "ाभः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 17
+    },
+    "दी": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 47
+    },
+    "नदी": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 40
+    },
+    "ंदन": {
+      "tag": "noun|v8|none",
+      "confidence": 1,
+      "support": 33
+    },
+    "मये": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 23
+    },
+    "घम्": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 23
+    },
+    "पनः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 25
+    },
+    "दधे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 24
+    },
+    "रणौ": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 28
+    },
+    "ुना": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 12
+    },
+    "ृशे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 22
+    },
+    "सते": {
+      "tag": "verb|v0|Lat",
+      "confidence": 1,
+      "support": 24
+    },
+    "वती": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "नभो": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "ठते": {
+      "tag": "verb|v0|Lat",
+      "confidence": 1,
+      "support": 8
+    },
+    "ुदः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "भया": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 16
+    },
+    "घाः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 24
+    },
+    "ंशो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "चय": {
+      "tag": "participle|v0|none",
+      "confidence": 0.944,
+      "support": 18
+    },
+    "ोचय": {
+      "tag": "participle|v0|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "ाधः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 11
+    },
+    "गा": {
+      "tag": "noun|v0|none",
+      "confidence": 0.75,
+      "support": 24
+    },
+    "ंगा": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 14
+    },
+    "क्त": {
+      "tag": "adjective|v0|none",
+      "confidence": 1,
+      "support": 11
+    },
+    "्गा": {
+      "tag": "noun|v0|none",
+      "confidence": 0.667,
+      "support": 6
+    },
+    "ोका": {
+      "tag": "noun|v0|none",
+      "confidence": 0.824,
+      "support": 17
+    },
+    "जसि": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.857,
+      "support": 7
+    },
+    "ारय": {
+      "tag": "participle|v0|none",
+      "confidence": 1,
+      "support": 18
+    },
+    "भवः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 26
+    },
+    "ेवे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "वकः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 29
+    },
+    "ेवि": {
+      "tag": "noun|v8|none",
+      "confidence": 0.97,
+      "support": 99
+    },
+    "वचो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 41
+    },
+    "्भे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "वन": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "रवे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "रया": {
+      "tag": "adjective|v3|none",
+      "confidence": 0.708,
+      "support": 24
+    },
+    "पयः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 12
+    },
+    "नवः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "वणे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.6,
+      "support": 20
+    },
+    "्यौ": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 13
+    },
+    "ीते": {
+      "tag": "noun|v8|none",
+      "confidence": 0.658,
+      "support": 76
+    },
+    "एकः": {
+      "tag": "adjective|v1|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "ुतो": {
+      "tag": "noun|v1|none",
+      "confidence": 0.619,
+      "support": 42
+    },
+    "वहे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.909,
+      "support": 11
+    },
+    "मतो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 16
+    },
+    "त्म": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 36
+    },
+    "जले": {
+      "tag": "noun|v7|none",
+      "confidence": 0.895,
+      "support": 19
+    },
+    "वदः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "ेशो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 20
+    },
+    "रत्": {
+      "tag": "noun|v1|none",
+      "confidence": 0.625,
+      "support": 8
+    },
+    "दसि": {
+      "tag": "verb|v0|Lat",
+      "confidence": 1,
+      "support": 14
+    },
+    "िवः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 32
+    },
+    "नसो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "ही": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 113
+    },
+    "मही": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 40
+    },
+    "ाद": {
+      "tag": "verb|v0|Lit",
+      "confidence": 0.897,
+      "support": 39
+    },
+    "नाद": {
+      "tag": "verb|v0|Lit",
+      "confidence": 0.921,
+      "support": 38
+    },
+    "सय": {
+      "tag": "participle|v0|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "वनः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 69
+    },
+    "गजः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 15
+    },
+    "्पः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 13
+    },
+    "शि": {
+      "tag": "noun|v7|none",
+      "confidence": 0.875,
+      "support": 8
+    },
+    "िशि": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "ूरः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 20
+    },
+    "तर्": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 1,
+      "support": 10
+    },
+    "नव": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 17
+    },
+    "ानव": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 17
+    },
+    "यत": {
+      "tag": "noun|v1|none",
+      "confidence": 0.688,
+      "support": 16
+    },
+    "्यत": {
+      "tag": "noun|v1|none",
+      "confidence": 0.583,
+      "support": 12
+    },
+    "तरः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 43
+    },
+    "तया": {
+      "tag": "noun|v3|none",
+      "confidence": 0.638,
+      "support": 152
+    },
+    "्ग": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 14
+    },
+    "र्ग": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 11
+    },
+    "षभ": {
+      "tag": "noun|v8|none",
+      "confidence": 0.941,
+      "support": 34
+    },
+    "्षभ": {
+      "tag": "noun|v8|none",
+      "confidence": 0.941,
+      "support": 34
+    },
+    "छत": {
+      "tag": "verb|v0|Lan",
+      "confidence": 0.857,
+      "support": 7
+    },
+    "्छत": {
+      "tag": "verb|v0|Lan",
+      "confidence": 0.857,
+      "support": 7
+    },
+    "गरे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.923,
+      "support": 39
+    },
+    "षां": {
+      "tag": "pronoun|v6|none",
+      "confidence": 0.69,
+      "support": 158
+    },
+    "िल": {
+      "tag": "noun|v1|none",
+      "confidence": 0.692,
+      "support": 52
+    },
+    "लिल": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 16
+    },
+    "चे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 16
+    },
+    "िवे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "हरः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 12
+    },
+    "डैः": {
+      "tag": "noun|v3|none",
+      "confidence": 0.9,
+      "support": 10
+    },
+    "रधा": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "िरो": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 12
+    },
+    "यतो": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 0.846,
+      "support": 13
+    },
+    "िनी": {
+      "tag": "noun|v1|none",
+      "confidence": 0.463,
+      "support": 67
+    },
+    "मेः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "आः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "थी": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 12
+    },
+    "रथी": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 11
+    },
+    "्स": {
+      "tag": "noun|v8|none",
+      "confidence": 0.727,
+      "support": 33
+    },
+    "त्स": {
+      "tag": "noun|v8|none",
+      "confidence": 0.857,
+      "support": 28
+    },
+    "िणा": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 33
+    },
+    "िले": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 16
+    },
+    "ोकः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 25
+    },
+    "ोति": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.978,
+      "support": 45
+    },
+    "ौः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 16
+    },
+    "नौः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "लय": {
+      "tag": "participle|v0|none",
+      "confidence": 1,
+      "support": 21
+    },
+    "ालय": {
+      "tag": "participle|v0|none",
+      "confidence": 1,
+      "support": 18
+    },
+    "लुः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "चसः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 14
+    },
+    "यपः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "धने": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 14
+    },
+    "पसे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "रक": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 14
+    },
+    "्रक": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 14
+    },
+    "कोः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "जयः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 52
+    },
+    "थि": {
+      "tag": "noun|v7|none",
+      "confidence": 0.974,
+      "support": 39
+    },
+    "पथि": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 38
+    },
+    "ाशः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 36
+    },
+    "फलः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "ेषः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 12
+    },
+    "ृतो": {
+      "tag": "verb|v0|none",
+      "confidence": 0.594,
+      "support": 32
+    },
+    "ट्य": {
+      "tag": "participle|v0|none",
+      "confidence": 1,
+      "support": 29
+    },
+    "अम्": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 10
+    },
+    "काय": {
+      "tag": "participle|v0|none",
+      "confidence": 0.917,
+      "support": 12
+    },
+    "्हे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "दतः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 19
+    },
+    "धेः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 14
+    },
+    "षैः": {
+      "tag": "noun|v3|none",
+      "confidence": 0.928,
+      "support": 69
+    },
+    "ठेन": {
+      "tag": "noun|v3|none",
+      "confidence": 1,
+      "support": 16
+    },
+    "बले": {
+      "tag": "noun|v7|none",
+      "confidence": 0.808,
+      "support": 26
+    },
+    "बल": {
+      "tag": "adjective|v0|none",
+      "confidence": 0.968,
+      "support": 31
+    },
+    "ाबल": {
+      "tag": "adjective|v0|none",
+      "confidence": 1,
+      "support": 30
+    },
+    "ीयः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 19
+    },
+    "हेण": {
+      "tag": "noun|v3|none",
+      "confidence": 0.917,
+      "support": 12
+    },
+    "नमः": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 0.909,
+      "support": 22
+    },
+    "्ण": {
+      "tag": "noun|v0|none",
+      "confidence": 0.545,
+      "support": 33
+    },
+    "र्ण": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 18
+    },
+    "अतो": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "ीना": {
+      "tag": "adjective|v0|none",
+      "confidence": 1,
+      "support": 40
+    },
+    "जति": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.7,
+      "support": 20
+    },
+    "धूय": {
+      "tag": "participle|v0|none",
+      "confidence": 1,
+      "support": 13
+    },
+    "चैः": {
+      "tag": "noun|v3|none",
+      "confidence": 1,
+      "support": 23
+    },
+    "णयः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 22
+    },
+    "डः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 25
+    },
+    "ीनो": {
+      "tag": "adjective|v1|none",
+      "confidence": 0.864,
+      "support": 22
+    },
+    "ंतु": {
+      "tag": "verb|v0|Lot",
+      "confidence": 1,
+      "support": 10
+    },
+    "ेने": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 17
+    },
+    "क्व": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 1,
+      "support": 62
+    },
+    "डेन": {
+      "tag": "noun|v3|none",
+      "confidence": 0.941,
+      "support": 17
+    },
+    "िषः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 12
+    },
+    "्डः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 19
+    },
+    "ाचन": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 1,
+      "support": 18
+    },
+    "शपे": {
+      "tag": "verb|v0|Lat",
+      "confidence": 1,
+      "support": 16
+    },
+    "दयः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 26
+    },
+    "कुः": {
+      "tag": "verb|v0|Lit",
+      "confidence": 0.619,
+      "support": 21
+    },
+    "ीन्": {
+      "tag": "noun|v1|none",
+      "confidence": 0.556,
+      "support": 9
+    },
+    "ृदः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "सनः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 14
+    },
+    "हतो": {
+      "tag": "adjective|v1|none",
+      "confidence": 0.882,
+      "support": 34
+    },
+    "ोको": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 26
+    },
+    "रकः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 13
+    },
+    "गो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 19
+    },
+    "्गो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "गने": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 18
+    },
+    "ठतु": {
+      "tag": "verb|v0|Lot",
+      "confidence": 1,
+      "support": 5
+    },
+    "िभः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 23
+    },
+    "ीषे": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.583,
+      "support": 12
+    },
+    "लभे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.833,
+      "support": 6
+    },
+    "इतो": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 1,
+      "support": 13
+    },
+    "ृषु": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "ंसः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "्के": {
+      "tag": "noun|v7|none",
+      "confidence": 0.962,
+      "support": 26
+    },
+    "ाणः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 83
+    },
+    "षवः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "यणः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 14
+    },
+    "ेतु": {
+      "tag": "verb|v0|Lot",
+      "confidence": 1,
+      "support": 5
+    },
+    "दत्": {
+      "tag": "verb|v0|Lan",
+      "confidence": 0.6,
+      "support": 5
+    },
+    "जनः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 49
+    },
+    "सदः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "ठति": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.977,
+      "support": 44
+    },
+    "पणे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "ोगे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 10
+    },
+    "वसः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 11
+    },
+    "अतः": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 1,
+      "support": 21
+    },
+    "्गे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.542,
+      "support": 48
+    },
+    "नको": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "्द": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "न्द": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "्षा": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "ातु": {
+      "tag": "verb|v0|Lot",
+      "confidence": 0.891,
+      "support": 46
+    },
+    "यनः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 10
+    },
+    "ठैः": {
+      "tag": "noun|v3|none",
+      "confidence": 0.833,
+      "support": 6
+    },
+    "जये": {
+      "tag": "noun|v7|none",
+      "confidence": 0.818,
+      "support": 11
+    },
+    "ृहे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 30
+    },
+    "ुखे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.951,
+      "support": 41
+    },
+    "ुगः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 14
+    },
+    "ूलो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 12
+    },
+    "ोरा": {
+      "tag": "adjective|v0|none",
+      "confidence": 1,
+      "support": 21
+    },
+    "मसि": {
+      "tag": "verb|v0|Lat",
+      "confidence": 1,
+      "support": 20
+    },
+    "ोरे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "मूः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "रथे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.742,
+      "support": 31
+    },
+    "शाय": {
+      "tag": "participle|v0|none",
+      "confidence": 1,
+      "support": 19
+    },
+    "ढे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "गवे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.833,
+      "support": 6
+    },
+    "थिः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 47
+    },
+    "ासि": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.955,
+      "support": 67
+    },
+    "शरः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 12
+    },
+    "ोघः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "तति": {
+      "tag": "verb|v0|Lat",
+      "confidence": 1,
+      "support": 6
+    },
+    "णाय": {
+      "tag": "noun|v1|none",
+      "confidence": 0.636,
+      "support": 33
+    },
+    "ुम": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "सुम": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "यी": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 54
+    },
+    "ेयी": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 54
+    },
+    "ससः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 10
+    },
+    "ेयि": {
+      "tag": "noun|v8|none",
+      "confidence": 1,
+      "support": 25
+    },
+    "घ्न": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 18
+    },
+    "ूरो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 18
+    },
+    "िली": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 69
+    },
+    "रीः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 20
+    },
+    "लं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.644,
+      "support": 419
+    },
+    "ुलं": {
+      "tag": "adjective|v0|none",
+      "confidence": 0.479,
+      "support": 71
+    },
+    "नघः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "्नो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 26
+    },
+    "हेन": {
+      "tag": "noun|v3|none",
+      "confidence": 0.8,
+      "support": 30
+    },
+    "तां": {
+      "tag": "noun|v2|none",
+      "confidence": 0.654,
+      "support": 609
+    },
+    "धं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.668,
+      "support": 229
+    },
+    "्धं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.608,
+      "support": 158
+    },
+    "थं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.651,
+      "support": 372
+    },
+    "रथं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.857,
+      "support": 63
+    },
+    "हवः": {
+      "tag": "adjective|v1|none",
+      "confidence": 0.667,
+      "support": 24
+    },
+    "्यं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.824,
+      "support": 867
+    },
+    "वं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.405,
+      "support": 984
+    },
+    "्वं": {
+      "tag": "pronoun|v1|none",
+      "confidence": 0.463,
+      "support": 575
+    },
+    "षं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.711,
+      "support": 235
+    },
+    "ुषं": {
+      "tag": "adjective|v0|none",
+      "confidence": 0.721,
+      "support": 43
+    },
+    "तरं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.91,
+      "support": 111
+    },
+    "णां": {
+      "tag": "noun|v2|none",
+      "confidence": 0.698,
+      "support": 308
+    },
+    "ोधो": {
+      "tag": "noun|v1|none",
+      "confidence": 0.833,
+      "support": 12
+    },
+    "ोगः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 10
+    },
+    "ुणो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "ाणो": {
+      "tag": "noun|v1|none",
+      "confidence": 0.923,
+      "support": 13
+    },
+    "ारे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.875,
+      "support": 40
+    },
+    "चाः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 14
+    },
+    "ोहे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 15
+    },
+    "एवं": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 1,
+      "support": 107
+    },
+    "ेणः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 18
+    },
+    "ुचे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "मं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.859,
+      "support": 446
+    },
+    "पमं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.833,
+      "support": 6
+    },
+    "ैवं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.966,
+      "support": 29
+    },
+    "यां": {
+      "tag": "noun|v2|none",
+      "confidence": 0.847,
+      "support": 426
+    },
+    "मां": {
+      "tag": "noun|v1|none",
+      "confidence": 0.734,
+      "support": 237
+    },
+    "जं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.754,
+      "support": 61
+    },
+    "ुधे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "रिव": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 11
+    },
+    "दने": {
+      "tag": "noun|v7|none",
+      "confidence": 0.875,
+      "support": 16
+    },
+    "खा": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 22
+    },
+    "णं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.871,
+      "support": 503
+    },
+    "षणं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.938,
+      "support": 16
+    },
+    "ितं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.862,
+      "support": 341
+    },
+    "ूत": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "मूत": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "िलं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.75,
+      "support": 8
+    },
+    "ीं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.926,
+      "support": 405
+    },
+    "वीं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.971,
+      "support": 34
+    },
+    "ुरं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.882,
+      "support": 51
+    },
+    "हं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.476,
+      "support": 334
+    },
+    "अहं": {
+      "tag": "pronoun|v1|none",
+      "confidence": 0.981,
+      "support": 54
+    },
+    "मिव": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 27
+    },
+    "कथं": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 0.976,
+      "support": 84
+    },
+    "नं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.767,
+      "support": 934
+    },
+    "ानं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.706,
+      "support": 238
+    },
+    "ुषो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 12
+    },
+    "धयः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "ामं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.935,
+      "support": 200
+    },
+    "ुं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.752,
+      "support": 294
+    },
+    "हुं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "ीरं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.971,
+      "support": 35
+    },
+    "चनं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.987,
+      "support": 152
+    },
+    "िदं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.826,
+      "support": 149
+    },
+    "घवं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 50
+    },
+    "अयं": {
+      "tag": "pronoun|v1|none",
+      "confidence": 1,
+      "support": 29
+    },
+    "मयि": {
+      "tag": "pronoun|v7|none",
+      "confidence": 1,
+      "support": 77
+    },
+    "ाजं": {
+      "tag": "noun|v1|none",
+      "confidence": 0.545,
+      "support": 11
+    },
+    "ादी": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "शलं": {
+      "tag": "noun|v0|none",
+      "confidence": 0.88,
+      "support": 25
+    },
+    "ृशं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.613,
+      "support": 75
+    },
+    "ासो": {
+      "tag": "adjective|v1|none",
+      "confidence": 0.857,
+      "support": 7
+    },
+    "्मं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.806,
+      "support": 31
+    },
+    "सां": {
+      "tag": "noun|v6|none",
+      "confidence": 0.543,
+      "support": 105
+    },
+    "तुं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.709,
+      "support": 182
+    },
+    "िं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.55,
+      "support": 451
+    },
+    "किं": {
+      "tag": "pronoun|v1|none",
+      "confidence": 0.94,
+      "support": 134
+    },
+    "्नं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.82,
+      "support": 89
+    },
+    "्सः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 11
+    },
+    "्थं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.833,
+      "support": 203
+    },
+    "मजं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.714,
+      "support": 7
+    },
+    "टं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.967,
+      "support": 91
+    },
+    "्टं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.975,
+      "support": 80
+    },
+    "नयं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "ननः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 44
+    },
+    "ठं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.627,
+      "support": 67
+    },
+    "्ठं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.621,
+      "support": 66
+    },
+    "ूलं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.878,
+      "support": 49
+    },
+    "ितु": {
+      "tag": "verb|v0|Lot",
+      "confidence": 1,
+      "support": 14
+    },
+    "बलं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.592,
+      "support": 98
+    },
+    "गजं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.833,
+      "support": 6
+    },
+    "वजं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.833,
+      "support": 6
+    },
+    "शतं": {
+      "tag": "noun|v0|none",
+      "confidence": 0.56,
+      "support": 25
+    },
+    "भं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.965,
+      "support": 86
+    },
+    "षभं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.857,
+      "support": 7
+    },
+    "मलं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "ृतं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.604,
+      "support": 134
+    },
+    "गणं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.833,
+      "support": 6
+    },
+    "ेषं": {
+      "tag": "noun|v0|none",
+      "confidence": 0.556,
+      "support": 27
+    },
+    "गतं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.725,
+      "support": 40
+    },
+    "िमं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.75,
+      "support": 40
+    },
+    "ननं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.667,
+      "support": 15
+    },
+    "पं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.955,
+      "support": 133
+    },
+    "ीपं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.933,
+      "support": 15
+    },
+    "ाभं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 17
+    },
+    "ादं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.79,
+      "support": 62
+    },
+    "जे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.887,
+      "support": 53
+    },
+    "वजे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 13
+    },
+    "िरं": {
+      "tag": "noun|v0|none",
+      "confidence": 0.42,
+      "support": 50
+    },
+    "वरं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.511,
+      "support": 47
+    },
+    "जता": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "ेदं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.847,
+      "support": 59
+    },
+    "नसि": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.7,
+      "support": 10
+    },
+    "मपि": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 15
+    },
+    "मनं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.786,
+      "support": 14
+    },
+    "ैनं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.563,
+      "support": 32
+    },
+    "वां": {
+      "tag": "noun|v1|none",
+      "confidence": 0.782,
+      "support": 170
+    },
+    "वनं": {
+      "tag": "noun|v1|none",
+      "confidence": 0.527,
+      "support": 91
+    },
+    "टुं": {
+      "tag": "participle|v0|none",
+      "confidence": 0.52,
+      "support": 25
+    },
+    "ृहं": {
+      "tag": "noun|v0|none",
+      "confidence": 0.833,
+      "support": 18
+    },
+    "सनं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.743,
+      "support": 35
+    },
+    "महं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.649,
+      "support": 37
+    },
+    "वना": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 13
+    },
+    "ोरं": {
+      "tag": "adjective|v2|none",
+      "confidence": 0.807,
+      "support": 57
+    },
+    "चति": {
+      "tag": "verb|v0|Lat",
+      "confidence": 1,
+      "support": 42
+    },
+    "गं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.828,
+      "support": 145
+    },
+    "ोगं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.875,
+      "support": 16
+    },
+    "यतं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "ेकः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "तीं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.885,
+      "support": 61
+    },
+    "ियं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.873,
+      "support": 55
+    },
+    "ीयं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 27
+    },
+    "कलं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.875,
+      "support": 8
+    },
+    "घं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.935,
+      "support": 31
+    },
+    "ोघं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.909,
+      "support": 11
+    },
+    "लिं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.773,
+      "support": 22
+    },
+    "मणं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.897,
+      "support": 78
+    },
+    "सं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.944,
+      "support": 143
+    },
+    "ासं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.902,
+      "support": 51
+    },
+    "्सं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "वयं": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 0.395,
+      "support": 43
+    },
+    "षिं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.643,
+      "support": 14
+    },
+    "्हं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.875,
+      "support": 8
+    },
+    "ाशं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.817,
+      "support": 60
+    },
+    "तिं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.795,
+      "support": 112
+    },
+    "िनं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.829,
+      "support": 41
+    },
+    "्गं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.735,
+      "support": 68
+    },
+    "येव": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 15
+    },
+    "ूतं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.854,
+      "support": 41
+    },
+    "ुकः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 22
+    },
+    "ाधं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.875,
+      "support": 8
+    },
+    "ौघं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.833,
+      "support": 6
+    },
+    "यंः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 16
+    },
+    "तने": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 11
+    },
+    "धिं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.929,
+      "support": 28
+    },
+    "ाचः": {
+      "tag": "noun|v0|none",
+      "confidence": 0.929,
+      "support": 14
+    },
+    "नीं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.878,
+      "support": 74
+    },
+    "ेके": {
+      "tag": "noun|v7|none",
+      "confidence": 0.833,
+      "support": 6
+    },
+    "ाला": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 16
+    },
+    "घशः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "ेवं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.593,
+      "support": 86
+    },
+    "ारं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.932,
+      "support": 118
+    },
+    "िधं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.941,
+      "support": 17
+    },
+    "रीं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.919,
+      "support": 74
+    },
+    "िभं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "ोह": {
+      "tag": "verb|v0|Lit",
+      "confidence": 0.958,
+      "support": 24
+    },
+    "रोह": {
+      "tag": "verb|v0|Lit",
+      "confidence": 0.958,
+      "support": 24
+    },
+    "थां": {
+      "tag": "noun|v2|none",
+      "confidence": 0.821,
+      "support": 28
+    },
+    "धनं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.964,
+      "support": 28
+    },
+    "सीं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.692,
+      "support": 13
+    },
+    "ोधं": {
+      "tag": "noun|v1|none",
+      "confidence": 0.833,
+      "support": 12
+    },
+    "भां": {
+      "tag": "noun|v2|none",
+      "confidence": 0.444,
+      "support": 9
+    },
+    "ेमं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "थरे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "ाधे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "भये": {
+      "tag": "noun|v7|none",
+      "confidence": 0.8,
+      "support": 10
+    },
+    "खेन": {
+      "tag": "noun|v3|none",
+      "confidence": 1,
+      "support": 38
+    },
+    "खं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.773,
+      "support": 66
+    },
+    "ःखं": {
+      "tag": "noun|v0|none",
+      "confidence": 0.846,
+      "support": 13
+    },
+    "ुषु": {
+      "tag": "noun|v7|none",
+      "confidence": 0.731,
+      "support": 26
+    },
+    "रेव": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "ालं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.974,
+      "support": 38
+    },
+    "रणं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.509,
+      "support": 55
+    },
+    "रां": {
+      "tag": "noun|v2|none",
+      "confidence": 0.898,
+      "support": 59
+    },
+    "परं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.784,
+      "support": 51
+    },
+    "वयः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 12
+    },
+    "चं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.583,
+      "support": 24
+    },
+    "वचं": {
+      "tag": "noun|v0|none",
+      "confidence": 0.643,
+      "support": 14
+    },
+    "्षं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.846,
+      "support": 130
+    },
+    "रेः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 34
+    },
+    "िनि": {
+      "tag": "noun|v8|none",
+      "confidence": 0.714,
+      "support": 21
+    },
+    "ावं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 12
+    },
+    "ैव": {
+      "tag": "noun|v1|none",
+      "confidence": 0.875,
+      "support": 16
+    },
+    "यैव": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "्जे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "ुवं": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 0.643,
+      "support": 14
+    },
+    "्णं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.953,
+      "support": 107
+    },
+    "च्च": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 17
+    },
+    "ाहं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.736,
+      "support": 72
+    },
+    "ेयं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.95,
+      "support": 80
+    },
+    "ुमः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 15
+    },
+    "ापं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 48
+    },
+    "वशे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 22
+    },
+    "ैरं": {
+      "tag": "noun|v0|none",
+      "confidence": 0.8,
+      "support": 5
+    },
+    "इदं": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 36
+    },
+    "्ती": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "हसे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 11
+    },
+    "ातं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.971,
+      "support": 34
+    },
+    "यहं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.946,
+      "support": 37
+    },
+    "धां": {
+      "tag": "noun|v2|none",
+      "confidence": 0.971,
+      "support": 34
+    },
+    "नपि": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 13
+    },
+    "ावे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.786,
+      "support": 14
+    },
+    "ागे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 15
+    },
+    "्म्": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 18
+    },
+    "ढः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "जनं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.826,
+      "support": 23
+    },
+    "तय": {
+      "tag": "participle|v0|none",
+      "confidence": 1,
+      "support": 17
+    },
+    "्तय": {
+      "tag": "participle|v0|none",
+      "confidence": 1,
+      "support": 10
+    },
+    "पथं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.583,
+      "support": 12
+    },
+    "मयं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.8,
+      "support": 30
+    },
+    "णये": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "दरं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "घनं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "समं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.923,
+      "support": 13
+    },
+    "घे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "ससे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "बरे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.906,
+      "support": 32
+    },
+    "लां": {
+      "tag": "noun|v2|none",
+      "confidence": 0.953,
+      "support": 43
+    },
+    "ाणं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.902,
+      "support": 51
+    },
+    "जां": {
+      "tag": "noun|v2|none",
+      "confidence": 0.923,
+      "support": 13
+    },
+    "षयं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.955,
+      "support": 22
+    },
+    "दनं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.977,
+      "support": 43
+    },
+    "ुणं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.8,
+      "support": 35
+    },
+    "टिं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 22
+    },
+    "मिं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 11
+    },
+    "णीं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.966,
+      "support": 29
+    },
+    "ढं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.933,
+      "support": 15
+    },
+    "ृढं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "यीं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.938,
+      "support": 16
+    },
+    "रसं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "टां": {
+      "tag": "noun|v2|none",
+      "confidence": 0.846,
+      "support": 13
+    },
+    "मनि": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "ेषे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "ेनः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 21
+    },
+    "भने": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 14
+    },
+    "ाषे": {
+      "tag": "verb|v0|Lit",
+      "confidence": 0.81,
+      "support": 21
+    },
+    "्न्": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "ञ्च": {
+      "tag": "adjective|v0|none",
+      "confidence": 0.824,
+      "support": 17
+    },
+    "ीलं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.955,
+      "support": 22
+    },
+    "तमं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.789,
+      "support": 19
+    },
+    "्से": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 13
+    },
+    "ुणः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 40
+    },
+    "िये": {
+      "tag": "noun|v7|none",
+      "confidence": 0.96,
+      "support": 25
+    },
+    "नु": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 0.875,
+      "support": 16
+    },
+    "ननु": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 1,
+      "support": 14
+    },
+    "शु": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "ादे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.8,
+      "support": 5
+    },
+    "षसे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.711,
+      "support": 45
+    },
+    "ेही": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 73
+    },
+    "षमे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "रजे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.875,
+      "support": 8
+    },
+    "ुवः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 17
+    },
+    "िगः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "णी": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 13
+    },
+    "िणी": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "थसे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "चसि": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.913,
+      "support": 23
+    },
+    "जनी": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 19
+    },
+    "वरी": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 14
+    },
+    "पदं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.933,
+      "support": 15
+    },
+    "षया": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "यनं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.833,
+      "support": 12
+    },
+    "कं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.761,
+      "support": 188
+    },
+    "ेकं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.789,
+      "support": 19
+    },
+    "्ः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 61
+    },
+    "्दं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.966,
+      "support": 29
+    },
+    "त्ः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "येः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "िवं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.9,
+      "support": 30
+    },
+    "बरं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "रणः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "सरी": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "धुं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 19
+    },
+    "दति": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.966,
+      "support": 29
+    },
+    "गरो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "ाक": {
+      "tag": "verb|v0|Lit",
+      "confidence": 1,
+      "support": 11
+    },
+    "शाक": {
+      "tag": "verb|v0|Lit",
+      "confidence": 1,
+      "support": 11
+    },
+    "्जं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "करं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.875,
+      "support": 24
+    },
+    "ंशं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.8,
+      "support": 5
+    },
+    "शां": {
+      "tag": "noun|v2|none",
+      "confidence": 0.929,
+      "support": 14
+    },
+    "जयं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.923,
+      "support": 13
+    },
+    "म्ः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 42
+    },
+    "भेण": {
+      "tag": "noun|v3|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "यमः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 30
+    },
+    "ुजः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 54
+    },
+    "गनं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "मजे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.727,
+      "support": 11
+    },
+    "ैअः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "ादय": {
+      "tag": "participle|v0|none",
+      "confidence": 1,
+      "support": 13
+    },
+    "सलः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 19
+    },
+    "न्न": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 0.607,
+      "support": 28
+    },
+    "ेष": {
+      "tag": "pronoun|v0|none",
+      "confidence": 0.682,
+      "support": 22
+    },
+    "येष": {
+      "tag": "pronoun|v0|none",
+      "confidence": 0.789,
+      "support": 19
+    },
+    "णवे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.917,
+      "support": 12
+    },
+    "स्": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 16
+    },
+    "ुस्": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "यथे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "धरः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 33
+    },
+    "ञेन": {
+      "tag": "noun|v3|none",
+      "confidence": 0.545,
+      "support": 11
+    },
+    "ासय": {
+      "tag": "participle|v0|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "जतः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "चा": {
+      "tag": "noun|v3|none",
+      "confidence": 1,
+      "support": 48
+    },
+    "ाचा": {
+      "tag": "noun|v3|none",
+      "confidence": 1,
+      "support": 48
+    },
+    "जरः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 25
+    },
+    "िधः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 11
+    },
+    "वद्": {
+      "tag": "pronoun|v5|none",
+      "confidence": 0.469,
+      "support": 32
+    },
+    "जनो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "ृथा": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 1,
+      "support": 14
+    },
+    "रन्": {
+      "tag": "verb|v0|Lan",
+      "confidence": 0.5,
+      "support": 14
+    },
+    "य्य": {
+      "tag": "participle|v0|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "यतु": {
+      "tag": "verb|v0|Lot",
+      "confidence": 1,
+      "support": 23
+    },
+    "रि": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 89
+    },
+    "्रि": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "ोषं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.913,
+      "support": 23
+    },
+    "ोकं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.868,
+      "support": 38
+    },
+    "ेद्": {
+      "tag": "verb|v0|Vidhilin",
+      "confidence": 1,
+      "support": 6
+    },
+    "्खे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "धौ": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 11
+    },
+    "ह्": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 12
+    },
+    "चेन": {
+      "tag": "noun|v3|none",
+      "confidence": 0.909,
+      "support": 11
+    },
+    "किल": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 36
+    },
+    "षतु": {
+      "tag": "verb|v0|Lot",
+      "confidence": 1,
+      "support": 6
+    },
+    "हने": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "नदः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "नना": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 10
+    },
+    "ड्य": {
+      "tag": "participle|v0|none",
+      "confidence": 1,
+      "support": 14
+    },
+    "भेन": {
+      "tag": "noun|v3|none",
+      "confidence": 0.857,
+      "support": 14
+    },
+    "ष्ण": {
+      "tag": "adjective|v0|none",
+      "confidence": 1,
+      "support": 15
+    },
+    "िरि": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 68
+    },
+    "णय": {
+      "tag": "participle|v0|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "रणय": {
+      "tag": "participle|v0|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "नद": {
+      "tag": "adjective|v8|none",
+      "confidence": 1,
+      "support": 15
+    },
+    "ानद": {
+      "tag": "adjective|v8|none",
+      "confidence": 1,
+      "support": 15
+    },
+    "लि": {
+      "tag": "noun|v8|none",
+      "confidence": 1,
+      "support": 20
+    },
+    "िलि": {
+      "tag": "noun|v8|none",
+      "confidence": 1,
+      "support": 20
+    },
+    "्यु": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 16
+    },
+    "यदः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 11
+    },
+    "पथे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.846,
+      "support": 13
+    },
+    "शयो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "सखा": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 18
+    },
+    "सखे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 11
+    },
+    "ेमे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "ोशः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "चतः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "्सि": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.69,
+      "support": 29
+    },
+    "लये": {
+      "tag": "noun|v7|none",
+      "confidence": 0.882,
+      "support": 17
+    },
+    "ीमः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 13
+    },
+    "खी": {
+      "tag": "adjective|v1|none",
+      "confidence": 0.846,
+      "support": 13
+    },
+    "ुखी": {
+      "tag": "adjective|v1|none",
+      "confidence": 0.846,
+      "support": 13
+    },
+    "ृत्": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 0.667,
+      "support": 6
+    },
+    "षसि": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.947,
+      "support": 19
+    },
+    "नरा": {
+      "tag": "noun|v1|none",
+      "confidence": 0.768,
+      "support": 69
+    },
+    "ोजय": {
+      "tag": "participle|v0|none",
+      "confidence": 0.8,
+      "support": 5
+    },
+    "दीः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 16
+    },
+    "ुधः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 22
+    },
+    "ैति": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.9,
+      "support": 20
+    },
+    "कतः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "शेय": {
+      "tag": "participle|v0|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "मजा": {
+      "tag": "noun|v0|none",
+      "confidence": 0.947,
+      "support": 38
+    },
+    "िनो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 11
+    },
+    "भूय": {
+      "tag": "participle|v0|none",
+      "confidence": 0.923,
+      "support": 13
+    },
+    "ापि": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 1,
+      "support": 15
+    },
+    "दया": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "ूम्": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 24
+    },
+    "ाया": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 48
+    },
+    "पित": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 19
+    },
+    "यय": {
+      "tag": "participle|v0|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "्यय": {
+      "tag": "participle|v0|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "िमे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.6,
+      "support": 5
+    },
+    "ाथः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "भसि": {
+      "tag": "verb|v0|Lat",
+      "confidence": 0.917,
+      "support": 12
+    },
+    "ततं": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 0.769,
+      "support": 13
+    },
+    "खो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 12
+    },
+    "ुखो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "िलः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 18
+    },
+    "रमा": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "मीः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 10
+    },
+    "व्": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 12
+    },
+    "णशः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "ोपः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 12
+    },
+    "णवः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 10
+    },
+    "त्त": {
+      "tag": "adjective|v0|none",
+      "confidence": 1,
+      "support": 19
+    },
+    "ुहः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 19
+    },
+    "ददे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 15
+    },
+    "िमः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "ाणा": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 11
+    },
+    "ख्य": {
+      "tag": "participle|v0|none",
+      "confidence": 0.556,
+      "support": 9
+    },
+    "ातृ": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 15
+    },
+    "तसे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 12
+    },
+    "थमः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "ैलः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "जौ": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "ेहि": {
+      "tag": "noun|v8|none",
+      "confidence": 1,
+      "support": 32
+    },
+    "भा": {
+      "tag": "adjective|v0|none",
+      "confidence": 0.857,
+      "support": 14
+    },
+    "ुभा": {
+      "tag": "adjective|v0|none",
+      "confidence": 1,
+      "support": 12
+    },
+    "शति": {
+      "tag": "verb|v0|Lat",
+      "confidence": 1,
+      "support": 5
+    },
+    "ीये": {
+      "tag": "adjective|v7|none",
+      "confidence": 0.919,
+      "support": 62
+    },
+    "मेव": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 18
+    },
+    "्चः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 10
+    },
+    "नकी": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 31
+    },
+    "ृधे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 23
+    },
+    "चलः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 11
+    },
+    "कसः": {
+      "tag": "noun|v1|none",
+      "confidence": 0.878,
+      "support": 41
+    },
+    "ाव्": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "वमः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "वसि": {
+      "tag": "verb|v0|Lat",
+      "confidence": 1,
+      "support": 9
+    },
+    "ुणे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "जके": {
+      "tag": "noun|v1|none",
+      "confidence": 0.933,
+      "support": 15
+    },
+    "ून्": {
+      "tag": "noun|v2|none",
+      "confidence": 0.889,
+      "support": 9
+    },
+    "यमो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "रदे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "दवः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 11
+    },
+    "सहः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "बरः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "ोतु": {
+      "tag": "verb|v0|Lot",
+      "confidence": 0.833,
+      "support": 6
+    },
+    "बाः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "ेचय": {
+      "tag": "participle|v0|none",
+      "confidence": 0.857,
+      "support": 7
+    },
+    "ेगः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 24
+    },
+    "ाये": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 14
+    },
+    "ेदः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "ममः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "िने": {
+      "tag": "noun|v7|none",
+      "confidence": 0.917,
+      "support": 12
+    },
+    "शीं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "वहः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "ुखं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.923,
+      "support": 52
+    },
+    "गां": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 20
+    },
+    "गरं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.909,
+      "support": 22
+    },
+    "रमं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.864,
+      "support": 59
+    },
+    "वपि": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "ऽसौ": {
+      "tag": "pronoun|v0|none",
+      "confidence": 1,
+      "support": 33
+    },
+    "ञं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.577,
+      "support": 26
+    },
+    "्ञं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.577,
+      "support": 26
+    },
+    "ीतं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 17
+    },
+    "ूटे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "ेशं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.909,
+      "support": 33
+    },
+    "ेनं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.941,
+      "support": 17
+    },
+    "िन": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "दकं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "फलं": {
+      "tag": "noun|v0|none",
+      "confidence": 0.484,
+      "support": 31
+    },
+    "लयं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 13
+    },
+    "रहं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "यसं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 18
+    },
+    "रभे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.857,
+      "support": 7
+    },
+    "्पं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.933,
+      "support": 15
+    },
+    "ऽहं": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 70
+    },
+    "षीं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "ञां": {
+      "tag": "noun|v2|none",
+      "confidence": 0.844,
+      "support": 32
+    },
+    "्कं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "िह": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "कां": {
+      "tag": "noun|v2|none",
+      "confidence": 0.924,
+      "support": 92
+    },
+    "ीषु": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "ूपं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.94,
+      "support": 50
+    },
+    "इयं": {
+      "tag": "pronoun|v1|none",
+      "confidence": 1,
+      "support": 13
+    },
+    "ोयं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "निव": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "ऽयं": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 66
+    },
+    "गमं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "शनं": {
+      "tag": "noun|v0|none",
+      "confidence": 0.52,
+      "support": 25
+    },
+    "ययं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 12
+    },
+    "नरं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 13
+    },
+    "लीं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 21
+    },
+    "हां": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "दीं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 10
+    },
+    "िकं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.95,
+      "support": 20
+    },
+    "वणं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.972,
+      "support": 108
+    },
+    "रै": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "रिं": {
+      "tag": "noun|v1|none",
+      "confidence": 0.529,
+      "support": 34
+    },
+    "निं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.897,
+      "support": 29
+    },
+    "हतं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.6,
+      "support": 75
+    },
+    "भयं": {
+      "tag": "noun|v1|none",
+      "confidence": 0.897,
+      "support": 39
+    },
+    "ाचं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.857,
+      "support": 7
+    },
+    "्यै": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "हीं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 34
+    },
+    "ीनं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.818,
+      "support": 22
+    },
+    "धरं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "्शं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.9,
+      "support": 10
+    },
+    "तनं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.875,
+      "support": 8
+    },
+    "कीं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "ाकं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.923,
+      "support": 26
+    },
+    "ूंः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "्भं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 17
+    },
+    "ऽनघ": {
+      "tag": "adjective|v8|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "ऽसि": {
+      "tag": "verb|v0|Lat",
+      "confidence": 1,
+      "support": 38
+    },
+    "ुदं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.857,
+      "support": 7
+    },
+    "नुं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "वंः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "रपि": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "वतं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.923,
+      "support": 13
+    },
+    "ागं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 12
+    },
+    "ीवं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.957,
+      "support": 47
+    },
+    "ेहं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 10
+    },
+    "मतं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "ृदो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "षमं": {
+      "tag": "adjective|v0|none",
+      "confidence": 0.8,
+      "support": 5
+    },
+    "लेः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 13
+    },
+    "पां": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 13
+    },
+    "दयं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.95,
+      "support": 20
+    },
+    "भवं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.833,
+      "support": 6
+    },
+    "्वो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "ान": {
+      "tag": "verb|v0|Lit",
+      "confidence": 0.903,
+      "support": 31
+    },
+    "िणं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.905,
+      "support": 21
+    },
+    "वकं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "तम": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 14
+    },
+    "्तम": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 14
+    },
+    "ऽपि": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 91
+    },
+    "सल": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "्सल": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "ुभं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 15
+    },
+    "थिं": {
+      "tag": "noun|v1|none",
+      "confidence": 0.889,
+      "support": 9
+    },
+    "ूनं": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 0.929,
+      "support": 14
+    },
+    "रभं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.867,
+      "support": 15
+    },
+    "थमं": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "लनं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "खरो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "लहः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "गीं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.833,
+      "support": 6
+    },
+    "वसं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 12
+    },
+    "तकः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 30
+    },
+    "चले": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "धतः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "थ्य": {
+      "tag": "participle|v0|none",
+      "confidence": 1,
+      "support": 15
+    },
+    "दरे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "रुण": {
+      "tag": "adjective|v0|none",
+      "confidence": 1,
+      "support": 16
+    },
+    "डे": {
+      "tag": "noun|v1|none",
+      "confidence": 0.918,
+      "support": 61
+    },
+    "्डे": {
+      "tag": "noun|v1|none",
+      "confidence": 0.918,
+      "support": 61
+    },
+    "रयो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 41
+    },
+    "छदः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "वलः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "ैलो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "ृगः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 11
+    },
+    "डलः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "गी": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "तथः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "पोः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 13
+    },
+    "ेघः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "ाटे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.917,
+      "support": 12
+    },
+    "िघः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "घान": {
+      "tag": "verb|v0|Lit",
+      "confidence": 0.933,
+      "support": 30
+    },
+    "यसा": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 12
+    },
+    "ंहः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "धम": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "ाधम": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "िप": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "धिप": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "खरे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 19
+    },
+    "ोरः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 12
+    },
+    "ृगो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 10
+    },
+    "षण": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 12
+    },
+    "ीषण": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 11
+    },
+    "ृदा": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "षकः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "्णो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 33
+    },
+    "शतः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "भयः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "डके": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "्था": {
+      "tag": "noun|v1|none",
+      "confidence": 0.857,
+      "support": 7
+    },
+    "ब्य": {
+      "tag": "participle|v0|none",
+      "confidence": 0.867,
+      "support": 15
+    },
+    "गदः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 52
+    },
+    "गणे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "धमः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "ंधः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "कपि": {
+      "tag": "noun|v0|none",
+      "confidence": 1,
+      "support": 44
+    },
+    "यथः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "पेः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 14
+    },
+    "षमः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "डले": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "ितौ": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 17
+    },
+    "्धौ": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "थपः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 39
+    },
+    "ीवे": {
+      "tag": "noun|v1|none",
+      "confidence": 0.692,
+      "support": 13
+    },
+    "गदे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "गजो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "गभः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "यौः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "नलः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 16
+    },
+    "णीः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "ानी": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "कपे": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 10
+    },
+    "ैकः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "ढाः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "घने": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "भसः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "शये": {
+      "tag": "noun|v7|none",
+      "confidence": 0.857,
+      "support": 7
+    },
+    "जलं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.875,
+      "support": 8
+    },
+    "बे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.667,
+      "support": 6
+    },
+    "्बे": {
+      "tag": "noun|v7|none",
+      "confidence": 0.6,
+      "support": 5
+    },
+    "ेगं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.839,
+      "support": 31
+    },
+    "परि": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "षसं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.926,
+      "support": 27
+    },
+    "जवः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "पुं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "दहं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "गशः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "नमो": {
+      "tag": "indeclinable|v0|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "कटः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "्ना": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "ुजं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.778,
+      "support": 9
+    },
+    "वधं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.913,
+      "support": 23
+    },
+    "चरं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.833,
+      "support": 6
+    },
+    "िंः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 21
+    },
+    "ाथं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "िषं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 10
+    },
+    "डं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.667,
+      "support": 9
+    },
+    "ेतं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "पकं": {
+      "tag": "noun|v0|none",
+      "confidence": 0.958,
+      "support": 24
+    },
+    "ैलं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "खां": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "ैकं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "शयं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "पिं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "्गी": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "गदो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "ूं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.857,
+      "support": 7
+    },
+    "मूं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.8,
+      "support": 5
+    },
+    "ंसं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "वशं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.52,
+      "support": 25
+    },
+    "ढुं": {
+      "tag": "verb|v0|none",
+      "confidence": 0.8,
+      "support": 5
+    },
+    "णुं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "ीमो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "शन": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "्भः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 20
+    },
+    "इमं": {
+      "tag": "pronoun|v2|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "ूरं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 11
+    },
+    "णिं": {
+      "tag": "noun|v1|none",
+      "confidence": 0.611,
+      "support": 18
+    },
+    "िधौ": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "ुधं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "ीकं": {
+      "tag": "noun|v1|none",
+      "confidence": 0.538,
+      "support": 13
+    },
+    "ीमं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 24
+    },
+    "िघं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 13
+    },
+    "नदं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "ुकं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "तदः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 11
+    },
+    "णवं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.8,
+      "support": 5
+    },
+    "षणो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "रयं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.917,
+      "support": 12
+    },
+    "विव": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "्डं": {
+      "tag": "noun|v1|none",
+      "confidence": 0.6,
+      "support": 5
+    },
+    "गदं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.893,
+      "support": 28
+    },
+    "नतं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.8,
+      "support": 5
+    },
+    "खरं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "नैव": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "ींः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 13
+    },
+    "मंः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "िहः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "ेले": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "ैले": {
+      "tag": "noun|v7|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "ोरो": {
+      "tag": "adjective|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "नलं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "ेणं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 9
+    },
+    "रुं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.882,
+      "support": 17
+    },
+    "ञया": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "वलं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "पनं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "सलं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "दयो": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "जंः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "यणे": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 57
+    },
+    "यमं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 6
+    },
+    "तकौ": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "तलं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 8
+    },
+    "शरं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 10
+    },
+    "हरं": {
+      "tag": "noun|v2|none",
+      "confidence": 0.8,
+      "support": 5
+    },
+    "धनि": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "मगः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "ंशः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    },
+    "चयं": {
+      "tag": "noun|v2|none",
+      "confidence": 1,
+      "support": 7
+    },
+    "यणं": {
+      "tag": "noun|v1|none",
+      "confidence": 0.571,
+      "support": 7
+    },
+    "यगः": {
+      "tag": "noun|v1|none",
+      "confidence": 1,
+      "support": 5
+    }
+  }
+}

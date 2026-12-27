@@ -1,0 +1,114 @@
+{
+  "generatedAt": "2026-12-16T09:48:50.555Z",
+  "totalUniqueCoordinates": 22681,
+  "en": {
+    "VERIFIED": 57,
+    "NEEDS_REVIEW": 23,
+    "PENDING": 22601
+  },
+  "te": {
+    "VERIFIED": 57,
+    "NEEDS_REVIEW": 23,
+    "PENDING": 22601
+  },
+  "perKanda": {
+    "1": {
+      "kandaName": "Bala Kanda",
+      "uniqueCoordinates": 2173,
+      "en": {
+        "VERIFIED": 9,
+        "NEEDS_REVIEW": 2,
+        "PENDING": 2162
+      },
+      "te": {
+        "VERIFIED": 9,
+        "NEEDS_REVIEW": 2,
+        "PENDING": 2162
+      }
+    },
+    "2": {
+      "kandaName": "Ayodhya Kanda",
+      "uniqueCoordinates": 4307,
+      "en": {
+        "VERIFIED": 15,
+        "NEEDS_REVIEW": 5,
+        "PENDING": 4287
+      },
+      "te": {
+        "VERIFIED": 15,
+        "NEEDS_REVIEW": 5,
+        "PENDING": 4287
+      }
+    },
+    "3": {
+      "kandaName": "Aranya Kanda",
+      "uniqueCoordinates": 2421,
+      "en": {
+        "VERIFIED": 11,
+        "NEEDS_REVIEW": 0,
+        "PENDING": 2410
+      },
+      "te": {
+        "VERIFIED": 11,
+        "NEEDS_REVIEW": 0,
+        "PENDING": 2410
+      }
+    },
+    "4": {
+      "kandaName": "Kishkindha Kanda",
+      "uniqueCoordinates": 2334,
+      "en": {
+        "VERIFIED": 8,
+        "NEEDS_REVIEW": 5,
+        "PENDING": 2321
+      },
+      "te": {
+        "VERIFIED": 8,
+        "NEEDS_REVIEW": 5,
+        "PENDING": 2321
+      }
+    },
+    "5": {
+      "kandaName": "Sundara Kanda",
+      "uniqueCoordinates": 2810,
+      "en": {
+        "VERIFIED": 7,
+        "NEEDS_REVIEW": 4,
+        "PENDING": 2799
+      },
+      "te": {
+        "VERIFIED": 7,
+        "NEEDS_REVIEW": 4,
+        "PENDING": 2799
+      }
+    },
+    "6": {
+      "kandaName": "Yuddha Kanda",
+      "uniqueCoordinates": 5173,
+      "en": {
+        "VERIFIED": 6,
+        "NEEDS_REVIEW": 1,
+        "PENDING": 5166
+      },
+      "te": {
+        "VERIFIED": 6,
+        "NEEDS_REVIEW": 1,
+        "PENDING": 5166
+      }
+    },
+    "7": {
+      "kandaName": "Uttara Kanda",
+      "uniqueCoordinates": 3463,
+      "en": {
+        "VERIFIED": 1,
+        "NEEDS_REVIEW": 6,
+        "PENDING": 3456
+      },
+      "te": {
+        "VERIFIED": 1,
+        "NEEDS_REVIEW": 6,
+        "PENDING": 3456
+      }
+    }
+  }
+}

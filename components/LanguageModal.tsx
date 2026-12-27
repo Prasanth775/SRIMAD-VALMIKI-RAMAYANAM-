@@ -56,7 +56,7 @@ export const LanguageModal: React.FC<LanguageModalProps> = ({ open, onClose }) =
       aria-label={t("langModal.title")}
       className="fixed inset-0 z-50 bg-maroon-950/45 backdrop-blur-xs flex items-center justify-center p-4 transition-opacity"
     >
-      <div className="max-w-2xl w-full rounded-3xl bg-[#FFFDF7] dark:bg-[#1E1613] border-2 border-[#B89550]/70 shadow-2xl overflow-hidden flex flex-col max-h-[88vh]">
+      <div className="max-w-2xl w-full rounded-3xl bg-[#FFFDF7] dark:bg-[#1E1613] border-2 border-[#B89550]/70 shadow-2xl overflow-hidden flex flex-col max-h-[90dvh]">
         {/* Header */}
         <div className="px-6 py-5 bg-[#FAF5E9] dark:bg-[#261B17] border-b border-[#B89550]/35 flex items-start justify-between gap-4">
           <div className="flex items-start gap-3">

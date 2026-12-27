@@ -34,8 +34,8 @@ describe("Seven-Kanda English & Telugu Translation Batch Pipeline & Completion A
     expect(audit.A_originalSourceRecordCounts.totalRawRecords).toBe(22742);
     expect(audit.B_uniqueCanonicalCoordinateCount.totalUniqueCoordinates).toBe(22681);
     expect(audit.M_sha256Comparison.allSevenMatchBaseline).toBe(true);
-    expect(audit.F_approvedTranslationCounts.englishApproved).toBe(56);
-    expect(audit.F_approvedTranslationCounts.teluguApproved).toBe(56);
+    expect(audit.F_approvedTranslationCounts.englishApproved).toBe(57);
+    expect(audit.F_approvedTranslationCounts.teluguApproved).toBe(57);
     expect(audit.H_unavailableTranslationCounts.englishUnavailable).toBeGreaterThan(22000);
     expect(fs.existsSync(path.join(process.cwd(), "reports", "seven_kanda_translation_audit.json"))).toBe(true);
     expect(fs.existsSync(path.join(process.cwd(), "reports", "seven_kanda_translation_audit.md"))).toBe(true);
@@ -133,16 +133,21 @@ describe("Seven-Kanda English & Telugu Translation Batch Pipeline & Completion A
     }
   }, 30000);
 
-  it("integrates bilingual English & Telugu translation panels and status badges in ShlokaDetailClient", () => {
+  it("integrates Translation tab and header English / తెలుగు script selector in ShlokaDetailClient", () => {
     const src = fs.readFileSync(
       path.join(process.cwd(), "components", "ShlokaDetailClient.tsx"),
       "utf-8"
     );
-    expect(src).toContain("shloka-bilingual-panels");
-    expect(src).toContain("shloka-${bLang}-panel");
-    expect(src).toContain("translate-en-btn");
-    expect(src).toContain("translate-te-btn");
-    expect(src).toContain("onDemandResults");
-    expect(src).toContain('t("daily.translationUnavailable")');
+    const displaySrc = fs.readFileSync(
+      path.join(process.cwd(), "components", "SanskritThreeScriptDisplay.tsx"),
+      "utf-8"
+    );
+    expect(src).toContain("SanskritThreeScriptDisplay");
+    expect(src).toContain("shloka-translation-tab");
+    expect(src).toContain("shloka-script-lang-en");
+    expect(src).toContain("shloka-script-lang-te");
+    expect(displaySrc).toContain("shloka-script-devanagari");
+    expect(displaySrc).toContain("activeScript !== null");
+    expect(displaySrc).not.toContain("Shloka Translation");
   });
 });

@@ -1,6 +1,9 @@
 import { getCorpusData } from "../grounding/source-verifier";
 import { getVerifiedIncidentLayer } from "../phase2/incident-understanding";
 import { devanagariToIAST } from "../phase3/iast";
+import { getUploadedKandaIndexes, getUploadedSargaShlokas } from "./uploaded-ramayana-dataset";
+import { findVerifiedTeluguForUploadedShloka } from "./verified-telugu-lookup";
+import { getSargaDescription } from "./sarga-descriptions";
 
 export interface KandaMetadata {
   kandaNumber: number;
@@ -20,11 +23,13 @@ export interface SargaSummary {
   kandaSlug: string;
   sargaNumber: number;
   title: string | null;
+  description: string;
   shlokaCount: number;
 }
 
 export interface ExplorerShlokaItem {
   index: number;
+  stableId?: string;
   recordId: string;
   kandaNumber: number;
   kandaName: string;
@@ -32,10 +37,21 @@ export interface ExplorerShlokaItem {
   shlokaNumber: number;
   originalSanskrit: string;
   iast: string;
+  transliteration?: string | null;
+  sourceTranslation?: string | null;
+  sourceExplanation?: string | null;
+  sourceComments?: string | null;
+  canonicalMatched?: boolean;
+  matchStatusLabel?: "Canonical Matched" | "Uploaded Source (Pending Match)";
   englishTranslation: string;
   englishAvailable: boolean;
   teluguTranslation: string;
   teluguAvailable: boolean;
+  teluguExplanation?: string | null;
+  teluguSourceProvenance?: string | null;
+  teluguAuthoringStatus?: string | null;
+  teluguMeaningMatchType?: string | null;
+  teluguPartialCoverageNote?: string | null;
 }
 
 export interface CorpusCoverageStats {
@@ -118,7 +134,7 @@ const KANDA_DEFS: Array<Omit<KandaMetadata, "sargaCount" | "shlokaCount">> = [
     sanskritName: "उत्तरकाण्डम्",
     teluguName: "ఉత్తరకాండ",
     description:
-      "The Final Book — Rama's reign of dharma (Rama Rajya), Lava and Kusha singing the Ramayana in Ayodhya, and the closing chapters of the epic.",
+      "The Book of Uttara — Rama's reign of dharma (Rama Rajya), Lava and Kusha singing the Ramayana in Ayodhya, and the closing chapters of the epic.",
   },
 ];
 
@@ -211,6 +227,7 @@ function ensureCanonicalCountsIndex(): {
   }
 
   const transMap = getVerifiedTranslationIndex();
+  const uploadedIndexes = getUploadedKandaIndexes();
   const sargasByKanda = new Map<number, SargaSummary[]>();
   const kandas: KandaMetadata[] = [];
 
@@ -220,52 +237,40 @@ function ensureCanonicalCountsIndex(): {
   let englishAvailableCount = 0;
   let teluguAvailableCount = 0;
 
+  transMap.forEach((entry) => {
+    if (entry.te) teluguAvailableCount++;
+  });
+
   for (const def of KANDA_DEFS) {
-    const verses = getCorpusData(def.fileName);
-    const sargaCounts = new Map<number, number>();
-    const sargaOrder: number[] = [];
-
-    for (const v of verses) {
-      const sNum = Number(v.sarg);
-      if (Number.isFinite(sNum)) {
-        if (!sargaCounts.has(sNum)) {
-          sargaCounts.set(sNum, 0);
-          sargaOrder.push(sNum);
-        }
-        sargaCounts.set(sNum, (sargaCounts.get(sNum) || 0) + 1);
-      }
-
-      if (typeof v.text === "string" && v.text.trim()) sanskritAvailableCount++;
-      const t = transMap.get(`${def.kandaNumber}.${v.sarg}.${v.shloka}`);
-      if (t?.en) englishAvailableCount++;
-      if (t?.te) teluguAvailableCount++;
-    }
-
-    const sargas: SargaSummary[] = sargaOrder.map((sNum) => ({
+    const uploaded = uploadedIndexes.find((u) => u.kandaNumber === def.kandaNumber);
+    const sargas: SargaSummary[] = (uploaded?.sargas || []).map((s) => ({
       kandaNumber: def.kandaNumber,
       kandaName: def.name,
       kandaSlug: def.slug,
-      sargaNumber: sNum,
-      title: null, // Original 7 Kanda JSONs store { kaanda, sarg, shloka, text } without Sarga titles
-      shlokaCount: sargaCounts.get(sNum) || 0,
+      sargaNumber: s.sargaNumber,
+      title: null,
+      description: getSargaDescription(def.kandaNumber, s.sargaNumber),
+      shlokaCount: s.shlokaCount,
     }));
 
     sargasByKanda.set(def.kandaNumber, sargas);
 
     const kandaMeta: KandaMetadata = {
       ...def,
-      sargaCount: sargas.length,
-      shlokaCount: verses.length,
+      sargaCount: uploaded?.sargaCount ?? sargas.length,
+      shlokaCount: uploaded?.shlokaCount ?? 0,
     };
     kandas.push(kandaMeta);
     totalSargas += kandaMeta.sargaCount;
     totalShlokas += kandaMeta.shlokaCount;
+    sanskritAvailableCount += uploaded?.shlokaCount ?? 0;
+    englishAvailableCount += uploaded?.withExplanationCount ?? uploaded?.withTranslationCount ?? 0;
   }
 
   cachedSargasByKanda = sargasByKanda;
   cachedCorpusStats = {
-    dataDirectory: "data/ValmikiRamayana",
-    files: KANDA_DEFS.map((k) => k.fileName),
+    dataDirectory: "data/translations/Valmiki_Ramayan_Dataset-main/data",
+    files: uploadedIndexes.map((u) => u.kandaFileName),
     totalSargas,
     totalShlokas,
     sanskritAvailableCount,
@@ -312,6 +317,7 @@ export function getSargaDetail(
 ): {
   kanda: KandaMetadata;
   sargaNumber: number;
+  sargaDescription: string;
   shlokas: ExplorerShlokaItem[];
   prevSarga: number | null;
   nextSarga: number | null;
@@ -323,33 +329,51 @@ export function getSargaDetail(
   const sargaIdx = sargas.findIndex((s) => s.sargaNumber === sargaNumber);
   if (sargaIdx === -1) return null;
 
-  const verses = getCorpusData(kanda.fileName).filter((v) => Number(v.sarg) === sargaNumber);
-  const transMap = getVerifiedTranslationIndex();
+  const uploadedShlokas = getUploadedSargaShlokas(kanda.kandaNumber, sargaNumber);
+  if (!uploadedShlokas) return null;
 
-  const shlokas: ExplorerShlokaItem[] = verses.map((v, idx) => {
-    const key = `${kanda.kandaNumber}.${v.sarg}.${v.shloka}`;
-    const trans = transMap.get(key);
-    const en = trans?.en || "";
-    const te = trans?.te || "";
+  const shlokas: ExplorerShlokaItem[] = uploadedShlokas.map((item) => {
+    const matchedTe = findVerifiedTeluguForUploadedShloka(
+      item.kandaNumber,
+      item.sargaNumber,
+      item.shlokaNumber,
+      item.shlokaText
+    );
+    const te = matchedTe?.teluguTranslation || "";
+    const enFallback =
+      item.explanation || item.translation || "English translation unavailable in the local source.";
     return {
-      index: idx,
-      recordId: key,
-      kandaNumber: kanda.kandaNumber,
-      kandaName: kanda.name,
-      sargaNumber: Number(v.sarg),
-      shlokaNumber: Number(v.shloka),
-      originalSanskrit: v.text,
-      iast: devanagariToIAST(v.text),
-      englishTranslation: en || "English translation unavailable in the local source.",
-      englishAvailable: Boolean(en),
-      teluguTranslation: te || "Telugu translation unavailable in the local source.",
+      index: item.index,
+      stableId: item.stableId,
+      recordId: item.recordId,
+      kandaNumber: item.kandaNumber,
+      kandaName: item.kandaName,
+      sargaNumber: item.sargaNumber,
+      shlokaNumber: item.shlokaNumber,
+      originalSanskrit: item.shlokaText,
+      iast: item.transliteration || devanagariToIAST(item.shlokaText),
+      transliteration: item.transliteration,
+      sourceTranslation: item.translation,
+      sourceExplanation: item.explanation,
+      sourceComments: item.comments,
+      canonicalMatched: item.canonicalMatched,
+      matchStatusLabel: item.matchStatusLabel,
+      englishTranslation: enFallback,
+      englishAvailable: Boolean(item.explanation || item.translation),
+      teluguTranslation: te || "తెలుగు అర్థం అందుబాటులో లేదు",
       teluguAvailable: Boolean(te),
+      teluguExplanation: matchedTe?.teluguExplanation || null,
+      teluguSourceProvenance: matchedTe?.provenance || null,
+      teluguAuthoringStatus: matchedTe?.authoringStatus || null,
+      teluguMeaningMatchType: matchedTe?.matchType || null,
+      teluguPartialCoverageNote: matchedTe?.partialCoverageNote || null,
     };
   });
 
   return {
     kanda,
     sargaNumber,
+    sargaDescription: getSargaDescription(kanda.kandaNumber, sargaNumber),
     shlokas,
     prevSarga: sargaIdx > 0 ? sargas[sargaIdx - 1].sargaNumber : null,
     nextSarga: sargaIdx < sargas.length - 1 ? sargas[sargaIdx + 1].sargaNumber : null,

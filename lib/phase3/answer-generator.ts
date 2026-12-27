@@ -31,6 +31,7 @@ import { devanagariToIAST } from "./iast";
 import { selectTopRelevantShlokasForIncident } from "./relevant-shlokas";
 import { validatePhase3Response } from "./response-validator";
 import { matchFactualQuestion } from "../knowledge/factual-knowledge-base";
+import { buildDefaultStoriesFallback } from "./default-stories";
 
 const NO_MATCH_MESSAGE =
   "I could not verify a directly relevant incident in the available seven Kandas of Valmiki Ramayana for this specific situation.";
@@ -499,11 +500,14 @@ function buildFinalGuidance(
     situationalSuggestions.push("Balance your duty toward dependents with calm communication and sustainable personal boundaries.");
   }
 
+  const shownStepsNorm = new Set(incidentSteps.map((s) => s.trim().toLowerCase()));
+  const distinctSituational = situationalSuggestions.filter(
+    (s) => !shownStepsNorm.has(s.trim().toLowerCase())
+  );
   const modernPracticalSuggestions = Array.from(
     new Set([
-      ...incidentSteps.slice(0, 3),
-      ...situationalSuggestions,
-      ...(incidentSteps.length === 0 && situationalSuggestions.length === 0
+      ...distinctSituational,
+      ...(distinctSituational.length === 0
         ? ["Reflect on the verified Ramayana principle above and apply one calm, ethical step to your immediate situation."]
         : []),
     ])
@@ -666,15 +670,11 @@ export function generatePhase3Answer(
     }
   }
 
-  // Out-of-domain or no incident passed relevance & verification -> honest abstention
+  // Out-of-domain or no incident passed relevance & verification -> 3 default Ramayana stories + separate practical guidance
   if (p2.status === "OUT_OF_DOMAIN" || p2.status === "ABSTAINED" || p2.selectedIncidents.length === 0) {
     const abstentionCat =
       p2.abstentionCategory ||
       (p2.status === "OUT_OF_DOMAIN" ? "OUT_OF_DOMAIN" : "NO_MATCH");
-    const msg =
-      abstentionCat === "NOT_FOUND_IN_VALMIKI_SOURCE" && p2.abstentionReason
-        ? p2.abstentionReason
-        : NO_MATCH_MESSAGE;
     return {
       responseType: "NO_MATCH",
       abstentionCategory: abstentionCat,
@@ -685,7 +685,8 @@ export function generatePhase3Answer(
       explainTheConnection: [],
       bestMatch: null,
       finalGuidance: null,
-      noMatchMessage: msg,
+      noMatchMessage: undefined,
+      defaultStoriesFallback: buildDefaultStoriesFallback(),
       generalGuidanceFallback: buildGeneralGuidanceFallback(rawQuery, understood, abstentionCat),
     };
   }
@@ -737,7 +738,8 @@ export function generatePhase3Answer(
       explainTheConnection: [],
       bestMatch: null,
       finalGuidance: null,
-      noMatchMessage: NO_MATCH_MESSAGE,
+      noMatchMessage: undefined,
+      defaultStoriesFallback: buildDefaultStoriesFallback(),
       generalGuidanceFallback: buildGeneralGuidanceFallback(rawQuery, understood, "NO_MATCH"),
       validationReport: { passed: false, checks: validation.checks, issues: validation.issues },
     };

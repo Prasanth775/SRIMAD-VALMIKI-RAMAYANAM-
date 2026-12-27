@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "generatorVersion": "master-mission-v1",
+  "generatedAt": "2026-12-17T07:17:59.907Z",
+  "elapsedMs": 6537,
+  "totalShlokas": 22681,
+  "unrecoverableCount": 0,
+  "englishCounts": {
+    "COMPLETE_VERIFIED": 54,
+    "COMPLETE_HIGH_CONFIDENCE": 8,
+    "COMPLETE_REVIEW_REQUIRED": 169,
+    "THEMATIC": 6303,
+    "PARTIAL": 10918,
+    "LEXICAL_FRAGMENT": 3175,
+    "INSUFFICIENT_EVIDENCE": 2054
+  },
+  "teluguCounts": {
+    "COMPLETE_VERIFIED": 73,
+    "COMPLETE_HIGH_CONFIDENCE": 7,
+    "COMPLETE_REVIEW_REQUIRED": 158,
+    "THEMATIC": 5564,
+    "PARTIAL": 12018,
+    "LEXICAL_FRAGMENT": 2744,
+    "INSUFFICIENT_EVIDENCE": 2117
+  },
+  "englishMeaningfulCount": 20627,
+  "teluguMeaningfulCount": 20564
+}

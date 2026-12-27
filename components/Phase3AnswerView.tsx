@@ -1,7 +1,8 @@
 "use client";
 
 import React, { useState, useEffect, useMemo } from "react";
-import { Phase3Answer } from "@/lib/phase3/types";
+import { SanskritThreeScriptDisplay } from "@/components/SanskritThreeScriptDisplay";
+import { Phase3Answer, Phase3IncidentCard } from "@/lib/phase3/types";
 import { useI18n } from "@/lib/i18n/I18nContext";
 import {
   AVAILABLE_UI_LANGUAGES,
@@ -9,7 +10,10 @@ import {
   getLanguageOption,
   resolveAvailableUILanguage,
 } from "@/lib/i18n/languages";
-import { resolveLocalAnswerTranslation } from "@/lib/translation/answerTranslator";
+import type {
+  LocalAnswerTranslationResult,
+  resolveLocalAnswerTranslation as ResolveFn,
+} from "@/lib/translation/answerTranslator";
 import {
   BookOpen,
   HelpCircle,
@@ -57,10 +61,143 @@ export const Phase3AnswerView: React.FC<Phase3AnswerViewProps> = ({
     setInternalAnswerLang(resolveAvailableUILanguage(globalLanguage));
   }, [globalLanguage]);
 
-  const localTranslation = useMemo(
-    () => resolveLocalAnswerTranslation(phase3, answerLang, originalQuestion),
-    [phase3, answerLang, originalQuestion]
-  );
+  const effectivePhase3 = useMemo<Phase3Answer>(() => {
+    if (
+      (phase3.responseType === "NO_MATCH" || phase3.relevantIncidents.length === 0) &&
+      phase3.defaultStoriesFallback?.stories?.length
+    ) {
+      const stories = phase3.defaultStoriesFallback.stories;
+      const mappedIncidents: Phase3IncidentCard[] = stories.map((story) => ({
+        rank: story.rank,
+        incidentId: story.incidentId,
+        incidentTitle: story.titleEn,
+        kandaName: story.kandaName,
+        sargaNumber: story.sargaNumber,
+        exactShlokaRef: story.exactShlokaRef,
+        relevanceClassification: "THEMATIC_MATCH" as Phase3IncidentCard["relevanceClassification"],
+        contextualScore: 1,
+        verificationStatus: "Verified against local corpus" as Phase3IncidentCard["verificationStatus"],
+        whatActuallyHappened: story.narrativeEn,
+        completeRelevantStory: story.narrativeEn,
+        charactersInvolved: [],
+        backgroundContext: "",
+        importantActionsAndDecisions: [],
+        consequencesAndOutcome: "",
+        originalSanskritShloka: story.originalSanskritShloka,
+        englishMeaning: story.englishMeaning,
+        englishMeaningStatus: story.englishMeaning
+          ? "Available (Verified)"
+          : "Unavailable in local source",
+        teluguMeaning: story.teluguMeaning,
+        teluguMeaningStatus: story.teluguMeaning
+          ? "Available (Verified)"
+          : "Unavailable in local source",
+        scripturalPrinciple: story.lifeLessonEn,
+        connectionToUserSituation: "",
+        practicalLifeLesson: story.lifeLessonEn,
+        practicalSolutionGuidance: {
+          scripturalPrinciple: story.lifeLessonEn,
+          modernPracticalSteps: [],
+          limitationNote: "",
+        },
+        modernPracticalSteps: [],
+        limitationsOfComparison: [],
+      }));
+
+      return {
+        ...phase3,
+        responseType: "GUIDANCE",
+        relevantIncidents: mappedIncidents,
+        finalGuidance: phase3.generalGuidanceFallback
+          ? {
+              scripturalBasis: stories[0]?.lifeLessonEn || "",
+              modernPracticalSuggestions: phase3.generalGuidanceFallback.steps,
+              separationNotice: phase3.generalGuidanceFallback.notice,
+              mostImportantLesson: stories[0]?.lifeLessonEn || "",
+              strongestMatchAndWhy: "",
+              combinedLimitations: [],
+              teluguSummary: stories[0]?.lifeLessonTe || "",
+            }
+          : phase3.finalGuidance,
+      };
+    }
+    return phase3;
+  }, [phase3]);
+
+  const [translatorFn, setTranslatorFn] = useState<typeof ResolveFn | null>(null);
+
+  useEffect(() => {
+    if (answerLang === "en" || translatorFn) return;
+    let active = true;
+    import("@/lib/translation/answerTranslator").then((mod) => {
+      if (active) setTranslatorFn(() => mod.resolveLocalAnswerTranslation);
+    });
+    return () => {
+      active = false;
+    };
+  }, [answerLang, translatorFn]);
+
+  const localTranslation = useMemo<LocalAnswerTranslationResult>(() => {
+    if (answerLang !== "en" && translatorFn) {
+      return translatorFn(effectivePhase3, answerLang, originalQuestion);
+    }
+    return {
+      targetLanguage: "en",
+      isFullyTranslatedLocally: true,
+      hasVerifiedTeluguMeanings: true,
+      originalQuestion,
+      incidents: effectivePhase3.relevantIncidents.map((inc) => {
+        const principle = inc.practicalSolutionGuidance?.scripturalPrinciple || "";
+        const lim = inc.practicalSolutionGuidance?.limitationNote || "";
+        const steps = inc.practicalSolutionGuidance?.modernPracticalSteps || [];
+        return {
+          incidentId: inc.incidentId,
+          incidentTitle: inc.incidentTitle,
+          completeRelevantStory: inc.completeRelevantStory || inc.whatActuallyHappened,
+          shlokaMeaning: inc.englishMeaning || "",
+          shlokaMeaningAvailableInTarget: Boolean(inc.englishMeaning?.trim()),
+          shlokaMeaningIsVerifiedSource: inc.englishMeaningStatus === "Available (Verified)",
+          scripturalPrinciple: principle,
+          modernPracticalSteps: steps,
+          limitationNote: lim,
+          fieldAvailability: {
+            incidentTitle: "verified",
+            story: "verified",
+            shlokaMeaning: inc.englishMeaning?.trim() ? "verified" : "unavailable",
+            scripturalPrinciple: principle ? "verified" : "unavailable",
+            modernPracticalSteps: steps.length > 0 ? "verified" : "unavailable",
+            limitationNote: lim ? "verified" : "unavailable",
+          },
+        };
+      }),
+      finalGuidance: effectivePhase3.finalGuidance
+        ? {
+            mostImportantLesson: effectivePhase3.finalGuidance.mostImportantLesson || "",
+            modernPracticalSuggestions:
+              effectivePhase3.finalGuidance.modernPracticalSuggestions || [],
+            combinedLimitations: effectivePhase3.finalGuidance.combinedLimitations || [],
+            separationNotice: effectivePhase3.finalGuidance.separationNotice || "",
+            teluguSummary: effectivePhase3.finalGuidance.teluguSummary || "",
+            availability: {
+              mostImportantLesson: effectivePhase3.finalGuidance.mostImportantLesson
+                ? "verified"
+                : "unavailable",
+              modernPracticalSuggestions:
+                (effectivePhase3.finalGuidance.modernPracticalSuggestions?.length ?? 0) > 0
+                  ? "verified"
+                  : "unavailable",
+              combinedLimitations:
+                (effectivePhase3.finalGuidance.combinedLimitations?.length ?? 0) > 0
+                  ? "verified"
+                  : "unavailable",
+              teluguSummary: effectivePhase3.finalGuidance.teluguSummary
+                ? "verified"
+                : "unavailable",
+            },
+          }
+        : null,
+    };
+  }, [effectivePhase3, answerLang, originalQuestion, translatorFn]);
 
   const answerLangOption = getLanguageOption(answerLang);
   const isEnglish = answerLang === "en";
@@ -119,7 +256,7 @@ export const Phase3AnswerView: React.FC<Phase3AnswerViewProps> = ({
   );
 
   // Follow-up response card
-  if (phase3.responseType === "FOLLOW_UP" && phase3.followUpAnswer) {
+  if (effectivePhase3.responseType === "FOLLOW_UP" && effectivePhase3.followUpAnswer) {
     return (
       <section
         dir={answerLangOption.dir}
@@ -138,13 +275,13 @@ export const Phase3AnswerView: React.FC<Phase3AnswerViewProps> = ({
           </div>
 
           <div className="font-serif text-maroon-950 whitespace-pre-line leading-relaxed text-base">
-            {isEnglish ? phase3.followUpAnswer.replyText : unavailableLabel}
+            {isEnglish ? effectivePhase3.followUpAnswer.replyText : unavailableLabel}
           </div>
 
-          {phase3.followUpAnswer.referencedShlokas &&
-            phase3.followUpAnswer.referencedShlokas.length > 0 && (
+          {effectivePhase3.followUpAnswer.referencedShlokas &&
+            effectivePhase3.followUpAnswer.referencedShlokas.length > 0 && (
               <div className="space-y-3">
-                {phase3.followUpAnswer.referencedShlokas.map((sh, i) => (
+                {effectivePhase3.followUpAnswer.referencedShlokas.map((sh, i) => (
                   <div
                     key={i}
                     className="rounded-2xl bg-white/80 border border-gold-500/30 p-4 space-y-2"
@@ -199,65 +336,6 @@ export const Phase3AnswerView: React.FC<Phase3AnswerViewProps> = ({
     );
   }
 
-  // General Guidance Fallback UI
-  if (
-    phase3.responseType === "NO_MATCH" ||
-    phase3.relevantIncidents.length === 0
-  ) {
-    const fallbackHeading =
-      phase3.abstentionCategory === "OUT_OF_DOMAIN"
-        ? "Outside Valmiki Ramayana Guidance Domain"
-        : phase3.abstentionCategory === "NOT_FOUND_IN_VALMIKI_SOURCE"
-        ? "Not Found in the Seven Kandas of Valmiki Ramayana"
-        : "General Practical Guidance — NOT from Valmiki Ramayana";
-
-    return (
-      <section
-        dir={answerLangOption.dir}
-        className="max-w-4xl mx-auto px-4 sm:px-6 my-8 space-y-5"
-      >
-        {renderTranslationControlBar()}
-        <div className="rounded-3xl bg-cream-100 border-2 border-amber-600/30 p-6 sm:p-8 shadow-divine space-y-4">
-          <div className="flex items-center gap-2 text-maroon-900">
-            <ShieldAlert className="w-5 h-5 text-amber-700" />
-            <span className="text-xs font-bold uppercase tracking-wider text-maroon-700">
-              {fallbackHeading}
-            </span>
-          </div>
-          <p className="text-xs font-semibold uppercase tracking-wider text-maroon-700">
-            {t("answer.yourQuestion")}
-          </p>
-          <h2 className="font-cinzel text-lg sm:text-xl font-bold text-maroon-950">
-            &ldquo;{originalQuestion}&rdquo;
-          </h2>
-          {isEnglish ? (
-            <>
-              <p className="font-serif text-base text-maroon-950 leading-relaxed">
-                {phase3.noMatchMessage}
-              </p>
-              {phase3.generalGuidanceFallback && (
-                <div className="rounded-2xl bg-white/85 border border-amber-500/40 p-5 space-y-3">
-                  <p className="text-xs font-bold uppercase tracking-wider text-amber-800">
-                    {phase3.generalGuidanceFallback.notice}
-                  </p>
-                  <ul className="list-disc pl-5 space-y-1 text-sm font-serif text-maroon-950">
-                    {phase3.generalGuidanceFallback.steps.map((step, idx) => (
-                      <li key={idx}>{step}</li>
-                    ))}
-                  </ul>
-                </div>
-              )}
-            </>
-          ) : (
-            <p className="font-serif text-sm text-amber-900 italic">
-              {unavailableLabel}
-            </p>
-          )}
-        </div>
-      </section>
-    );
-  }
-
   return (
     <section
       dir={answerLangOption.dir}
@@ -287,7 +365,7 @@ export const Phase3AnswerView: React.FC<Phase3AnswerViewProps> = ({
           {t("answer.incidentsHeading")}
         </h3>
 
-        {phase3.relevantIncidents.map((inc, idx) => {
+        {effectivePhase3.relevantIncidents.map((inc, idx) => {
           const localInc =
             localTranslation.incidents.find(
               (ti) => ti.incidentId === inc.incidentId
@@ -358,20 +436,9 @@ export const Phase3AnswerView: React.FC<Phase3AnswerViewProps> = ({
                     <h5 className="text-xs font-bold uppercase tracking-wider text-maroon-700">
                       Most Relevant Shlokas ({inc.mostRelevantShlokas.length})
                     </h5>
-                    {inc.mostRelevantShlokas.length < 3 && (
-                      <span className="text-xs font-serif italic text-amber-800">
-                        Fewer than 3 strong verified matches found ({inc.mostRelevantShlokas.length} shown).
-                      </span>
-                    )}
                   </div>
 
                   {inc.mostRelevantShlokas.map((shlokaItem) => {
-                    const langEntry = shlokaItem.localizedTranslations?.[answerLang];
-                    const hasOtherLang =
-                      !isEnglish &&
-                      answerLang !== "te" &&
-                      Boolean(langEntry?.available && langEntry.translation);
-
                     return (
                       <div
                         key={`${shlokaItem.coordinate}-${shlokaItem.rank}`}
@@ -389,52 +456,12 @@ export const Phase3AnswerView: React.FC<Phase3AnswerViewProps> = ({
                           )}
                         </div>
 
-                        <p
-                          data-testid={shlokaItem.rank === 1 ? "incident-sanskrit-verse" : undefined}
-                          className="font-serif text-lg sm:text-xl text-maroon-950 leading-relaxed"
-                          lang="sa"
-                        >
-                          {shlokaItem.originalSanskrit}
-                        </p>
-
-                        <div
-                          data-testid={shlokaItem.rank === 1 ? "incident-shloka-translation" : undefined}
-                          className="pt-3 border-t border-gold-500/20 space-y-2"
-                        >
-                          <p className="text-xs font-bold uppercase tracking-wider text-maroon-700">
-                            {t("answer.translation")}
-                          </p>
-
-                          {isEnglish ? (
-                            shlokaItem.englishAvailable ? (
-                              <p className="text-sm sm:text-base font-serif text-maroon-950 leading-relaxed">
-                                {shlokaItem.englishMeaning}
-                              </p>
-                            ) : (
-                              <p className="text-xs sm:text-sm font-serif text-amber-800 italic">
-                                {unavailableLabel}
-                              </p>
-                            )
-                          ) : answerLang === "te" ? (
-                            shlokaItem.teluguAvailable ? (
-                              <p className="text-sm sm:text-base font-serif text-maroon-950 leading-relaxed">
-                                {shlokaItem.teluguMeaning}
-                              </p>
-                            ) : (
-                              <p className="text-xs sm:text-sm font-serif text-amber-800 italic">
-                                {unavailableLabel}
-                              </p>
-                            )
-                          ) : hasOtherLang ? (
-                            <p className="text-sm sm:text-base font-serif text-maroon-950 leading-relaxed">
-                              {langEntry!.translation}
-                            </p>
-                          ) : (
-                            <p className="text-xs sm:text-sm font-serif text-amber-800 italic">
-                              {unavailableLabel}
-                            </p>
-                          )}
-                        </div>
+                        <SanskritThreeScriptDisplay
+                          sanskrit={shlokaItem.originalSanskrit}
+                          preferredLang={answerLang}
+                          compact
+                          sanskritTestId={shlokaItem.rank === 1 ? "incident-sanskrit-verse" : undefined}
+                        />
                       </div>
                     );
                   })}
@@ -454,53 +481,13 @@ export const Phase3AnswerView: React.FC<Phase3AnswerViewProps> = ({
                   data-testid="incident-shloka-block"
                   className="rounded-2xl bg-white/90 border border-gold-500/30 p-4 sm:p-5 space-y-4"
                 >
-                  <div className="space-y-2">
-                    <p className="text-xs font-bold uppercase tracking-wider text-maroon-700">
-                      {t("answer.originalSanskrit")} ({inc.exactShlokaRef})
-                    </p>
-                    <p
-                      data-testid="incident-sanskrit-verse"
-                      className="font-serif text-lg sm:text-xl text-maroon-950 leading-relaxed"
-                      lang="sa"
-                    >
-                      {inc.originalSanskritShloka}
-                    </p>
-                  </div>
-
-                  <div
-                    data-testid="incident-shloka-translation"
-                    className="pt-3 border-t border-gold-500/20 space-y-2"
-                  >
-                    <p className="text-xs font-bold uppercase tracking-wider text-maroon-700">
-                      {t("answer.translation")}
-                    </p>
-
-                    {isEnglish ? (
-                      hasEnglishVerified ? (
-                        <p className="text-sm sm:text-base font-serif text-maroon-950 leading-relaxed">
-                          {inc.englishMeaning}
-                        </p>
-                      ) : (
-                        <p className="text-xs sm:text-sm font-serif text-amber-800 italic">
-                          {unavailableLabel}
-                        </p>
-                      )
-                    ) : answerLang === "te" ? (
-                      hasTeluguVerified ? (
-                        <p className="text-sm sm:text-base font-serif text-maroon-950 leading-relaxed">
-                          {inc.teluguMeaning}
-                        </p>
-                      ) : (
-                        <p className="text-xs sm:text-sm font-serif text-amber-800 italic">
-                          {unavailableLabel}
-                        </p>
-                      )
-                    ) : (
-                      <p className="text-xs sm:text-sm font-serif text-amber-800 italic">
-                        {unavailableLabel}
-                      </p>
-                    )}
-                  </div>
+                  <SanskritThreeScriptDisplay
+                    sanskrit={inc.originalSanskritShloka}
+                    preferredLang={answerLang}
+                    compact
+                    sanskritTestId="incident-sanskrit-verse"
+                    heading={`${t("answer.originalSanskrit")} (${inc.exactShlokaRef})`}
+                  />
                 </div>
                 )
               )}

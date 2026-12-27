@@ -205,7 +205,9 @@ describe("Phase 3E — Honest No-Match Abstention", () => {
       expect(ans.responseType).toBe("NO_MATCH");
       expect(ans.relevantIncidents.length).toBe(0);
       expect(ans.bestMatch).toBeNull();
-      expect(ans.noMatchMessage).toContain("Valmiki Ramayana");
+      expect(ans.generalGuidanceFallback).toBeDefined();
+      expect(ans.generalGuidanceFallback?.isScripturalEvidence).toBe(false);
+      expect(ans.generalGuidanceFallback?.notice).toContain("Valmiki Ramayana");
     }
   });
 });

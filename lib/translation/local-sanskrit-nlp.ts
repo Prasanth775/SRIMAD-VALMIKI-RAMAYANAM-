@@ -1,6 +1,12 @@
 import { SANSKRIT_VOCABULARY } from "../nlp/shloka-explainer";
 import { devanagariToIAST } from "../phase3/iast";
 import type { HybridTargetLanguage, HybridTranslationStatus } from "./shloka-cache";
+import { analyzeMorpheme, splitSandhiTokens, type MorphemeAnalysis } from "./sanskrit-morphology";
+import {
+  reconstructMultiClauseAnvaya,
+  splitShlokaIntoClauseTexts,
+} from "./anvaya-parser";
+import { generateEnglishSentence, generateTeluguSentence } from "./sentence-generator";
 
 export interface OfflineResolvedWord {
   devanagari: string;
@@ -23,7 +29,7 @@ export interface OfflineNlpTranslationResult {
 }
 
 export const OFFLINE_NLP_PROVIDER = "local_sanskrit_nlp";
-export const OFFLINE_NLP_VERSION = "local-nlp-v3";
+export const OFFLINE_NLP_VERSION = "local-nlp-v7";
 
 /**
  * Curated Telugu lexical equivalents strictly for known entries in SANSKRIT_VOCABULARY.
@@ -101,6 +107,118 @@ const TELUGU_LEXICON_BY_KEY: Record<string, string> = {
   "प्राण": "ప్రాణము",
   "सुख": "సుఖము",
   "दुःख": "దుఃఖము",
+  "भरत": "భరతుడు",
+  "कौसल्या": "కౌసల్య",
+  "अयोध्या": "అయోధ్య",
+  "लङ्का": "లంక",
+  "किष्किन्धा": "కిష్కింధ",
+  "युद्ध": "యుద్ధము",
+  "बाण": "బాణము",
+  "शर": "బాణము",
+  "कीर्तिः": "కీర్తి",
+  "प्रीतिः": "ప్రేమ",
+  "आनन्द": "ఆనందము",
+  "पुण्य": "పుణ్యము",
+  "पाप": "పాపము",
+  "गुरु": "గురువు",
+  "मुनि": "ముని",
+  "ऋषि": "ఋషి",
+  "देव": "దేవత",
+  "राक्षस": "రాక్షసుడు",
+  "वानर": "వానరుడు",
+  "मित्र": "మిత్రుడు",
+  "शत्रु": "శత్రువు",
+  "लोक": "లోకము",
+  "पृथिवी": "భూమి",
+  "समुद्र": "సముద్రము",
+  "पर्वत": "పర్వతము",
+  "नदी": "నది",
+  "वृक्ष": "చెట్టు",
+  "अग्नि": "అగ్ని",
+  "वायु": "వాయువు",
+  "सूर्य": "సూర్యుడు",
+  "चन्द्र": "చంద్రుడు",
+  "तस्य": "అతని యొక్క",
+  "ततः": "అటుపిమ్మట",
+  "यथा": "ఏ విధముగా",
+  "तथा": "ఆ విధముగా",
+  "यदि": "ఒకవేళ",
+  "अत्र": "ఇక్కడ",
+  "तत्र": "అక్కడ",
+  "अहम्": "నేను",
+  "त्वम्": "నీవు",
+  "मम": "నా యొక్క",
+  "तव": "నీ యొక్క",
+  "भवति": "అవుతుంది, ఉంటుంది",
+  "गच्छति": "వెళుతున్నాడు",
+  "उवाच": "పలికెను",
+  "अब्रवीत्": "చెప్పెను",
+  "दृष्ट्वा": "చూసి",
+  "श्रुत्वा": "విని",
+  "गत्वा": "వెళ్లి",
+  "स्थितः": "నిలిచియున్నాడు",
+};
+
+const EXTRA_VOCABULARY: Record<
+  string,
+  { iast: string; grammaticalRole: string; meaning: string }
+> = {
+  "हनुमान्": { iast: "hanumān", grammaticalRole: "noun", meaning: "Hanuman" },
+  "सुग्रीव": { iast: "sugrīva", grammaticalRole: "noun", meaning: "Sugriva" },
+  "रावण": { iast: "rāvaṇa", grammaticalRole: "noun", meaning: "Ravana" },
+  "विभीषण": { iast: "vibhīṣaṇa", grammaticalRole: "noun", meaning: "Vibhishana" },
+  "भरत": { iast: "bharata", grammaticalRole: "noun", meaning: "Bharata" },
+  "दशरथ": { iast: "daśaratha", grammaticalRole: "noun", meaning: "Dasharatha" },
+  "कौसल्या": { iast: "kausalyā", grammaticalRole: "noun", meaning: "Kausalya" },
+  "अयोध्या": { iast: "ayodhyā", grammaticalRole: "noun", meaning: "Ayodhya" },
+  "लङ्का": { iast: "laṅkā", grammaticalRole: "noun", meaning: "Lanka" },
+  "युद्ध": { iast: "yuddha", grammaticalRole: "noun", meaning: "battle, war" },
+  "बाण": { iast: "bāṇa", grammaticalRole: "noun", meaning: "arrow" },
+  "शर": { iast: "śara", grammaticalRole: "noun", meaning: "arrow" },
+  "कीर्तिः": { iast: "kīrtiḥ", grammaticalRole: "noun", meaning: "fame, renown" },
+  "क्रोध": { iast: "krodha", grammaticalRole: "noun", meaning: "anger" },
+  "भय": { iast: "bhaya", grammaticalRole: "noun", meaning: "fear" },
+  "शोक": { iast: "śoka", grammaticalRole: "noun", meaning: "grief, sorrow" },
+  "आनन्द": { iast: "ānanda", grammaticalRole: "noun", meaning: "joy, bliss" },
+  "पुण्य": { iast: "puṇya", grammaticalRole: "noun", meaning: "virtue, merit" },
+  "पाप": { iast: "pāpa", grammaticalRole: "noun", meaning: "sin, wrong" },
+  "गुरु": { iast: "guru", grammaticalRole: "noun", meaning: "teacher, preceptor" },
+  "मुनि": { iast: "muni", grammaticalRole: "noun", meaning: "sage" },
+  "ऋषि": { iast: "ṛṣi", grammaticalRole: "noun", meaning: "seer, sage" },
+  "देव": { iast: "deva", grammaticalRole: "noun", meaning: "deity, god" },
+  "राक्षस": { iast: "rākṣasa", grammaticalRole: "noun", meaning: "demon, rakshasa" },
+  "वानर": { iast: "vānara", grammaticalRole: "noun", meaning: "vanara, monkey" },
+  "मित्र": { iast: "mitra", grammaticalRole: "noun", meaning: "friend" },
+  "शत्रु": { iast: "śatru", grammaticalRole: "noun", meaning: "enemy" },
+  "लोक": { iast: "loka", grammaticalRole: "noun", meaning: "world" },
+  "पृथिवी": { iast: "pṛthivī", grammaticalRole: "noun", meaning: "earth" },
+  "समुद्र": { iast: "samudra", grammaticalRole: "noun", meaning: "ocean" },
+  "पर्वत": { iast: "parvata", grammaticalRole: "noun", meaning: "mountain" },
+  "नदी": { iast: "nadī", grammaticalRole: "noun", meaning: "river" },
+  "वृक्ष": { iast: "vṛkṣa", grammaticalRole: "noun", meaning: "tree" },
+  "अग्नि": { iast: "agni", grammaticalRole: "noun", meaning: "fire" },
+  "वायु": { iast: "vāyu", grammaticalRole: "noun", meaning: "wind" },
+  "सूर्य": { iast: "sūrya", grammaticalRole: "noun", meaning: "sun" },
+  "चन्द्र": { iast: "candra", grammaticalRole: "noun", meaning: "moon" },
+  "तस्य": { iast: "tasya", grammaticalRole: "pronoun", meaning: "his, of him" },
+  "ततः": { iast: "tataḥ", grammaticalRole: "particle", meaning: "then, thereafter" },
+  "यथा": { iast: "yathā", grammaticalRole: "particle", meaning: "as, just as" },
+  "तथा": { iast: "tathā", grammaticalRole: "particle", meaning: "so, thus" },
+  "यदि": { iast: "yadi", grammaticalRole: "particle", meaning: "if" },
+  "अत्र": { iast: "atra", grammaticalRole: "particle", meaning: "here" },
+  "तत्र": { iast: "tatra", grammaticalRole: "particle", meaning: "there" },
+  "अहम्": { iast: "aham", grammaticalRole: "pronoun", meaning: "I" },
+  "त्वम्": { iast: "tvam", grammaticalRole: "pronoun", meaning: "you" },
+  "मम": { iast: "mama", grammaticalRole: "pronoun", meaning: "my, of me" },
+  "तव": { iast: "tava", grammaticalRole: "pronoun", meaning: "your, of you" },
+  "भवति": { iast: "bhavati", grammaticalRole: "verb", meaning: "becomes, is" },
+  "गच्छति": { iast: "gacchati", grammaticalRole: "verb", meaning: "goes" },
+  "उवाच": { iast: "uvāca", grammaticalRole: "verb", meaning: "spoke, said" },
+  "अब्रवीत्": { iast: "abravīt", grammaticalRole: "verb", meaning: "said, replied" },
+  "दृष्ट्वा": { iast: "dṛṣṭvā", grammaticalRole: "verb", meaning: "having seen" },
+  "श्रुत्वा": { iast: "śrutvā", grammaticalRole: "verb", meaning: "having heard" },
+  "गत्वा": { iast: "gatvā", grammaticalRole: "verb", meaning: "having gone" },
+  "स्थितः": { iast: "sthitaḥ", grammaticalRole: "verb", meaning: "stood, remained" },
 };
 
 const PARTICLES = new Set(["च", "एव", "इति", "तु", "हि", "अपि", "न", "वा", "खलु", "सह", "विना"]);
@@ -230,37 +348,57 @@ export function tokenizeSanskritShloka(sanskritText: string): string[] {
     .filter(Boolean);
 }
 
+const COMBINED_VOCABULARY: Record<
+  string,
+  { iast: string; grammaticalRole: string; meaning: string }
+> = {
+  ...SANSKRIT_VOCABULARY,
+  ...EXTRA_VOCABULARY,
+};
+
 function lookupSingleStem(token: string): {
   key: string;
-  entry: (typeof SANSKRIT_VOCABULARY)[string];
+  entry: { iast: string; grammaticalRole: string; meaning: string };
   note?: string;
 } | null {
-  if (SANSKRIT_VOCABULARY[token]) {
-    return { key: token, entry: SANSKRIT_VOCABULARY[token] };
+  if (COMBINED_VOCABULARY[token]) {
+    return { key: token, entry: COMBINED_VOCABULARY[token] };
+  }
+
+  // Visarga-to-o sandhi normalization (e.g., रामो -> रामः)
+  if (token.endsWith("ो") && token.length > 2) {
+    const asVisarga = `${token.slice(0, -1)}ः`;
+    const asStem = token.slice(0, -1);
+    if (COMBINED_VOCABULARY[asVisarga]) {
+      return { key: asVisarga, entry: COMBINED_VOCABULARY[asVisarga], note: "visarga sandhi (-o)" };
+    }
+    if (COMBINED_VOCABULARY[asStem]) {
+      return { key: asStem, entry: COMBINED_VOCABULARY[asStem], note: "nominative sandhi (-o)" };
+    }
   }
 
   // Conservative vibhakti suffix stripping
   for (const rule of VIBHAKTI_RULES) {
     if (token.length > rule.suffix.length + 1 && token.endsWith(rule.suffix)) {
       const stem = token.slice(0, -rule.suffix.length);
-      if (SANSKRIT_VOCABULARY[stem]) {
+      if (COMBINED_VOCABULARY[stem]) {
         return {
           key: stem,
-          entry: SANSKRIT_VOCABULARY[stem],
+          entry: COMBINED_VOCABULARY[stem],
           note: `vibhakti ${rule.label}`,
         };
       }
     }
   }
 
-  // Conservative compound / enclitic split where both halves exist in SANSKRIT_VOCABULARY
+  // Conservative compound / enclitic split where both halves exist in COMBINED_VOCABULARY
   for (let i = 2; i <= token.length - 1; i++) {
     const left = token.slice(0, i);
     const right = token.slice(i);
-    if (SANSKRIT_VOCABULARY[left] && (SANSKRIT_VOCABULARY[right] || PARTICLES.has(right))) {
+    if (COMBINED_VOCABULARY[left] && (COMBINED_VOCABULARY[right] || PARTICLES.has(right))) {
       return {
         key: left,
-        entry: SANSKRIT_VOCABULARY[left],
+        entry: COMBINED_VOCABULARY[left],
         note: `split with particle/stem "${right}"`,
       };
     }
@@ -287,28 +425,34 @@ export function translateSanskritOfflineNlp(
     };
   }
 
-  const resolvedWords: OfflineResolvedWord[] = [];
-  const unresolvedWords: string[] = [];
-
-  for (const tok of tokens) {
-    const hit = lookupSingleStem(tok);
-    if (hit) {
-      const teMeaning =
-        TELUGU_LEXICON_BY_KEY[hit.key] ||
-        TELUGU_LEXICON_BY_KEY[tok] ||
-        null;
-      resolvedWords.push({
-        devanagari: tok,
-        iast: hit.entry.iast || devanagariToIAST(tok),
-        grammaticalRole: PARTICLES.has(hit.key) ? "particle" : hit.entry.grammaticalRole,
-        englishMeaning: hit.entry.meaning,
-        teluguMeaning: teMeaning,
-        analysisNote: hit.note,
-      });
-    } else {
-      unresolvedWords.push(tok);
-    }
-  }
+  const clauseTexts = splitShlokaIntoClauseTexts(sanskritText);
+  const clauseAnalyses: MorphemeAnalysis[][] =
+    clauseTexts.length > 0
+      ? clauseTexts.map((ct) =>
+          ct
+            .split(/\s+/)
+            .filter(Boolean)
+            .flatMap(splitSandhiTokens)
+            .map((tok) => analyzeMorpheme(tok, TELUGU_LEXICON_BY_KEY))
+        )
+      : [
+          tokens
+            .flatMap(splitSandhiTokens)
+            .map((tok) => analyzeMorpheme(tok, TELUGU_LEXICON_BY_KEY)),
+        ];
+  const anvaya = reconstructMultiClauseAnvaya(clauseAnalyses);
+  const analyses = anvaya.orderedTokens;
+  const resolvedWords: OfflineResolvedWord[] = analyses
+    .filter((a) => a.resolved && a.englishMeaning)
+    .map((a) => ({
+      devanagari: a.surfaceToken,
+      iast: a.iast,
+      grammaticalRole: a.grammaticalRole,
+      englishMeaning: a.englishMeaning!,
+      teluguMeaning: a.teluguMeaning,
+      analysisNote: `${a.karaka} · ${a.vibhakti}${a.sandhiType !== "none" ? ` · ${a.sandhiType}` : ""}`,
+    }));
+  const unresolvedWords: string[] = anvaya.unresolvedTokens;
 
   const coveragePercent = Math.round((resolvedWords.length / tokens.length) * 100);
 
@@ -324,6 +468,9 @@ export function translateSanskritOfflineNlp(
       providerVersion: OFFLINE_NLP_VERSION,
     };
   }
+
+  const hasValidClauseStructure =
+    anvaya.hasSubjectOrNominal && anvaya.hasPredicateOrVerb;
 
   if (targetLanguage === "te") {
     const teParts = resolvedWords
@@ -348,10 +495,11 @@ export function translateSanskritOfflineNlp(
       coveragePercent === 100 &&
       unresolvedWords.length === 0 &&
       allHaveTelugu &&
+      hasValidClauseStructure &&
       resolvedWords.length >= 2;
 
     if (canGenerateComplete) {
-      const generatedTe = reconstructSovTeluguSentence(resolvedWords);
+      const generatedTe = generateTeluguSentence(anvaya);
       if (generatedTe) {
         return {
           targetLanguage,
@@ -383,15 +531,13 @@ export function translateSanskritOfflineNlp(
     };
   }
 
-  const enParts = resolvedWords.map(
-    (w) => `${w.iast} (${w.grammaticalRole}): ${w.englishMeaning.split(",")[0].trim()}`
-  );
   if (
     coveragePercent === 100 &&
     unresolvedWords.length === 0 &&
+    hasValidClauseStructure &&
     resolvedWords.length >= 2
   ) {
-    const generatedEn = reconstructSovEnglishSentence(resolvedWords);
+    const generatedEn = generateEnglishSentence(anvaya);
     if (generatedEn) {
       return {
         targetLanguage,

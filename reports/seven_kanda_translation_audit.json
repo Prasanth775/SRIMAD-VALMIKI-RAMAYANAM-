@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T07:18:09.722Z",
+  "generatedAt": "2026-12-27T05:14:01.448Z",
   "A_originalSourceRecordCounts": {
     "totalRawRecords": 22742,
     "byKanda": {
@@ -25,24 +25,24 @@
     }
   },
   "C_englishTranslationCoverage": {
-    "translatedOrPending": 72,
-    "approved": 56,
+    "translatedOrPending": 73,
+    "approved": 57,
     "pendingReview": 16,
-    "unavailable": 22670,
-    "percentOfUniqueApproved": 0.247
+    "unavailable": 22669,
+    "percentOfUniqueApproved": 0.251
   },
   "D_teluguTranslationCoverage": {
-    "translatedOrPending": 72,
-    "approved": 56,
+    "translatedOrPending": 73,
+    "approved": 57,
     "pendingReview": 16,
-    "unavailable": 22670,
-    "percentOfUniqueApproved": 0.247
+    "unavailable": 22669,
+    "percentOfUniqueApproved": 0.251
   },
-  "E_recordsContainingBothTranslations": 72,
+  "E_recordsContainingBothTranslations": 73,
   "F_approvedTranslationCounts": {
-    "englishApproved": 56,
-    "teluguApproved": 56,
-    "bothApproved": 56
+    "englishApproved": 57,
+    "teluguApproved": 57,
+    "bothApproved": 57
   },
   "G_pendingReviewCounts": {
     "englishPendingReview": 16,
@@ -50,8 +50,8 @@
     "uniqueCoordinatesInReviewQueue": 16
   },
   "H_unavailableTranslationCounts": {
-    "englishUnavailable": 22670,
-    "teluguUnavailable": 22670
+    "englishUnavailable": 22669,
+    "teluguUnavailable": 22669
   },
   "I_failedTranslationCounts": {
     "totalFailed": 0,
@@ -189,10 +189,10 @@
       "uniqueCoordinates": 2421,
       "duplicateOccurrences": 26,
       "sargaCount": 74,
-      "englishApproved": 10,
-      "teluguApproved": 10,
+      "englishApproved": 11,
+      "teluguApproved": 11,
       "pendingReview": 0,
-      "unavailable": 2437,
+      "unavailable": 2436,
       "sargasWithApprovedOrPending": [
         {
           "sarga": 10,
@@ -227,8 +227,8 @@
         {
           "sarga": 50,
           "total": 28,
-          "enAvail": 2,
-          "teAvail": 2
+          "enAvail": 3,
+          "teAvail": 3
         },
         {
           "sarga": 74,
@@ -452,7 +452,7 @@
     }
   ],
   "K_missingCoordinateSummary": {
-    "totalCoordinatesMissingEnglishOrTelugu": 22670,
+    "totalCoordinatesMissingEnglishOrTelugu": 22669,
     "sampleFirst50": [
       "1.1.2",
       "1.1.3",
@@ -575,7 +575,7 @@
   },
   "Q_remainingWorkAndLimitations": [
     "No local Sanskrit-to-English or Sanskrit-to-Telugu sentence translation model/engine exists in the project; existing verified local packs (56 approved, 16 explanatory_only, 7 pending_review) are preserved without fabrication, and remaining un-translated shlokas are explicitly marked unavailable.",
-    "22670 records remain marked unavailable because no local Sanskrit-to-English/Telugu sentence translation engine or verified verse dataset exists for them inside the project.",
+    "22669 records remain marked unavailable because no local Sanskrit-to-English/Telugu sentence translation engine or verified verse dataset exists for them inside the project.",
     "0% fabrication guarantee preserved: un-translated shlokas are never fabricated or auto-approved."
   ]
 }

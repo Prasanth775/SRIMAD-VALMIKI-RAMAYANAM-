@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "generatorVersion": "phase23-v1",
+  "generatedAt": "2026-12-17T06:55:34.487Z",
+  "elapsedMs": 6072,
+  "totalShlokas": 22681,
+  "unrecoverableCount": 0,
+  "englishCounts": {
+    "COMPLETE_VERIFIED": 54,
+    "COMPLETE_HIGH_CONFIDENCE": 5,
+    "COMPLETE_REVIEW_REQUIRED": 151,
+    "THEMATIC": 6326,
+    "PARTIAL": 10643,
+    "LEXICAL_FRAGMENT": 3326,
+    "INSUFFICIENT_EVIDENCE": 2176
+  },
+  "teluguCounts": {
+    "COMPLETE_VERIFIED": 73,
+    "COMPLETE_HIGH_CONFIDENCE": 4,
+    "COMPLETE_REVIEW_REQUIRED": 142,
+    "THEMATIC": 5715,
+    "PARTIAL": 11701,
+    "LEXICAL_FRAGMENT": 2849,
+    "INSUFFICIENT_EVIDENCE": 2197
+  },
+  "englishMeaningfulCount": 20505,
+  "teluguMeaningfulCount": 20484
+}

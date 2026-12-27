@@ -44,6 +44,7 @@ export default function SargaShlokaDetailPage({
           <ShlokaDetailClient
             kanda={data.kanda}
             sargaNumber={data.sargaNumber}
+            sargaDescription={data.sargaDescription}
             shlokas={data.shlokas}
             prevSarga={data.prevSarga}
             nextSarga={data.nextSarga}

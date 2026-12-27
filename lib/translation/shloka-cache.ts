@@ -21,6 +21,8 @@ export interface HybridTranslationRecord {
   sourceHash: string;
   targetLanguage: HybridTargetLanguage;
   translationText: string;
+  explanatoryText?: string;
+  isCompleteTranslation?: boolean;
   provider: string;
   providerVersion: string;
   status: HybridTranslationStatus;

@@ -15,7 +15,7 @@ import {
 } from "lucide-react";
 import { Footer } from "@/components/Footer";
 import { useI18n } from "@/lib/i18n/I18nContext";
-import { AVAILABLE_UI_LANGUAGES, type SupportedLanguage } from "@/lib/i18n/translations";
+import { AVAILABLE_UI_LANGUAGES, type SupportedLanguage } from "@/lib/i18n/languages";
 import { useTheme } from "@/lib/theme/ThemeContext";
 import { useVoiceAssistant } from "@/lib/voice/useVoiceAssistant";
 
@@ -108,7 +108,7 @@ export default function SettingsAndLibraryPage() {
             <p className="font-serif text-xs sm:text-sm text-maroon-800/80">
               {t("settings.langDesc")}
             </p>
-            <div className="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
+            <div className="grid grid-cols-1 min-[360px]:grid-cols-2 sm:grid-cols-3 gap-2.5">
               {AVAILABLE_UI_LANGUAGES.map((opt) => {
                 const active = language === opt.code;
                 return (

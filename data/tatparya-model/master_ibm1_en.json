@@ -1,0 +1,7103 @@
+{
+  "modelType": "IBM_MODEL_1",
+  "language": "en",
+  "iterations": 5,
+  "trainingPairCount": 56,
+  "heldOutPairCount": 24,
+  "vocabSizeSanskrit": 555,
+  "vocabSizeTarget": 609,
+  "alignments": {
+    "तपस्स्वाध्याय": [
+      {
+        "word": "sage",
+        "prob": 0.0714
+      },
+      {
+        "word": "valmiki",
+        "prob": 0.0714
+      },
+      {
+        "word": "devoted",
+        "prob": 0.0714
+      }
+    ],
+    "निरतं": [
+      {
+        "word": "sage",
+        "prob": 0.0714
+      },
+      {
+        "word": "valmiki",
+        "prob": 0.0714
+      },
+      {
+        "word": "devoted",
+        "prob": 0.0714
+      }
+    ],
+    "तपस्वी": [
+      {
+        "word": "sage",
+        "prob": 0.0714
+      },
+      {
+        "word": "valmiki",
+        "prob": 0.0714
+      },
+      {
+        "word": "devoted",
+        "prob": 0.0714
+      }
+    ],
+    "वाग्विदां": [
+      {
+        "word": "sage",
+        "prob": 0.0714
+      },
+      {
+        "word": "valmiki",
+        "prob": 0.0714
+      },
+      {
+        "word": "devoted",
+        "prob": 0.0714
+      }
+    ],
+    "वरम्": [
+      {
+        "word": "sage",
+        "prob": 0.0714
+      },
+      {
+        "word": "valmiki",
+        "prob": 0.0714
+      },
+      {
+        "word": "devoted",
+        "prob": 0.0714
+      }
+    ],
+    "नारदं": [
+      {
+        "word": "sage",
+        "prob": 0.0714
+      },
+      {
+        "word": "valmiki",
+        "prob": 0.0714
+      },
+      {
+        "word": "devoted",
+        "prob": 0.0714
+      }
+    ],
+    "परिपप्रच्छ": [
+      {
+        "word": "sage",
+        "prob": 0.0714
+      },
+      {
+        "word": "valmiki",
+        "prob": 0.0714
+      },
+      {
+        "word": "devoted",
+        "prob": 0.0714
+      }
+    ],
+    "वाल्मीकिर्मुनिपुंगवम्": [
+      {
+        "word": "sage",
+        "prob": 0.0714
+      },
+      {
+        "word": "valmiki",
+        "prob": 0.0714
+      },
+      {
+        "word": "devoted",
+        "prob": 0.0714
+      }
+    ],
+    "मा": [
+      {
+        "word": "you",
+        "prob": 0.0809
+      },
+      {
+        "word": "o",
+        "prob": 0.0511
+      },
+      {
+        "word": "hunter",
+        "prob": 0.0511
+      }
+    ],
+    "निषाद": [
+      {
+        "word": "you",
+        "prob": 0.0809
+      },
+      {
+        "word": "o",
+        "prob": 0.0511
+      },
+      {
+        "word": "hunter",
+        "prob": 0.0511
+      }
+    ],
+    "प्रतिष्ठाम्त्व": [
+      {
+        "word": "you",
+        "prob": 0.0809
+      },
+      {
+        "word": "o",
+        "prob": 0.0511
+      },
+      {
+        "word": "hunter",
+        "prob": 0.0511
+      }
+    ],
+    "मगमः": [
+      {
+        "word": "you",
+        "prob": 0.0809
+      },
+      {
+        "word": "o",
+        "prob": 0.0511
+      },
+      {
+        "word": "hunter",
+        "prob": 0.0511
+      }
+    ],
+    "शाश्वतीः": [
+      {
+        "word": "you",
+        "prob": 0.0809
+      },
+      {
+        "word": "o",
+        "prob": 0.0511
+      },
+      {
+        "word": "hunter",
+        "prob": 0.0511
+      }
+    ],
+    "समाः": [
+      {
+        "word": "you",
+        "prob": 0.0809
+      },
+      {
+        "word": "o",
+        "prob": 0.0511
+      },
+      {
+        "word": "hunter",
+        "prob": 0.0511
+      }
+    ],
+    "यत्": [
+      {
+        "word": "you",
+        "prob": 0.461
+      }
+    ],
+    "क्रौङ्च": [
+      {
+        "word": "you",
+        "prob": 0.0809
+      },
+      {
+        "word": "o",
+        "prob": 0.0511
+      },
+      {
+        "word": "hunter",
+        "prob": 0.0511
+      }
+    ],
+    "मिथुनात्": [
+      {
+        "word": "you",
+        "prob": 0.0809
+      },
+      {
+        "word": "o",
+        "prob": 0.0511
+      },
+      {
+        "word": "hunter",
+        "prob": 0.0511
+      }
+    ],
+    "एक": [
+      {
+        "word": "you",
+        "prob": 0.0809
+      },
+      {
+        "word": "o",
+        "prob": 0.0511
+      },
+      {
+        "word": "hunter",
+        "prob": 0.0511
+      }
+    ],
+    "मवधीः": [
+      {
+        "word": "you",
+        "prob": 0.0809
+      },
+      {
+        "word": "o",
+        "prob": 0.0511
+      },
+      {
+        "word": "hunter",
+        "prob": 0.0511
+      }
+    ],
+    "काम": [
+      {
+        "word": "you",
+        "prob": 0.0809
+      },
+      {
+        "word": "o",
+        "prob": 0.0511
+      },
+      {
+        "word": "hunter",
+        "prob": 0.0511
+      }
+    ],
+    "मोहितम्": [
+      {
+        "word": "you",
+        "prob": 0.0809
+      },
+      {
+        "word": "o",
+        "prob": 0.0511
+      },
+      {
+        "word": "hunter",
+        "prob": 0.0511
+      }
+    ],
+    "मंत्र": [
+      {
+        "word": "nor",
+        "prob": 0.1187
+      },
+      {
+        "word": "receive",
+        "prob": 0.0586
+      },
+      {
+        "word": "these",
+        "prob": 0.0586
+      }
+    ],
+    "ग्रामम्": [
+      {
+        "word": "nor",
+        "prob": 0.1187
+      },
+      {
+        "word": "receive",
+        "prob": 0.0586
+      },
+      {
+        "word": "these",
+        "prob": 0.0586
+      }
+    ],
+    "गृहाण": [
+      {
+        "word": "nor",
+        "prob": 0.1187
+      },
+      {
+        "word": "receive",
+        "prob": 0.0586
+      },
+      {
+        "word": "these",
+        "prob": 0.0586
+      }
+    ],
+    "त्वम्": [
+      {
+        "word": "you",
+        "prob": 0.7907
+      }
+    ],
+    "बलाम्": [
+      {
+        "word": "nor",
+        "prob": 0.1187
+      },
+      {
+        "word": "receive",
+        "prob": 0.0586
+      },
+      {
+        "word": "these",
+        "prob": 0.0586
+      }
+    ],
+    "अतिबलाम्": [
+      {
+        "word": "nor",
+        "prob": 0.1187
+      },
+      {
+        "word": "receive",
+        "prob": 0.0586
+      },
+      {
+        "word": "these",
+        "prob": 0.0586
+      }
+    ],
+    "तथा": [
+      {
+        "word": "shall",
+        "prob": 0.9385
+      }
+    ],
+    "श्रमो": [
+      {
+        "word": "nor",
+        "prob": 0.1187
+      },
+      {
+        "word": "receive",
+        "prob": 0.0586
+      },
+      {
+        "word": "these",
+        "prob": 0.0586
+      }
+    ],
+    "ज्वरो": [
+      {
+        "word": "nor",
+        "prob": 0.1187
+      },
+      {
+        "word": "receive",
+        "prob": 0.0586
+      },
+      {
+        "word": "these",
+        "prob": 0.0586
+      }
+    ],
+    "वा": [
+      {
+        "word": "you",
+        "prob": 0.4514
+      }
+    ],
+    "रूपस्य": [
+      {
+        "word": "nor",
+        "prob": 0.1187
+      },
+      {
+        "word": "receive",
+        "prob": 0.0586
+      },
+      {
+        "word": "these",
+        "prob": 0.0586
+      }
+    ],
+    "विपर्ययः": [
+      {
+        "word": "nor",
+        "prob": 0.1187
+      },
+      {
+        "word": "receive",
+        "prob": 0.0586
+      },
+      {
+        "word": "these",
+        "prob": 0.0586
+      }
+    ],
+    "सुप्तम्": [
+      {
+        "word": "protected",
+        "prob": 0.0555
+      },
+      {
+        "word": "these",
+        "prob": 0.0555
+      },
+      {
+        "word": "mantras",
+        "prob": 0.0555
+      }
+    ],
+    "प्रमत्तम्": [
+      {
+        "word": "protected",
+        "prob": 0.0555
+      },
+      {
+        "word": "these",
+        "prob": 0.0555
+      },
+      {
+        "word": "mantras",
+        "prob": 0.0555
+      }
+    ],
+    "धर्ष": [
+      {
+        "word": "protected",
+        "prob": 0.0555
+      },
+      {
+        "word": "these",
+        "prob": 0.0555
+      },
+      {
+        "word": "mantras",
+        "prob": 0.0555
+      }
+    ],
+    "इष्यन्ति": [
+      {
+        "word": "protected",
+        "prob": 0.0555
+      },
+      {
+        "word": "these",
+        "prob": 0.0555
+      },
+      {
+        "word": "mantras",
+        "prob": 0.0555
+      }
+    ],
+    "नैरृताः": [
+      {
+        "word": "protected",
+        "prob": 0.0555
+      },
+      {
+        "word": "these",
+        "prob": 0.0555
+      },
+      {
+        "word": "mantras",
+        "prob": 0.0555
+      }
+    ],
+    "बाह्वोः": [
+      {
+        "word": "protected",
+        "prob": 0.0555
+      },
+      {
+        "word": "these",
+        "prob": 0.0555
+      },
+      {
+        "word": "mantras",
+        "prob": 0.0555
+      }
+    ],
+    "सदृशो": [
+      {
+        "word": "protected",
+        "prob": 0.0555
+      },
+      {
+        "word": "these",
+        "prob": 0.0555
+      },
+      {
+        "word": "mantras",
+        "prob": 0.0555
+      }
+    ],
+    "वीर्ये": [
+      {
+        "word": "protected",
+        "prob": 0.0555
+      },
+      {
+        "word": "these",
+        "prob": 0.0555
+      },
+      {
+        "word": "mantras",
+        "prob": 0.0555
+      }
+    ],
+    "पृथिव्याम्": [
+      {
+        "word": "protected",
+        "prob": 0.0555
+      },
+      {
+        "word": "these",
+        "prob": 0.0555
+      },
+      {
+        "word": "mantras",
+        "prob": 0.0555
+      }
+    ],
+    "अस्ति": [
+      {
+        "word": "you",
+        "prob": 0.85
+      }
+    ],
+    "कश्चन": [
+      {
+        "word": "protected",
+        "prob": 0.0555
+      },
+      {
+        "word": "these",
+        "prob": 0.0555
+      },
+      {
+        "word": "mantras",
+        "prob": 0.0555
+      }
+    ],
+    "मुनेर्": [
+      {
+        "word": "resolute",
+        "prob": 0.083
+      },
+      {
+        "word": "sage",
+        "prob": 0.083
+      },
+      {
+        "word": "rama",
+        "prob": 0.083
+      }
+    ],
+    "वचनम्": [
+      {
+        "word": "words",
+        "prob": 0.6202
+      }
+    ],
+    "अक्लीबम्": [
+      {
+        "word": "resolute",
+        "prob": 0.083
+      },
+      {
+        "word": "sage",
+        "prob": 0.083
+      },
+      {
+        "word": "rama",
+        "prob": 0.083
+      }
+    ],
+    "श्रुत्वा": [
+      {
+        "word": "hearing",
+        "prob": 0.4937
+      },
+      {
+        "word": "words",
+        "prob": 0.3957
+      },
+      {
+        "word": "replied",
+        "prob": 0.0908
+      }
+    ],
+    "नरवरात्मजः": [
+      {
+        "word": "resolute",
+        "prob": 0.083
+      },
+      {
+        "word": "sage",
+        "prob": 0.083
+      },
+      {
+        "word": "rama",
+        "prob": 0.083
+      }
+    ],
+    "राघवः": [
+      {
+        "word": "resolute",
+        "prob": 0.083
+      },
+      {
+        "word": "sage",
+        "prob": 0.083
+      },
+      {
+        "word": "rama",
+        "prob": 0.083
+      }
+    ],
+    "प्राञ्जलिः": [
+      {
+        "word": "resolute",
+        "prob": 0.083
+      },
+      {
+        "word": "sage",
+        "prob": 0.083
+      },
+      {
+        "word": "rama",
+        "prob": 0.083
+      }
+    ],
+    "भूत्वा": [
+      {
+        "word": "resolute",
+        "prob": 0.083
+      },
+      {
+        "word": "sage",
+        "prob": 0.083
+      },
+      {
+        "word": "rama",
+        "prob": 0.083
+      }
+    ],
+    "प्रत्युवाच": [
+      {
+        "word": "replied",
+        "prob": 0.5557
+      },
+      {
+        "word": "hearing",
+        "prob": 0.2654
+      },
+      {
+        "word": "words",
+        "prob": 0.1582
+      }
+    ],
+    "दृढव्रतः": [
+      {
+        "word": "resolute",
+        "prob": 0.083
+      },
+      {
+        "word": "sage",
+        "prob": 0.083
+      },
+      {
+        "word": "rama",
+        "prob": 0.083
+      }
+    ],
+    "अभि": [
+      {
+        "word": "roaring",
+        "prob": 0.0714
+      },
+      {
+        "word": "fiercely",
+        "prob": 0.0714
+      },
+      {
+        "word": "she",
+        "prob": 0.0714
+      }
+    ],
+    "दुद्राव": [
+      {
+        "word": "roaring",
+        "prob": 0.0714
+      },
+      {
+        "word": "fiercely",
+        "prob": 0.0714
+      },
+      {
+        "word": "she",
+        "prob": 0.0714
+      }
+    ],
+    "काकुत्स्थम्": [
+      {
+        "word": "roaring",
+        "prob": 0.0714
+      },
+      {
+        "word": "fiercely",
+        "prob": 0.0714
+      },
+      {
+        "word": "she",
+        "prob": 0.0714
+      }
+    ],
+    "लक्षमणम्": [
+      {
+        "word": "roaring",
+        "prob": 0.0714
+      },
+      {
+        "word": "fiercely",
+        "prob": 0.0714
+      },
+      {
+        "word": "she",
+        "prob": 0.0714
+      }
+    ],
+    "विनेषुदी": [
+      {
+        "word": "roaring",
+        "prob": 0.0714
+      },
+      {
+        "word": "fiercely",
+        "prob": 0.0714
+      },
+      {
+        "word": "she",
+        "prob": 0.0714
+      }
+    ],
+    "आपतन्तीम्": [
+      {
+        "word": "roaring",
+        "prob": 0.0714
+      },
+      {
+        "word": "fiercely",
+        "prob": 0.0714
+      },
+      {
+        "word": "she",
+        "prob": 0.0714
+      }
+    ],
+    "वेगेन": [
+      {
+        "word": "roaring",
+        "prob": 0.0714
+      },
+      {
+        "word": "fiercely",
+        "prob": 0.0714
+      },
+      {
+        "word": "she",
+        "prob": 0.0714
+      }
+    ],
+    "विक्रान्ताम्": [
+      {
+        "word": "roaring",
+        "prob": 0.0714
+      },
+      {
+        "word": "fiercely",
+        "prob": 0.0714
+      },
+      {
+        "word": "she",
+        "prob": 0.0714
+      }
+    ],
+    "अशनीम्": [
+      {
+        "word": "roaring",
+        "prob": 0.0714
+      },
+      {
+        "word": "fiercely",
+        "prob": 0.0714
+      },
+      {
+        "word": "she",
+        "prob": 0.0714
+      }
+    ],
+    "इव": [
+      {
+        "word": "rama",
+        "prob": 0.9604
+      }
+    ],
+    "गो": [
+      {
+        "word": "welfare",
+        "prob": 0.1182
+      },
+      {
+        "word": "cows",
+        "prob": 0.0588
+      },
+      {
+        "word": "learned",
+        "prob": 0.0588
+      }
+    ],
+    "ब्राह्मण": [
+      {
+        "word": "welfare",
+        "prob": 0.1182
+      },
+      {
+        "word": "cows",
+        "prob": 0.0588
+      },
+      {
+        "word": "learned",
+        "prob": 0.0588
+      }
+    ],
+    "हितार्थाय": [
+      {
+        "word": "welfare",
+        "prob": 0.1182
+      },
+      {
+        "word": "cows",
+        "prob": 0.0588
+      },
+      {
+        "word": "learned",
+        "prob": 0.0588
+      }
+    ],
+    "देशस्य": [
+      {
+        "word": "welfare",
+        "prob": 0.1182
+      },
+      {
+        "word": "cows",
+        "prob": 0.0588
+      },
+      {
+        "word": "learned",
+        "prob": 0.0588
+      }
+    ],
+    "हिताय": [
+      {
+        "word": "welfare",
+        "prob": 0.1182
+      },
+      {
+        "word": "cows",
+        "prob": 0.0588
+      },
+      {
+        "word": "learned",
+        "prob": 0.0588
+      }
+    ],
+    "तव": [
+      {
+        "word": "welfare",
+        "prob": 0.1182
+      },
+      {
+        "word": "cows",
+        "prob": 0.0588
+      },
+      {
+        "word": "learned",
+        "prob": 0.0588
+      }
+    ],
+    "चैव": [
+      {
+        "word": "welfare",
+        "prob": 0.1182
+      },
+      {
+        "word": "cows",
+        "prob": 0.0588
+      },
+      {
+        "word": "learned",
+        "prob": 0.0588
+      }
+    ],
+    "अप्रमेयस्य": [
+      {
+        "word": "welfare",
+        "prob": 0.1182
+      },
+      {
+        "word": "cows",
+        "prob": 0.0588
+      },
+      {
+        "word": "learned",
+        "prob": 0.0588
+      }
+    ],
+    "कर्तुम्": [
+      {
+        "word": "welfare",
+        "prob": 0.1182
+      },
+      {
+        "word": "cows",
+        "prob": 0.0588
+      },
+      {
+        "word": "learned",
+        "prob": 0.0588
+      }
+    ],
+    "उद्यतः": [
+      {
+        "word": "welfare",
+        "prob": 0.1182
+      },
+      {
+        "word": "cows",
+        "prob": 0.0588
+      },
+      {
+        "word": "learned",
+        "prob": 0.0588
+      }
+    ],
+    "इमाम्": [
+      {
+        "word": "—",
+        "prob": 0.1375
+      },
+      {
+        "word": "i",
+        "prob": 0.0856
+      }
+    ],
+    "त्वत्": [
+      {
+        "word": "—",
+        "prob": 0.1375
+      },
+      {
+        "word": "i",
+        "prob": 0.0856
+      }
+    ],
+    "गतिम्": [
+      {
+        "word": "—",
+        "prob": 0.1375
+      },
+      {
+        "word": "i",
+        "prob": 0.0856
+      }
+    ],
+    "राम": [
+      {
+        "word": "i",
+        "prob": 0.5283
+      }
+    ],
+    "तपो": [
+      {
+        "word": "—",
+        "prob": 0.1375
+      },
+      {
+        "word": "i",
+        "prob": 0.0856
+      }
+    ],
+    "बल": [
+      {
+        "word": "—",
+        "prob": 0.1375
+      },
+      {
+        "word": "i",
+        "prob": 0.0856
+      }
+    ],
+    "समार्जितान्": [
+      {
+        "word": "—",
+        "prob": 0.1375
+      },
+      {
+        "word": "i",
+        "prob": 0.0856
+      }
+    ],
+    "लोकान्": [
+      {
+        "word": "—",
+        "prob": 0.1375
+      },
+      {
+        "word": "i",
+        "prob": 0.0856
+      }
+    ],
+    "अप्रतिमान्": [
+      {
+        "word": "—",
+        "prob": 0.1375
+      },
+      {
+        "word": "i",
+        "prob": 0.0856
+      }
+    ],
+    "अपि": [
+      {
+        "word": "i",
+        "prob": 0.1383
+      },
+      {
+        "word": "you",
+        "prob": 0.0969
+      }
+    ],
+    "हनिष्यामि": [
+      {
+        "word": "—",
+        "prob": 0.1375
+      },
+      {
+        "word": "i",
+        "prob": 0.0856
+      }
+    ],
+    "इच्छसि": [
+      {
+        "word": "—",
+        "prob": 0.1375
+      },
+      {
+        "word": "i",
+        "prob": 0.0856
+      }
+    ],
+    "जटिलं": [
+      {
+        "word": "—",
+        "prob": 0.117
+      }
+    ],
+    "चीरवसनं": [
+      {
+        "word": "—",
+        "prob": 0.117
+      }
+    ],
+    "प्राञ्जलिं": [
+      {
+        "word": "—",
+        "prob": 0.117
+      }
+    ],
+    "पतितं": [
+      {
+        "word": "—",
+        "prob": 0.117
+      }
+    ],
+    "भुवि": [
+      {
+        "word": "—",
+        "prob": 0.117
+      }
+    ],
+    "ददर्श": [
+      {
+        "word": "—",
+        "prob": 0.117
+      }
+    ],
+    "रामो": [
+      {
+        "word": "rama",
+        "prob": 0.5682
+      }
+    ],
+    "दुर्दर्शं": [
+      {
+        "word": "—",
+        "prob": 0.117
+      }
+    ],
+    "युगान्ते": [
+      {
+        "word": "—",
+        "prob": 0.117
+      }
+    ],
+    "भास्करं": [
+      {
+        "word": "—",
+        "prob": 0.117
+      }
+    ],
+    "इष्वस्त्रवरसम्पन्नमर्थशास्त्रविशारदम्": [
+      {
+        "word": "do",
+        "prob": 0.0714
+      },
+      {
+        "word": "you",
+        "prob": 0.0714
+      },
+      {
+        "word": "revere",
+        "prob": 0.0714
+      }
+    ],
+    "सुधन्वानमुपाध्यायं": [
+      {
+        "word": "do",
+        "prob": 0.0714
+      },
+      {
+        "word": "you",
+        "prob": 0.0714
+      },
+      {
+        "word": "revere",
+        "prob": 0.0714
+      }
+    ],
+    "कच्चित्त्वं": [
+      {
+        "word": "do",
+        "prob": 0.0714
+      },
+      {
+        "word": "you",
+        "prob": 0.0714
+      },
+      {
+        "word": "revere",
+        "prob": 0.0714
+      }
+    ],
+    "तात": [
+      {
+        "word": "do",
+        "prob": 0.0714
+      },
+      {
+        "word": "you",
+        "prob": 0.0714
+      },
+      {
+        "word": "revere",
+        "prob": 0.0714
+      }
+    ],
+    "मन्यसे": [
+      {
+        "word": "do",
+        "prob": 0.0714
+      },
+      {
+        "word": "you",
+        "prob": 0.0714
+      },
+      {
+        "word": "revere",
+        "prob": 0.0714
+      }
+    ],
+    "कच्चित्": [
+      {
+        "word": "wise",
+        "prob": 0.1113
+      },
+      {
+        "word": "do",
+        "prob": 0.0555
+      },
+      {
+        "word": "you",
+        "prob": 0.0555
+      }
+    ],
+    "सहस्रान्": [
+      {
+        "word": "wise",
+        "prob": 0.1113
+      },
+      {
+        "word": "do",
+        "prob": 0.0555
+      },
+      {
+        "word": "you",
+        "prob": 0.0555
+      }
+    ],
+    "मूर्खाणामेकमिच्छसि": [
+      {
+        "word": "wise",
+        "prob": 0.1113
+      },
+      {
+        "word": "do",
+        "prob": 0.0555
+      },
+      {
+        "word": "you",
+        "prob": 0.0555
+      }
+    ],
+    "पण्डितम्": [
+      {
+        "word": "wise",
+        "prob": 0.1113
+      },
+      {
+        "word": "do",
+        "prob": 0.0555
+      },
+      {
+        "word": "you",
+        "prob": 0.0555
+      }
+    ],
+    "पण्डितो": [
+      {
+        "word": "wise",
+        "prob": 0.1113
+      },
+      {
+        "word": "do",
+        "prob": 0.0555
+      },
+      {
+        "word": "you",
+        "prob": 0.0555
+      }
+    ],
+    "ह्यर्थकृच्छ्रेषु": [
+      {
+        "word": "wise",
+        "prob": 0.1113
+      },
+      {
+        "word": "do",
+        "prob": 0.0555
+      },
+      {
+        "word": "you",
+        "prob": 0.0555
+      }
+    ],
+    "कुर्य्यान्निश्रेयसं": [
+      {
+        "word": "wise",
+        "prob": 0.1113
+      },
+      {
+        "word": "do",
+        "prob": 0.0555
+      },
+      {
+        "word": "you",
+        "prob": 0.0555
+      }
+    ],
+    "महत्": [
+      {
+        "word": "wise",
+        "prob": 0.1113
+      },
+      {
+        "word": "do",
+        "prob": 0.0555
+      },
+      {
+        "word": "you",
+        "prob": 0.0555
+      }
+    ],
+    "सहस्राण्यपि": [
+      {
+        "word": "even",
+        "prob": 0.0714
+      },
+      {
+        "word": "single",
+        "prob": 0.0714
+      },
+      {
+        "word": "minister",
+        "prob": 0.0714
+      }
+    ],
+    "मूर्खाणां": [
+      {
+        "word": "even",
+        "prob": 0.0714
+      },
+      {
+        "word": "single",
+        "prob": 0.0714
+      },
+      {
+        "word": "minister",
+        "prob": 0.0714
+      }
+    ],
+    "यद्युपास्ते": [
+      {
+        "word": "even",
+        "prob": 0.0714
+      },
+      {
+        "word": "single",
+        "prob": 0.0714
+      },
+      {
+        "word": "minister",
+        "prob": 0.0714
+      }
+    ],
+    "महीपति": [
+      {
+        "word": "even",
+        "prob": 0.0714
+      },
+      {
+        "word": "single",
+        "prob": 0.0714
+      },
+      {
+        "word": "minister",
+        "prob": 0.0714
+      }
+    ],
+    "अथवाप्ययुतान्येव": [
+      {
+        "word": "even",
+        "prob": 0.0714
+      },
+      {
+        "word": "single",
+        "prob": 0.0714
+      },
+      {
+        "word": "minister",
+        "prob": 0.0714
+      }
+    ],
+    "नास्ति": [
+      {
+        "word": "all",
+        "prob": 0.4695
+      },
+      {
+        "word": "o",
+        "prob": 0.4619
+      }
+    ],
+    "तेषु": [
+      {
+        "word": "even",
+        "prob": 0.0714
+      },
+      {
+        "word": "single",
+        "prob": 0.0714
+      },
+      {
+        "word": "minister",
+        "prob": 0.0714
+      }
+    ],
+    "सहायता": [
+      {
+        "word": "even",
+        "prob": 0.0714
+      },
+      {
+        "word": "single",
+        "prob": 0.0714
+      },
+      {
+        "word": "minister",
+        "prob": 0.0714
+      }
+    ],
+    "कच्चित्ते": [
+      {
+        "word": "have",
+        "prob": 0.0588
+      },
+      {
+        "word": "you",
+        "prob": 0.0588
+      },
+      {
+        "word": "provided",
+        "prob": 0.0588
+      }
+    ],
+    "दयिता": [
+      {
+        "word": "have",
+        "prob": 0.0588
+      },
+      {
+        "word": "you",
+        "prob": 0.0588
+      },
+      {
+        "word": "provided",
+        "prob": 0.0588
+      }
+    ],
+    "कृषिगोरक्षजीविन": [
+      {
+        "word": "have",
+        "prob": 0.0588
+      },
+      {
+        "word": "you",
+        "prob": 0.0588
+      },
+      {
+        "word": "provided",
+        "prob": 0.0588
+      }
+    ],
+    "वार्त्तायां": [
+      {
+        "word": "have",
+        "prob": 0.0588
+      },
+      {
+        "word": "you",
+        "prob": 0.0588
+      },
+      {
+        "word": "provided",
+        "prob": 0.0588
+      }
+    ],
+    "संश्रितस्तात": [
+      {
+        "word": "have",
+        "prob": 0.0588
+      },
+      {
+        "word": "you",
+        "prob": 0.0588
+      },
+      {
+        "word": "provided",
+        "prob": 0.0588
+      }
+    ],
+    "लोको": [
+      {
+        "word": "have",
+        "prob": 0.0588
+      },
+      {
+        "word": "you",
+        "prob": 0.0588
+      },
+      {
+        "word": "provided",
+        "prob": 0.0588
+      }
+    ],
+    "हि": [
+      {
+        "word": "gazing",
+        "prob": 0.0699
+      },
+      {
+        "word": "at",
+        "prob": 0.0699
+      },
+      {
+        "word": "each",
+        "prob": 0.0699
+      }
+    ],
+    "सुखमेधते": [
+      {
+        "word": "have",
+        "prob": 0.0588
+      },
+      {
+        "word": "you",
+        "prob": 0.0588
+      },
+      {
+        "word": "provided",
+        "prob": 0.0588
+      }
+    ],
+    "गृहीतश्चैव": [
+      {
+        "word": "o",
+        "prob": 0.0588
+      },
+      {
+        "word": "conqueror",
+        "prob": 0.0588
+      },
+      {
+        "word": "do",
+        "prob": 0.0588
+      }
+    ],
+    "पृष्टश्च": [
+      {
+        "word": "o",
+        "prob": 0.0588
+      },
+      {
+        "word": "conqueror",
+        "prob": 0.0588
+      },
+      {
+        "word": "do",
+        "prob": 0.0588
+      }
+    ],
+    "काले": [
+      {
+        "word": "o",
+        "prob": 0.0588
+      },
+      {
+        "word": "conqueror",
+        "prob": 0.0588
+      },
+      {
+        "word": "do",
+        "prob": 0.0588
+      }
+    ],
+    "दृष्ट": [
+      {
+        "word": "o",
+        "prob": 0.0588
+      },
+      {
+        "word": "conqueror",
+        "prob": 0.0588
+      },
+      {
+        "word": "do",
+        "prob": 0.0588
+      }
+    ],
+    "सकारण": [
+      {
+        "word": "o",
+        "prob": 0.0588
+      },
+      {
+        "word": "conqueror",
+        "prob": 0.0588
+      },
+      {
+        "word": "do",
+        "prob": 0.0588
+      }
+    ],
+    "कच्चिन्न": [
+      {
+        "word": "o",
+        "prob": 0.0588
+      },
+      {
+        "word": "conqueror",
+        "prob": 0.0588
+      },
+      {
+        "word": "do",
+        "prob": 0.0588
+      }
+    ],
+    "मुच्यते": [
+      {
+        "word": "o",
+        "prob": 0.0588
+      },
+      {
+        "word": "conqueror",
+        "prob": 0.0588
+      },
+      {
+        "word": "do",
+        "prob": 0.0588
+      }
+    ],
+    "चोरो": [
+      {
+        "word": "o",
+        "prob": 0.0588
+      },
+      {
+        "word": "conqueror",
+        "prob": 0.0588
+      },
+      {
+        "word": "do",
+        "prob": 0.0588
+      }
+    ],
+    "धनलोभान्नरर्षभ": [
+      {
+        "word": "o",
+        "prob": 0.0588
+      },
+      {
+        "word": "conqueror",
+        "prob": 0.0588
+      },
+      {
+        "word": "do",
+        "prob": 0.0588
+      }
+    ],
+    "तत्": [
+      {
+        "word": "demons",
+        "prob": 0.4369
+      }
+    ],
+    "अप्रियम्": [
+      {
+        "word": "those",
+        "prob": 0.0994
+      },
+      {
+        "word": "harsh",
+        "prob": 0.0994
+      },
+      {
+        "word": "death-like",
+        "prob": 0.0994
+      }
+    ],
+    "अमित्रघ्नः": [
+      {
+        "word": "those",
+        "prob": 0.0994
+      },
+      {
+        "word": "harsh",
+        "prob": 0.0994
+      },
+      {
+        "word": "death-like",
+        "prob": 0.0994
+      }
+    ],
+    "मरण": [
+      {
+        "word": "those",
+        "prob": 0.0994
+      },
+      {
+        "word": "harsh",
+        "prob": 0.0994
+      },
+      {
+        "word": "death-like",
+        "prob": 0.0994
+      }
+    ],
+    "उपमम्": [
+      {
+        "word": "those",
+        "prob": 0.0994
+      },
+      {
+        "word": "harsh",
+        "prob": 0.0994
+      },
+      {
+        "word": "death-like",
+        "prob": 0.0994
+      }
+    ],
+    "विव्यथे": [
+      {
+        "word": "those",
+        "prob": 0.0994
+      },
+      {
+        "word": "harsh",
+        "prob": 0.0994
+      },
+      {
+        "word": "death-like",
+        "prob": 0.0994
+      }
+    ],
+    "रामः": [
+      {
+        "word": "rama",
+        "prob": 0.9389
+      }
+    ],
+    "कैकेयीम्": [
+      {
+        "word": "those",
+        "prob": 0.0994
+      },
+      {
+        "word": "harsh",
+        "prob": 0.0994
+      },
+      {
+        "word": "death-like",
+        "prob": 0.0994
+      }
+    ],
+    "इदम्": [
+      {
+        "word": "rama",
+        "prob": 0.9206
+      }
+    ],
+    "अब्रवीत्": [
+      {
+        "word": "addressed",
+        "prob": 0.9376
+      }
+    ],
+    "अतः": [
+      {
+        "word": "there",
+        "prob": 0.0625
+      },
+      {
+        "word": "indeed",
+        "prob": 0.0625
+      },
+      {
+        "word": "no",
+        "prob": 0.0625
+      }
+    ],
+    "धर्म": [
+      {
+        "word": "there",
+        "prob": 0.0625
+      },
+      {
+        "word": "indeed",
+        "prob": 0.0625
+      },
+      {
+        "word": "no",
+        "prob": 0.0625
+      }
+    ],
+    "चरणम्": [
+      {
+        "word": "there",
+        "prob": 0.0625
+      },
+      {
+        "word": "indeed",
+        "prob": 0.0625
+      },
+      {
+        "word": "no",
+        "prob": 0.0625
+      }
+    ],
+    "किम्चित्": [
+      {
+        "word": "there",
+        "prob": 0.0625
+      },
+      {
+        "word": "indeed",
+        "prob": 0.0625
+      },
+      {
+        "word": "no",
+        "prob": 0.0625
+      }
+    ],
+    "महत्तरम्": [
+      {
+        "word": "there",
+        "prob": 0.0625
+      },
+      {
+        "word": "indeed",
+        "prob": 0.0625
+      },
+      {
+        "word": "no",
+        "prob": 0.0625
+      }
+    ],
+    "पितरि": [
+      {
+        "word": "there",
+        "prob": 0.0625
+      },
+      {
+        "word": "indeed",
+        "prob": 0.0625
+      },
+      {
+        "word": "no",
+        "prob": 0.0625
+      }
+    ],
+    "शुश्रूषा": [
+      {
+        "word": "there",
+        "prob": 0.0625
+      },
+      {
+        "word": "indeed",
+        "prob": 0.0625
+      },
+      {
+        "word": "no",
+        "prob": 0.0625
+      }
+    ],
+    "वचन": [
+      {
+        "word": "there",
+        "prob": 0.0625
+      },
+      {
+        "word": "indeed",
+        "prob": 0.0625
+      },
+      {
+        "word": "no",
+        "prob": 0.0625
+      }
+    ],
+    "क्रिया": [
+      {
+        "word": "there",
+        "prob": 0.0625
+      },
+      {
+        "word": "indeed",
+        "prob": 0.0625
+      },
+      {
+        "word": "no",
+        "prob": 0.0625
+      }
+    ],
+    "अथ": [
+      {
+        "word": "then",
+        "prob": 0.49
+      },
+      {
+        "word": "his",
+        "prob": 0.49
+      }
+    ],
+    "व्यथया": [
+      {
+        "word": "approached",
+        "prob": 0.0764
+      },
+      {
+        "word": "lakshmana",
+        "prob": 0.0764
+      },
+      {
+        "word": "downcast",
+        "prob": 0.0764
+      }
+    ],
+    "दीनम्": [
+      {
+        "word": "approached",
+        "prob": 0.0764
+      },
+      {
+        "word": "lakshmana",
+        "prob": 0.0764
+      },
+      {
+        "word": "downcast",
+        "prob": 0.0764
+      }
+    ],
+    "सविशेषम्": [
+      {
+        "word": "approached",
+        "prob": 0.0764
+      },
+      {
+        "word": "lakshmana",
+        "prob": 0.0764
+      },
+      {
+        "word": "downcast",
+        "prob": 0.0764
+      }
+    ],
+    "अमर्षितम्": [
+      {
+        "word": "approached",
+        "prob": 0.0764
+      },
+      {
+        "word": "lakshmana",
+        "prob": 0.0764
+      },
+      {
+        "word": "downcast",
+        "prob": 0.0764
+      }
+    ],
+    "श्वसन्तम्": [
+      {
+        "word": "approached",
+        "prob": 0.0764
+      },
+      {
+        "word": "lakshmana",
+        "prob": 0.0764
+      },
+      {
+        "word": "downcast",
+        "prob": 0.0764
+      }
+    ],
+    "नाग": [
+      {
+        "word": "approached",
+        "prob": 0.0764
+      },
+      {
+        "word": "lakshmana",
+        "prob": 0.0764
+      },
+      {
+        "word": "downcast",
+        "prob": 0.0764
+      }
+    ],
+    "इन्द्रम्": [
+      {
+        "word": "approached",
+        "prob": 0.0764
+      },
+      {
+        "word": "lakshmana",
+        "prob": 0.0764
+      },
+      {
+        "word": "downcast",
+        "prob": 0.0764
+      }
+    ],
+    "रोष": [
+      {
+        "word": "approached",
+        "prob": 0.0764
+      },
+      {
+        "word": "lakshmana",
+        "prob": 0.0764
+      },
+      {
+        "word": "downcast",
+        "prob": 0.0764
+      }
+    ],
+    "विस्फारित": [
+      {
+        "word": "approached",
+        "prob": 0.0764
+      },
+      {
+        "word": "lakshmana",
+        "prob": 0.0764
+      },
+      {
+        "word": "downcast",
+        "prob": 0.0764
+      }
+    ],
+    "ईक्षणम्": [
+      {
+        "word": "approached",
+        "prob": 0.0764
+      },
+      {
+        "word": "lakshmana",
+        "prob": 0.0764
+      },
+      {
+        "word": "downcast",
+        "prob": 0.0764
+      }
+    ],
+    "आसद्य": [
+      {
+        "word": "approaching",
+        "prob": 0.0988
+      },
+      {
+        "word": "dear",
+        "prob": 0.0988
+      },
+      {
+        "word": "devoted",
+        "prob": 0.0988
+      }
+    ],
+    "सौमित्रिम्": [
+      {
+        "word": "approaching",
+        "prob": 0.0988
+      },
+      {
+        "word": "dear",
+        "prob": 0.0988
+      },
+      {
+        "word": "devoted",
+        "prob": 0.0988
+      }
+    ],
+    "सुह्Rदम्": [
+      {
+        "word": "approaching",
+        "prob": 0.0988
+      },
+      {
+        "word": "dear",
+        "prob": 0.0988
+      },
+      {
+        "word": "devoted",
+        "prob": 0.0988
+      }
+    ],
+    "भ्रातरम्": [
+      {
+        "word": "his",
+        "prob": 0.3366
+      },
+      {
+        "word": "brother",
+        "prob": 0.3366
+      },
+      {
+        "word": "lakshmana",
+        "prob": 0.3141
+      }
+    ],
+    "प्रियम्": [
+      {
+        "word": "approaching",
+        "prob": 0.0988
+      },
+      {
+        "word": "dear",
+        "prob": 0.0988
+      },
+      {
+        "word": "devoted",
+        "prob": 0.0988
+      }
+    ],
+    "उवाच": [
+      {
+        "word": "rama",
+        "prob": 0.9396
+      }
+    ],
+    "स": [
+      {
+        "word": "shall",
+        "prob": 0.0721
+      },
+      {
+        "word": "am",
+        "prob": 0.0573
+      },
+      {
+        "word": "aged",
+        "prob": 0.0573
+      }
+    ],
+    "धैर्येण": [
+      {
+        "word": "approaching",
+        "prob": 0.0988
+      },
+      {
+        "word": "dear",
+        "prob": 0.0988
+      },
+      {
+        "word": "devoted",
+        "prob": 0.0988
+      }
+    ],
+    "धारयन्": [
+      {
+        "word": "approaching",
+        "prob": 0.0988
+      },
+      {
+        "word": "dear",
+        "prob": 0.0988
+      },
+      {
+        "word": "devoted",
+        "prob": 0.0988
+      }
+    ],
+    "सत्त्वम्": [
+      {
+        "word": "courage",
+        "prob": 0.9533
+      }
+    ],
+    "आत्मवान्": [
+      {
+        "word": "approaching",
+        "prob": 0.0988
+      },
+      {
+        "word": "dear",
+        "prob": 0.0988
+      },
+      {
+        "word": "devoted",
+        "prob": 0.0988
+      }
+    ],
+    "निगृह्य": [
+      {
+        "word": "suppressing",
+        "prob": 0.0769
+      },
+      {
+        "word": "anger",
+        "prob": 0.0769
+      },
+      {
+        "word": "grief",
+        "prob": 0.0769
+      }
+    ],
+    "रोषं": [
+      {
+        "word": "suppressing",
+        "prob": 0.0769
+      },
+      {
+        "word": "anger",
+        "prob": 0.0769
+      },
+      {
+        "word": "grief",
+        "prob": 0.0769
+      }
+    ],
+    "शोकं": [
+      {
+        "word": "suppressing",
+        "prob": 0.0769
+      },
+      {
+        "word": "anger",
+        "prob": 0.0769
+      },
+      {
+        "word": "grief",
+        "prob": 0.0769
+      }
+    ],
+    "खैर्यमाश्रित्य": [
+      {
+        "word": "suppressing",
+        "prob": 0.0769
+      },
+      {
+        "word": "anger",
+        "prob": 0.0769
+      },
+      {
+        "word": "grief",
+        "prob": 0.0769
+      }
+    ],
+    "केवलम्": [
+      {
+        "word": "suppressing",
+        "prob": 0.0769
+      },
+      {
+        "word": "anger",
+        "prob": 0.0769
+      },
+      {
+        "word": "grief",
+        "prob": 0.0769
+      }
+    ],
+    "अवमानम्": [
+      {
+        "word": "suppressing",
+        "prob": 0.0769
+      },
+      {
+        "word": "anger",
+        "prob": 0.0769
+      },
+      {
+        "word": "grief",
+        "prob": 0.0769
+      }
+    ],
+    "निरस्येमम्": [
+      {
+        "word": "suppressing",
+        "prob": 0.0769
+      },
+      {
+        "word": "anger",
+        "prob": 0.0769
+      },
+      {
+        "word": "grief",
+        "prob": 0.0769
+      }
+    ],
+    "गृहीत्वा": [
+      {
+        "word": "suppressing",
+        "prob": 0.0769
+      },
+      {
+        "word": "anger",
+        "prob": 0.0769
+      },
+      {
+        "word": "grief",
+        "prob": 0.0769
+      }
+    ],
+    "हर्षमुत्तमम्": [
+      {
+        "word": "suppressing",
+        "prob": 0.0769
+      },
+      {
+        "word": "anger",
+        "prob": 0.0769
+      },
+      {
+        "word": "grief",
+        "prob": 0.0769
+      }
+    ],
+    "सौमित्रे": [
+      {
+        "word": "o",
+        "prob": 0.0556
+      },
+      {
+        "word": "lakshmana",
+        "prob": 0.0556
+      },
+      {
+        "word": "same",
+        "prob": 0.0556
+      }
+    ],
+    "यो": [
+      {
+        "word": "o",
+        "prob": 0.0556
+      },
+      {
+        "word": "lakshmana",
+        "prob": 0.0556
+      },
+      {
+        "word": "same",
+        "prob": 0.0556
+      }
+    ],
+    "अभिषेक": [
+      {
+        "word": "o",
+        "prob": 0.0556
+      },
+      {
+        "word": "lakshmana",
+        "prob": 0.0556
+      },
+      {
+        "word": "same",
+        "prob": 0.0556
+      }
+    ],
+    "अर्थे": [
+      {
+        "word": "o",
+        "prob": 0.0556
+      },
+      {
+        "word": "lakshmana",
+        "prob": 0.0556
+      },
+      {
+        "word": "same",
+        "prob": 0.0556
+      }
+    ],
+    "मम": [
+      {
+        "word": "o",
+        "prob": 0.0556
+      },
+      {
+        "word": "lakshmana",
+        "prob": 0.0556
+      },
+      {
+        "word": "same",
+        "prob": 0.0556
+      }
+    ],
+    "सम्भार": [
+      {
+        "word": "o",
+        "prob": 0.0556
+      },
+      {
+        "word": "lakshmana",
+        "prob": 0.0556
+      },
+      {
+        "word": "same",
+        "prob": 0.0556
+      }
+    ],
+    "सम्भ्रमः": [
+      {
+        "word": "o",
+        "prob": 0.0556
+      },
+      {
+        "word": "lakshmana",
+        "prob": 0.0556
+      },
+      {
+        "word": "same",
+        "prob": 0.0556
+      }
+    ],
+    "निवृत्ति": [
+      {
+        "word": "o",
+        "prob": 0.0556
+      },
+      {
+        "word": "lakshmana",
+        "prob": 0.0556
+      },
+      {
+        "word": "same",
+        "prob": 0.0556
+      }
+    ],
+    "सो": [
+      {
+        "word": "o",
+        "prob": 0.0556
+      },
+      {
+        "word": "lakshmana",
+        "prob": 0.0556
+      },
+      {
+        "word": "same",
+        "prob": 0.0556
+      }
+    ],
+    "अस्तु": [
+      {
+        "word": "o",
+        "prob": 0.0556
+      },
+      {
+        "word": "lakshmana",
+        "prob": 0.0556
+      },
+      {
+        "word": "same",
+        "prob": 0.0556
+      }
+    ],
+    "एवम्": [
+      {
+        "word": "spoke",
+        "prob": 0.9437
+      }
+    ],
+    "उक्ता": [
+      {
+        "word": "deserved",
+        "prob": 0.1102
+      },
+      {
+        "word": "only",
+        "prob": 0.1102
+      },
+      {
+        "word": "affection",
+        "prob": 0.1102
+      }
+    ],
+    "वैदेही": [
+      {
+        "word": "thus",
+        "prob": 0.4903
+      },
+      {
+        "word": "vaidehi",
+        "prob": 0.4903
+      }
+    ],
+    "प्रिय": [
+      {
+        "word": "addressed",
+        "prob": 0.1519
+      }
+    ],
+    "अर्हा": [
+      {
+        "word": "deserved",
+        "prob": 0.1102
+      },
+      {
+        "word": "only",
+        "prob": 0.1102
+      },
+      {
+        "word": "affection",
+        "prob": 0.1102
+      }
+    ],
+    "वादिनी": [
+      {
+        "word": "deserved",
+        "prob": 0.1102
+      },
+      {
+        "word": "only",
+        "prob": 0.1102
+      },
+      {
+        "word": "affection",
+        "prob": 0.1102
+      }
+    ],
+    "प्रणयात्": [
+      {
+        "word": "deserved",
+        "prob": 0.1102
+      },
+      {
+        "word": "only",
+        "prob": 0.1102
+      },
+      {
+        "word": "affection",
+        "prob": 0.1102
+      }
+    ],
+    "एव": [
+      {
+        "word": "addressed",
+        "prob": 0.9176
+      }
+    ],
+    "सम्क्रुद्धा": [
+      {
+        "word": "deserved",
+        "prob": 0.1102
+      },
+      {
+        "word": "only",
+        "prob": 0.1102
+      },
+      {
+        "word": "affection",
+        "prob": 0.1102
+      }
+    ],
+    "भर्तारम्": [
+      {
+        "word": "deserved",
+        "prob": 0.1102
+      },
+      {
+        "word": "only",
+        "prob": 0.1102
+      },
+      {
+        "word": "affection",
+        "prob": 0.1102
+      }
+    ],
+    "उक्त्वा": [
+      {
+        "word": "having",
+        "prob": 0.0665
+      },
+      {
+        "word": "spoken",
+        "prob": 0.0665
+      },
+      {
+        "word": "thus",
+        "prob": 0.0665
+      }
+    ],
+    "भरतः": [
+      {
+        "word": "having",
+        "prob": 0.0665
+      },
+      {
+        "word": "spoken",
+        "prob": 0.0665
+      },
+      {
+        "word": "thus",
+        "prob": 0.0665
+      }
+    ],
+    "महात्मा": [
+      {
+        "word": "having",
+        "prob": 0.0665
+      },
+      {
+        "word": "spoken",
+        "prob": 0.0665
+      },
+      {
+        "word": "thus",
+        "prob": 0.0665
+      }
+    ],
+    "इतरैः": [
+      {
+        "word": "having",
+        "prob": 0.0665
+      },
+      {
+        "word": "spoken",
+        "prob": 0.0665
+      },
+      {
+        "word": "thus",
+        "prob": 0.0665
+      }
+    ],
+    "वाक्य": [
+      {
+        "word": "words",
+        "prob": 0.7925
+      },
+      {
+        "word": "demons",
+        "prob": 0.1788
+      }
+    ],
+    "गणैअः": [
+      {
+        "word": "having",
+        "prob": 0.0665
+      },
+      {
+        "word": "spoken",
+        "prob": 0.0665
+      },
+      {
+        "word": "thus",
+        "prob": 0.0665
+      }
+    ],
+    "तुदम्स्": [
+      {
+        "word": "having",
+        "prob": 0.0665
+      },
+      {
+        "word": "spoken",
+        "prob": 0.0665
+      },
+      {
+        "word": "thus",
+        "prob": 0.0665
+      }
+    ],
+    "शोक": [
+      {
+        "word": "having",
+        "prob": 0.0665
+      },
+      {
+        "word": "spoken",
+        "prob": 0.0665
+      },
+      {
+        "word": "thus",
+        "prob": 0.0665
+      }
+    ],
+    "आतुरः": [
+      {
+        "word": "having",
+        "prob": 0.0665
+      },
+      {
+        "word": "spoken",
+        "prob": 0.0665
+      },
+      {
+        "word": "thus",
+        "prob": 0.0665
+      }
+    ],
+    "ननाद": [
+      {
+        "word": "having",
+        "prob": 0.0665
+      },
+      {
+        "word": "spoken",
+        "prob": 0.0665
+      },
+      {
+        "word": "thus",
+        "prob": 0.0665
+      }
+    ],
+    "भूयः": [
+      {
+        "word": "having",
+        "prob": 0.0665
+      },
+      {
+        "word": "spoken",
+        "prob": 0.0665
+      },
+      {
+        "word": "thus",
+        "prob": 0.0665
+      }
+    ],
+    "सिम्हो": [
+      {
+        "word": "having",
+        "prob": 0.0665
+      },
+      {
+        "word": "spoken",
+        "prob": 0.0665
+      },
+      {
+        "word": "thus",
+        "prob": 0.0665
+      }
+    ],
+    "पर्वत": [
+      {
+        "word": "having",
+        "prob": 0.0665
+      },
+      {
+        "word": "spoken",
+        "prob": 0.0665
+      },
+      {
+        "word": "thus",
+        "prob": 0.0665
+      }
+    ],
+    "गह्वरस्थः": [
+      {
+        "word": "having",
+        "prob": 0.0665
+      },
+      {
+        "word": "spoken",
+        "prob": 0.0665
+      },
+      {
+        "word": "thus",
+        "prob": 0.0665
+      }
+    ],
+    "किम्": [
+      {
+        "word": "o",
+        "prob": 0.8957
+      },
+      {
+        "word": "you",
+        "prob": 0.0569
+      }
+    ],
+    "नु": [
+      {
+        "word": "what",
+        "prob": 0.0587
+      },
+      {
+        "word": "more",
+        "prob": 0.0587
+      },
+      {
+        "word": "shall",
+        "prob": 0.0587
+      }
+    ],
+    "वक्ष्यामि": [
+      {
+        "word": "what",
+        "prob": 0.0587
+      },
+      {
+        "word": "more",
+        "prob": 0.0587
+      },
+      {
+        "word": "shall",
+        "prob": 0.0587
+      }
+    ],
+    "अहम्": [
+      {
+        "word": "i",
+        "prob": 0.849
+      }
+    ],
+    "देवि": [
+      {
+        "word": "what",
+        "prob": 0.0587
+      },
+      {
+        "word": "more",
+        "prob": 0.0587
+      },
+      {
+        "word": "shall",
+        "prob": 0.0587
+      }
+    ],
+    "त्वया": [
+      {
+        "word": "what",
+        "prob": 0.0587
+      },
+      {
+        "word": "more",
+        "prob": 0.0587
+      },
+      {
+        "word": "shall",
+        "prob": 0.0587
+      }
+    ],
+    "उक्तम्": [
+      {
+        "word": "what",
+        "prob": 0.0587
+      },
+      {
+        "word": "more",
+        "prob": 0.0587
+      },
+      {
+        "word": "shall",
+        "prob": 0.0587
+      }
+    ],
+    "वचः": [
+      {
+        "word": "what",
+        "prob": 0.0587
+      },
+      {
+        "word": "more",
+        "prob": 0.0587
+      },
+      {
+        "word": "shall",
+        "prob": 0.0587
+      }
+    ],
+    "क्षत्रियैः": [
+      {
+        "word": "what",
+        "prob": 0.0587
+      },
+      {
+        "word": "more",
+        "prob": 0.0587
+      },
+      {
+        "word": "shall",
+        "prob": 0.0587
+      }
+    ],
+    "धार्यते": [
+      {
+        "word": "what",
+        "prob": 0.0587
+      },
+      {
+        "word": "more",
+        "prob": 0.0587
+      },
+      {
+        "word": "shall",
+        "prob": 0.0587
+      }
+    ],
+    "चापो": [
+      {
+        "word": "what",
+        "prob": 0.0587
+      },
+      {
+        "word": "more",
+        "prob": 0.0587
+      },
+      {
+        "word": "shall",
+        "prob": 0.0587
+      }
+    ],
+    "आर्त": [
+      {
+        "word": "what",
+        "prob": 0.0587
+      },
+      {
+        "word": "more",
+        "prob": 0.0587
+      },
+      {
+        "word": "shall",
+        "prob": 0.0587
+      }
+    ],
+    "शब्दो": [
+      {
+        "word": "what",
+        "prob": 0.0587
+      },
+      {
+        "word": "more",
+        "prob": 0.0587
+      },
+      {
+        "word": "shall",
+        "prob": 0.0587
+      }
+    ],
+    "भवेद्": [
+      {
+        "word": "what",
+        "prob": 0.0587
+      },
+      {
+        "word": "more",
+        "prob": 0.0587
+      },
+      {
+        "word": "shall",
+        "prob": 0.0587
+      }
+    ],
+    "ततः": [
+      {
+        "word": "then",
+        "prob": 0.9586
+      }
+    ],
+    "पंचवटीम्": [
+      {
+        "word": "having",
+        "prob": 0.0762
+      },
+      {
+        "word": "arrived",
+        "prob": 0.0762
+      },
+      {
+        "word": "at",
+        "prob": 0.0762
+      }
+    ],
+    "गत्वा": [
+      {
+        "word": "lakshmana",
+        "prob": 0.6251
+      }
+    ],
+    "नाना": [
+      {
+        "word": "having",
+        "prob": 0.0762
+      },
+      {
+        "word": "arrived",
+        "prob": 0.0762
+      },
+      {
+        "word": "at",
+        "prob": 0.0762
+      }
+    ],
+    "व्याल": [
+      {
+        "word": "having",
+        "prob": 0.0762
+      },
+      {
+        "word": "arrived",
+        "prob": 0.0762
+      },
+      {
+        "word": "at",
+        "prob": 0.0762
+      }
+    ],
+    "मृगायुताम्": [
+      {
+        "word": "having",
+        "prob": 0.0762
+      },
+      {
+        "word": "arrived",
+        "prob": 0.0762
+      },
+      {
+        "word": "at",
+        "prob": 0.0762
+      }
+    ],
+    "लक्ष्मणम्": [
+      {
+        "word": "having",
+        "prob": 0.0762
+      },
+      {
+        "word": "arrived",
+        "prob": 0.0762
+      },
+      {
+        "word": "at",
+        "prob": 0.0762
+      }
+    ],
+    "दीप्त": [
+      {
+        "word": "having",
+        "prob": 0.0762
+      },
+      {
+        "word": "arrived",
+        "prob": 0.0762
+      },
+      {
+        "word": "at",
+        "prob": 0.0762
+      }
+    ],
+    "तेजसम्": [
+      {
+        "word": "having",
+        "prob": 0.0762
+      },
+      {
+        "word": "arrived",
+        "prob": 0.0762
+      },
+      {
+        "word": "at",
+        "prob": 0.0762
+      }
+    ],
+    "राक्षसेन्द्रस्य": [
+      {
+        "word": "those",
+        "prob": 0.1243
+      },
+      {
+        "word": "king",
+        "prob": 0.1243
+      },
+      {
+        "word": "eloquent",
+        "prob": 0.1243
+      }
+    ],
+    "वाक्यम्": [
+      {
+        "word": "demons",
+        "prob": 0.9652
+      }
+    ],
+    "विशारदः": [
+      {
+        "word": "those",
+        "prob": 0.1243
+      },
+      {
+        "word": "king",
+        "prob": 0.1243
+      },
+      {
+        "word": "eloquent",
+        "prob": 0.1243
+      }
+    ],
+    "महाप्राज्ञो": [
+      {
+        "word": "those",
+        "prob": 0.1243
+      },
+      {
+        "word": "king",
+        "prob": 0.1243
+      },
+      {
+        "word": "eloquent",
+        "prob": 0.1243
+      }
+    ],
+    "मारीचो": [
+      {
+        "word": "those",
+        "prob": 0.1243
+      },
+      {
+        "word": "king",
+        "prob": 0.1243
+      },
+      {
+        "word": "eloquent",
+        "prob": 0.1243
+      }
+    ],
+    "राक्षसेश्वरम्": [
+      {
+        "word": "those",
+        "prob": 0.1243
+      },
+      {
+        "word": "king",
+        "prob": 0.1243
+      },
+      {
+        "word": "eloquent",
+        "prob": 0.1243
+      }
+    ],
+    "सुलभाः": [
+      {
+        "word": "are",
+        "prob": 0.1157
+      },
+      {
+        "word": "one",
+        "prob": 0.1157
+      }
+    ],
+    "पुरुषा": [
+      {
+        "word": "are",
+        "prob": 0.1157
+      },
+      {
+        "word": "one",
+        "prob": 0.1157
+      }
+    ],
+    "राजन्": [
+      {
+        "word": "are",
+        "prob": 0.0884
+      },
+      {
+        "word": "one",
+        "prob": 0.0884
+      }
+    ],
+    "सततम्": [
+      {
+        "word": "are",
+        "prob": 0.1157
+      },
+      {
+        "word": "one",
+        "prob": 0.1157
+      }
+    ],
+    "वादिनः": [
+      {
+        "word": "are",
+        "prob": 0.1157
+      },
+      {
+        "word": "one",
+        "prob": 0.1157
+      }
+    ],
+    "अप्रियस्य": [
+      {
+        "word": "are",
+        "prob": 0.1157
+      },
+      {
+        "word": "one",
+        "prob": 0.1157
+      }
+    ],
+    "पथ्यस्य": [
+      {
+        "word": "are",
+        "prob": 0.1157
+      },
+      {
+        "word": "one",
+        "prob": 0.1157
+      }
+    ],
+    "वक्ता": [
+      {
+        "word": "are",
+        "prob": 0.1157
+      },
+      {
+        "word": "one",
+        "prob": 0.1157
+      }
+    ],
+    "श्रोता": [
+      {
+        "word": "are",
+        "prob": 0.1157
+      },
+      {
+        "word": "one",
+        "prob": 0.1157
+      }
+    ],
+    "दुर्लभः": [
+      {
+        "word": "are",
+        "prob": 0.1157
+      },
+      {
+        "word": "one",
+        "prob": 0.1157
+      }
+    ],
+    "सा": [
+      {
+        "word": "gathering",
+        "prob": 0.0769
+      },
+      {
+        "word": "flowers",
+        "prob": 0.0769
+      },
+      {
+        "word": "fair-hipped",
+        "prob": 0.0769
+      }
+    ],
+    "संप्रेक्ष्य": [
+      {
+        "word": "gathering",
+        "prob": 0.0769
+      },
+      {
+        "word": "flowers",
+        "prob": 0.0769
+      },
+      {
+        "word": "fair-hipped",
+        "prob": 0.0769
+      }
+    ],
+    "सुश्रोणी": [
+      {
+        "word": "gathering",
+        "prob": 0.0769
+      },
+      {
+        "word": "flowers",
+        "prob": 0.0769
+      },
+      {
+        "word": "fair-hipped",
+        "prob": 0.0769
+      }
+    ],
+    "कुसुमानि": [
+      {
+        "word": "gathering",
+        "prob": 0.0769
+      },
+      {
+        "word": "flowers",
+        "prob": 0.0769
+      },
+      {
+        "word": "fair-hipped",
+        "prob": 0.0769
+      }
+    ],
+    "विचिन्वती": [
+      {
+        "word": "gathering",
+        "prob": 0.0769
+      },
+      {
+        "word": "flowers",
+        "prob": 0.0769
+      },
+      {
+        "word": "fair-hipped",
+        "prob": 0.0769
+      }
+    ],
+    "हेम": [
+      {
+        "word": "gathering",
+        "prob": 0.0769
+      },
+      {
+        "word": "flowers",
+        "prob": 0.0769
+      },
+      {
+        "word": "fair-hipped",
+        "prob": 0.0769
+      }
+    ],
+    "राजत": [
+      {
+        "word": "gathering",
+        "prob": 0.0769
+      },
+      {
+        "word": "flowers",
+        "prob": 0.0769
+      },
+      {
+        "word": "fair-hipped",
+        "prob": 0.0769
+      }
+    ],
+    "वर्णाभ्याम्": [
+      {
+        "word": "gathering",
+        "prob": 0.0769
+      },
+      {
+        "word": "flowers",
+        "prob": 0.0769
+      },
+      {
+        "word": "fair-hipped",
+        "prob": 0.0769
+      }
+    ],
+    "पार्श्वाभ्याम्": [
+      {
+        "word": "gathering",
+        "prob": 0.0769
+      },
+      {
+        "word": "flowers",
+        "prob": 0.0769
+      },
+      {
+        "word": "fair-hipped",
+        "prob": 0.0769
+      }
+    ],
+    "उपशोभितम्": [
+      {
+        "word": "gathering",
+        "prob": 0.0769
+      },
+      {
+        "word": "flowers",
+        "prob": 0.0769
+      },
+      {
+        "word": "fair-hipped",
+        "prob": 0.0769
+      }
+    ],
+    "एका": [
+      {
+        "word": "o",
+        "prob": 0.0586
+      },
+      {
+        "word": "auspicious",
+        "prob": 0.0586
+      },
+      {
+        "word": "one",
+        "prob": 0.0586
+      }
+    ],
+    "चरसि": [
+      {
+        "word": "o",
+        "prob": 0.0586
+      },
+      {
+        "word": "auspicious",
+        "prob": 0.0586
+      },
+      {
+        "word": "one",
+        "prob": 0.0586
+      }
+    ],
+    "कल्याणि": [
+      {
+        "word": "o",
+        "prob": 0.0586
+      },
+      {
+        "word": "auspicious",
+        "prob": 0.0586
+      },
+      {
+        "word": "one",
+        "prob": 0.0586
+      }
+    ],
+    "घोरान्": [
+      {
+        "word": "o",
+        "prob": 0.0586
+      },
+      {
+        "word": "auspicious",
+        "prob": 0.0586
+      },
+      {
+        "word": "one",
+        "prob": 0.0586
+      }
+    ],
+    "राक्षस": [
+      {
+        "word": "o",
+        "prob": 0.0586
+      },
+      {
+        "word": "auspicious",
+        "prob": 0.0586
+      },
+      {
+        "word": "one",
+        "prob": 0.0586
+      }
+    ],
+    "सेवितान्": [
+      {
+        "word": "o",
+        "prob": 0.0586
+      },
+      {
+        "word": "auspicious",
+        "prob": 0.0586
+      },
+      {
+        "word": "one",
+        "prob": 0.0586
+      }
+    ],
+    "प्रशस्ता": [
+      {
+        "word": "o",
+        "prob": 0.0586
+      },
+      {
+        "word": "auspicious",
+        "prob": 0.0586
+      },
+      {
+        "word": "one",
+        "prob": 0.0586
+      }
+    ],
+    "रावणेन": [
+      {
+        "word": "o",
+        "prob": 0.0586
+      },
+      {
+        "word": "auspicious",
+        "prob": 0.0586
+      },
+      {
+        "word": "one",
+        "prob": 0.0586
+      }
+    ],
+    "दुरात्मना": [
+      {
+        "word": "o",
+        "prob": 0.0586
+      },
+      {
+        "word": "auspicious",
+        "prob": 0.0586
+      },
+      {
+        "word": "one",
+        "prob": 0.0586
+      }
+    ],
+    "महात्मना": [
+      {
+        "word": "o",
+        "prob": 0.0586
+      },
+      {
+        "word": "auspicious",
+        "prob": 0.0586
+      },
+      {
+        "word": "one",
+        "prob": 0.0586
+      }
+    ],
+    "वृद्धो": [
+      {
+        "word": "while",
+        "prob": 0.25
+      },
+      {
+        "word": "you",
+        "prob": 0.1843
+      },
+      {
+        "word": "i",
+        "prob": 0.1576
+      }
+    ],
+    "युवा": [
+      {
+        "word": "while",
+        "prob": 0.25
+      },
+      {
+        "word": "you",
+        "prob": 0.1843
+      },
+      {
+        "word": "i",
+        "prob": 0.1576
+      }
+    ],
+    "धन्वी": [
+      {
+        "word": "while",
+        "prob": 0.25
+      },
+      {
+        "word": "you",
+        "prob": 0.1843
+      },
+      {
+        "word": "i",
+        "prob": 0.1576
+      }
+    ],
+    "रथः": [
+      {
+        "word": "while",
+        "prob": 0.25
+      },
+      {
+        "word": "you",
+        "prob": 0.1843
+      },
+      {
+        "word": "i",
+        "prob": 0.1576
+      }
+    ],
+    "कवची": [
+      {
+        "word": "while",
+        "prob": 0.25
+      },
+      {
+        "word": "you",
+        "prob": 0.1843
+      },
+      {
+        "word": "i",
+        "prob": 0.1576
+      }
+    ],
+    "शरी": [
+      {
+        "word": "while",
+        "prob": 0.25
+      },
+      {
+        "word": "you",
+        "prob": 0.1843
+      },
+      {
+        "word": "i",
+        "prob": 0.1576
+      }
+    ],
+    "आदाय": [
+      {
+        "word": "while",
+        "prob": 0.25
+      },
+      {
+        "word": "you",
+        "prob": 0.1843
+      },
+      {
+        "word": "i",
+        "prob": 0.1576
+      }
+    ],
+    "कुशली": [
+      {
+        "word": "while",
+        "prob": 0.25
+      },
+      {
+        "word": "you",
+        "prob": 0.1843
+      },
+      {
+        "word": "i",
+        "prob": 0.1576
+      }
+    ],
+    "वैदेहीम्": [
+      {
+        "word": "while",
+        "prob": 0.25
+      },
+      {
+        "word": "you",
+        "prob": 0.1843
+      },
+      {
+        "word": "i",
+        "prob": 0.1576
+      }
+    ],
+    "गमिष्यसि": [
+      {
+        "word": "while",
+        "prob": 0.25
+      },
+      {
+        "word": "you",
+        "prob": 0.1843
+      },
+      {
+        "word": "i",
+        "prob": 0.1576
+      }
+    ],
+    "तौ": [
+      {
+        "word": "taking",
+        "prob": 0.0713
+      },
+      {
+        "word": "western",
+        "prob": 0.0713
+      },
+      {
+        "word": "direction",
+        "prob": 0.0713
+      }
+    ],
+    "कबन्धेन": [
+      {
+        "word": "taking",
+        "prob": 0.0713
+      },
+      {
+        "word": "western",
+        "prob": 0.0713
+      },
+      {
+        "word": "direction",
+        "prob": 0.0713
+      }
+    ],
+    "मार्गम्": [
+      {
+        "word": "taking",
+        "prob": 0.0713
+      },
+      {
+        "word": "western",
+        "prob": 0.0713
+      },
+      {
+        "word": "direction",
+        "prob": 0.0713
+      }
+    ],
+    "पम्पाया": [
+      {
+        "word": "taking",
+        "prob": 0.0713
+      },
+      {
+        "word": "western",
+        "prob": 0.0713
+      },
+      {
+        "word": "direction",
+        "prob": 0.0713
+      }
+    ],
+    "दर्शितम्": [
+      {
+        "word": "taking",
+        "prob": 0.0713
+      },
+      {
+        "word": "western",
+        "prob": 0.0713
+      },
+      {
+        "word": "direction",
+        "prob": 0.0713
+      }
+    ],
+    "वने": [
+      {
+        "word": "forest",
+        "prob": 0.9663
+      }
+    ],
+    "आतस्थतुः": [
+      {
+        "word": "taking",
+        "prob": 0.0713
+      },
+      {
+        "word": "western",
+        "prob": 0.0713
+      },
+      {
+        "word": "direction",
+        "prob": 0.0713
+      }
+    ],
+    "दिशम्": [
+      {
+        "word": "taking",
+        "prob": 0.0713
+      },
+      {
+        "word": "western",
+        "prob": 0.0713
+      },
+      {
+        "word": "direction",
+        "prob": 0.0713
+      }
+    ],
+    "गृह्य": [
+      {
+        "word": "taking",
+        "prob": 0.0713
+      },
+      {
+        "word": "western",
+        "prob": 0.0713
+      },
+      {
+        "word": "direction",
+        "prob": 0.0713
+      }
+    ],
+    "प्रतीचीम्": [
+      {
+        "word": "taking",
+        "prob": 0.0713
+      },
+      {
+        "word": "western",
+        "prob": 0.0713
+      },
+      {
+        "word": "direction",
+        "prob": 0.0713
+      }
+    ],
+    "नृ": [
+      {
+        "word": "taking",
+        "prob": 0.0713
+      },
+      {
+        "word": "western",
+        "prob": 0.0713
+      },
+      {
+        "word": "direction",
+        "prob": 0.0713
+      }
+    ],
+    "वर": [
+      {
+        "word": "taking",
+        "prob": 0.0713
+      },
+      {
+        "word": "western",
+        "prob": 0.0713
+      },
+      {
+        "word": "direction",
+        "prob": 0.0713
+      }
+    ],
+    "आत्मजौ": [
+      {
+        "word": "taking",
+        "prob": 0.0713
+      },
+      {
+        "word": "western",
+        "prob": 0.0713
+      },
+      {
+        "word": "direction",
+        "prob": 0.0713
+      }
+    ],
+    "पुष्करिणीम्": [
+      {
+        "word": "arriving",
+        "prob": 0.0718
+      },
+      {
+        "word": "at",
+        "prob": 0.0718
+      },
+      {
+        "word": "lake",
+        "prob": 0.0718
+      }
+    ],
+    "पद्म": [
+      {
+        "word": "arriving",
+        "prob": 0.0718
+      },
+      {
+        "word": "at",
+        "prob": 0.0718
+      },
+      {
+        "word": "lake",
+        "prob": 0.0718
+      }
+    ],
+    "उत्पल": [
+      {
+        "word": "arriving",
+        "prob": 0.0718
+      },
+      {
+        "word": "at",
+        "prob": 0.0718
+      },
+      {
+        "word": "lake",
+        "prob": 0.0718
+      }
+    ],
+    "झषाकुलाम्": [
+      {
+        "word": "arriving",
+        "prob": 0.0718
+      },
+      {
+        "word": "at",
+        "prob": 0.0718
+      },
+      {
+        "word": "lake",
+        "prob": 0.0718
+      }
+    ],
+    "सौमित्रि": [
+      {
+        "word": "arriving",
+        "prob": 0.0718
+      },
+      {
+        "word": "at",
+        "prob": 0.0718
+      },
+      {
+        "word": "lake",
+        "prob": 0.0718
+      }
+    ],
+    "सहितो": [
+      {
+        "word": "arriving",
+        "prob": 0.0718
+      },
+      {
+        "word": "at",
+        "prob": 0.0718
+      },
+      {
+        "word": "lake",
+        "prob": 0.0718
+      }
+    ],
+    "विललाप": [
+      {
+        "word": "arriving",
+        "prob": 0.0718
+      },
+      {
+        "word": "at",
+        "prob": 0.0718
+      },
+      {
+        "word": "lake",
+        "prob": 0.0718
+      }
+    ],
+    "अकुलेन्द्रियः": [
+      {
+        "word": "arriving",
+        "prob": 0.0718
+      },
+      {
+        "word": "at",
+        "prob": 0.0718
+      },
+      {
+        "word": "lake",
+        "prob": 0.0718
+      }
+    ],
+    "उत्साहो": [
+      {
+        "word": "enthusiasm",
+        "prob": 0.1252
+      },
+      {
+        "word": "immense",
+        "prob": 0.0621
+      },
+      {
+        "word": "noble",
+        "prob": 0.0621
+      }
+    ],
+    "बलवान्": [
+      {
+        "word": "enthusiasm",
+        "prob": 0.1252
+      },
+      {
+        "word": "immense",
+        "prob": 0.0621
+      },
+      {
+        "word": "noble",
+        "prob": 0.0621
+      }
+    ],
+    "आर्य": [
+      {
+        "word": "enthusiasm",
+        "prob": 0.1252
+      },
+      {
+        "word": "immense",
+        "prob": 0.0621
+      },
+      {
+        "word": "noble",
+        "prob": 0.0621
+      }
+    ],
+    "उत्साहात्": [
+      {
+        "word": "enthusiasm",
+        "prob": 0.1252
+      },
+      {
+        "word": "immense",
+        "prob": 0.0621
+      },
+      {
+        "word": "noble",
+        "prob": 0.0621
+      }
+    ],
+    "परम्": [
+      {
+        "word": "enthusiasm",
+        "prob": 0.1252
+      },
+      {
+        "word": "immense",
+        "prob": 0.0621
+      },
+      {
+        "word": "noble",
+        "prob": 0.0621
+      }
+    ],
+    "बलम्": [
+      {
+        "word": "strength",
+        "prob": 0.6021
+      },
+      {
+        "word": "o",
+        "prob": 0.186
+      },
+      {
+        "word": "all",
+        "prob": 0.1838
+      }
+    ],
+    "सः": [
+      {
+        "word": "enthusiasm",
+        "prob": 0.1252
+      },
+      {
+        "word": "immense",
+        "prob": 0.0621
+      },
+      {
+        "word": "noble",
+        "prob": 0.0621
+      }
+    ],
+    "उत्साहस्य": [
+      {
+        "word": "enthusiasm",
+        "prob": 0.1252
+      },
+      {
+        "word": "immense",
+        "prob": 0.0621
+      },
+      {
+        "word": "noble",
+        "prob": 0.0621
+      }
+    ],
+    "लोकेषु": [
+      {
+        "word": "enthusiasm",
+        "prob": 0.1252
+      },
+      {
+        "word": "immense",
+        "prob": 0.0621
+      },
+      {
+        "word": "noble",
+        "prob": 0.0621
+      }
+    ],
+    "किंचित्": [
+      {
+        "word": "enthusiasm",
+        "prob": 0.1252
+      },
+      {
+        "word": "immense",
+        "prob": 0.0621
+      },
+      {
+        "word": "noble",
+        "prob": 0.0621
+      }
+    ],
+    "दुर्लभम्": [
+      {
+        "word": "enthusiasm",
+        "prob": 0.1252
+      },
+      {
+        "word": "immense",
+        "prob": 0.0621
+      },
+      {
+        "word": "noble",
+        "prob": 0.0621
+      }
+    ],
+    "त्वरितम्": [
+      {
+        "word": "going",
+        "prob": 0.0713
+      },
+      {
+        "word": "swiftly",
+        "prob": 0.0713
+      },
+      {
+        "word": "kishkindha",
+        "prob": 0.0713
+      }
+    ],
+    "किष्किन्धाम्": [
+      {
+        "word": "going",
+        "prob": 0.0713
+      },
+      {
+        "word": "swiftly",
+        "prob": 0.0713
+      },
+      {
+        "word": "kishkindha",
+        "prob": 0.0713
+      }
+    ],
+    "वालिनः": [
+      {
+        "word": "going",
+        "prob": 0.0713
+      },
+      {
+        "word": "swiftly",
+        "prob": 0.0713
+      },
+      {
+        "word": "kishkindha",
+        "prob": 0.0713
+      }
+    ],
+    "पालिताम्": [
+      {
+        "word": "going",
+        "prob": 0.0713
+      },
+      {
+        "word": "swiftly",
+        "prob": 0.0713
+      },
+      {
+        "word": "kishkindha",
+        "prob": 0.0713
+      }
+    ],
+    "वृक्षैर्": [
+      {
+        "word": "going",
+        "prob": 0.0713
+      },
+      {
+        "word": "swiftly",
+        "prob": 0.0713
+      },
+      {
+        "word": "kishkindha",
+        "prob": 0.0713
+      }
+    ],
+    "आत्मानम्": [
+      {
+        "word": "all",
+        "prob": 0.8835
+      },
+      {
+        "word": "you",
+        "prob": 0.0697
+      }
+    ],
+    "आवृत्य": [
+      {
+        "word": "going",
+        "prob": 0.0713
+      },
+      {
+        "word": "swiftly",
+        "prob": 0.0713
+      },
+      {
+        "word": "kishkindha",
+        "prob": 0.0713
+      }
+    ],
+    "व्यतिष्ठन्": [
+      {
+        "word": "going",
+        "prob": 0.0713
+      },
+      {
+        "word": "swiftly",
+        "prob": 0.0713
+      },
+      {
+        "word": "kishkindha",
+        "prob": 0.0713
+      }
+    ],
+    "गहने": [
+      {
+        "word": "going",
+        "prob": 0.0713
+      },
+      {
+        "word": "swiftly",
+        "prob": 0.0713
+      },
+      {
+        "word": "kishkindha",
+        "prob": 0.0713
+      }
+    ],
+    "इत्युक्तः": [
+      {
+        "word": "addressed",
+        "prob": 0.0768
+      },
+      {
+        "word": "thus",
+        "prob": 0.0768
+      },
+      {
+        "word": "harsh",
+        "prob": 0.0768
+      }
+    ],
+    "प्रश्रितं": [
+      {
+        "word": "addressed",
+        "prob": 0.0768
+      },
+      {
+        "word": "thus",
+        "prob": 0.0768
+      },
+      {
+        "word": "harsh",
+        "prob": 0.0768
+      }
+    ],
+    "वाक्यं": [
+      {
+        "word": "addressed",
+        "prob": 0.0768
+      },
+      {
+        "word": "thus",
+        "prob": 0.0768
+      },
+      {
+        "word": "harsh",
+        "prob": 0.0768
+      }
+    ],
+    "धर्मार्थसहितं": [
+      {
+        "word": "addressed",
+        "prob": 0.0768
+      },
+      {
+        "word": "thus",
+        "prob": 0.0768
+      },
+      {
+        "word": "harsh",
+        "prob": 0.0768
+      }
+    ],
+    "हितम्": [
+      {
+        "word": "addressed",
+        "prob": 0.0768
+      },
+      {
+        "word": "thus",
+        "prob": 0.0768
+      },
+      {
+        "word": "harsh",
+        "prob": 0.0768
+      }
+    ],
+    "परुषं": [
+      {
+        "word": "addressed",
+        "prob": 0.0768
+      },
+      {
+        "word": "thus",
+        "prob": 0.0768
+      },
+      {
+        "word": "harsh",
+        "prob": 0.0768
+      }
+    ],
+    "वालिना": [
+      {
+        "word": "addressed",
+        "prob": 0.0768
+      },
+      {
+        "word": "thus",
+        "prob": 0.0768
+      },
+      {
+        "word": "harsh",
+        "prob": 0.0768
+      }
+    ],
+    "निहतेन": [
+      {
+        "word": "addressed",
+        "prob": 0.0768
+      },
+      {
+        "word": "thus",
+        "prob": 0.0768
+      },
+      {
+        "word": "harsh",
+        "prob": 0.0768
+      }
+    ],
+    "विचेतसा": [
+      {
+        "word": "addressed",
+        "prob": 0.0768
+      },
+      {
+        "word": "thus",
+        "prob": 0.0768
+      },
+      {
+        "word": "harsh",
+        "prob": 0.0768
+      }
+    ],
+    "एतत्": [
+      {
+        "word": "you",
+        "prob": 0.0582
+      },
+      {
+        "word": "understand",
+        "prob": 0.0523
+      },
+      {
+        "word": "this",
+        "prob": 0.0523
+      }
+    ],
+    "कारणम्": [
+      {
+        "word": "you",
+        "prob": 0.0582
+      },
+      {
+        "word": "understand",
+        "prob": 0.0523
+      },
+      {
+        "word": "this",
+        "prob": 0.0523
+      }
+    ],
+    "पश्य": [
+      {
+        "word": "you",
+        "prob": 0.0582
+      },
+      {
+        "word": "understand",
+        "prob": 0.0523
+      },
+      {
+        "word": "this",
+        "prob": 0.0523
+      }
+    ],
+    "अर्थम्": [
+      {
+        "word": "you",
+        "prob": 0.0582
+      },
+      {
+        "word": "understand",
+        "prob": 0.0523
+      },
+      {
+        "word": "this",
+        "prob": 0.0523
+      }
+    ],
+    "मया": [
+      {
+        "word": "you",
+        "prob": 0.0582
+      },
+      {
+        "word": "understand",
+        "prob": 0.0523
+      },
+      {
+        "word": "this",
+        "prob": 0.0523
+      }
+    ],
+    "हतः": [
+      {
+        "word": "you",
+        "prob": 0.0582
+      },
+      {
+        "word": "understand",
+        "prob": 0.0523
+      },
+      {
+        "word": "this",
+        "prob": 0.0523
+      }
+    ],
+    "भ्रातुर्": [
+      {
+        "word": "you",
+        "prob": 0.0582
+      },
+      {
+        "word": "understand",
+        "prob": 0.0523
+      },
+      {
+        "word": "this",
+        "prob": 0.0523
+      }
+    ],
+    "वर्तसि": [
+      {
+        "word": "you",
+        "prob": 0.0582
+      },
+      {
+        "word": "understand",
+        "prob": 0.0523
+      },
+      {
+        "word": "this",
+        "prob": 0.0523
+      }
+    ],
+    "भार्यायाम्": [
+      {
+        "word": "you",
+        "prob": 0.0582
+      },
+      {
+        "word": "understand",
+        "prob": 0.0523
+      },
+      {
+        "word": "this",
+        "prob": 0.0523
+      }
+    ],
+    "त्यक्त्वा": [
+      {
+        "word": "you",
+        "prob": 0.0582
+      },
+      {
+        "word": "understand",
+        "prob": 0.0523
+      },
+      {
+        "word": "this",
+        "prob": 0.0523
+      }
+    ],
+    "धर्मम्": [
+      {
+        "word": "you",
+        "prob": 0.0582
+      },
+      {
+        "word": "understand",
+        "prob": 0.0523
+      },
+      {
+        "word": "this",
+        "prob": 0.0523
+      }
+    ],
+    "सनातनम्": [
+      {
+        "word": "you",
+        "prob": 0.0582
+      },
+      {
+        "word": "understand",
+        "prob": 0.0523
+      },
+      {
+        "word": "this",
+        "prob": 0.0523
+      }
+    ],
+    "अन्योन्यम्": [
+      {
+        "word": "other",
+        "prob": 0.2293
+      },
+      {
+        "word": "one",
+        "prob": 0.2293
+      },
+      {
+        "word": "are",
+        "prob": 0.2293
+      }
+    ],
+    "अभिवीक्षन्तौ": [
+      {
+        "word": "other",
+        "prob": 0.2293
+      },
+      {
+        "word": "one",
+        "prob": 0.2293
+      },
+      {
+        "word": "are",
+        "prob": 0.2293
+      }
+    ],
+    "तृप्तिम्": [
+      {
+        "word": "other",
+        "prob": 0.2293
+      },
+      {
+        "word": "one",
+        "prob": 0.2293
+      },
+      {
+        "word": "are",
+        "prob": 0.2293
+      }
+    ],
+    "अभिजग्मतुः": [
+      {
+        "word": "other",
+        "prob": 0.2293
+      },
+      {
+        "word": "one",
+        "prob": 0.2293
+      },
+      {
+        "word": "are",
+        "prob": 0.2293
+      }
+    ],
+    "वयस्योऽसि": [
+      {
+        "word": "other",
+        "prob": 0.2293
+      },
+      {
+        "word": "one",
+        "prob": 0.2293
+      },
+      {
+        "word": "are",
+        "prob": 0.2293
+      }
+    ],
+    "हृद्यः": [
+      {
+        "word": "other",
+        "prob": 0.2293
+      },
+      {
+        "word": "one",
+        "prob": 0.2293
+      },
+      {
+        "word": "are",
+        "prob": 0.2293
+      }
+    ],
+    "मे": [
+      {
+        "word": "other",
+        "prob": 0.2293
+      },
+      {
+        "word": "one",
+        "prob": 0.2293
+      },
+      {
+        "word": "are",
+        "prob": 0.2293
+      }
+    ],
+    "एकम्": [
+      {
+        "word": "other",
+        "prob": 0.2293
+      },
+      {
+        "word": "one",
+        "prob": 0.2293
+      },
+      {
+        "word": "are",
+        "prob": 0.2293
+      }
+    ],
+    "दुःखम्": [
+      {
+        "word": "other",
+        "prob": 0.2293
+      },
+      {
+        "word": "one",
+        "prob": 0.2293
+      },
+      {
+        "word": "are",
+        "prob": 0.2293
+      }
+    ],
+    "सुखम्": [
+      {
+        "word": "other",
+        "prob": 0.2293
+      },
+      {
+        "word": "one",
+        "prob": 0.2293
+      },
+      {
+        "word": "are",
+        "prob": 0.2293
+      }
+    ],
+    "नौ": [
+      {
+        "word": "other",
+        "prob": 0.2293
+      },
+      {
+        "word": "one",
+        "prob": 0.2293
+      },
+      {
+        "word": "are",
+        "prob": 0.2293
+      }
+    ],
+    "सुग्रीवो": [
+      {
+        "word": "sugriva",
+        "prob": 0.0907
+      },
+      {
+        "word": "delighted",
+        "prob": 0.0907
+      },
+      {
+        "word": "at",
+        "prob": 0.0907
+      }
+    ],
+    "राघवम्": [
+      {
+        "word": "sugriva",
+        "prob": 0.0907
+      },
+      {
+        "word": "delighted",
+        "prob": 0.0907
+      },
+      {
+        "word": "at",
+        "prob": 0.0907
+      }
+    ],
+    "प्रहृष्टवत्": [
+      {
+        "word": "sugriva",
+        "prob": 0.0907
+      },
+      {
+        "word": "delighted",
+        "prob": 0.0907
+      },
+      {
+        "word": "at",
+        "prob": 0.0907
+      }
+    ],
+    "सुपर्ण": [
+      {
+        "word": "sugriva",
+        "prob": 0.0907
+      },
+      {
+        "word": "delighted",
+        "prob": 0.0907
+      },
+      {
+        "word": "at",
+        "prob": 0.0907
+      }
+    ],
+    "बहुलाम्": [
+      {
+        "word": "sugriva",
+        "prob": 0.0907
+      },
+      {
+        "word": "delighted",
+        "prob": 0.0907
+      },
+      {
+        "word": "at",
+        "prob": 0.0907
+      }
+    ],
+    "भंक्त्वा": [
+      {
+        "word": "sugriva",
+        "prob": 0.0907
+      },
+      {
+        "word": "delighted",
+        "prob": 0.0907
+      },
+      {
+        "word": "at",
+        "prob": 0.0907
+      }
+    ],
+    "शाखाम्": [
+      {
+        "word": "sugriva",
+        "prob": 0.0907
+      },
+      {
+        "word": "delighted",
+        "prob": 0.0907
+      },
+      {
+        "word": "at",
+        "prob": 0.0907
+      }
+    ],
+    "सुपुष्पिताम्": [
+      {
+        "word": "sugriva",
+        "prob": 0.0907
+      },
+      {
+        "word": "delighted",
+        "prob": 0.0907
+      },
+      {
+        "word": "at",
+        "prob": 0.0907
+      }
+    ],
+    "उपविष्टाः": [
+      {
+        "word": "all",
+        "prob": 0.0526
+      },
+      {
+        "word": "those",
+        "prob": 0.0526
+      },
+      {
+        "word": "monkeys",
+        "prob": 0.0526
+      }
+    ],
+    "यस्मिन्": [
+      {
+        "word": "all",
+        "prob": 0.0526
+      },
+      {
+        "word": "those",
+        "prob": 0.0526
+      },
+      {
+        "word": "monkeys",
+        "prob": 0.0526
+      }
+    ],
+    "प्रायम्": [
+      {
+        "word": "all",
+        "prob": 0.0526
+      },
+      {
+        "word": "those",
+        "prob": 0.0526
+      },
+      {
+        "word": "monkeys",
+        "prob": 0.0526
+      }
+    ],
+    "गिरि": [
+      {
+        "word": "all",
+        "prob": 0.0526
+      },
+      {
+        "word": "those",
+        "prob": 0.0526
+      },
+      {
+        "word": "monkeys",
+        "prob": 0.0526
+      }
+    ],
+    "स्थले": [
+      {
+        "word": "all",
+        "prob": 0.0526
+      },
+      {
+        "word": "those",
+        "prob": 0.0526
+      },
+      {
+        "word": "monkeys",
+        "prob": 0.0526
+      }
+    ],
+    "हरयो": [
+      {
+        "word": "all",
+        "prob": 0.0526
+      },
+      {
+        "word": "those",
+        "prob": 0.0526
+      },
+      {
+        "word": "monkeys",
+        "prob": 0.0526
+      }
+    ],
+    "गृध्र": [
+      {
+        "word": "all",
+        "prob": 0.0526
+      },
+      {
+        "word": "those",
+        "prob": 0.0526
+      },
+      {
+        "word": "monkeys",
+        "prob": 0.0526
+      }
+    ],
+    "राजः": [
+      {
+        "word": "all",
+        "prob": 0.0526
+      },
+      {
+        "word": "those",
+        "prob": 0.0526
+      },
+      {
+        "word": "monkeys",
+        "prob": 0.0526
+      }
+    ],
+    "देशम्": [
+      {
+        "word": "all",
+        "prob": 0.0526
+      },
+      {
+        "word": "those",
+        "prob": 0.0526
+      },
+      {
+        "word": "monkeys",
+        "prob": 0.0526
+      }
+    ],
+    "उपचक्रमे": [
+      {
+        "word": "all",
+        "prob": 0.0526
+      },
+      {
+        "word": "those",
+        "prob": 0.0526
+      },
+      {
+        "word": "monkeys",
+        "prob": 0.0526
+      }
+    ],
+    "अनेक": [
+      {
+        "word": "jambavan",
+        "prob": 0.0664
+      },
+      {
+        "word": "surveying",
+        "prob": 0.0664
+      },
+      {
+        "word": "monkey",
+        "prob": 0.0664
+      }
+    ],
+    "शत": [
+      {
+        "word": "jambavan",
+        "prob": 0.0664
+      },
+      {
+        "word": "surveying",
+        "prob": 0.0664
+      },
+      {
+        "word": "monkey",
+        "prob": 0.0664
+      }
+    ],
+    "साहस्रीम्": [
+      {
+        "word": "jambavan",
+        "prob": 0.0664
+      },
+      {
+        "word": "surveying",
+        "prob": 0.0664
+      },
+      {
+        "word": "monkey",
+        "prob": 0.0664
+      }
+    ],
+    "विषण्णाम्": [
+      {
+        "word": "jambavan",
+        "prob": 0.0664
+      },
+      {
+        "word": "surveying",
+        "prob": 0.0664
+      },
+      {
+        "word": "monkey",
+        "prob": 0.0664
+      }
+    ],
+    "हरि": [
+      {
+        "word": "foremost",
+        "prob": 0.069
+      },
+      {
+        "word": "monkeys",
+        "prob": 0.069
+      },
+      {
+        "word": "intelligence",
+        "prob": 0.069
+      }
+    ],
+    "वाहिनीम्": [
+      {
+        "word": "jambavan",
+        "prob": 0.0664
+      },
+      {
+        "word": "surveying",
+        "prob": 0.0664
+      },
+      {
+        "word": "monkey",
+        "prob": 0.0664
+      }
+    ],
+    "जांबवान्": [
+      {
+        "word": "jambavan",
+        "prob": 0.0664
+      },
+      {
+        "word": "surveying",
+        "prob": 0.0664
+      },
+      {
+        "word": "monkey",
+        "prob": 0.0664
+      }
+    ],
+    "समुदीक्ष्य": [
+      {
+        "word": "jambavan",
+        "prob": 0.0664
+      },
+      {
+        "word": "surveying",
+        "prob": 0.0664
+      },
+      {
+        "word": "monkey",
+        "prob": 0.0664
+      }
+    ],
+    "हनुमंतम्": [
+      {
+        "word": "jambavan",
+        "prob": 0.0664
+      },
+      {
+        "word": "surveying",
+        "prob": 0.0664
+      },
+      {
+        "word": "monkey",
+        "prob": 0.0664
+      }
+    ],
+    "बुद्धिः": [
+      {
+        "word": "you",
+        "prob": 0.1278
+      },
+      {
+        "word": "foremost",
+        "prob": 0.062
+      },
+      {
+        "word": "monkeys",
+        "prob": 0.062
+      }
+    ],
+    "तेजः": [
+      {
+        "word": "you",
+        "prob": 0.1278
+      },
+      {
+        "word": "foremost",
+        "prob": 0.062
+      },
+      {
+        "word": "monkeys",
+        "prob": 0.062
+      }
+    ],
+    "सत्तम": [
+      {
+        "word": "you",
+        "prob": 0.1278
+      },
+      {
+        "word": "foremost",
+        "prob": 0.062
+      },
+      {
+        "word": "monkeys",
+        "prob": 0.062
+      }
+    ],
+    "विशिष्टम्": [
+      {
+        "word": "you",
+        "prob": 0.1278
+      },
+      {
+        "word": "foremost",
+        "prob": 0.062
+      },
+      {
+        "word": "monkeys",
+        "prob": 0.062
+      }
+    ],
+    "सर्व": [
+      {
+        "word": "you",
+        "prob": 0.1278
+      },
+      {
+        "word": "foremost",
+        "prob": 0.062
+      },
+      {
+        "word": "monkeys",
+        "prob": 0.062
+      }
+    ],
+    "भूतेषु": [
+      {
+        "word": "you",
+        "prob": 0.1278
+      },
+      {
+        "word": "foremost",
+        "prob": 0.062
+      },
+      {
+        "word": "monkeys",
+        "prob": 0.062
+      }
+    ],
+    "सज्जसे": [
+      {
+        "word": "you",
+        "prob": 0.1278
+      },
+      {
+        "word": "foremost",
+        "prob": 0.062
+      },
+      {
+        "word": "monkeys",
+        "prob": 0.062
+      }
+    ],
+    "ततो": [
+      {
+        "word": "then",
+        "prob": 0.487
+      },
+      {
+        "word": "ravana",
+        "prob": 0.487
+      }
+    ],
+    "रावणनीतायाः": [
+      {
+        "word": "hanuman",
+        "prob": 0.0554
+      },
+      {
+        "word": "tormentor",
+        "prob": 0.0554
+      },
+      {
+        "word": "foes",
+        "prob": 0.0554
+      }
+    ],
+    "सीतायाः": [
+      {
+        "word": "hanuman",
+        "prob": 0.0554
+      },
+      {
+        "word": "tormentor",
+        "prob": 0.0554
+      },
+      {
+        "word": "foes",
+        "prob": 0.0554
+      }
+    ],
+    "शत्रुकर्शनः": [
+      {
+        "word": "hanuman",
+        "prob": 0.0554
+      },
+      {
+        "word": "tormentor",
+        "prob": 0.0554
+      },
+      {
+        "word": "foes",
+        "prob": 0.0554
+      }
+    ],
+    "इयेष": [
+      {
+        "word": "hanuman",
+        "prob": 0.0554
+      },
+      {
+        "word": "tormentor",
+        "prob": 0.0554
+      },
+      {
+        "word": "foes",
+        "prob": 0.0554
+      }
+    ],
+    "पदमन्वेष्टुं": [
+      {
+        "word": "hanuman",
+        "prob": 0.0554
+      },
+      {
+        "word": "tormentor",
+        "prob": 0.0554
+      },
+      {
+        "word": "foes",
+        "prob": 0.0554
+      }
+    ],
+    "चारणाचरिते": [
+      {
+        "word": "hanuman",
+        "prob": 0.0554
+      },
+      {
+        "word": "tormentor",
+        "prob": 0.0554
+      },
+      {
+        "word": "foes",
+        "prob": 0.0554
+      }
+    ],
+    "पथि": [
+      {
+        "word": "hanuman",
+        "prob": 0.0554
+      },
+      {
+        "word": "tormentor",
+        "prob": 0.0554
+      },
+      {
+        "word": "foes",
+        "prob": 0.0554
+      }
+    ],
+    "अवधूय": [
+      {
+        "word": "shaking",
+        "prob": 0.0712
+      },
+      {
+        "word": "off",
+        "prob": 0.0712
+      },
+      {
+        "word": "despondent",
+        "prob": 0.0712
+      }
+    ],
+    "बुद्धिम्": [
+      {
+        "word": "shaking",
+        "prob": 0.0712
+      },
+      {
+        "word": "off",
+        "prob": 0.0712
+      },
+      {
+        "word": "despondent",
+        "prob": 0.0712
+      }
+    ],
+    "बभूव": [
+      {
+        "word": "shaking",
+        "prob": 0.0712
+      },
+      {
+        "word": "off",
+        "prob": 0.0712
+      },
+      {
+        "word": "despondent",
+        "prob": 0.0712
+      }
+    ],
+    "अवस्थितः": [
+      {
+        "word": "shaking",
+        "prob": 0.0712
+      },
+      {
+        "word": "off",
+        "prob": 0.0712
+      },
+      {
+        "word": "despondent",
+        "prob": 0.0712
+      }
+    ],
+    "तदा": [
+      {
+        "word": "his",
+        "prob": 0.9607
+      }
+    ],
+    "जगाम": [
+      {
+        "word": "shaking",
+        "prob": 0.0712
+      },
+      {
+        "word": "off",
+        "prob": 0.0712
+      },
+      {
+        "word": "despondent",
+        "prob": 0.0712
+      }
+    ],
+    "अपराम्": [
+      {
+        "word": "shaking",
+        "prob": 0.0712
+      },
+      {
+        "word": "off",
+        "prob": 0.0712
+      },
+      {
+        "word": "despondent",
+        "prob": 0.0712
+      }
+    ],
+    "चिन्ताम्": [
+      {
+        "word": "shaking",
+        "prob": 0.0712
+      },
+      {
+        "word": "off",
+        "prob": 0.0712
+      },
+      {
+        "word": "despondent",
+        "prob": 0.0712
+      }
+    ],
+    "सीताम्": [
+      {
+        "word": "sita",
+        "prob": 0.7515
+      },
+      {
+        "word": "again",
+        "prob": 0.1378
+      },
+      {
+        "word": "i",
+        "prob": 0.0756
+      }
+    ],
+    "प्रति": [
+      {
+        "word": "shaking",
+        "prob": 0.0712
+      },
+      {
+        "word": "off",
+        "prob": 0.0712
+      },
+      {
+        "word": "despondent",
+        "prob": 0.0712
+      }
+    ],
+    "महा": [
+      {
+        "word": "shaking",
+        "prob": 0.0712
+      },
+      {
+        "word": "off",
+        "prob": 0.0712
+      },
+      {
+        "word": "despondent",
+        "prob": 0.0712
+      }
+    ],
+    "कपिः": [
+      {
+        "word": "shaking",
+        "prob": 0.0712
+      },
+      {
+        "word": "off",
+        "prob": 0.0712
+      },
+      {
+        "word": "despondent",
+        "prob": 0.0712
+      }
+    ],
+    "ध्यान": [
+      {
+        "word": "again",
+        "prob": 0.1106
+      },
+      {
+        "word": "long",
+        "prob": 0.0748
+      },
+      {
+        "word": "do",
+        "prob": 0.0748
+      }
+    ],
+    "शोका": [
+      {
+        "word": "again",
+        "prob": 0.1106
+      },
+      {
+        "word": "long",
+        "prob": 0.0748
+      },
+      {
+        "word": "do",
+        "prob": 0.0748
+      }
+    ],
+    "परीत": [
+      {
+        "word": "again",
+        "prob": 0.1106
+      },
+      {
+        "word": "long",
+        "prob": 0.0748
+      },
+      {
+        "word": "do",
+        "prob": 0.0748
+      }
+    ],
+    "आत्मा": [
+      {
+        "word": "again",
+        "prob": 0.1106
+      },
+      {
+        "word": "long",
+        "prob": 0.0748
+      },
+      {
+        "word": "do",
+        "prob": 0.0748
+      }
+    ],
+    "चिन्तयाम्": [
+      {
+        "word": "again",
+        "prob": 0.1106
+      },
+      {
+        "word": "long",
+        "prob": 0.0748
+      },
+      {
+        "word": "do",
+        "prob": 0.0748
+      }
+    ],
+    "आस": [
+      {
+        "word": "sita",
+        "prob": 0.7549
+      },
+      {
+        "word": "again",
+        "prob": 0.1362
+      },
+      {
+        "word": "i",
+        "prob": 0.0747
+      }
+    ],
+    "वानरः": [
+      {
+        "word": "this",
+        "prob": 0.5348
+      },
+      {
+        "word": "shall",
+        "prob": 0.324
+      },
+      {
+        "word": "i",
+        "prob": 0.1166
+      }
+    ],
+    "यावत्": [
+      {
+        "word": "again",
+        "prob": 0.1106
+      },
+      {
+        "word": "long",
+        "prob": 0.0748
+      },
+      {
+        "word": "do",
+        "prob": 0.0748
+      }
+    ],
+    "पश्यामि": [
+      {
+        "word": "again",
+        "prob": 0.1106
+      },
+      {
+        "word": "long",
+        "prob": 0.0748
+      },
+      {
+        "word": "do",
+        "prob": 0.0748
+      }
+    ],
+    "पत्नीम्": [
+      {
+        "word": "again",
+        "prob": 0.1106
+      },
+      {
+        "word": "long",
+        "prob": 0.0748
+      },
+      {
+        "word": "do",
+        "prob": 0.0748
+      }
+    ],
+    "यशस्विनीम्": [
+      {
+        "word": "again",
+        "prob": 0.1106
+      },
+      {
+        "word": "long",
+        "prob": 0.0748
+      },
+      {
+        "word": "do",
+        "prob": 0.0748
+      }
+    ],
+    "सम्प्रदास्यामि": [
+      {
+        "word": "i",
+        "prob": 0.0592
+      },
+      {
+        "word": "deliver",
+        "prob": 0.0592
+      },
+      {
+        "word": "news",
+        "prob": 0.0592
+      }
+    ],
+    "रामाया": [
+      {
+        "word": "i",
+        "prob": 0.0592
+      },
+      {
+        "word": "deliver",
+        "prob": 0.0592
+      },
+      {
+        "word": "news",
+        "prob": 0.0592
+      }
+    ],
+    "सिद्धिम्": [
+      {
+        "word": "i",
+        "prob": 0.0592
+      },
+      {
+        "word": "deliver",
+        "prob": 0.0592
+      },
+      {
+        "word": "news",
+        "prob": 0.0592
+      }
+    ],
+    "तपस्विने": [
+      {
+        "word": "i",
+        "prob": 0.0592
+      },
+      {
+        "word": "deliver",
+        "prob": 0.0592
+      },
+      {
+        "word": "news",
+        "prob": 0.0592
+      }
+    ],
+    "मुहूर्तम्": [
+      {
+        "word": "i",
+        "prob": 0.0592
+      },
+      {
+        "word": "deliver",
+        "prob": 0.0592
+      },
+      {
+        "word": "news",
+        "prob": 0.0592
+      }
+    ],
+    "ध्यात्वा": [
+      {
+        "word": "i",
+        "prob": 0.0592
+      },
+      {
+        "word": "deliver",
+        "prob": 0.0592
+      },
+      {
+        "word": "news",
+        "prob": 0.0592
+      }
+    ],
+    "चिन्ता": [
+      {
+        "word": "i",
+        "prob": 0.0592
+      },
+      {
+        "word": "deliver",
+        "prob": 0.0592
+      },
+      {
+        "word": "news",
+        "prob": 0.0592
+      }
+    ],
+    "विग्रथित": [
+      {
+        "word": "i",
+        "prob": 0.0592
+      },
+      {
+        "word": "deliver",
+        "prob": 0.0592
+      },
+      {
+        "word": "news",
+        "prob": 0.0592
+      }
+    ],
+    "इन्द्रियः": [
+      {
+        "word": "i",
+        "prob": 0.0592
+      },
+      {
+        "word": "deliver",
+        "prob": 0.0592
+      },
+      {
+        "word": "news",
+        "prob": 0.0592
+      }
+    ],
+    "समीक्ष्य": [
+      {
+        "word": "gazing",
+        "prob": 0.0713
+      },
+      {
+        "word": "upon",
+        "prob": 0.0713
+      },
+      {
+        "word": "large-eyed",
+        "prob": 0.0713
+      }
+    ],
+    "विशाल": [
+      {
+        "word": "gazing",
+        "prob": 0.0713
+      },
+      {
+        "word": "upon",
+        "prob": 0.0713
+      },
+      {
+        "word": "large-eyed",
+        "prob": 0.0713
+      }
+    ],
+    "अक्षीम्": [
+      {
+        "word": "gazing",
+        "prob": 0.0713
+      },
+      {
+        "word": "upon",
+        "prob": 0.0713
+      },
+      {
+        "word": "large-eyed",
+        "prob": 0.0713
+      }
+    ],
+    "राज": [
+      {
+        "word": "gazing",
+        "prob": 0.0713
+      },
+      {
+        "word": "upon",
+        "prob": 0.0713
+      },
+      {
+        "word": "large-eyed",
+        "prob": 0.0713
+      }
+    ],
+    "पुत्रीम्": [
+      {
+        "word": "gazing",
+        "prob": 0.0713
+      },
+      {
+        "word": "upon",
+        "prob": 0.0713
+      },
+      {
+        "word": "large-eyed",
+        "prob": 0.0713
+      }
+    ],
+    "अनिन्दिताम्": [
+      {
+        "word": "gazing",
+        "prob": 0.0713
+      },
+      {
+        "word": "upon",
+        "prob": 0.0713
+      },
+      {
+        "word": "large-eyed",
+        "prob": 0.0713
+      }
+    ],
+    "तर्कयाम्": [
+      {
+        "word": "gazing",
+        "prob": 0.0713
+      },
+      {
+        "word": "upon",
+        "prob": 0.0713
+      },
+      {
+        "word": "large-eyed",
+        "prob": 0.0713
+      }
+    ],
+    "सीता": [
+      {
+        "word": "gazing",
+        "prob": 0.0713
+      },
+      {
+        "word": "upon",
+        "prob": 0.0713
+      },
+      {
+        "word": "large-eyed",
+        "prob": 0.0713
+      }
+    ],
+    "कारणैः": [
+      {
+        "word": "gazing",
+        "prob": 0.0713
+      },
+      {
+        "word": "upon",
+        "prob": 0.0713
+      },
+      {
+        "word": "large-eyed",
+        "prob": 0.0713
+      }
+    ],
+    "उपपादयन्": [
+      {
+        "word": "gazing",
+        "prob": 0.0713
+      },
+      {
+        "word": "upon",
+        "prob": 0.0713
+      },
+      {
+        "word": "large-eyed",
+        "prob": 0.0713
+      }
+    ],
+    "इत्युक्त्वा": [
+      {
+        "word": "having",
+        "prob": 0.0624
+      },
+      {
+        "word": "thus",
+        "prob": 0.0624
+      },
+      {
+        "word": "threatened",
+        "prob": 0.0624
+      }
+    ],
+    "मैथिलीं": [
+      {
+        "word": "having",
+        "prob": 0.0624
+      },
+      {
+        "word": "thus",
+        "prob": 0.0624
+      },
+      {
+        "word": "threatened",
+        "prob": 0.0624
+      }
+    ],
+    "राजा": [
+      {
+        "word": "having",
+        "prob": 0.0624
+      },
+      {
+        "word": "thus",
+        "prob": 0.0624
+      },
+      {
+        "word": "threatened",
+        "prob": 0.0624
+      }
+    ],
+    "रावणः": [
+      {
+        "word": "having",
+        "prob": 0.0624
+      },
+      {
+        "word": "thus",
+        "prob": 0.0624
+      },
+      {
+        "word": "threatened",
+        "prob": 0.0624
+      }
+    ],
+    "शत्रुरावणः": [
+      {
+        "word": "having",
+        "prob": 0.0624
+      },
+      {
+        "word": "thus",
+        "prob": 0.0624
+      },
+      {
+        "word": "threatened",
+        "prob": 0.0624
+      }
+    ],
+    "सन्दिश्य": [
+      {
+        "word": "having",
+        "prob": 0.0624
+      },
+      {
+        "word": "thus",
+        "prob": 0.0624
+      },
+      {
+        "word": "threatened",
+        "prob": 0.0624
+      }
+    ],
+    "सर्वा": [
+      {
+        "word": "having",
+        "prob": 0.0624
+      },
+      {
+        "word": "thus",
+        "prob": 0.0624
+      },
+      {
+        "word": "threatened",
+        "prob": 0.0624
+      }
+    ],
+    "राक्षसीर्निर्जगाम": [
+      {
+        "word": "having",
+        "prob": 0.0624
+      },
+      {
+        "word": "thus",
+        "prob": 0.0624
+      },
+      {
+        "word": "threatened",
+        "prob": 0.0624
+      }
+    ],
+    "ह": [
+      {
+        "word": "having",
+        "prob": 0.0624
+      },
+      {
+        "word": "thus",
+        "prob": 0.0624
+      },
+      {
+        "word": "threatened",
+        "prob": 0.0624
+      }
+    ],
+    "प्रसीद": [
+      {
+        "word": "be",
+        "prob": 0.0588
+      },
+      {
+        "word": "gracious",
+        "prob": 0.0588
+      },
+      {
+        "word": "o",
+        "prob": 0.0588
+      }
+    ],
+    "लङ्केश्वर": [
+      {
+        "word": "be",
+        "prob": 0.0588
+      },
+      {
+        "word": "gracious",
+        "prob": 0.0588
+      },
+      {
+        "word": "o",
+        "prob": 0.0588
+      }
+    ],
+    "राक्षसेन्द्र": [
+      {
+        "word": "be",
+        "prob": 0.0588
+      },
+      {
+        "word": "gracious",
+        "prob": 0.0588
+      },
+      {
+        "word": "o",
+        "prob": 0.0588
+      }
+    ],
+    "धर्मार्थयुक्तं": [
+      {
+        "word": "be",
+        "prob": 0.0588
+      },
+      {
+        "word": "gracious",
+        "prob": 0.0588
+      },
+      {
+        "word": "o",
+        "prob": 0.0588
+      }
+    ],
+    "वचनं": [
+      {
+        "word": "be",
+        "prob": 0.0588
+      },
+      {
+        "word": "gracious",
+        "prob": 0.0588
+      },
+      {
+        "word": "o",
+        "prob": 0.0588
+      }
+    ],
+    "शृणुष्व": [
+      {
+        "word": "be",
+        "prob": 0.0588
+      },
+      {
+        "word": "gracious",
+        "prob": 0.0588
+      },
+      {
+        "word": "o",
+        "prob": 0.0588
+      }
+    ],
+    "दूता": [
+      {
+        "word": "be",
+        "prob": 0.0588
+      },
+      {
+        "word": "gracious",
+        "prob": 0.0588
+      },
+      {
+        "word": "o",
+        "prob": 0.0588
+      }
+    ],
+    "वध्याः": [
+      {
+        "word": "be",
+        "prob": 0.0588
+      },
+      {
+        "word": "gracious",
+        "prob": 0.0588
+      },
+      {
+        "word": "o",
+        "prob": 0.0588
+      }
+    ],
+    "समयेषु": [
+      {
+        "word": "be",
+        "prob": 0.0588
+      },
+      {
+        "word": "gracious",
+        "prob": 0.0588
+      },
+      {
+        "word": "o",
+        "prob": 0.0588
+      }
+    ],
+    "सर्वेषु": [
+      {
+        "word": "be",
+        "prob": 0.0588
+      },
+      {
+        "word": "gracious",
+        "prob": 0.0588
+      },
+      {
+        "word": "o",
+        "prob": 0.0588
+      }
+    ],
+    "सर्वत्र": [
+      {
+        "word": "be",
+        "prob": 0.0588
+      },
+      {
+        "word": "gracious",
+        "prob": 0.0588
+      },
+      {
+        "word": "o",
+        "prob": 0.0588
+      }
+    ],
+    "वदन्ति": [
+      {
+        "word": "be",
+        "prob": 0.0588
+      },
+      {
+        "word": "gracious",
+        "prob": 0.0588
+      },
+      {
+        "word": "o",
+        "prob": 0.0588
+      }
+    ],
+    "सन्तः": [
+      {
+        "word": "be",
+        "prob": 0.0588
+      },
+      {
+        "word": "gracious",
+        "prob": 0.0588
+      },
+      {
+        "word": "o",
+        "prob": 0.0588
+      }
+    ],
+    "लङ्कां": [
+      {
+        "word": "having",
+        "prob": 0.0665
+      },
+      {
+        "word": "set",
+        "prob": 0.0665
+      },
+      {
+        "word": "all",
+        "prob": 0.0665
+      }
+    ],
+    "समस्तां": [
+      {
+        "word": "having",
+        "prob": 0.0665
+      },
+      {
+        "word": "set",
+        "prob": 0.0665
+      },
+      {
+        "word": "all",
+        "prob": 0.0665
+      }
+    ],
+    "सन्दीप्य": [
+      {
+        "word": "having",
+        "prob": 0.0665
+      },
+      {
+        "word": "set",
+        "prob": 0.0665
+      },
+      {
+        "word": "all",
+        "prob": 0.0665
+      }
+    ],
+    "लाङ्गूलाग्निं": [
+      {
+        "word": "having",
+        "prob": 0.0665
+      },
+      {
+        "word": "set",
+        "prob": 0.0665
+      },
+      {
+        "word": "all",
+        "prob": 0.0665
+      }
+    ],
+    "महाबलः": [
+      {
+        "word": "having",
+        "prob": 0.0665
+      },
+      {
+        "word": "set",
+        "prob": 0.0665
+      },
+      {
+        "word": "all",
+        "prob": 0.0665
+      }
+    ],
+    "निर्वापयामास": [
+      {
+        "word": "having",
+        "prob": 0.0665
+      },
+      {
+        "word": "set",
+        "prob": 0.0665
+      },
+      {
+        "word": "all",
+        "prob": 0.0665
+      }
+    ],
+    "समुद्रे": [
+      {
+        "word": "having",
+        "prob": 0.0665
+      },
+      {
+        "word": "set",
+        "prob": 0.0665
+      },
+      {
+        "word": "all",
+        "prob": 0.0665
+      }
+    ],
+    "हरिसत्तमः": [
+      {
+        "word": "having",
+        "prob": 0.0665
+      },
+      {
+        "word": "set",
+        "prob": 0.0665
+      },
+      {
+        "word": "all",
+        "prob": 0.0665
+      }
+    ],
+    "आदित्यहृदयप्रारम्भः": [
+      {
+        "word": "exhausted",
+        "prob": 0.0838
+      },
+      {
+        "word": "battle",
+        "prob": 0.0838
+      },
+      {
+        "word": "deep",
+        "prob": 0.0838
+      }
+    ],
+    "युद्धपरिश्रन्तं": [
+      {
+        "word": "exhausted",
+        "prob": 0.0838
+      },
+      {
+        "word": "battle",
+        "prob": 0.0838
+      },
+      {
+        "word": "deep",
+        "prob": 0.0838
+      }
+    ],
+    "समरे": [
+      {
+        "word": "exhausted",
+        "prob": 0.0838
+      },
+      {
+        "word": "battle",
+        "prob": 0.0838
+      },
+      {
+        "word": "deep",
+        "prob": 0.0838
+      }
+    ],
+    "चिन्तया": [
+      {
+        "word": "exhausted",
+        "prob": 0.0838
+      },
+      {
+        "word": "battle",
+        "prob": 0.0838
+      },
+      {
+        "word": "deep",
+        "prob": 0.0838
+      }
+    ],
+    "स्थितम्": [
+      {
+        "word": "exhausted",
+        "prob": 0.0838
+      },
+      {
+        "word": "battle",
+        "prob": 0.0838
+      },
+      {
+        "word": "deep",
+        "prob": 0.0838
+      }
+    ],
+    "रावणं": [
+      {
+        "word": "exhausted",
+        "prob": 0.0838
+      },
+      {
+        "word": "battle",
+        "prob": 0.0838
+      },
+      {
+        "word": "deep",
+        "prob": 0.0838
+      }
+    ],
+    "चाग्रतो": [
+      {
+        "word": "exhausted",
+        "prob": 0.0838
+      },
+      {
+        "word": "battle",
+        "prob": 0.0838
+      },
+      {
+        "word": "deep",
+        "prob": 0.0838
+      }
+    ],
+    "दृष्ट्वा": [
+      {
+        "word": "standing",
+        "prob": 0.9245
+      }
+    ],
+    "युद्धाय": [
+      {
+        "word": "exhausted",
+        "prob": 0.0838
+      },
+      {
+        "word": "battle",
+        "prob": 0.0838
+      },
+      {
+        "word": "deep",
+        "prob": 0.0838
+      }
+    ],
+    "समुपस्थितम्": [
+      {
+        "word": "exhausted",
+        "prob": 0.0838
+      },
+      {
+        "word": "battle",
+        "prob": 0.0838
+      },
+      {
+        "word": "deep",
+        "prob": 0.0838
+      }
+    ],
+    "एष": [
+      {
+        "word": "let",
+        "prob": 0.0587
+      },
+      {
+        "word": "energetic",
+        "prob": 0.0587
+      },
+      {
+        "word": "vanara",
+        "prob": 0.0587
+      }
+    ],
+    "सेतुम्": [
+      {
+        "word": "let",
+        "prob": 0.0587
+      },
+      {
+        "word": "energetic",
+        "prob": 0.0587
+      },
+      {
+        "word": "vanara",
+        "prob": 0.0587
+      }
+    ],
+    "महाउत्साहः": [
+      {
+        "word": "let",
+        "prob": 0.0587
+      },
+      {
+        "word": "energetic",
+        "prob": 0.0587
+      },
+      {
+        "word": "vanara",
+        "prob": 0.0587
+      }
+    ],
+    "करोतु": [
+      {
+        "word": "let",
+        "prob": 0.0587
+      },
+      {
+        "word": "energetic",
+        "prob": 0.0587
+      },
+      {
+        "word": "vanara",
+        "prob": 0.0587
+      }
+    ],
+    "मयि": [
+      {
+        "word": "let",
+        "prob": 0.0587
+      },
+      {
+        "word": "energetic",
+        "prob": 0.0587
+      },
+      {
+        "word": "vanara",
+        "prob": 0.0587
+      }
+    ],
+    "धारयिष्यामि": [
+      {
+        "word": "let",
+        "prob": 0.0587
+      },
+      {
+        "word": "energetic",
+        "prob": 0.0587
+      },
+      {
+        "word": "vanara",
+        "prob": 0.0587
+      }
+    ],
+    "पिता": [
+      {
+        "word": "let",
+        "prob": 0.0587
+      },
+      {
+        "word": "energetic",
+        "prob": 0.0587
+      },
+      {
+        "word": "vanara",
+        "prob": 0.0587
+      }
+    ],
+    "वानरशार्दूल": [
+      {
+        "word": "o",
+        "prob": 0.0714
+      },
+      {
+        "word": "foremost",
+        "prob": 0.0714
+      },
+      {
+        "word": "monkeys",
+        "prob": 0.0714
+      }
+    ],
+    "चतस्रो": [
+      {
+        "word": "o",
+        "prob": 0.0714
+      },
+      {
+        "word": "foremost",
+        "prob": 0.0714
+      },
+      {
+        "word": "monkeys",
+        "prob": 0.0714
+      }
+    ],
+    "मूर्ध्निसम्भवाः": [
+      {
+        "word": "o",
+        "prob": 0.0714
+      },
+      {
+        "word": "foremost",
+        "prob": 0.0714
+      },
+      {
+        "word": "monkeys",
+        "prob": 0.0714
+      }
+    ],
+    "द्रक्ष्यस्योषधयो": [
+      {
+        "word": "o",
+        "prob": 0.0714
+      },
+      {
+        "word": "foremost",
+        "prob": 0.0714
+      },
+      {
+        "word": "monkeys",
+        "prob": 0.0714
+      }
+    ],
+    "दीप्ता": [
+      {
+        "word": "o",
+        "prob": 0.0714
+      },
+      {
+        "word": "foremost",
+        "prob": 0.0714
+      },
+      {
+        "word": "monkeys",
+        "prob": 0.0714
+      }
+    ],
+    "दीपयन्त्यो": [
+      {
+        "word": "o",
+        "prob": 0.0714
+      },
+      {
+        "word": "foremost",
+        "prob": 0.0714
+      },
+      {
+        "word": "monkeys",
+        "prob": 0.0714
+      }
+    ],
+    "दिशो": [
+      {
+        "word": "o",
+        "prob": 0.0714
+      },
+      {
+        "word": "foremost",
+        "prob": 0.0714
+      },
+      {
+        "word": "monkeys",
+        "prob": 0.0714
+      }
+    ],
+    "दश": [
+      {
+        "word": "o",
+        "prob": 0.0714
+      },
+      {
+        "word": "foremost",
+        "prob": 0.0714
+      },
+      {
+        "word": "monkeys",
+        "prob": 0.0714
+      }
+    ],
+    "अश्वमेधसहस्रस्य": [
+      {
+        "word": "pure-minded",
+        "prob": 0.0714
+      },
+      {
+        "word": "person",
+        "prob": 0.0714
+      },
+      {
+        "word": "listens",
+        "prob": 0.0714
+      }
+    ],
+    "वाजपेयायुतस्य": [
+      {
+        "word": "pure-minded",
+        "prob": 0.0714
+      },
+      {
+        "word": "person",
+        "prob": 0.0714
+      },
+      {
+        "word": "listens",
+        "prob": 0.0714
+      }
+    ],
+    "लभते": [
+      {
+        "word": "pure-minded",
+        "prob": 0.0714
+      },
+      {
+        "word": "person",
+        "prob": 0.0714
+      },
+      {
+        "word": "listens",
+        "prob": 0.0714
+      }
+    ],
+    "श्रावणादेव": [
+      {
+        "word": "pure-minded",
+        "prob": 0.0714
+      },
+      {
+        "word": "person",
+        "prob": 0.0714
+      },
+      {
+        "word": "listens",
+        "prob": 0.0714
+      }
+    ],
+    "सर्गस्यैकस्य": [
+      {
+        "word": "pure-minded",
+        "prob": 0.0714
+      },
+      {
+        "word": "person",
+        "prob": 0.0714
+      },
+      {
+        "word": "listens",
+        "prob": 0.0714
+      }
+    ],
+    "मानवः": [
+      {
+        "word": "pure-minded",
+        "prob": 0.0714
+      },
+      {
+        "word": "person",
+        "prob": 0.0714
+      },
+      {
+        "word": "listens",
+        "prob": 0.0714
+      }
+    ],
+    "चालनात्पर्वतस्यैव": [
+      {
+        "word": "lord",
+        "prob": 0.1338
+      },
+      {
+        "word": "mountain",
+        "prob": 0.0666
+      },
+      {
+        "word": "shook",
+        "prob": 0.0666
+      }
+    ],
+    "गणा": [
+      {
+        "word": "lord",
+        "prob": 0.1338
+      },
+      {
+        "word": "mountain",
+        "prob": 0.0666
+      },
+      {
+        "word": "shook",
+        "prob": 0.0666
+      }
+    ],
+    "देवस्य": [
+      {
+        "word": "lord",
+        "prob": 0.1338
+      },
+      {
+        "word": "mountain",
+        "prob": 0.0666
+      },
+      {
+        "word": "shook",
+        "prob": 0.0666
+      }
+    ],
+    "कम्पिताः": [
+      {
+        "word": "lord",
+        "prob": 0.1338
+      },
+      {
+        "word": "mountain",
+        "prob": 0.0666
+      },
+      {
+        "word": "shook",
+        "prob": 0.0666
+      }
+    ],
+    "चचाल": [
+      {
+        "word": "lord",
+        "prob": 0.1338
+      },
+      {
+        "word": "mountain",
+        "prob": 0.0666
+      },
+      {
+        "word": "shook",
+        "prob": 0.0666
+      }
+    ],
+    "पार्वती": [
+      {
+        "word": "lord",
+        "prob": 0.1338
+      },
+      {
+        "word": "mountain",
+        "prob": 0.0666
+      },
+      {
+        "word": "shook",
+        "prob": 0.0666
+      }
+    ],
+    "ऽ": [
+      {
+        "word": "lord",
+        "prob": 0.1338
+      },
+      {
+        "word": "mountain",
+        "prob": 0.0666
+      },
+      {
+        "word": "shook",
+        "prob": 0.0666
+      }
+    ],
+    "ऽश्लिष्टा": [
+      {
+        "word": "lord",
+        "prob": 0.1338
+      },
+      {
+        "word": "mountain",
+        "prob": 0.0666
+      },
+      {
+        "word": "shook",
+        "prob": 0.0666
+      }
+    ],
+    "महेश्वरम्": [
+      {
+        "word": "lord",
+        "prob": 0.1338
+      },
+      {
+        "word": "mountain",
+        "prob": 0.0666
+      },
+      {
+        "word": "shook",
+        "prob": 0.0666
+      }
+    ],
+    "ससूत्रवृत्त्यर्थपदं": [
+      {
+        "word": "this",
+        "prob": 0.05
+      },
+      {
+        "word": "foremost",
+        "prob": 0.05
+      },
+      {
+        "word": "monkeys",
+        "prob": 0.05
+      }
+    ],
+    "महार्थं": [
+      {
+        "word": "this",
+        "prob": 0.05
+      },
+      {
+        "word": "foremost",
+        "prob": 0.05
+      },
+      {
+        "word": "monkeys",
+        "prob": 0.05
+      }
+    ],
+    "ससङ्ग्रहं": [
+      {
+        "word": "this",
+        "prob": 0.05
+      },
+      {
+        "word": "foremost",
+        "prob": 0.05
+      },
+      {
+        "word": "monkeys",
+        "prob": 0.05
+      }
+    ],
+    "साद्ध्यति": [
+      {
+        "word": "this",
+        "prob": 0.05
+      },
+      {
+        "word": "foremost",
+        "prob": 0.05
+      },
+      {
+        "word": "monkeys",
+        "prob": 0.05
+      }
+    ],
+    "वै": [
+      {
+        "word": "this",
+        "prob": 0.05
+      },
+      {
+        "word": "foremost",
+        "prob": 0.05
+      },
+      {
+        "word": "monkeys",
+        "prob": 0.05
+      }
+    ],
+    "कपीन्द्रः": [
+      {
+        "word": "this",
+        "prob": 0.05
+      },
+      {
+        "word": "foremost",
+        "prob": 0.05
+      },
+      {
+        "word": "monkeys",
+        "prob": 0.05
+      }
+    ],
+    "नह्यस्य": [
+      {
+        "word": "this",
+        "prob": 0.05
+      },
+      {
+        "word": "foremost",
+        "prob": 0.05
+      },
+      {
+        "word": "monkeys",
+        "prob": 0.05
+      }
+    ],
+    "कश्चित्सदृशो": [
+      {
+        "word": "this",
+        "prob": 0.05
+      },
+      {
+        "word": "foremost",
+        "prob": 0.05
+      },
+      {
+        "word": "monkeys",
+        "prob": 0.05
+      }
+    ],
+    "ऽस्ति": [
+      {
+        "word": "this",
+        "prob": 0.05
+      },
+      {
+        "word": "foremost",
+        "prob": 0.05
+      },
+      {
+        "word": "monkeys",
+        "prob": 0.05
+      }
+    ],
+    "शास्त्रे": [
+      {
+        "word": "this",
+        "prob": 0.05
+      },
+      {
+        "word": "foremost",
+        "prob": 0.05
+      },
+      {
+        "word": "monkeys",
+        "prob": 0.05
+      }
+    ],
+    "वैशारदे": [
+      {
+        "word": "this",
+        "prob": 0.05
+      },
+      {
+        "word": "foremost",
+        "prob": 0.05
+      },
+      {
+        "word": "monkeys",
+        "prob": 0.05
+      }
+    ],
+    "च्छन्दगतौ": [
+      {
+        "word": "this",
+        "prob": 0.05
+      },
+      {
+        "word": "foremost",
+        "prob": 0.05
+      },
+      {
+        "word": "monkeys",
+        "prob": 0.05
+      }
+    ],
+    "तथैव": [
+      {
+        "word": "this",
+        "prob": 0.05
+      },
+      {
+        "word": "foremost",
+        "prob": 0.05
+      },
+      {
+        "word": "monkeys",
+        "prob": 0.05
+      }
+    ],
+    "सीतां": [
+      {
+        "word": "seeing",
+        "prob": 0.0625
+      },
+      {
+        "word": "sita",
+        "prob": 0.0625
+      },
+      {
+        "word": "weeping",
+        "prob": 0.0625
+      }
+    ],
+    "रुदतीं": [
+      {
+        "word": "seeing",
+        "prob": 0.0625
+      },
+      {
+        "word": "sita",
+        "prob": 0.0625
+      },
+      {
+        "word": "weeping",
+        "prob": 0.0625
+      }
+    ],
+    "तत्र": [
+      {
+        "word": "seeing",
+        "prob": 0.0625
+      },
+      {
+        "word": "sita",
+        "prob": 0.0625
+      },
+      {
+        "word": "weeping",
+        "prob": 0.0625
+      }
+    ],
+    "मुनिदारकाः": [
+      {
+        "word": "seeing",
+        "prob": 0.0625
+      },
+      {
+        "word": "sita",
+        "prob": 0.0625
+      },
+      {
+        "word": "weeping",
+        "prob": 0.0625
+      }
+    ],
+    "प्राद्रवन्यत्र": [
+      {
+        "word": "seeing",
+        "prob": 0.0625
+      },
+      {
+        "word": "sita",
+        "prob": 0.0625
+      },
+      {
+        "word": "weeping",
+        "prob": 0.0625
+      }
+    ],
+    "भगवानास्ते": [
+      {
+        "word": "seeing",
+        "prob": 0.0625
+      },
+      {
+        "word": "sita",
+        "prob": 0.0625
+      },
+      {
+        "word": "weeping",
+        "prob": 0.0625
+      }
+    ],
+    "वाल्मीकिरुग्रधीः": [
+      {
+        "word": "seeing",
+        "prob": 0.0625
+      },
+      {
+        "word": "sita",
+        "prob": 0.0625
+      },
+      {
+        "word": "weeping",
+        "prob": 0.0625
+      }
+    ]
+  }
+}

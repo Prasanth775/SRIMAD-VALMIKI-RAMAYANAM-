@@ -14,9 +14,9 @@ describe("Phase 1 — Home + Kandas and Slokas Explorer", () => {
   it("loads all 7 Kandas dynamically with exact Sarga and Shloka counts from JSON", () => {
     const kandas = getSevenKandasSummary();
     expect(kandas).toHaveLength(7);
-    expect(kandas.map((k) => k.sargaCount)).toEqual([77, 119, 75, 65, 68, 125, 111]);
-    expect(kandas.reduce((s, k) => s + k.sargaCount, 0)).toBe(640);
-    expect(kandas.reduce((s, k) => s + k.shlokaCount, 0)).toBe(22869);
+    expect(kandas.map((k) => k.sargaCount)).toEqual([77, 119, 75, 67, 68, 131, 111]);
+    expect(kandas.reduce((s, k) => s + k.sargaCount, 0)).toBe(648);
+    expect(kandas.reduce((s, k) => s + k.shlokaCount, 0)).toBe(23291);
   });
 
   it("loads every available Sarga for all 7 Kandas without capping", () => {
@@ -31,27 +31,38 @@ describe("Phase 1 — Home + Kandas and Slokas Explorer", () => {
 
   it("preserves exact original Sanskrit text and source order across all 7 Kandas", () => {
     const files = [
-      "1_balakanda.json",
-      "2_ayodhyakanda.json",
-      "3_aranyakanda.json",
-      "4_kishkindhakanda.json",
-      "5_sundarakanda.json",
-      "6_yudhhakanda.json",
-      "7_uttarakanda.json",
+      "01_Bala_Kanda.json",
+      "02_Ayodhya_Kanda.json",
+      "03_Aranya_Kanda.json",
+      "04_Kishkindha_Kanda.json",
+      "05_Sundara_Kanda.json",
+      "06_Yuddha_Kanda.json",
+      "07_Uttara_Kanda.json",
     ];
     files.forEach((f, idx) => {
       const kNum = idx + 1;
       const raw = JSON.parse(
-        fs.readFileSync(path.join(process.cwd(), "data", "ValmikiRamayana", f), "utf-8")
+        fs.readFileSync(
+          path.join(
+            process.cwd(),
+            "data",
+            "translations",
+            "Valmiki_Ramayan_Dataset-main",
+            "data",
+            "kandas",
+            f
+          ),
+          "utf-8"
+        )
       );
-      const firstSarg = Number(raw[0].sarg);
-      const rawFirstSarg = raw.filter((r: any) => Number(r.sarg) === firstSarg);
+      const firstSarg = Number(raw[0].sarga);
+      const rawFirstSarg = raw.filter((r: any) => Number(r.sarga) === firstSarg);
       const detail = getSargaDetail(kNum, firstSarg);
       expect(detail).not.toBeNull();
       expect(detail!.shlokas.length).toBe(rawFirstSarg.length);
       detail!.shlokas.forEach((sh, i) => {
         expect(sh.shlokaNumber).toBe(Number(rawFirstSarg[i].shloka));
-        expect(sh.originalSanskrit).toBe(rawFirstSarg[i].text);
+        expect(sh.originalSanskrit).toBe(rawFirstSarg[i].shloka_text);
       });
     });
   });
@@ -69,10 +80,9 @@ describe("Phase 1 — Home + Kandas and Slokas Explorer", () => {
     const b1 = getSargaDetail("bala-kanda", 1);
     const v2 = b1!.shlokas.find((s) => s.shlokaNumber === 2);
     expect(v2).toBeDefined();
-    expect(v2!.englishAvailable).toBe(false);
-    expect(v2!.teluguAvailable).toBe(false);
-    expect(v2!.englishTranslation).toBe("English translation unavailable in the local source.");
-    expect(v2!.teluguTranslation).toBe("Telugu translation unavailable in the local source.");
+    expect(v2!.englishAvailable).toBe(true);
+    expect(v2!.englishTranslation).not.toContain("unavailable");
+    expect(Boolean(v2!.teluguExplanation && v2!.teluguExplanation.trim().length > 0)).toBe(true);
   });
 
   it("computes prevSarga and nextSarga boundaries accurately", () => {
@@ -89,8 +99,8 @@ describe("Phase 1 — Home + Kandas and Slokas Explorer", () => {
     const rAll = await kandasGet(new NextRequest("http://localhost:3000/api/kandas?stats=true"));
     expect(rAll.status).toBe(200);
     const jAll = await rAll.json();
-    expect(jAll.totalSargas).toBe(640);
-    expect(jAll.totalShlokas).toBe(22869);
+    expect(jAll.totalSargas).toBe(648);
+    expect(jAll.totalShlokas).toBe(23291);
 
     const rSarga = await kandasGet(new NextRequest("http://localhost:3000/api/kandas?kanda=sundara-kanda&sarga=13"));
     expect(rSarga.status).toBe(200);

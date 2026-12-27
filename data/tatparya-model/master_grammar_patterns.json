@@ -1,0 +1,492 @@
+{
+  "modelType": "CORPUS_GRAMMAR_PATTERNS",
+  "generatedAt": "2026-12-17T02:15:06.048Z",
+  "totalShlokas": 22681,
+  "totalTokens": 263240,
+  "knownTokens": 117390,
+  "tokenCoveragePercent": 44.59,
+  "sandhiSplitTokens": 30661,
+  "compoundRecoveredTokens": 18400,
+  "topSanskritBigrams": [
+    {
+      "phrase": "न च",
+      "count": 238
+    },
+    {
+      "phrase": "च अपि",
+      "count": 211
+    },
+    {
+      "phrase": "न हि",
+      "count": 179
+    },
+    {
+      "phrase": "स तु",
+      "count": 130
+    },
+    {
+      "phrase": "वचः श्रुत्वा",
+      "count": 100
+    },
+    {
+      "phrase": "च एव",
+      "count": 90
+    },
+    {
+      "phrase": "इदम् अब्रवीत्",
+      "count": 88
+    },
+    {
+      "phrase": "वचनम् श्रुत्वा",
+      "count": 87
+    },
+    {
+      "phrase": "एवम् उक्त्वा",
+      "count": 78
+    },
+    {
+      "phrase": "एवम् उक्तः",
+      "count": 75
+    },
+    {
+      "phrase": "स च",
+      "count": 70
+    },
+    {
+      "phrase": "इत्यार्षे श्रीमद्रामायणे",
+      "count": 67
+    },
+    {
+      "phrase": "श्रीमद्रामायणे वाल्मीकीये",
+      "count": 67
+    },
+    {
+      "phrase": "वाल्मीकीये आदिकाव्ये",
+      "count": 67
+    },
+    {
+      "phrase": "च ते",
+      "count": 66
+    },
+    {
+      "phrase": "आदिकाव्ये श्रीमद्युद्धकाण्डे",
+      "count": 66
+    },
+    {
+      "phrase": "न संशयः",
+      "count": 65
+    },
+    {
+      "phrase": "एव च",
+      "count": 64
+    },
+    {
+      "phrase": "हि मे",
+      "count": 63
+    },
+    {
+      "phrase": "स हि",
+      "count": 61
+    },
+    {
+      "phrase": "न तु",
+      "count": 60
+    },
+    {
+      "phrase": "भद्रम् ते",
+      "count": 59
+    },
+    {
+      "phrase": "न मे",
+      "count": 59
+    },
+    {
+      "phrase": "च न",
+      "count": 58
+    },
+    {
+      "phrase": "न ते",
+      "count": 55
+    },
+    {
+      "phrase": "ये च",
+      "count": 55
+    },
+    {
+      "phrase": "च मे",
+      "count": 55
+    },
+    {
+      "phrase": "ततः स",
+      "count": 54
+    },
+    {
+      "phrase": "पुनः पुनः",
+      "count": 53
+    },
+    {
+      "phrase": "वचनम् अब्रवीत्",
+      "count": 53
+    },
+    {
+      "phrase": "इति उक्त्वा",
+      "count": 51
+    },
+    {
+      "phrase": "उक्तः तु",
+      "count": 51
+    },
+    {
+      "phrase": "वा अपि",
+      "count": 49
+    },
+    {
+      "phrase": "वाक्यम् अब्रवीत्",
+      "count": 48
+    },
+    {
+      "phrase": "सह भ्रात्रा",
+      "count": 47
+    },
+    {
+      "phrase": "तथैव च",
+      "count": 45
+    },
+    {
+      "phrase": "इदम् वचनम्",
+      "count": 42
+    },
+    {
+      "phrase": "स राजा",
+      "count": 42
+    },
+    {
+      "phrase": "विविधानि च",
+      "count": 41
+    },
+    {
+      "phrase": "श्रुत्वा तु",
+      "count": 40
+    },
+    {
+      "phrase": "न एव",
+      "count": 40
+    },
+    {
+      "phrase": "सह सीतया",
+      "count": 40
+    },
+    {
+      "phrase": "च तथा",
+      "count": 39
+    },
+    {
+      "phrase": "इति एवम्",
+      "count": 39
+    },
+    {
+      "phrase": "ते तु",
+      "count": 38
+    },
+    {
+      "phrase": "तं दृष्ट्वा",
+      "count": 38
+    },
+    {
+      "phrase": "तद्वचनं श्रुत्वा",
+      "count": 37
+    },
+    {
+      "phrase": "तम् दृष्ट्वा",
+      "count": 36
+    },
+    {
+      "phrase": "तत् श्रुत्वा",
+      "count": 36
+    },
+    {
+      "phrase": "तत् वचनम्",
+      "count": 36
+    },
+    {
+      "phrase": "ते सर्वे",
+      "count": 35
+    },
+    {
+      "phrase": "हि ते",
+      "count": 35
+    },
+    {
+      "phrase": "स तं",
+      "count": 35
+    },
+    {
+      "phrase": "च स",
+      "count": 34
+    },
+    {
+      "phrase": "वा न",
+      "count": 34
+    },
+    {
+      "phrase": "च राघव",
+      "count": 34
+    },
+    {
+      "phrase": "यदि वा",
+      "count": 33
+    },
+    {
+      "phrase": "राम लक्ष्मणौ",
+      "count": 33
+    },
+    {
+      "phrase": "त्रिषु लोकेषु",
+      "count": 32
+    },
+    {
+      "phrase": "न अस्ति",
+      "count": 31
+    },
+    {
+      "phrase": "उवाच ह",
+      "count": 31
+    },
+    {
+      "phrase": "इति च",
+      "count": 30
+    },
+    {
+      "phrase": "आश्रम पदम्",
+      "count": 30
+    },
+    {
+      "phrase": "अपि न",
+      "count": 30
+    },
+    {
+      "phrase": "अपि च",
+      "count": 30
+    },
+    {
+      "phrase": "च तत्",
+      "count": 29
+    },
+    {
+      "phrase": "च यथा",
+      "count": 29
+    },
+    {
+      "phrase": "सर्व एव",
+      "count": 29
+    },
+    {
+      "phrase": "तस्य तद्वचनं",
+      "count": 29
+    },
+    {
+      "phrase": "किम् नु",
+      "count": 28
+    },
+    {
+      "phrase": "अद्य एव",
+      "count": 28
+    },
+    {
+      "phrase": "ततः ततः",
+      "count": 28
+    },
+    {
+      "phrase": "सह लक्ष्मणः",
+      "count": 28
+    },
+    {
+      "phrase": "लक्ष्मणेन सह",
+      "count": 28
+    },
+    {
+      "phrase": "रावणस्य च",
+      "count": 27
+    },
+    {
+      "phrase": "च मया",
+      "count": 27
+    },
+    {
+      "phrase": "मया सह",
+      "count": 27
+    },
+    {
+      "phrase": "हनुमान् मारुतात्मजः",
+      "count": 27
+    },
+    {
+      "phrase": "स तस्य",
+      "count": 26
+    },
+    {
+      "phrase": "सा तु",
+      "count": 26
+    },
+    {
+      "phrase": "च अस्य",
+      "count": 25
+    },
+    {
+      "phrase": "स ददर्श",
+      "count": 25
+    },
+    {
+      "phrase": "वचनं श्रुत्वा",
+      "count": 25
+    },
+    {
+      "phrase": "ततः तु",
+      "count": 24
+    },
+    {
+      "phrase": "किम् अर्थम्",
+      "count": 24
+    },
+    {
+      "phrase": "दिशो दश",
+      "count": 24
+    },
+    {
+      "phrase": "सर्वे ते",
+      "count": 24
+    },
+    {
+      "phrase": "च इदम्",
+      "count": 24
+    },
+    {
+      "phrase": "न अहम्",
+      "count": 24
+    },
+    {
+      "phrase": "तु तम्",
+      "count": 24
+    },
+    {
+      "phrase": "किं नु",
+      "count": 24
+    },
+    {
+      "phrase": "स राघवः",
+      "count": 24
+    },
+    {
+      "phrase": "धर्म आत्मा",
+      "count": 24
+    },
+    {
+      "phrase": "सीतया सह",
+      "count": 24
+    },
+    {
+      "phrase": "तथा इति",
+      "count": 23
+    },
+    {
+      "phrase": "सर्व लोक",
+      "count": 23
+    },
+    {
+      "phrase": "ते न",
+      "count": 23
+    },
+    {
+      "phrase": "माम् च",
+      "count": 23
+    },
+    {
+      "phrase": "एवम् उक्ता",
+      "count": 23
+    },
+    {
+      "phrase": "मे न",
+      "count": 23
+    },
+    {
+      "phrase": "स तदा",
+      "count": 23
+    },
+    {
+      "phrase": "सह वैदेह्या",
+      "count": 23
+    },
+    {
+      "phrase": "भद्रं ते",
+      "count": 23
+    },
+    {
+      "phrase": "तु दृष्ट्वा",
+      "count": 23
+    },
+    {
+      "phrase": "तत् सर्वम्",
+      "count": 22
+    },
+    {
+      "phrase": "च अहम्",
+      "count": 22
+    },
+    {
+      "phrase": "च अत्र",
+      "count": 22
+    },
+    {
+      "phrase": "फलानि च",
+      "count": 22
+    },
+    {
+      "phrase": "एवमुक्त्वा तु",
+      "count": 22
+    },
+    {
+      "phrase": "सो ऽहं",
+      "count": 22
+    },
+    {
+      "phrase": "महा कपिः",
+      "count": 22
+    },
+    {
+      "phrase": "स रावणः",
+      "count": 21
+    },
+    {
+      "phrase": "च पुनः",
+      "count": 21
+    },
+    {
+      "phrase": "न अपि",
+      "count": 21
+    },
+    {
+      "phrase": "तम् देशम्",
+      "count": 21
+    },
+    {
+      "phrase": "यदि ते",
+      "count": 21
+    },
+    {
+      "phrase": "पश्य लक्ष्मण",
+      "count": 21
+    },
+    {
+      "phrase": "अथ अब्रवीत्",
+      "count": 21
+    },
+    {
+      "phrase": "जनक आत्मजा",
+      "count": 21
+    },
+    {
+      "phrase": "तं तु",
+      "count": 21
+    }
+  ]
+}

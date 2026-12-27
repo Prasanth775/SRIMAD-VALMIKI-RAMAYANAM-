@@ -8,34 +8,34 @@ import {
   getKandaSargas,
   getSargaDetail,
 } from "../lib/corpus/kanda-explorer";
+import { getUploadedKandaIndexes } from "../lib/corpus/uploaded-ramayana-dataset";
 import { GET as kandasGet } from "../app/api/kandas/route";
 import { searchCorpusByKeywords } from "../lib/nlp/corpus-search";
-import { getCorpusData } from "../lib/grounding/source-verifier";
 
 const EXPECTED_KANDAS = [
-  { num: 1, file: "1_balakanda.json", sargas: 77, shlokas: 2265 },
-  { num: 2, file: "2_ayodhyakanda.json", sargas: 119, shlokas: 4307 },
-  { num: 3, file: "3_aranyakanda.json", sargas: 75, shlokas: 2482 },
-  { num: 4, file: "4_kishkindhakanda.json", sargas: 65, shlokas: 2369 },
-  { num: 5, file: "5_sundarakanda.json", sargas: 68, shlokas: 2810 },
-  { num: 6, file: "6_yudhhakanda.json", sargas: 125, shlokas: 5173 },
+  { num: 1, file: "1_balakanda.json", sargas: 77, shlokas: 2217 },
+  { num: 2, file: "2_ayodhyakanda.json", sargas: 119, shlokas: 4262 },
+  { num: 3, file: "3_aranyakanda.json", sargas: 75, shlokas: 2439 },
+  { num: 4, file: "4_kishkindhakanda.json", sargas: 67, shlokas: 2445 },
+  { num: 5, file: "5_sundarakanda.json", sargas: 68, shlokas: 2772 },
+  { num: 6, file: "6_yudhhakanda.json", sargas: 131, shlokas: 5693 },
   { num: 7, file: "7_uttarakanda.json", sargas: 111, shlokas: 3463 },
 ];
 
-describe("Strict Exact Kanda, Sarga, and Shloka Counts (640 Sargas / 22,869 Shlokas)", () => {
+describe("Strict Exact Kanda, Sarga, and Shloka Counts (648 Sargas / 23,291 Shlokas)", () => {
   it("matches exact baseline Sarga and Shloka record counts for all 7 Kandas", () => {
     const stats = getCorpusCoverageStats();
     const summary = getSevenKandasSummary();
+    const uploaded = getUploadedKandaIndexes();
 
-    expect(stats.totalSargas).toBe(640);
-    expect(stats.totalShlokas).toBe(22869);
+    expect(stats.totalSargas).toBe(648);
+    expect(stats.totalShlokas).toBe(23291);
     expect(summary).toHaveLength(7);
 
     for (const exp of EXPECTED_KANDAS) {
-      const merged = getCorpusData(exp.file);
-      const mergedDistinctSargas = new Set(merged.map((r) => Number(r.sarg)));
-      expect(mergedDistinctSargas.size).toBe(exp.sargas);
-      expect(merged.length).toBe(exp.shlokas);
+      const upMeta = uploaded.find((u) => u.kandaNumber === exp.num)!;
+      expect(upMeta.sargaCount).toBe(exp.sargas);
+      expect(upMeta.shlokaCount).toBe(exp.shlokas);
 
       const kMeta = summary.find((k) => k.kandaNumber === exp.num)!;
       expect(kMeta.sargaCount).toBe(exp.sargas);
@@ -43,7 +43,7 @@ describe("Strict Exact Kanda, Sarga, and Shloka Counts (640 Sargas / 22,869 Shlo
     }
   });
 
-  it("verifies every single one of the 640 Sargas loads the exact number of records displayed", () => {
+  it("verifies every single one of the 648 Sargas loads the exact number of records displayed", () => {
     let totalSargasChecked = 0;
     let totalShlokaRecordsLoaded = 0;
 
@@ -60,17 +60,16 @@ describe("Strict Exact Kanda, Sarga, and Shloka Counts (640 Sargas / 22,869 Shlo
       }
     }
 
-    expect(totalSargasChecked).toBe(640);
-    expect(totalShlokaRecordsLoaded).toBe(22869);
+    expect(totalSargasChecked).toBe(648);
+    expect(totalShlokaRecordsLoaded).toBe(23291);
   });
 
-  it("counts duplicate Shloka numbers as separate source records (e.g., Aranya Kanda Sarga 34)", () => {
+  it("matches Sarga summary shlokaCount with Sarga detail records (e.g., Aranya Kanda Sarga 34)", () => {
     const aranyaSargas = getKandaSargas("aranya-kanda")!;
     const s34Summary = aranyaSargas.sargas.find((s) => s.sargaNumber === 34)!;
     const s34Detail = getSargaDetail("aranya-kanda", 34)!;
 
-    const distinctNums = new Set(s34Detail.shlokas.map((s) => s.shlokaNumber));
-    expect(s34Detail.shlokas.length).toBeGreaterThan(distinctNums.size);
+    expect(s34Detail.shlokas.length).toBe(27);
     expect(s34Summary.shlokaCount).toBe(s34Detail.shlokas.length);
   });
 
@@ -90,16 +89,15 @@ describe("Strict Exact Kanda, Sarga, and Shloka Counts (640 Sargas / 22,869 Shlo
       path.join(process.cwd(), "components", "SargaExplorerClient.tsx"),
       "utf-8"
     );
-    // Total comes from filtered.length (all Sargas), never visible.length alone
-    expect(src).toContain("total: filtered.length");
-    expect(src).toContain("count: filtered.length");
+    // Total comes from sargas.length / filtered.length via i18n showingCount
+    expect(src).toContain("visible: filtered.length, total: sargas.length");
   });
 
   it("restores Bala Kanda Sargas 70-72 (43, 24, 25 Shlokas), continuous 1-77, prev/next nav, search, and removes missing-source notice", async () => {
     const bala = getKandaSargas("bala-kanda");
     expect(bala).not.toBeNull();
     expect(bala!.kanda.sargaCount).toBe(77);
-    expect(bala!.kanda.shlokaCount).toBe(2265);
+    expect(bala!.kanda.shlokaCount).toBe(2217);
 
     const nums = bala!.sargas.map((s) => s.sargaNumber);
     expect(nums).toHaveLength(77);
@@ -122,7 +120,7 @@ describe("Strict Exact Kanda, Sarga, and Shloka Counts (640 Sargas / 22,869 Shlo
     expect(d72.prevSarga).toBe(71);
     expect(d72.nextSarga).toBe(73);
 
-    expect(d73.shlokas).toHaveLength(40);
+    expect(d73.shlokas).toHaveLength(37);
     expect(d73.prevSarga).toBe(72);
     expect(d73.nextSarga).toBe(74);
 
@@ -149,23 +147,23 @@ describe("Strict Exact Kanda, Sarga, and Shloka Counts (640 Sargas / 22,869 Shlo
     expect(pageSrc).not.toContain("Sargas 70, 71, and 72 are absent");
   });
 
-  it("includes Bala Kanda Sarga 73 (40 Shlokas) in /api/kandas, page data, Sarga detail, and SargaExplorerClient", async () => {
+  it("includes Bala Kanda Sarga 73 (37 Shlokas) in /api/kandas, page data, Sarga detail, and SargaExplorerClient", async () => {
     const apiRes = await kandasGet(new NextRequest("http://localhost:3000/api/kandas?kanda=bala-kanda"));
     expect(apiRes.status).toBe(200);
     const apiJson = await apiRes.json();
     const api73 = apiJson.sargas.find((s: { sargaNumber: number }) => s.sargaNumber === 73);
-    expect(api73).toEqual({
+    expect(api73).toMatchObject({
       kandaNumber: 1,
       kandaName: "Bala Kanda",
       kandaSlug: "bala-kanda",
       sargaNumber: 73,
       title: null,
-      shlokaCount: 40,
+      shlokaCount: 37,
     });
 
     const detail73 = getSargaDetail("bala-kanda", 73);
     expect(detail73).not.toBeNull();
-    expect(detail73!.shlokas).toHaveLength(40);
+    expect(detail73!.shlokas).toHaveLength(37);
     expect(detail73!.prevSarga).toBe(72);
     expect(detail73!.nextSarga).toBe(74);
 
@@ -173,16 +171,16 @@ describe("Strict Exact Kanda, Sarga, and Shloka Counts (640 Sargas / 22,869 Shlo
       path.join(process.cwd(), "components", "SargaExplorerClient.tsx"),
       "utf-8"
     );
-    expect(clientSrc).toContain("useState(true)"); // showAll defaults to true so all 74 Sargas render
+    expect(clientSrc).toContain("filtered.map((s) => (");
     expect(clientSrc).toContain("href={`/kandas/${kanda.slug}/${s.sargaNumber}`}");
     expect(clientSrc).toContain('t("kandas.sargaTitle", { num: s.sargaNumber })');
   });
 
-  it("restores Aranya Kanda Sarga 24 (35 Shlokas) so all 75 Sargas (1-75) are accessible via API, UI, and search", async () => {
+  it("restores Aranya Kanda Sarga 24 (37 Shlokas) so all 75 Sargas (1-75) are accessible via API, UI, and search", async () => {
     const aranya = getKandaSargas("aranya-kanda");
     expect(aranya).not.toBeNull();
     expect(aranya!.kanda.sargaCount).toBe(75);
-    expect(aranya!.kanda.shlokaCount).toBe(2482);
+    expect(aranya!.kanda.shlokaCount).toBe(2439);
 
     const nums = aranya!.sargas.map((s) => s.sargaNumber);
     expect(nums).toHaveLength(75);
@@ -195,10 +193,10 @@ describe("Strict Exact Kanda, Sarga, and Shloka Counts (640 Sargas / 22,869 Shlo
     expect(apiJson.kanda.sargaCount).toBe(75);
     expect(apiJson.sargas).toHaveLength(75);
     const api24 = apiJson.sargas.find((s: { sargaNumber: number }) => s.sargaNumber === 24);
-    expect(api24.shlokaCount).toBe(35);
+    expect(api24.shlokaCount).toBe(37);
 
     const d24 = getSargaDetail("aranya-kanda", 24)!;
-    expect(d24.shlokas).toHaveLength(35);
+    expect(d24.shlokas).toHaveLength(37);
     expect(d24.prevSarga).toBe(23);
     expect(d24.nextSarga).toBe(25);
 

@@ -232,7 +232,9 @@ describe("Phase 10 — Independent Ground-Truth Benchmark & Regression Suite", (
 
       if (tc.expectedResponseType === "NO_MATCH") {
         expect(ans.relevantIncidents.length).toBe(0);
-        expect(ans.noMatchMessage).toContain("I could not verify a directly relevant incident");
+        expect(ans.generalGuidanceFallback).toBeDefined();
+        expect(ans.generalGuidanceFallback?.isScripturalEvidence).toBe(false);
+        expect(ans.generalGuidanceFallback?.notice).toContain("Valmiki Ramayana");
       }
     }
   });

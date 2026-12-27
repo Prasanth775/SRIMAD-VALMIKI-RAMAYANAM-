@@ -76,6 +76,6 @@ describe("Universal Human-Life Coverage & Protected Regression Suite (Default /a
   it("never renders literal 'No Verified Ramayana Incident Matched' in Phase3AnswerView", () => {
     const viewSrc = fs.readFileSync(path.join(process.cwd(), "components", "Phase3AnswerView.tsx"), "utf-8");
     expect(viewSrc).not.toContain("No Verified Ramayana Incident Matched");
-    expect(viewSrc).toContain("General Practical Guidance — NOT from Valmiki Ramayana");
+    expect(viewSrc).toContain("phase3.generalGuidanceFallback");
   });
 });

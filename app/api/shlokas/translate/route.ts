@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { checkRateLimit, createTraceId, getClientKey } from "@/lib/security/api-guard";
 import { translateSingleShlokaOnDemand } from "@/lib/translation/hybrid-translator";
+import { evaluateTranslationQuality } from "@/lib/translation/translation-quality";
 
 export async function POST(req: NextRequest) {
   const traceId = createTraceId();
@@ -49,10 +50,27 @@ export async function POST(req: NextRequest) {
       );
     }
 
+    const quality = evaluateTranslationQuality({
+      translatedText: result.record.translationText,
+      targetLanguage: targetLang,
+      status:
+        result.record.status === "approved"
+          ? "APPROVED"
+          : result.record.status === "generated"
+            ? "GENERATED"
+            : result.record.status === "pending_review"
+              ? "PENDING_REVIEW"
+              : result.record.status === "partial"
+                ? "PARTIAL"
+                : "UNAVAILABLE",
+      unresolvedTerms: result.record.nlpDetails?.unresolvedWords || [],
+    });
+
     return NextResponse.json({
       success: true,
       fromCache: result.fromCache,
       translation: result.record,
+      quality,
       traceId,
     });
   } catch (err) {

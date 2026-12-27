@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-17T04:00:04.584Z",
+  "elapsedMs": 6233,
+  "totalShlokas": 22681,
+  "unrecoverableCount": 0,
+  "englishCounts": {
+    "COMPLETE_VERIFIED": 54,
+    "COMPLETE_HIGH_CONFIDENCE": 2,
+    "COMPLETE_REVIEW_REQUIRED": 21,
+    "THEMATIC": 4779,
+    "PARTIAL": 8824,
+    "LEXICAL_FRAGMENT": 4517,
+    "INSUFFICIENT_EVIDENCE": 4484
+  },
+  "teluguCounts": {
+    "COMPLETE_VERIFIED": 73,
+    "COMPLETE_HIGH_CONFIDENCE": 2,
+    "COMPLETE_REVIEW_REQUIRED": 19,
+    "THEMATIC": 4349,
+    "PARTIAL": 10273,
+    "LEXICAL_FRAGMENT": 3982,
+    "INSUFFICIENT_EVIDENCE": 3983
+  },
+  "englishMeaningfulCount": 18197,
+  "teluguMeaningfulCount": 18698
+}

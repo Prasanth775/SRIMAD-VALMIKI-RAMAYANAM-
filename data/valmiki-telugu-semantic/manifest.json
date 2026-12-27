@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 5,
+  "generatedAt": "2026-12-16T15:46:09.340Z",
+  "elapsedMs": 4824,
+  "corpusValidation": {
+    "totalRawRows": 22742,
+    "totalUniqueCoordinates": 22681,
+    "duplicateCoordinateCount": 61,
+    "missingOrInvalidRows": 0,
+    "unicodeNormalizedCount": 0,
+    "perKanda": {
+      "1": {
+        "kandaName": "Bala Kanda",
+        "rawRows": 2173,
+        "uniqueCoordinates": 2173,
+        "duplicateRows": 0
+      },
+      "2": {
+        "kandaName": "Ayodhya Kanda",
+        "rawRows": 4307,
+        "uniqueCoordinates": 4307,
+        "duplicateRows": 0
+      },
+      "3": {
+        "kandaName": "Aranya Kanda",
+        "rawRows": 2447,
+        "uniqueCoordinates": 2421,
+        "duplicateRows": 26
+      },
+      "4": {
+        "kandaName": "Kishkindha Kanda",
+        "rawRows": 2369,
+        "uniqueCoordinates": 2334,
+        "duplicateRows": 35
+      },
+      "5": {
+        "kandaName": "Sundara Kanda",
+        "rawRows": 2810,
+        "uniqueCoordinates": 2810,
+        "duplicateRows": 0
+      },
+      "6": {
+        "kandaName": "Yuddha Kanda",
+        "rawRows": 5173,
+        "uniqueCoordinates": 5173,
+        "duplicateRows": 0
+      },
+      "7": {
+        "kandaName": "Uttara Kanda",
+        "rawRows": 3463,
+        "uniqueCoordinates": 3463,
+        "duplicateRows": 0
+      }
+    }
+  },
+  "nonEmptyCount": 5367,
+  "emptyCount": 17314,
+  "prohibitedFillerCount": 0,
+  "kandaSargaPrefixCount": 0,
+  "uniqueMeaningsCount": 5192,
+  "outputTypeTotals": {
+    "EXACT_SEMANTIC": 79,
+    "THEMATIC": 3586,
+    "PARTIAL": 1702,
+    "UNRECOVERABLE": 17314
+  },
+  "totals": {
+    "HIGH_CONFIDENCE": 73,
+    "MEDIUM_CONFIDENCE": 3590,
+    "LOW_CONFIDENCE": 1702,
+    "APPROXIMATE": 17316
+  },
+  "perKanda": {
+    "1": {
+      "kandaName": "Bala Kanda",
+      "file": "1_balakanda.json",
+      "totalShlokas": 2173,
+      "HIGH_CONFIDENCE": 10,
+      "MEDIUM_CONFIDENCE": 512,
+      "LOW_CONFIDENCE": 178,
+      "APPROXIMATE": 1473,
+      "EXACT_SEMANTIC": 10,
+      "THEMATIC": 512,
+      "PARTIAL": 178,
+      "UNRECOVERABLE": 1473
+    },
+    "2": {
+      "kandaName": "Ayodhya Kanda",
+      "file": "2_ayodhyakanda.json",
+      "totalShlokas": 4307,
+      "HIGH_CONFIDENCE": 20,
+      "MEDIUM_CONFIDENCE": 694,
+      "LOW_CONFIDENCE": 416,
+      "APPROXIMATE": 3177,
+      "EXACT_SEMANTIC": 20,
+      "THEMATIC": 694,
+      "PARTIAL": 416,
+      "UNRECOVERABLE": 3177
+    },
+    "3": {
+      "kandaName": "Aranya Kanda",
+      "file": "3_aranyakanda.json",
+      "totalShlokas": 2421,
+      "HIGH_CONFIDENCE": 9,
+      "MEDIUM_CONFIDENCE": 549,
+      "LOW_CONFIDENCE": 271,
+      "APPROXIMATE": 1592,
+      "EXACT_SEMANTIC": 10,
+      "THEMATIC": 548,
+      "PARTIAL": 271,
+      "UNRECOVERABLE": 1592
+    },
+    "4": {
+      "kandaName": "Kishkindha Kanda",
+      "file": "4_kishkindhakanda.json",
+      "totalShlokas": 2334,
+      "HIGH_CONFIDENCE": 13,
+      "MEDIUM_CONFIDENCE": 453,
+      "LOW_CONFIDENCE": 224,
+      "APPROXIMATE": 1644,
+      "EXACT_SEMANTIC": 13,
+      "THEMATIC": 453,
+      "PARTIAL": 224,
+      "UNRECOVERABLE": 1644
+    },
+    "5": {
+      "kandaName": "Sundara Kanda",
+      "file": "5_sundarakanda.json",
+      "totalShlokas": 2810,
+      "HIGH_CONFIDENCE": 9,
+      "MEDIUM_CONFIDENCE": 369,
+      "LOW_CONFIDENCE": 174,
+      "APPROXIMATE": 2258,
+      "EXACT_SEMANTIC": 11,
+      "THEMATIC": 368,
+      "PARTIAL": 174,
+      "UNRECOVERABLE": 2257
+    },
+    "6": {
+      "kandaName": "Yuddha Kanda",
+      "file": "6_yuddhakanda.json",
+      "totalShlokas": 5173,
+      "HIGH_CONFIDENCE": 5,
+      "MEDIUM_CONFIDENCE": 599,
+      "LOW_CONFIDENCE": 240,
+      "APPROXIMATE": 4329,
+      "EXACT_SEMANTIC": 6,
+      "THEMATIC": 598,
+      "PARTIAL": 240,
+      "UNRECOVERABLE": 4329
+    },
+    "7": {
+      "kandaName": "Uttara Kanda",
+      "file": "7_uttarakanda.json",
+      "totalShlokas": 3463,
+      "HIGH_CONFIDENCE": 7,
+      "MEDIUM_CONFIDENCE": 414,
+      "LOW_CONFIDENCE": 199,
+      "APPROXIMATE": 2843,
+      "EXACT_SEMANTIC": 9,
+      "THEMATIC": 413,
+      "PARTIAL": 199,
+      "UNRECOVERABLE": 2842
+    }
+  },
+  "originalCorpusSha256Verified": true,
+  "originalCorpusSha256": {
+    "1_balakanda.json": "802991887DC781979AF03FAE3ED7530AB71BD06EEEB5D29BD7E3E6D6778CA4CE",
+    "2_ayodhyakanda.json": "E018A3611CD7C3778A02B039C50A38C8AA6B76130A18183B8545B68BB41B2672",
+    "3_aranyakanda.json": "0D23F209CF9E6FDB26C3FBA283DBCDDA7EA13827C093EB1511F6CF502504A69B",
+    "4_kishkindhakanda.json": "4B7C1793ED1D2DC279D1EEAF9381B298629B1DFDD4F1187A1AAAA7BE7C3E24E3",
+    "5_sundarakanda.json": "DA0D824A5E644075DA9EA68A4BF298EAAD4E232A3775DE65FCB69C687017A358",
+    "6_yudhhakanda.json": "6BB98DC7B6B91A32A9DC155692182FE488A0A797FD34ECFD3289549E58232134",
+    "7_uttarakanda.json": "47950CF1235507E578AD40291C59DD837CE70C2D58E51F64BAF36875F9F02263"
+  },
+  "summary": {
+    "HIGH_CONFIDENCE": 73,
+    "MEDIUM_CONFIDENCE": 3590,
+    "LOW_CONFIDENCE": 1702,
+    "APPROXIMATE": 17316
+  },
+  "outputTypeSummary": {
+    "EXACT_SEMANTIC": 79,
+    "THEMATIC": 3586,
+    "PARTIAL": 1702,
+    "UNRECOVERABLE": 17314
+  }
+}

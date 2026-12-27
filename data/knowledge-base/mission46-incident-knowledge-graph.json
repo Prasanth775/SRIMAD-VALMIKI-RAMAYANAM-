@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "sargasWithIncidentContext": 49,
+  "pendingEntitiesExtracted": {
+    "locations": 1411,
+    "weapons": 945,
+    "pronounResolved": 1445
+  },
+  "alternateNameRules": 5
+}

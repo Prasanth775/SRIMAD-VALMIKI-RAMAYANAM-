@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-17T03:47:28.724Z",
+  "elapsedMs": 6052,
+  "totalShlokas": 22681,
+  "unrecoverableCount": 0,
+  "englishOutputTypeSummary": {
+    "EXACT_SEMANTIC": 68,
+    "THEMATIC": 4768,
+    "PARTIAL": 7380,
+    "INSUFFICIENT_EVIDENCE": 10465
+  },
+  "teluguOutputTypeSummary": {
+    "EXACT_SEMANTIC": 85,
+    "THEMATIC": 4310,
+    "PARTIAL": 9022,
+    "INSUFFICIENT_EVIDENCE": 9264
+  },
+  "englishCompleteTiers": {
+    "COMPLETE_VERIFIED": 54,
+    "COMPLETE_HIGH_CONFIDENCE": 2,
+    "COMPLETE_REVIEW_REQUIRED": 19,
+    "PARTIAL": 7380,
+    "THEMATIC": 4761,
+    "INSUFFICIENT_EVIDENCE": 10465
+  },
+  "teluguCompleteTiers": {
+    "COMPLETE_VERIFIED": 73,
+    "COMPLETE_HIGH_CONFIDENCE": 2,
+    "COMPLETE_REVIEW_REQUIRED": 17,
+    "PARTIAL": 9022,
+    "THEMATIC": 4303,
+    "INSUFFICIENT_EVIDENCE": 9264
+  }
+}

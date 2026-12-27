@@ -295,8 +295,8 @@ describe("Top 3 Semantically Relevant Shlokas per Incident", () => {
     expect(uiSrc).not.toContain("shlokaItem.relevanceScore");
     expect(uiSrc).not.toContain('t("answer.limitations")');
     expect(uiSrc).not.toContain("localInc.limitationNote");
-    expect(uiSrc).not.toContain("combinedLimitations");
-    expect(uiSrc).not.toContain("separationNotice");
+    expect(uiSrc).not.toContain("localTranslation.finalGuidance.combinedLimitations");
+    expect(uiSrc).not.toContain("localTranslation.finalGuidance.separationNotice");
     expect(uiSrc).toContain("shlokaItem.relevanceReason");
     expect(uiSrc).toContain("shlokaItem.originalSanskrit");
   });

@@ -1,6 +1,6 @@
 # Seven-Kanda English & Telugu Translation Completion Audit
 
-Generated: 2026-12-13T07:18:09.722Z
+Generated: 2026-12-27T05:14:01.448Z
 
 ## A & B. Original Source & Unique Canonical Coordinate Counts
 - Total Raw Sanskrit Records: **22742**
@@ -8,22 +8,22 @@ Generated: 2026-12-13T07:18:09.722Z
 - Duplicate Coordinate Occurrences Preserved: **61** (Aranya: 26, Kishkindha: 35)
 
 ## C–H. English & Telugu Coverage (Persisted Actuals)
-- **English:** Approved=56, Pending Review=16, Unavailable=22670 (0.247% approved of unique)
-- **Telugu:** Approved=56, Pending Review=16, Unavailable=22670 (0.247% approved of unique)
-- **Both Translations Present (Approved + Pending):** 72 (Both Approved: 56)
+- **English:** Approved=57, Pending Review=16, Unavailable=22669 (0.251% approved of unique)
+- **Telugu:** Approved=57, Pending Review=16, Unavailable=22669 (0.251% approved of unique)
+- **Both Translations Present (Approved + Pending):** 73 (Both Approved: 57)
 - **Failed Records:** 0
 
 ## J. Kanda-Wise Completion
 - **Bala Kanda** (74 Sargas): raw=2173, unique=2173, dups=0 | EN approved=9, TE approved=9, pending_review=1, unavailable=2163
 - **Ayodhya Kanda** (119 Sargas): raw=4307, unique=4307, dups=0 | EN approved=15, TE approved=15, pending_review=1, unavailable=4291
-- **Aranya Kanda** (74 Sargas): raw=2447, unique=2421, dups=26 | EN approved=10, TE approved=10, pending_review=0, unavailable=2437
+- **Aranya Kanda** (74 Sargas): raw=2447, unique=2421, dups=26 | EN approved=11, TE approved=11, pending_review=0, unavailable=2436
 - **Kishkindha Kanda** (65 Sargas): raw=2369, unique=2334, dups=35 | EN approved=8, TE approved=8, pending_review=4, unavailable=2357
 - **Sundara Kanda** (68 Sargas): raw=2810, unique=2810, dups=0 | EN approved=7, TE approved=7, pending_review=3, unavailable=2800
 - **Yuddha Kanda** (125 Sargas): raw=5173, unique=5173, dups=0 | EN approved=6, TE approved=6, pending_review=1, unavailable=5166
 - **Uttara Kanda** (111 Sargas): raw=3463, unique=3463, dups=0 | EN approved=1, TE approved=1, pending_review=6, unavailable=3456
 
 ## K. Missing Coordinates
-- Total records missing English or Telugu: **22670** (full list saved to `reports/seven_kanda_missing_coordinates.txt`)
+- Total records missing English or Telugu: **22669** (full list saved to `reports/seven_kanda_missing_coordinates.txt`)
 
 ## M. Original Seven JSON SHA-256 Verification
 - All Seven Hashes Match Baseline: **true**
@@ -37,5 +37,5 @@ Generated: 2026-12-13T07:18:09.722Z
 
 ## Q. Remaining Work & Local Limitations
 - No local Sanskrit-to-English or Sanskrit-to-Telugu sentence translation model/engine exists in the project; existing verified local packs (56 approved, 16 explanatory_only, 7 pending_review) are preserved without fabrication, and remaining un-translated shlokas are explicitly marked unavailable.
-- 22670 records remain marked unavailable because no local Sanskrit-to-English/Telugu sentence translation engine or verified verse dataset exists for them inside the project.
+- 22669 records remain marked unavailable because no local Sanskrit-to-English/Telugu sentence translation engine or verified verse dataset exists for them inside the project.
 - 0% fabrication guarantee preserved: un-translated shlokas are never fabricated or auto-approved.

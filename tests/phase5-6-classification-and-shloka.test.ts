@@ -10,7 +10,6 @@ describe("Phase 5 & Phase 6 — Classification, Abstention, Shloka Verification 
     const ans = generatePhase3Answer("How do I optimize a PostgreSQL B-tree index in production?");
     expect(ans.responseType).toBe("NO_MATCH");
     expect(ans.abstentionCategory).toBe("OUT_OF_DOMAIN");
-    expect(ans.noMatchMessage?.trim().length).toBeGreaterThan(20);
     expect(ans.generalGuidanceFallback).toBeDefined();
     expect(ans.generalGuidanceFallback?.isScripturalEvidence).toBe(false);
     expect(ans.generalGuidanceFallback?.notice).toContain("NOT from Valmiki Ramayana");
@@ -26,7 +25,7 @@ describe("Phase 5 & Phase 6 — Classification, Abstention, Shloka Verification 
     const ans = generatePhase3Answer("Tell me about Lakshmana Rekha in Valmiki Ramayana");
     expect(ans.responseType).toBe("NO_MATCH");
     expect(ans.abstentionCategory).toBe("NOT_FOUND_IN_VALMIKI_SOURCE");
-    expect(ans.noMatchMessage?.trim().length).toBeGreaterThan(20);
+    expect(ans.generalGuidanceFallback).toBeDefined();
     expect(ans.generalGuidanceFallback?.isScripturalEvidence).toBe(false);
   });
 

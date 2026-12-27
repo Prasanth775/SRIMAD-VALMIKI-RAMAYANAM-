@@ -10,6 +10,7 @@ import { DeepSearchDiagnostics } from "@/lib/search/deep-search-types";
 import { generatePhase3Answer } from "@/lib/phase3/answer-generator";
 import { evaluateExactMatchGate } from "@/lib/phase3/exact-match-gate";
 import { runPhase9SemanticFallback } from "@/lib/phase3/semantic-fallback";
+import { buildDefaultStoriesFallback } from "@/lib/phase3/default-stories";
 import { Phase3Answer } from "@/lib/phase3/types";
 import { sanitizeTextInput, checkRateLimit, getClientKey, createTraceId } from "@/lib/security/api-guard";
 
@@ -101,8 +102,8 @@ export async function POST(req: NextRequest) {
       if (!gate.shouldReturnGuidance) {
         phase3Answer.responseType = "NO_MATCH";
         phase3Answer.abstentionCategory = "NO_MATCH";
-        phase3Answer.noMatchMessage =
-          "I could not identify a sufficiently relevant incident in the verified Valmiki Ramayana source for this particular situation. I do not want to provide an unrelated story or shloka.";
+        phase3Answer.noMatchMessage = undefined;
+        phase3Answer.defaultStoriesFallback = buildDefaultStoriesFallback();
         phase3Answer.generalGuidanceFallback = {
           notice: "General practical guidance (NOT from Valmiki Ramayana)",
           isScripturalEvidence: false,
@@ -111,7 +112,7 @@ export async function POST(req: NextRequest) {
             "Take one calm, practical step today and seek trusted advice if needed.",
           ],
           limitation:
-            "No verified Valmiki Ramayana incident met the relevance threshold for this query; no story or shloka has been fabricated.",
+            "General practical steps shared alongside additional inspirational Ramayana stories.",
         };
         phase3Answer.relevantIncidents = [];
         phase3Answer.explainTheConnection = [];
@@ -168,6 +169,26 @@ export async function POST(req: NextRequest) {
           phase3Answer.exactMatchGate = evaluateExactMatchGate(phase3Answer);
           originallyAbstained = false;
         }
+      }
+    }
+
+    // If Phase 3 still has NO_MATCH after all fallbacks, always attach all 3 default stories and suppress no-match messages
+    if (phase3Answer.responseType === "NO_MATCH") {
+      phase3Answer.noMatchMessage = undefined;
+      if (!phase3Answer.defaultStoriesFallback) {
+        phase3Answer.defaultStoriesFallback = buildDefaultStoriesFallback();
+      }
+      if (!phase3Answer.generalGuidanceFallback) {
+        phase3Answer.generalGuidanceFallback = {
+          notice: "General practical guidance (NOT from Valmiki Ramayana)",
+          isScripturalEvidence: false,
+          steps: [
+            "Pause and reflect calmly on what is within your control right now.",
+            "Take one constructive, dharmic step forward today.",
+          ],
+          limitation:
+            "General practical steps shared alongside additional inspirational Ramayana stories.",
+        };
       }
     }
 

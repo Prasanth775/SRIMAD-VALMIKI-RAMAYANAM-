@@ -53,7 +53,7 @@ describe("30-Language Global i18n, Modals, Theme & Interactive Voice Assistant",
     expect(TRANSLATIONS.ar["header.brand"]).toMatch(/[\u0600-\u06ff]/);
     expect(TRANSLATIONS.ja["header.brand"]).toMatch(/[\u3040-\u30ff]/);
     expect(TRANSLATIONS.zh["header.brand"]).toMatch(/[\u4e00-\u9fff]/);
-    expect(translateKey("en", "header.brand")).toBe("SHRIMAD VALMIKI RAMAYANA");
+    expect(translateKey("en", "header.brand")).toBe("SRIMAD VALMIKI RAMAYANAM");
     expect(translateKey("en", "header.subtitle")).toBe("A Journey Through Eternal Dharma");
 
     // Missing-key fallback returns English / key safely
@@ -71,18 +71,23 @@ describe("30-Language Global i18n, Modals, Theme & Interactive Voice Assistant",
     expect(filterLanguages("xyz-not-a-language")).toHaveLength(0);
   });
 
-  it("provides unique native voice greetings for all 30 languages and selects voices accurately", () => {
+  it("provides native voice greetings only for English, Telugu, and Hindi and selects voices accurately", () => {
     const greetings = new Set<string>();
-    for (const meta of SUPPORTED_LANGUAGES) {
-      const g = getGreetingForLanguage(meta.code as SupportedLanguage);
-      expect(g.locale).toBe(meta.locale);
+    for (const code of ["en", "te", "hi"] as SupportedLanguage[]) {
+      const g = getGreetingForLanguage(code);
+      expect(g.supported).toBe(true);
       expect(g.text.trim().length).toBeGreaterThan(10);
       greetings.add(g.text);
-      if (meta.code !== "en") {
+      if (code !== "en") {
         expect(g.text).not.toBe(getGreetingForLanguage("en").text);
       }
     }
-    expect(greetings.size).toBe(30);
+    expect(greetings.size).toBe(3);
+    for (const code of ["ta", "kn", "bn", "mr", "gu", "ml", "pa"] as SupportedLanguage[]) {
+      const g = getGreetingForLanguage(code);
+      expect(g.supported).toBe(false);
+      expect(g.text).toBe("");
+    }
 
     const mockVoices = [
       { lang: "en-US", name: "English US" },
@@ -157,7 +162,7 @@ describe("30-Language Global i18n, Modals, Theme & Interactive Voice Assistant",
 
   it("includes all 5 ask.voice* keys across all 30 languages and integrates multilingual voice UI into /ask", () => {
     const audit = auditTranslationCompleteness();
-    expect(audit.totalKeys).toBe(216);
+    expect(audit.totalKeys).toBe(433);
     expect(audit.languages.every((l) => l.missingKeys.length === 0)).toBe(true);
 
     const newVoiceKeys: TranslationKey[] = [
@@ -190,25 +195,18 @@ describe("30-Language Global i18n, Modals, Theme & Interactive Voice Assistant",
       path.join(process.cwd(), "components", "QuestionInput.tsx"),
       "utf-8"
     );
-    expect(questionInputSrc).toContain("useVoiceAssistant(language)");
+    expect(questionInputSrc).toContain("VoiceAssistantModal");
     expect(questionInputSrc).toContain('data-testid="ask-mic-button"');
     expect(questionInputSrc).toContain("dir={languageOption.dir}");
-    expect(questionInputSrc).toContain("interimTranscript");
-    expect(questionInputSrc).toContain("cancelListening");
-    // Ensure speech recognition never auto-submits outside handleSubmit
     expect(questionInputSrc.match(/onAsk\(/g)?.length).toBe(1);
 
     const askPageSrc = fs.readFileSync(
       path.join(process.cwd(), "app", "ask", "page.tsx"),
       "utf-8"
     );
-    expect(askPageSrc).toContain("INITIAL_DATASET_QUESTIONS");
-    expect(askPageSrc).toContain("extractVoiceAnswerSummary");
-    expect(askPageSrc).toContain('data-testid="ask-voice-answer-bar"');
-    expect(askPageSrc).toContain('data-testid="ask-speak-answer-btn"');
-    expect(askPageSrc).toContain('data-testid="ask-pause-answer-btn"');
-    expect(askPageSrc).toContain('data-testid="ask-resume-answer-btn"');
-    expect(askPageSrc).toContain('data-testid="ask-stop-answer-btn"');
-    expect(askPageSrc).toContain("<SuggestedQuestions");
+    expect(askPageSrc).not.toContain("SuggestedQuestions");
+    expect(askPageSrc).not.toContain("speakText(");
+    expect(askPageSrc).not.toContain('data-testid="ask-voice-answer-bar"');
+    expect(askPageSrc).not.toContain("<SuggestedQuestions");
   });
 });

@@ -1,0 +1,11 @@
+{
+  "generatedAt": "2026-12-16T09:55:41.829Z",
+  "totalUniqueShlokas": 22681,
+  "totalSargas": 636,
+  "uniqueCorpusTokens": 74074,
+  "knownLexiconAndMorphTokens": 637,
+  "uniqueTokenCoveragePercent": 0.86,
+  "totalTokenOccurrences": 253330,
+  "resolvedTokenOccurrences": 66153,
+  "occurrenceCoveragePercent": 26.11
+}

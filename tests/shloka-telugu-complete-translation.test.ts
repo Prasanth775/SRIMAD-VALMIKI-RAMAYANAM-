@@ -136,21 +136,19 @@ describe("Complete Sanskrit Shloka-to-Telugu Translation System", () => {
     console.log("70-shloka benchmark:", JSON.stringify({ statusCounts, elapsedMs }));
   });
 
-  it("renders Available Word Meanings and Unresolved Sanskrit Words separately in ShlokaDetailClient and DailyInspirationClient", () => {
+  it("keeps DailyInspirationClient word meanings separate and ShlokaDetailClient free of partial word glosses", () => {
     const shlokaClient = fs.readFileSync(
       path.join(process.cwd(), "components", "ShlokaDetailClient.tsx"),
       "utf-8"
     );
-    expect(shlokaClient).toContain("Available Word Meanings");
-    expect(shlokaClient).toContain("Unresolved Sanskrit Words");
-    expect(shlokaClient).toContain('data-testid={`shloka-${bLang}-word-meanings`}');
-    expect(shlokaClient).toContain('data-testid={`shloka-${bLang}-unresolved-words`}');
+    expect(shlokaClient).not.toContain("Available Word Meanings");
+    expect(shlokaClient).not.toContain("Unresolved Sanskrit Words");
 
     const dailyClient = fs.readFileSync(
       path.join(process.cwd(), "components", "DailyInspirationClient.tsx"),
       "utf-8"
     );
-    expect(dailyClient).toContain("Available Word Meanings");
+    expect(dailyClient).toContain('t("daily.availableWordMeanings")');
     expect(dailyClient).toContain('data-testid="daily-card-available-word-meanings"');
   });
 });

@@ -59,16 +59,19 @@ describe("100% Local On-Demand Sanskrit Translation System", () => {
     }
   });
 
-  it("only translates selected shloka on explicit English/Telugu button click (no auto-translate)", () => {
+  it("renders single-script transliteration toggle via SanskritThreeScriptDisplay without translation API calls", () => {
     const uiSrc = fs.readFileSync(
       path.join(process.cwd(), "components", "ShlokaDetailClient.tsx"),
       "utf-8"
     );
-    expect(uiSrc).toContain('data-testid="translate-en-btn"');
-    expect(uiSrc).toContain('data-testid="translate-te-btn"');
-    expect(uiSrc).toContain("handleOnDemandTranslate(active.shlokaNumber");
-    expect(uiSrc).not.toContain('void loadLang("en"');
-    expect(uiSrc).not.toContain('void loadLang("te"');
+    const displaySrc = fs.readFileSync(
+      path.join(process.cwd(), "components", "SanskritThreeScriptDisplay.tsx"),
+      "utf-8"
+    );
+    expect(uiSrc).toContain("SanskritThreeScriptDisplay");
+    expect(displaySrc).toContain('data-testid="shloka-script-lang-en"');
+    expect(displaySrc).toContain('data-testid="shloka-script-lang-te"');
+    expect(displaySrc).not.toContain("/api/shlokas");
   });
 
   it("reuses existing approved translations for English and Telugu independently", async () => {

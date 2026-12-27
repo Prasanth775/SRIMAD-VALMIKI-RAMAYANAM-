@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
+import { SanskritThreeScriptDisplay } from "@/components/SanskritThreeScriptDisplay";
 import Link from "next/link";
 import {
   Sun,
@@ -9,7 +10,6 @@ import {
   Share2,
   BookOpen,
   Sparkles,
-  HelpCircle,
   Compass,
   Calendar,
   ArrowRight,
@@ -450,19 +450,19 @@ export const DailyInspirationClient: React.FC = () => {
           <section className="bg-[#FAF5E9]/85 border-b border-[#B89550]/30 px-6 sm:px-10 py-5 space-y-3">
             <div className="flex items-center justify-between">
               <h2 className="font-cinzel text-sm font-bold uppercase tracking-wider text-maroon-900">
-                Saved Inspirations ({savedList.length})
+                {t("daily.savedHeading", { count: savedList.length })}
               </h2>
               <button
                 type="button"
                 onClick={() => setShowSavedPanel(false)}
                 className="text-xs font-serif text-maroon-800 hover:text-maroon-950"
               >
-                Close
+                {t("daily.close")}
               </button>
             </div>
             {savedList.length === 0 ? (
               <p className="font-serif text-xs sm:text-sm text-maroon-800/80">
-                No saved inspirations yet. Click &ldquo;Save&rdquo; on any daily shloka to keep it here.
+                {t("daily.noSaved")}
               </p>
             ) : (
               <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
@@ -506,8 +506,7 @@ export const DailyInspirationClient: React.FC = () => {
                 {activeEntry.referenceLabel}
               </p>
               <p className="font-serif text-xs text-maroon-800/75">
-                Verified Coordinate: {activeEntry.kandaName} · Sarga {activeEntry.sargaNumber} · Shloka{" "}
-                {activeEntry.shlokaNumber}
+                {`${activeEntry.kandaName} · Sarga ${activeEntry.sargaNumber} · Shloka ${activeEntry.shlokaNumber}`}
               </p>
             </div>
 
@@ -593,12 +592,13 @@ export const DailyInspirationClient: React.FC = () => {
 
           {/* 3. ORIGINAL SANSKRIT SHLOKA + SYNCED CARD TRANSLATION */}
           <section className="rounded-2xl bg-[#FAF5E9]/75 border border-[#B89550]/35 p-6 sm:p-8 text-center space-y-4">
-            <h2 className="font-cinzel text-xs font-bold uppercase tracking-widest text-[#8C6A18]">
-              {t("shloka.originalSanskrit")}
-            </h2>
-            <p className="font-sanskrit text-xl sm:text-2xl leading-loose font-semibold text-maroon-950 whitespace-pre-line">
-              {activeEntry.originalSanskrit}
-            </p>
+            <div className="text-left">
+              <SanskritThreeScriptDisplay
+                sanskrit={activeEntry.originalSanskrit}
+                preferredLang={cardLang}
+                heading={t("shloka.originalSanskrit")}
+              />
+            </div>
 
             {/* Synced Selected-Language Translation Inside the Card */}
             {(() => {
@@ -655,7 +655,7 @@ export const DailyInspirationClient: React.FC = () => {
                           className="mt-2 pt-2 border-t border-[#B89550]/20 space-y-1.5"
                         >
                           <p className="font-cinzel text-[10px] font-bold uppercase tracking-wider text-[#8C6A18]">
-                            Available Word Meanings ({synced.nlpDetails.coveragePercent}%)
+                            {t("daily.availableWordMeanings")} ({synced.nlpDetails.coveragePercent}%)
                           </p>
                           <div className="flex flex-wrap gap-1.5">
                             {synced.nlpDetails.resolvedWords
@@ -717,13 +717,15 @@ export const DailyInspirationClient: React.FC = () => {
                   </div>
                   <p
                     className={`font-serif text-xs leading-snug ${
-                      word.englishAvailable ? "text-maroon-900/90" : "text-maroon-800/60 italic"
+                      word.englishAvailable
+                        ? "text-maroon-900/90 dark:text-[#F5EFE4]"
+                        : "text-maroon-800/60 dark:text-[#BEB09C] italic"
                     }`}
                   >
                     {word.englishMeaning}
                   </p>
                   {word.teluguMeaning && (
-                    <p className="font-serif text-xs text-maroon-800/85">{word.teluguMeaning}</p>
+                    <p className="font-serif text-xs text-maroon-800/85 dark:text-[#D7CBB8]">{word.teluguMeaning}</p>
                   )}
                 </div>
               ))}
@@ -786,7 +788,7 @@ export const DailyInspirationClient: React.FC = () => {
                           className="mt-2 pt-2 border-t border-[#B89550]/20 space-y-1.5"
                         >
                           <p className="font-cinzel text-[10px] font-bold uppercase tracking-wider text-[#8C6A18]">
-                            Available Word Meanings ({synced.nlpDetails.coveragePercent}%)
+                            {t("daily.availableWordMeanings")} ({synced.nlpDetails.coveragePercent}%)
                           </p>
                           <div className="flex flex-wrap gap-1.5">
                             {synced.nlpDetails.resolvedWords
@@ -813,7 +815,7 @@ export const DailyInspirationClient: React.FC = () => {
             })()}
           </section>
 
-          {/* 7. DAILY WISDOM, CONTEMPLATION QUESTION & PRACTICAL APPLICATION */}
+          {/* 7. DAILY WISDOM & PRACTICAL APPLICATION */}
           <div className="space-y-5">
             {activeEntry.dailyWisdom && (
               <section className="rounded-2xl bg-[#FAF5E9] border border-[#B89550]/45 p-6 space-y-2.5">
@@ -846,30 +848,8 @@ export const DailyInspirationClient: React.FC = () => {
               </section>
             )}
 
-            <section className="rounded-2xl bg-[#FAF5E9] border border-[#B89550]/45 p-6 space-y-2.5">
-              <div className="flex items-center gap-2 text-[#8C6A18]">
-                <HelpCircle className="w-4 h-4" />
-                <h2 className="font-cinzel text-xs font-bold uppercase tracking-widest">
-                  {cardLang === "te" ? "ఆత్మపరిశీలన ప్రశ్న" : t("daily.contemplation")}
-                </h2>
-              </div>
-              <p
-                data-testid="daily-contemplation-text"
-                className={`font-serif text-sm sm:text-base font-medium leading-relaxed ${
-                  cardLang === "te" && !activeEntry.teluguGuidance?.contemplationQuestion
-                    ? "text-maroon-800/75 italic"
-                    : "text-maroon-950"
-                }`}
-              >
-                {cardLang === "te"
-                  ? activeEntry.teluguGuidance?.contemplationQuestion ||
-                    "ఈ విభాగానికి తెలుగు అనువాదం స్థానికంగా అందుబాటులో లేదు."
-                  : activeEntry.contemplationQuestion}
-              </p>
-            </section>
-
-            <section className="rounded-2xl bg-[#FAF5E9] border border-[#B89550]/45 p-6 space-y-3">
-              <div className="flex items-center gap-2 text-[#8C6A18]">
+            <section className="rounded-2xl bg-[#FAF5E9] dark:bg-[#261B17] border border-[#B89550]/45 p-6 space-y-3">
+              <div className="flex items-center gap-2 text-[#8C6A18] dark:text-[#E5C55D]">
                 <Compass className="w-4 h-4" />
                 <h2 className="font-cinzel text-xs font-bold uppercase tracking-widest">
                   {cardLang === "te" ? "నేటి జీవిత పాఠం" : "TODAY'S LIFE LESSON"}
@@ -877,7 +857,7 @@ export const DailyInspirationClient: React.FC = () => {
               </div>
               <div
                 data-testid="daily-practical-text"
-                className="space-y-2.5 font-serif text-sm sm:text-base text-maroon-950 leading-relaxed"
+                className="space-y-2.5 font-serif text-sm sm:text-base text-maroon-950 dark:text-[#F5EFE4] leading-relaxed"
               >
                 {cardLang === "te" ? (
                   <p
@@ -1008,7 +988,7 @@ export const DailyInspirationClient: React.FC = () => {
                 <div className="p-6 sm:p-8 space-y-5">
                   <div
                     data-testid="share-card-preview"
-                    className="rounded-2xl bg-gradient-to-b from-[#FFFDF7] to-[#FAF5E9] border-2 border-[#B89550] p-6 space-y-4 text-center"
+                    className="rounded-2xl bg-gradient-to-b from-[#FFFDF7] to-[#FAF5E9] dark:from-[#1E1613] dark:to-[#261B17] border-2 border-[#B89550] p-6 space-y-4 text-center"
                   >
                     <p className="font-cinzel text-[11px] font-bold tracking-widest uppercase text-[#8C6A18]">
                       {cardLang === "te"

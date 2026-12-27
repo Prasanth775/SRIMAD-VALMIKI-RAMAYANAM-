@@ -3,19 +3,10 @@
 import React, { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
-import { ChevronLeft, ChevronRight, ArrowLeft, BookOpen, Languages } from "lucide-react";
+import { ChevronLeft, ChevronRight, List, BookOpen, Languages } from "lucide-react";
 import type { ExplorerShlokaItem, KandaMetadata } from "@/lib/corpus/kanda-explorer";
 import { useI18n } from "@/lib/i18n/I18nContext";
-import {
-  AVAILABLE_UI_LANGUAGES,
-  getLanguageOption,
-  resolveAvailableUILanguage,
-  type SupportedLanguage,
-} from "@/lib/i18n/languages";
-import type { ShlokaTranslationLookupResult } from "@/lib/translation/shlokaTranslator";
-import type { HybridTranslationRecord } from "@/lib/translation/shloka-cache";
-
-type ReaderLangMode = "sanskrit" | SupportedLanguage;
+import { SanskritThreeScriptDisplay } from "@/components/SanskritThreeScriptDisplay";
 
 /**
  * Resolves the active 0-based Shloka index from URL parameters.
@@ -46,6 +37,7 @@ export function resolveShlokaIndexFromParams(
 interface ShlokaDetailClientProps {
   kanda: KandaMetadata;
   sargaNumber: number;
+  sargaDescription?: string;
   shlokas: ExplorerShlokaItem[];
   prevSarga: number | null;
   nextSarga: number | null;
@@ -54,6 +46,7 @@ interface ShlokaDetailClientProps {
 export const ShlokaDetailClient: React.FC<ShlokaDetailClientProps> = ({
   kanda,
   sargaNumber,
+  sargaDescription,
   shlokas,
   prevSarga,
   nextSarga,
@@ -62,116 +55,18 @@ export const ShlokaDetailClient: React.FC<ShlokaDetailClientProps> = ({
   const router = useRouter();
   const searchParams = useSearchParams();
   const readerRef = useRef<HTMLElement | null>(null);
-  const [selectedLang, setSelectedLang] = useState<ReaderLangMode>(() =>
-    resolveAvailableUILanguage(language)
+  const [showTranslationPanel, setShowTranslationPanel] = useState(false);
+  const [scriptLang, setScriptLang] = useState<"en" | "te">(() =>
+    language === "te" ? "te" : "en"
   );
   const [activeIndex, setActiveIndex] = useState(0);
-  const [sargaTranslations, setSargaTranslations] = useState<
-    Record<string, ShlokaTranslationLookupResult>
-  >({});
-  const [loadingTranslations, setLoadingTranslations] = useState(false);
-  const [onDemandResults, setOnDemandResults] = useState<
-    Record<string, HybridTranslationRecord>
-  >({});
-  const [onDemandLoading, setOnDemandLoading] = useState<Record<string, boolean>>({});
-  const [onDemandErrors, setOnDemandErrors] = useState<Record<string, string>>({});
-  const inFlightKeysRef = useRef<Set<string>>(new Set());
-  const translationCacheRef = useRef<
-    Map<string, Record<string, ShlokaTranslationLookupResult>>
-  >(new Map());
 
-  // Sync reader translation language with global UI language changes
+  // Sync script preference with global UI language when set to English or Telugu
   useEffect(() => {
-    setSelectedLang(resolveAvailableUILanguage(language));
+    if (language === "te" || language === "en") {
+      setScriptLang(language);
+    }
   }, [language]);
-
-  const handleOnDemandTranslate = async (
-    shlokaNumber: number,
-    targetLang: "en" | "te",
-    bypassCache = false
-  ) => {
-    const reqKey = `${kanda.kandaNumber}.${sargaNumber}.${shlokaNumber}::${targetLang}`;
-    if (inFlightKeysRef.current.has(reqKey)) return;
-
-    inFlightKeysRef.current.add(reqKey);
-    setOnDemandLoading((prev) => ({ ...prev, [reqKey]: true }));
-    setOnDemandErrors((prev) => {
-      const next = { ...prev };
-      delete next[reqKey];
-      return next;
-    });
-
-    try {
-      const res = await fetch("/api/shlokas/translate", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          kanda: kanda.kandaNumber,
-          sarga: sargaNumber,
-          shloka: shlokaNumber,
-          targetLang,
-          bypassCache,
-        }),
-      });
-      const data = await res.json();
-      if (!res.ok || !data?.success || !data?.translation) {
-        setOnDemandErrors((prev) => ({
-          ...prev,
-          [reqKey]: data?.error || "Unable to translate this shloka right now.",
-        }));
-        return;
-      }
-      setOnDemandResults((prev) => ({
-        ...prev,
-        [reqKey]: data.translation as HybridTranslationRecord,
-      }));
-    } catch {
-      setOnDemandErrors((prev) => ({
-        ...prev,
-        [reqKey]: "Network or server error while translating this shloka.",
-      }));
-    } finally {
-      inFlightKeysRef.current.delete(reqKey);
-      setOnDemandLoading((prev) => ({ ...prev, [reqKey]: false }));
-    }
-  };
-
-  // Fetch exact-coordinate translations for the active Kanda/Sarga and language (cached locally)
-  useEffect(() => {
-    if (selectedLang === "sanskrit") return;
-    const cacheKey = `${kanda.kandaNumber}.${sargaNumber}.${selectedLang}`;
-    const cached = translationCacheRef.current.get(cacheKey);
-    if (cached) {
-      setSargaTranslations(cached);
-      return;
-    }
-
-    let cancelled = false;
-    setLoadingTranslations(true);
-    fetch(
-      `/api/shlokas?kanda=${kanda.kandaNumber}&sarga=${sargaNumber}&lang=${encodeURIComponent(
-        selectedLang
-      )}`
-    )
-      .then((res) => res.json())
-      .then((data) => {
-        if (cancelled) return;
-        const map =
-          (data?.translations as Record<string, ShlokaTranslationLookupResult>) || {};
-        translationCacheRef.current.set(cacheKey, map);
-        setSargaTranslations(map);
-      })
-      .catch(() => {
-        if (!cancelled) setSargaTranslations({});
-      })
-      .finally(() => {
-        if (!cancelled) setLoadingTranslations(false);
-      });
-
-    return () => {
-      cancelled = true;
-    };
-  }, [kanda.kandaNumber, sargaNumber, selectedLang]);
 
   // Sync active Shloka from ?pos= (unique) or ?shloka= (deep link) for browser back/forward navigation
   useEffect(() => {
@@ -205,16 +100,45 @@ export const ShlokaDetailClient: React.FC<ShlokaDetailClientProps> = ({
   return (
     <div className="space-y-6">
       {/* Page Heading */}
-      <header className="rounded-3xl bg-[#FFFDF7]/95 border border-[#B89550]/45 p-6 shadow-sm">
-        <p className="text-xs font-cinzel uppercase tracking-widest text-[#8C6A18] font-bold">
-          {kanda.name} · {kanda.sanskritName}
-        </p>
-        <h1 className="font-cinzel text-2xl sm:text-3xl font-bold text-maroon-900 mt-1">
-          {t("kandas.sargaTitle", { num: sargaNumber })}
-        </h1>
-        <p className="font-serif text-sm text-maroon-800/85 mt-1">
-          {t("kandas.shlokasCount", { count: shlokas.length })}
-        </p>
+      <header className="rounded-3xl bg-[#FFFDF7]/95 border border-[#B89550]/45 p-5 sm:p-6 shadow-sm">
+        <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-2.5 md:gap-6">
+          <div className="shrink-0">
+            <p className="text-xs font-cinzel uppercase tracking-widest text-[#8C6A18] font-bold">
+              {kanda.name} · {kanda.sanskritName}
+            </p>
+            <h1 className="font-cinzel text-2xl sm:text-3xl font-bold text-maroon-900 mt-1">
+              {t("kandas.sargaTitle", { num: sargaNumber })}
+            </h1>
+            <p className="font-serif text-sm text-maroon-800/85 mt-0.5">
+              {t("kandas.shlokasCount", { count: shlokas.length })}
+            </p>
+          </div>
+
+          {sargaDescription && (
+            <div className="md:flex-1 flex items-center justify-center gap-3 sm:gap-4 min-w-0">
+              <span
+                aria-hidden="true"
+                className="text-[20px] sm:text-[24px] leading-none text-[#B89550] shrink-0 select-none"
+              >
+                ॐ
+              </span>
+              <p
+                lang="en"
+                data-testid="sarga-detail-description"
+                title={sargaDescription}
+                className="font-serif text-xs sm:text-[13px] text-maroon-800/85 leading-relaxed text-center line-clamp-2 max-w-3xl min-w-0"
+              >
+                {sargaDescription}
+              </p>
+              <span
+                aria-hidden="true"
+                className="text-[20px] sm:text-[24px] leading-none text-[#B89550] shrink-0 select-none"
+              >
+                ॐ
+              </span>
+            </div>
+          )}
+        </div>
       </header>
 
       {/* Dynamic Breadcrumb including active Shloka */}
@@ -240,53 +164,93 @@ export const ShlokaDetailClient: React.FC<ShlokaDetailClientProps> = ({
         </span>
       </nav>
 
-      {/* Top Sarga & Shloka Navigation Bar */}
-      <div className="rounded-2xl bg-[#FAF5E9]/95 border border-[#B89550]/40 p-4 flex flex-wrap items-center justify-between gap-3">
-        <div className="flex flex-wrap items-center gap-2">
-          <Link
-            href={`/kandas/${kanda.slug}`}
-            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#FFFDF7] border border-[#B89550]/45 text-xs font-cinzel font-semibold text-maroon-900 hover:bg-[#F3E9D2]"
-          >
-            <ArrowLeft className="w-3.5 h-3.5" /> {t("kandas.browseSargas")}
-          </Link>
-
-          {prevSarga !== null && (
+      {/* Single Horizontal Row: LEFT Previous Sarga | MIDDLE Browse Sarga | RIGHT Next Sarga */}
+      <nav
+        aria-label={t("shloka.sargaNavLabel")}
+        data-testid="sarga-navigation-bar"
+        className="rounded-2xl bg-[#FAF5E9]/95 border border-[#B89550]/45 p-3 sm:p-4 flex flex-wrap sm:grid sm:grid-cols-3 items-center justify-between gap-2 sm:gap-3 shadow-2xs"
+      >
+        {/* LEFT: Previous Sarga */}
+        <div className="flex justify-start min-w-0">
+          {prevSarga !== null ? (
             <Link
               href={`/kandas/${kanda.slug}/${prevSarga}`}
-              className="inline-flex items-center gap-1 px-3 py-2 rounded-xl bg-[#FFFDF7] border border-[#B89550]/35 text-xs font-serif font-semibold text-maroon-900 hover:bg-[#F3E9D2]"
+              data-testid="sarga-prev-link"
+              className="inline-flex items-center gap-1.5 px-2.5 sm:px-3.5 py-2 rounded-xl bg-[#FFFDF7] border border-[#B89550]/45 text-[11px] sm:text-xs font-cinzel font-semibold text-maroon-900 hover:bg-[#F3E9D2] transition-colors max-w-full"
             >
-              <ChevronLeft className="w-3.5 h-3.5" /> {t("shloka.prevSarga")} ({prevSarga})
+              <ChevronLeft className="w-3.5 h-3.5 text-[#8C6A18] shrink-0" />
+              <span className="truncate">{t("shloka.prevSarga")}</span>
             </Link>
-          )}
-          {nextSarga !== null && (
-            <Link
-              href={`/kandas/${kanda.slug}/${nextSarga}`}
-              className="inline-flex items-center gap-1 px-3 py-2 rounded-xl bg-[#FFFDF7] border border-[#B89550]/35 text-xs font-serif font-semibold text-maroon-900 hover:bg-[#F3E9D2]"
+          ) : (
+            <button
+              type="button"
+              disabled
+              aria-disabled="true"
+              data-testid="sarga-prev-disabled"
+              className="inline-flex items-center gap-1.5 px-2.5 sm:px-3.5 py-2 rounded-xl bg-[#FFFDF7]/60 border border-[#B89550]/25 text-[11px] sm:text-xs font-cinzel font-semibold text-maroon-900/40 cursor-not-allowed max-w-full"
             >
-              {t("shloka.nextSarga")} ({nextSarga}) <ChevronRight className="w-3.5 h-3.5" />
-            </Link>
+              <ChevronLeft className="w-3.5 h-3.5 shrink-0" />
+              <span className="truncate">{t("shloka.prevSarga")}</span>
+            </button>
           )}
         </div>
 
-        {/* Jump to Shloka Selector */}
-        <div className="flex items-center gap-2 text-xs font-serif text-maroon-900">
-          <label htmlFor="shloka-jump" className="font-semibold">
-            Shloka:
-          </label>
-          <select
-            id="shloka-jump"
-            value={activeIndex}
-            onChange={(e) => selectShlokaByIndex(Number(e.target.value))}
-            className="rounded-lg bg-[#FFFDF7] border border-[#B89550]/45 px-2.5 py-1.5 text-xs font-serif text-maroon-950 focus:outline-none focus:border-[#B89550]"
+        {/* MIDDLE: Browse Sarga */}
+        <div className="flex justify-center min-w-0">
+          <Link
+            href={`/kandas/${kanda.slug}`}
+            data-testid="sarga-browse-link"
+            className="inline-flex items-center gap-1.5 px-3 sm:px-4 py-2 rounded-xl bg-[#FFFDF7] border border-[#B89550]/55 text-[11px] sm:text-xs font-cinzel font-bold text-[#8C6A18] hover:bg-[#F3E9D2] transition-colors shadow-2xs max-w-full"
           >
-            {shlokas.map((s, idx) => (
-              <option key={`${s.recordId}-${idx}`} value={idx}>
-                Shloka {s.shlokaNumber}
-              </option>
-            ))}
-          </select>
-          <span className="text-maroon-700">({activeIndex + 1} / {shlokas.length})</span>
+            <List className="w-3.5 h-3.5 shrink-0" />
+            <span className="truncate">{t("kandas.browseSarga")}</span>
+          </Link>
         </div>
+
+        {/* RIGHT: Next Sarga */}
+        <div className="flex justify-end min-w-0">
+          {nextSarga !== null ? (
+            <Link
+              href={`/kandas/${kanda.slug}/${nextSarga}`}
+              data-testid="sarga-next-link"
+              className="inline-flex items-center gap-1.5 px-2.5 sm:px-3.5 py-2 rounded-xl bg-[#FFFDF7] border border-[#B89550]/45 text-[11px] sm:text-xs font-cinzel font-semibold text-maroon-900 hover:bg-[#F3E9D2] transition-colors max-w-full"
+            >
+              <span className="truncate">{t("shloka.nextSarga")}</span>
+              <ChevronRight className="w-3.5 h-3.5 text-[#8C6A18] shrink-0" />
+            </Link>
+          ) : (
+            <button
+              type="button"
+              disabled
+              aria-disabled="true"
+              data-testid="sarga-next-disabled"
+              className="inline-flex items-center gap-1.5 px-2.5 sm:px-3.5 py-2 rounded-xl bg-[#FFFDF7]/60 border border-[#B89550]/25 text-[11px] sm:text-xs font-cinzel font-semibold text-maroon-900/40 cursor-not-allowed"
+            >
+              <span className="truncate">{t("shloka.nextSarga")}</span>
+              <ChevronRight className="w-3.5 h-3.5 shrink-0" />
+            </button>
+          )}
+        </div>
+      </nav>
+
+      {/* Jump to Shloka Selector */}
+      <div className="flex items-center justify-end gap-2 text-xs font-serif text-maroon-900">
+        <label htmlFor="shloka-jump" className="font-semibold">
+          {t("shloka.label")}
+        </label>
+        <select
+          id="shloka-jump"
+          value={activeIndex}
+          onChange={(e) => selectShlokaByIndex(Number(e.target.value))}
+          className="rounded-lg bg-[#FFFDF7] border border-[#B89550]/45 px-2.5 py-1.5 text-xs font-serif text-maroon-950 focus:outline-none focus:border-[#B89550]"
+        >
+          {shlokas.map((s, idx) => (
+            <option key={`${s.recordId}-${idx}`} value={idx}>
+              Shloka {s.shlokaNumber}
+            </option>
+          ))}
+        </select>
+        <span className="text-maroon-700">({activeIndex + 1} / {shlokas.length})</span>
       </div>
 
       {/* Focused Shloka Reader Card */}
@@ -319,238 +283,151 @@ export const ShlokaDetailClient: React.FC<ShlokaDetailClientProps> = ({
             </span>
           </div>
 
-          {/* Language Selector: Sanskrit Only + All 10 Available UI Languages */}
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-[#FFFDF7] border border-[#B89550]/40">
-            <Languages className="w-3.5 h-3.5 text-[#8C6A18]" />
-            <label htmlFor="shloka-reader-lang" className="sr-only">
-              {t("header.languageLabel")}
-            </label>
-            <select
-              id="shloka-reader-lang"
-              data-testid="shloka-reader-language-select"
-              value={selectedLang}
-              onChange={(e) => setSelectedLang(e.target.value as ReaderLangMode)}
-              className="bg-transparent text-xs font-cinzel font-semibold text-maroon-900 focus:outline-none"
+          {/* Translation Tab & Conditional English / తెలుగు Script Selector (at former Select language position) */}
+          <div className="flex flex-wrap items-center gap-2">
+            <button
+              type="button"
+              data-testid="shloka-translation-tab"
+              aria-expanded={showTranslationPanel}
+              onClick={() => setShowTranslationPanel((prev) => !prev)}
+              className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full font-cinzel text-xs font-bold transition-colors ${
+                showTranslationPanel
+                  ? "bg-[#B89550] text-[#FFFDF7] shadow-2xs"
+                  : "bg-[#FFFDF7] hover:bg-[#F3E9D2] border border-[#B89550]/50 text-maroon-900"
+              }`}
             >
-              <option value="sanskrit">Sanskrit Only</option>
-              {AVAILABLE_UI_LANGUAGES.map((opt) => (
-                <option key={opt.code} value={opt.code}>
-                  {opt.nativeName} ({opt.englishName})
-                </option>
-              ))}
-            </select>
+              <Languages className="w-3.5 h-3.5" />
+              <span>{t("shloka.translation")}</span>
+            </button>
+
+            {showTranslationPanel && (
+              <div
+                role="group"
+                aria-label="Sanskrit Script Selector"
+                data-testid="shloka-header-script-selector"
+                className="inline-flex items-center gap-1.5 p-1 rounded-full bg-[#FFFDF7] border border-[#B89550]/45"
+              >
+                <button
+                  type="button"
+                  data-testid="shloka-script-lang-en"
+                  aria-pressed={scriptLang === "en"}
+                  onClick={() => setScriptLang("en")}
+                  className={`px-3 py-1 rounded-full font-cinzel text-xs font-bold transition-colors ${
+                    scriptLang === "en"
+                      ? "bg-[#B89550] text-[#FFFDF7] shadow-2xs"
+                      : "text-maroon-900 hover:bg-[#FAF5E9]"
+                  }`}
+                >
+                  {t("shloka.langEnglish")}
+                </button>
+                <button
+                  type="button"
+                  data-testid="shloka-script-lang-te"
+                  aria-pressed={scriptLang === "te"}
+                  onClick={() => setScriptLang("te")}
+                  className={`px-3 py-1 rounded-full font-cinzel text-xs font-bold transition-colors ${
+                    scriptLang === "te"
+                      ? "bg-[#B89550] text-[#FFFDF7] shadow-2xs"
+                      : "text-maroon-900 hover:bg-[#FAF5E9]"
+                  }`}
+                >
+                  {t("shloka.langTelugu")}
+                </button>
+              </div>
+            )}
           </div>
         </div>
 
         <div className="p-6 sm:p-8 space-y-6">
-          {/* Original Sanskrit (always accessible as original source) */}
-          <div className="rounded-2xl bg-[#FAF5E9]/70 border border-[#B89550]/30 p-5 space-y-2">
-            <p className="text-[11px] font-cinzel uppercase tracking-wider text-[#8C6A18] font-bold">
-              {t("shloka.originalSanskrit")}
-            </p>
-            <p className="font-sanskrit text-lg sm:text-xl text-maroon-950 leading-loose whitespace-pre-line">
-              {active.originalSanskrit}
-            </p>
-            {active.iast && (
-              <p className="font-serif italic text-xs sm:text-sm text-maroon-800/80 pt-1">
-                {active.iast}
-              </p>
-            )}
+          {/* Sanskrit Reading (Original Devanagari + Conditional English/Telugu Transliteration) */}
+          <div data-testid="shloka-transliteration-section">
+            <SanskritThreeScriptDisplay
+              sanskrit={active.originalSanskrit}
+              hideInternalToggle
+              externalSelectedScript={showTranslationPanel ? scriptLang : null}
+              heading={`${t("shloka.originalSanskrit")} · Devanagari`}
+            />
           </div>
 
-          {/* Selected Exact-Coordinate Translation View */}
-          {selectedLang !== "sanskrit" && (() => {
-            const langOpt = getLanguageOption(selectedLang);
-            const lookup = sargaTranslations[lookupKey];
-            const isDirectAvailable = Boolean(lookup?.available && lookup.translation);
-            const isExplanatoryAvailable = Boolean(
-              lookup?.explanatoryAvailable && lookup.explanatoryMeaning
-            );
+          {/* Source Transliteration */}
+          <div
+            data-testid="shloka-source-transliteration-section"
+            className="rounded-2xl bg-[#FAF5E9]/70 border border-[#B89550]/30 p-5 space-y-1.5"
+          >
+            <h3 className="font-cinzel text-xs font-bold uppercase tracking-wider text-[#8C6A18]">
+              {t("shloka.transliterationShort")}
+            </h3>
+            <p className="font-serif text-sm sm:text-base text-maroon-900/90 whitespace-pre-line leading-relaxed">
+              {active.transliteration || "Transliteration unavailable in the local source."}
+            </p>
+          </div>
 
-            return (
-              <div className="space-y-4">
-                <div
-                  data-testid="shloka-translation-panel"
-                  className="rounded-2xl bg-[#FFFDF7] border border-[#B89550]/35 p-5 space-y-1.5"
+          {/* English Translation Section */}
+          <div
+            data-testid="shloka-source-translation-section"
+            className="rounded-2xl bg-[#FFFDF7] border border-[#B89550]/35 p-5 space-y-2.5"
+          >
+            <h3 className="font-cinzel text-xs font-bold uppercase tracking-wider text-[#8C6A18]">
+              {t("shloka.englishTranslation")}
+            </h3>
+            <p
+              data-testid="shloka-translation-body"
+              className="font-serif text-sm sm:text-base text-maroon-950 whitespace-pre-line leading-relaxed"
+            >
+              {active.sourceTranslation || "English translation unavailable in the local source."}
+            </p>
+          </div>
+
+          {/* Meaning / Explanation Section (English / తెలుగు) */}
+          <div
+            data-testid="shloka-source-explanation-section"
+            className="rounded-2xl bg-[#FFFDF7] border border-[#B89550]/35 p-5 space-y-2.5"
+          >
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h3 className="font-cinzel text-xs font-bold uppercase tracking-wider text-[#8C6A18]">
+                {t("shloka.meaningExplanation")}
+              </h3>
+              <div
+                role="group"
+                aria-label="Meaning Explanation Language"
+                className="inline-flex items-center gap-1 p-0.5 rounded-full bg-[#FAF5E9] border border-[#B89550]/40"
+              >
+                <button
+                  type="button"
+                  data-testid="explanation-lang-btn-en"
+                  aria-pressed={scriptLang === "en"}
+                  onClick={() => setScriptLang("en")}
+                  className={`px-2.5 py-0.5 rounded-full font-cinzel text-[11px] font-bold transition-colors ${
+                    scriptLang === "en"
+                      ? "bg-[#B89550] text-[#FFFDF7]"
+                      : "text-maroon-900 hover:bg-[#FFFDF7]"
+                  }`}
                 >
-                  <p className="text-[11px] font-cinzel uppercase tracking-wider text-[#8C6A18] font-bold">
-                    {langOpt.nativeName} ({langOpt.englishName}) — {occurrenceLabel}
-                  </p>
-                  {loadingTranslations && !lookup ? (
-                    <p className="font-serif text-sm text-maroon-800/75 italic">
-                      ...
-                    </p>
-                  ) : (
-                    <p
-                      className={`font-serif text-sm sm:text-base leading-relaxed ${
-                        isDirectAvailable ? "text-maroon-950" : "text-maroon-800/75 italic"
-                      }`}
-                    >
-                      {isDirectAvailable
-                        ? lookup.translation
-                        : t("daily.translationUnavailable")}
-                    </p>
-                  )}
-                </div>
-
-                {isExplanatoryAvailable && (
-                  <div
-                    data-testid="shloka-explanatory-panel"
-                    className="rounded-2xl bg-[#FAF5E9]/70 border border-[#B89550]/30 p-5 space-y-1.5"
-                  >
-                    <p className="text-[11px] font-cinzel uppercase tracking-wider text-[#8C6A18] font-bold">
-                      {t("daily.meaningHeading")} — {langOpt.nativeName} ({occurrenceLabel})
-                    </p>
-                    <p className="font-serif text-sm sm:text-base leading-relaxed text-maroon-950">
-                      {lookup.explanatoryMeaning}
-                    </p>
-                  </div>
-                )}
+                  English
+                </button>
+                <button
+                  type="button"
+                  data-testid="explanation-lang-btn-te"
+                  aria-pressed={scriptLang === "te"}
+                  onClick={() => setScriptLang("te")}
+                  className={`px-2.5 py-0.5 rounded-full font-cinzel text-[11px] font-bold transition-colors ${
+                    scriptLang === "te"
+                      ? "bg-[#B89550] text-[#FFFDF7]"
+                      : "text-maroon-900 hover:bg-[#FFFDF7]"
+                  }`}
+                >
+                  తెలుగు
+                </button>
               </div>
-            );
-          })()}
-
-          {/* On-Demand Single-Shloka Translation Controls (English & Telugu Independent) */}
-          <div className="space-y-4" data-testid="shloka-bilingual-panels">
-            <div className="flex flex-wrap items-center gap-3">
-              <button
-                type="button"
-                data-testid="translate-en-btn"
-                disabled={Boolean(onDemandLoading[`${kanda.kandaNumber}.${sargaNumber}.${active.shlokaNumber}::en`])}
-                onClick={() => void handleOnDemandTranslate(active.shlokaNumber, "en")}
-                className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#B89550] hover:bg-[#9F7E3D] text-[#FFFDF7] font-cinzel text-xs font-bold shadow-2xs transition-colors disabled:opacity-50"
-              >
-                <Languages className="w-3.5 h-3.5" />
-                <span>
-                  {onDemandLoading[`${kanda.kandaNumber}.${sargaNumber}.${active.shlokaNumber}::en`]
-                    ? "Translating English..."
-                    : "English Translate"}
-                </span>
-              </button>
-
-              <button
-                type="button"
-                data-testid="translate-te-btn"
-                disabled={Boolean(onDemandLoading[`${kanda.kandaNumber}.${sargaNumber}.${active.shlokaNumber}::te`])}
-                onClick={() => void handleOnDemandTranslate(active.shlokaNumber, "te")}
-                className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#FAF5E9] hover:bg-[#F3E9D2] border border-[#B89550]/60 text-maroon-900 font-cinzel text-xs font-bold shadow-2xs transition-colors disabled:opacity-50"
-              >
-                <Languages className="w-3.5 h-3.5 text-[#8C6A18]" />
-                <span>
-                  {onDemandLoading[`${kanda.kandaNumber}.${sargaNumber}.${active.shlokaNumber}::te`]
-                    ? "తెలుగు అనువాదం..."
-                    : "Telugu Translate (తెలుగు)"}
-                </span>
-              </button>
             </div>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              {(["en", "te"] as const).map((bLang) => {
-                const reqKey = `${kanda.kandaNumber}.${sargaNumber}.${active.shlokaNumber}::${bLang}`;
-                const bRec = onDemandResults[reqKey];
-                const bErr = onDemandErrors[reqKey];
-                const bLoading = Boolean(onDemandLoading[reqKey]);
-                if (!bRec && !bErr && !bLoading) return null;
-
-                const bTitle = bLang === "en" ? t("shloka.englishTranslation") : t("shloka.teluguTranslation");
-                return (
-                  <div
-                    key={reqKey}
-                    data-testid={`shloka-${bLang}-panel`}
-                    className="rounded-2xl bg-[#FFFDF7] border border-[#B89550]/40 p-4 space-y-2 shadow-2xs"
-                  >
-                    <div className="flex flex-wrap items-center justify-between gap-2">
-                      <p className="text-[11px] font-cinzel uppercase tracking-wider text-[#8C6A18] font-bold">
-                        {bTitle} · {kanda.kandaNumber}.{sargaNumber}.{active.shlokaNumber}
-                      </p>
-                      {bRec && (
-                        <span
-                          data-testid={`shloka-${bLang}-status`}
-                          className="text-[10px] font-cinzel uppercase px-2 py-0.5 rounded-full bg-[#FAF5E9] border border-[#B89550]/45 text-maroon-900"
-                        >
-                          {bRec.status.toUpperCase()}
-                        </span>
-                      )}
-                    </div>
-
-                    {bLoading && (
-                      <p className="font-serif text-sm text-maroon-800/80 italic">
-                        Translating shloka {kanda.kandaNumber}.{sargaNumber}.{active.shlokaNumber}...
-                      </p>
-                    )}
-
-                    {bErr && (
-                      <div className="space-y-2">
-                        <p className="font-serif text-xs text-red-800">{bErr}</p>
-                        <button
-                          type="button"
-                          onClick={() => void handleOnDemandTranslate(active.shlokaNumber, bLang, true)}
-                          className="px-3 py-1 rounded-full bg-[#FAF5E9] border border-[#B89550]/50 font-cinzel text-[11px] font-bold text-maroon-900"
-                        >
-                          Retry
-                        </button>
-                      </div>
-                    )}
-
-                    {bRec && !bLoading && (
-                      <>
-                        <p
-                          className={`font-serif text-sm leading-relaxed ${
-                            bRec.status === "unavailable" || bRec.status === "partial"
-                              ? "text-maroon-800/80 italic"
-                              : "text-maroon-950"
-                          }`}
-                        >
-                          {bRec.translationText}
-                        </p>
-                        <p className="font-serif text-[11px] text-maroon-800/75">
-                          Source: <span className="font-semibold">{bRec.provider}</span> · {bRec.reviewInfo.note}
-                        </p>
-                        {bRec.nlpDetails && bRec.nlpDetails.resolvedWords.length > 0 && (
-                          <div
-                            data-testid={`shloka-${bLang}-word-meanings`}
-                            className="mt-2 pt-2 border-t border-[#B89550]/25 space-y-1.5"
-                          >
-                            <p className="text-[11px] font-cinzel uppercase tracking-wider text-[#8C6A18] font-bold">
-                              Available Word Meanings ({bRec.nlpDetails.coveragePercent}% lexicon coverage)
-                            </p>
-                            <div className="flex flex-wrap gap-1.5">
-                              {bRec.nlpDetails.resolvedWords
-                                .map((w) => {
-                                  const m = bLang === "te" ? w.teluguMeaning : w.englishMeaning;
-                                  if (!m) return null;
-                                  return (
-                                    <span
-                                      key={`${w.devanagari}-${w.iast}`}
-                                      className="inline-block px-2 py-0.5 rounded-md bg-[#FAF5E9] border border-[#B89550]/30 font-serif text-[11px] text-maroon-900"
-                                    >
-                                      <span className="font-sanskrit font-semibold">{w.devanagari}</span>: {m}
-                                    </span>
-                                  );
-                                })
-                                .filter(Boolean)}
-                            </div>
-                          </div>
-                        )}
-                        {bRec.nlpDetails && bRec.nlpDetails.unresolvedWords.length > 0 && (
-                          <div
-                            data-testid={`shloka-${bLang}-unresolved-words`}
-                            className="mt-2 pt-2 border-t border-[#B89550]/20 space-y-1"
-                          >
-                            <p className="text-[11px] font-cinzel uppercase tracking-wider text-[#8C6A18] font-bold">
-                              Unresolved Sanskrit Words ({bRec.nlpDetails.unresolvedWords.length})
-                            </p>
-                            <p className="font-sanskrit text-xs text-maroon-900">
-                              {bRec.nlpDetails.unresolvedWords.join(", ")}
-                            </p>
-                          </div>
-                        )}
-                      </>
-                    )}
-                  </div>
-                );
-              })}
-            </div>
+            <p
+              data-testid="shloka-explanation-body"
+              className="font-serif text-sm sm:text-base text-maroon-950 whitespace-pre-line leading-relaxed"
+            >
+              {scriptLang === "te"
+                ? active.teluguExplanation || "తెలుగు అర్థం అందుబాటులో లేదు"
+                : active.sourceExplanation || "English explanation unavailable in the local source."}
+            </p>
           </div>
 
           {/* Previous / Next Shloka Controls */}
@@ -586,12 +463,14 @@ export const ShlokaDetailClient: React.FC<ShlokaDetailClientProps> = ({
           <span className="text-xs font-serif text-[#8C6A18]">Exact source order</span>
         </div>
 
-        <div className="space-y-3">
+        <div className="space-y-3" data-testid="sarga-shloka-list">
           {shlokas.map((item, idx) => {
             const isCurrent = idx === activeIndex;
+
             return (
               <div
                 key={`${item.recordId}-${idx}`}
+                data-testid="sarga-shloka-card"
                 className={`rounded-2xl border p-4 transition-all cursor-pointer ${
                   isCurrent
                     ? "bg-[#FAF5E9] border-[#B89550] shadow-xs"
@@ -616,9 +495,12 @@ export const ShlokaDetailClient: React.FC<ShlokaDetailClientProps> = ({
                     )}
                   </div>
                 </div>
-                <p className="font-sanskrit text-sm sm:text-base text-maroon-950 leading-relaxed whitespace-pre-line">
-                  {item.originalSanskrit}
-                </p>
+                <SanskritThreeScriptDisplay
+                  sanskrit={item.originalSanskrit}
+                  hideInternalToggle
+                  externalSelectedScript={showTranslationPanel ? scriptLang : null}
+                  compact
+                />
               </div>
             );
           })}

@@ -30,7 +30,7 @@ export const SUPPORTED_LANGUAGES: LanguageOption[] = [
     nativeName: "తెలుగు",
     locale: "te-IN",
     dir: "ltr",
-    voiceGreeting: "శ్రీమద్ వాల్మీకి రామాయణానికి స్వాగతం. ఈ రోజు నేను మీకు ఎలా సహాయపడగలను?",
+    voiceGreeting: "శ్రీమద్ వాల్మీకి రామాయణంలోకి మీకు స్వాగతం. ఈ రోజు నేను మీకు ఎలా సహాయపడగలను?",
   },
   {
     code: "hi",
@@ -46,7 +46,7 @@ export const SUPPORTED_LANGUAGES: LanguageOption[] = [
     nativeName: "தமிழ்",
     locale: "ta-IN",
     dir: "ltr",
-    voiceGreeting: "ஸ்ரீமத் வால்மீகி ராமாயணத்திற்கு நல்வரவு. இன்று நான் உங்களுக்கு எப்படி உதவலாம்?",
+    voiceGreeting: "ஸ்ரீமத் வால்மீகி ராமாயணத்திற்கு உங்களை வரவேற்கிறோம். இன்று நான் உங்களுக்கு எப்படி உதவ முடியும்?",
   },
   {
     code: "kn",
@@ -54,7 +54,7 @@ export const SUPPORTED_LANGUAGES: LanguageOption[] = [
     nativeName: "ಕನ್ನಡ",
     locale: "kn-IN",
     dir: "ltr",
-    voiceGreeting: "ಶ್ರೀಮದ್ ವಾಲ್ಮೀಕಿ ರಾಮಾಯಣಕ್ಕೆ ಸ್ವಾಗತ. ಇಂದು ನಾನು ನಿಮಗೆ ಹೇಗೆ ಸಹಾಯ ಮಾಡಬಹುದು?",
+    voiceGreeting: "ಶ್ರೀಮದ್ ವಾಲ್ಮೀಕಿ ರಾಮಾಯಣಕ್ಕೆ ನಿಮಗೆ ಸ್ವಾಗತ. ಇಂದು ನಾನು ನಿಮಗೆ ಹೇಗೆ ಸಹಾಯ ಮಾಡಬಹುದು?",
   },
   {
     code: "bn",
@@ -70,7 +70,7 @@ export const SUPPORTED_LANGUAGES: LanguageOption[] = [
     nativeName: "मराठी",
     locale: "mr-IN",
     dir: "ltr",
-    voiceGreeting: "श्रीमद् वाल्मीकी रामायणामध्ये आपले स्वागत आहे. आज मी तुम्हाला कशी मदत करू शकतो?",
+    voiceGreeting: "श्रीमद् वाल्मीकी रामायणात आपले स्वागत आहे. आज मी आपली कशी मदत करू शकतो?",
   },
   {
     code: "gu",
@@ -86,7 +86,7 @@ export const SUPPORTED_LANGUAGES: LanguageOption[] = [
     nativeName: "മലയാളം",
     locale: "ml-IN",
     dir: "ltr",
-    voiceGreeting: "ശ്രീമദ് വാല്മീകി രാമായണത്തിലേക്ക് സ്വാഗതം. ഇന്ന് ഞാൻ നിങ്ങളെ എങ്ങനെ സഹായിക്കാം?",
+    voiceGreeting: "ശ്രീമദ് വാല്മീകി രാമായണത്തിലേക്ക് സ്വാഗതം. ഇന്ന് എനിക്ക് നിങ്ങളെ എങ്ങനെ സഹായിക്കാനാകും?",
   },
   {
     code: "pa",
@@ -94,7 +94,7 @@ export const SUPPORTED_LANGUAGES: LanguageOption[] = [
     nativeName: "ਪੰਜਾਬੀ",
     locale: "pa-IN",
     dir: "ltr",
-    voiceGreeting: "ਸ਼੍ਰੀਮਦ ਵਾਲਮੀਕਿ ਰਾਮਾਇਣ ਵਿੱਚ ਤੁਹਾਡਾ ਸੁਆਗਤ ਹੈ। ਅੱਜ ਮੈਂ ਤੁਹਾਡੀ ਕਿਵੇਂ ਮਦਦ ਕਰ ਸਕਦਾ ਹਾਂ?",
+    voiceGreeting: "ਸ੍ਰੀਮਦ ਵਾਲਮੀਕਿ ਰਾਮਾਇਣ ਵਿੱਚ ਤੁਹਾਡਾ ਸਵਾਗਤ ਹੈ। ਅੱਜ ਮੈਂ ਤੁਹਾਡੀ ਕਿਵੇਂ ਮદਦ ਕਰ ਸਕਦਾ ਹਾਂ?",
   },
   {
     code: "or",

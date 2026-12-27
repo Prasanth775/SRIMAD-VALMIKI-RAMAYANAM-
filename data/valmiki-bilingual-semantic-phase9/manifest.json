@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-17T03:27:10.031Z",
+  "totalShlokas": 22681,
+  "englishOutputTypeSummary": {
+    "EXACT_SEMANTIC": 54,
+    "THEMATIC": 4724,
+    "PARTIAL": 7374,
+    "UNRECOVERABLE": 10529
+  },
+  "teluguOutputTypeSummary": {
+    "EXACT_SEMANTIC": 84,
+    "THEMATIC": 4185,
+    "PARTIAL": 8771,
+    "UNRECOVERABLE": 9641
+  },
+  "englishCompleteTiers": {
+    "COMPLETE_VERIFIED": 54,
+    "COMPLETE_HIGH_CONFIDENCE": 0,
+    "COMPLETE_REVIEW_REQUIRED": 11,
+    "PARTIAL": 7374,
+    "THEMATIC": 4713,
+    "UNRECOVERABLE": 10529
+  },
+  "teluguCompleteTiers": {
+    "COMPLETE_VERIFIED": 73,
+    "COMPLETE_HIGH_CONFIDENCE": 1,
+    "COMPLETE_REVIEW_REQUIRED": 18,
+    "PARTIAL": 8771,
+    "THEMATIC": 4177,
+    "UNRECOVERABLE": 9641
+  }
+}

@@ -6,16 +6,25 @@ import {
   MicOff,
   Volume2,
   Square,
-  Pause,
-  Play,
   Send,
   RotateCcw,
   X,
   Loader2,
   BookOpen,
+  Globe,
+  Sparkles,
 } from "lucide-react";
 import { useI18n } from "@/lib/i18n/I18nContext";
-import { useVoiceAssistant } from "@/lib/voice/useVoiceAssistant";
+import {
+  getLanguageOption,
+  translateKey,
+  type SupportedLanguage,
+} from "@/lib/i18n/translations";
+import {
+  getGreetingForLanguage,
+  hasVoiceGreetingSupport,
+  useVoiceAssistant,
+} from "@/lib/voice/useVoiceAssistant";
 import {
   extractVoiceAnswerSummary,
   resolveHeaderVoiceQuestion,
@@ -30,6 +39,29 @@ interface VoiceAssistantModalProps {
 }
 
 export const VOICE_SILENCE_AUTO_SUBMIT_MS = 4000;
+
+export const VOICE_ASSISTANT_LANGUAGE_CODES = ["te", "en", "hi"] as const;
+export type VoiceAssistantLanguage = (typeof VOICE_ASSISTANT_LANGUAGE_CODES)[number];
+
+export const VOICE_ASSISTANT_LANGUAGES = VOICE_ASSISTANT_LANGUAGE_CODES.map((code) =>
+  getLanguageOption(code)
+);
+
+export function resolveVoiceAssistantLanguage(
+  code: string | null | undefined
+): VoiceAssistantLanguage {
+  if (code === "te" || code === "en" || code === "hi") {
+    return code;
+  }
+  return "te";
+}
+
+export const VOICE_EXAMPLE_PROMPTS = [
+  "How can I overcome fear and anxiety?",
+  "How can I control sudden anger?",
+  "What does Srimad Valmiki Ramayanam teach about true friendship?",
+  "జీవితంలో భయాన్ని ఎలా అధిగమించాలి?",
+] as const;
 
 const FILLER_ONLY_RE = /^(uh+|um+|ah+|er+|hm+|hmm+|oh+|ok+|okay|hello|hi|hey|ఆ+|ఉమ్+|అంటే|ఏమో|హలో)$/i;
 
@@ -53,22 +85,34 @@ export const VoiceAssistantModal: React.FC<VoiceAssistantModalProps> = ({
   open,
   onClose,
 }) => {
-  const { language, languageOption, t } = useI18n();
+  const { language, setLanguage } = useI18n();
+  const [voiceLang, setVoiceLang] = useState<VoiceAssistantLanguage>(() =>
+    resolveVoiceAssistantLanguage(language)
+  );
+
+  // Keep local voice language synced when global site language changes (defaults to Telugu if unsupported in Voice Assistant)
+  useEffect(() => {
+    setVoiceLang(resolveVoiceAssistantLanguage(language));
+  }, [language]);
+
+  const voiceLangOption = getLanguageOption(voiceLang);
+  const greeting = getGreetingForLanguage(voiceLang);
+  const greetingSupported = hasVoiceGreetingSupport(voiceLang);
+  const tVoice = (key: Parameters<typeof translateKey>[1], vars?: Record<string, string | number>) =>
+    translateKey(voiceLang, key, vars);
+
   const {
     isSpeaking,
-    isPaused,
     isLoadingLocalVoice,
     rate,
     setRate,
     statusMessage,
     clearStatus,
     speakWelcome,
-    speakText,
-    pauseSpeaking,
-    resumeSpeaking,
     stopSpeaking,
     recognitionSupported,
     isListening,
+    isRequestingPermission,
     interimTranscript,
     finalTranscript,
     finalResultSeq,
@@ -77,12 +121,13 @@ export const VoiceAssistantModal: React.FC<VoiceAssistantModalProps> = ({
     startListening,
     stopListening,
     clearTranscripts,
-  } = useVoiceAssistant(language);
+  } = useVoiceAssistant(voiceLang);
 
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [apiError, setApiError] = useState("");
   const [result, setResult] = useState<VoiceBackendResult | null>(null);
   const [history, setHistory] = useState<Array<{ question: string; responseType: string }>>([]);
+
   const greetedLangRef = useRef<string | null>(null);
   const silenceTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const manualStopRef = useRef(false);
@@ -98,23 +143,33 @@ export const VoiceAssistantModal: React.FC<VoiceAssistantModalProps> = ({
     }
   }
 
-  // Speak welcome greeting once when modal opens or when language changes during an active session
+  // Play greeting automatically when modal opens or when voice language changes (never on listening state toggles)
   useEffect(() => {
     if (!open) {
       greetedLangRef.current = null;
       clearSilenceTimer();
       manualStopRef.current = true;
+      hasSpeechInSessionRef.current = false;
       stopSpeaking();
       stopListening();
       return;
     }
-    if (greetedLangRef.current !== language) {
-      greetedLangRef.current = language;
-      speakWelcome(t("voiceModal.noVoiceInstalled"));
+    if (greetedLangRef.current !== voiceLang) {
+      greetedLangRef.current = voiceLang;
+      if (greetingSupported) {
+        speakWelcome(
+          translateKey(voiceLang, "voiceModal.noVoiceInstalled", {
+            lang: voiceLangOption.nativeName,
+          })
+        );
+      } else {
+        stopSpeaking();
+        clearStatus();
+      }
     }
-  }, [open, language, speakWelcome, stopSpeaking, stopListening, t]);
+  }, [open, voiceLang, greetingSupported, voiceLangOption.nativeName, speakWelcome, stopSpeaking, clearStatus, stopListening]);
 
-  // Cleanup silence timer on unmount
+  // Cleanup on unmount
   useEffect(() => {
     return () => clearSilenceTimer();
   }, []);
@@ -135,14 +190,9 @@ export const VoiceAssistantModal: React.FC<VoiceAssistantModalProps> = ({
     setApiError("");
 
     try {
-      const resolved = await resolveHeaderVoiceQuestion(
-        q,
-        language,
-        result,
-        history
-      );
+      const resolved = await resolveHeaderVoiceQuestion(q, voiceLang, result, history);
       if (!resolved.ok || !resolved.result) {
-        setApiError(resolved.error || t("ask.errorNetwork"));
+        setApiError(resolved.error || tVoice("ask.errorNetwork"));
         return;
       }
 
@@ -155,22 +205,23 @@ export const VoiceAssistantModal: React.FC<VoiceAssistantModalProps> = ({
           responseType: extracted.phase3Answer?.responseType || "ANSWER",
         },
       ]);
-
-      // Speak the answer aloud in the selected language if voice is available
-      if (extracted.spokenSummary) {
-        speakText(extracted.spokenSummary, t("voiceModal.noVoiceInstalled"));
-      }
     } catch {
-      setApiError(t("ask.errorNetwork"));
+      setApiError(tVoice("ask.errorNetwork"));
     } finally {
       isSubmittingRef.current = false;
       setIsSubmitting(false);
     }
   }
 
-  // 4-second silence auto-submit: resets whenever new speech (final or interim) arrives
+  // 4-second silence auto-submit after final speech segment
   useEffect(() => {
-    if (!open || !hasSpeechInSessionRef.current || manualStopRef.current || submittedSessionRef.current || isSubmittingRef.current) {
+    if (
+      !open ||
+      !hasSpeechInSessionRef.current ||
+      manualStopRef.current ||
+      submittedSessionRef.current ||
+      isSubmittingRef.current
+    ) {
       return;
     }
 
@@ -194,11 +245,7 @@ export const VoiceAssistantModal: React.FC<VoiceAssistantModalProps> = ({
         submittedSessionRef.current = true;
         hasSpeechInSessionRef.current = false;
         stopListening();
-        setApiError(
-          language === "te"
-            ? "మీ ప్రశ్న స్పష్టంగా వినిపించలేదు. దయచేసి మళ్లీ అడగండి."
-            : "Could not clearly understand your question. Please click Start Listening and repeat your question."
-        );
+        setApiError(tVoice("voiceModal.unclearSpeech"));
         return;
       }
 
@@ -206,7 +253,7 @@ export const VoiceAssistantModal: React.FC<VoiceAssistantModalProps> = ({
     }, VOICE_SILENCE_AUTO_SUBMIT_MS);
 
     return () => clearSilenceTimer();
-  }, [open, isListening, finalTranscript, interimTranscript, finalResultSeq]);
+  }, [open, isListening, finalTranscript, interimTranscript, finalResultSeq, voiceLang]);
 
   if (!open) return null;
 
@@ -219,24 +266,35 @@ export const VoiceAssistantModal: React.FC<VoiceAssistantModalProps> = ({
     onClose();
   }
 
+  function handleLanguageChange(nextLang: VoiceAssistantLanguage) {
+    clearSilenceTimer();
+    if (isListening) stopListening();
+    stopSpeaking();
+    clearStatus();
+    setVoiceLang(nextLang);
+    setLanguage(nextLang);
+  }
+
   function handleMicToggle() {
-    if (isListening) {
+    if (isListening || isRequestingPermission) {
       manualStopRef.current = true;
       hasSpeechInSessionRef.current = false;
       clearSilenceTimer();
       stopListening();
     } else {
       setApiError("");
+      clearStatus();
       clearSilenceTimer();
       clearTranscripts();
+      stopSpeaking();
       manualStopRef.current = false;
       submittedSessionRef.current = false;
       hasSpeechInSessionRef.current = true;
       startListening({
-        unsupported: t("voiceModal.unsupportedBrowser"),
-        permission: t("voiceModal.permissionDenied"),
-        noSpeech: t("voiceModal.noSpeechDetected"),
-        failed: t("voiceModal.recognitionFailed"),
+        unsupported: tVoice("voiceModal.unsupportedBrowser"),
+        permission: tVoice("voiceModal.permissionDenied"),
+        noSpeech: tVoice("voiceModal.noSpeechDetected"),
+        failed: tVoice("voiceModal.recognitionFailed"),
         continuous: true,
       });
     }
@@ -251,6 +309,12 @@ export const VoiceAssistantModal: React.FC<VoiceAssistantModalProps> = ({
       return;
     }
     await submitQuestionText(q);
+  }
+
+  function handleSelectExample(prompt: string) {
+    if (isSubmittingRef.current) return;
+    setFinalTranscript(prompt);
+    void submitQuestionText(prompt);
   }
 
   function handleAskAnother() {
@@ -269,150 +333,231 @@ export const VoiceAssistantModal: React.FC<VoiceAssistantModalProps> = ({
     <div
       role="dialog"
       aria-modal="true"
-      aria-label={t("voiceModal.title")}
-      className="fixed inset-0 z-50 bg-maroon-950/50 backdrop-blur-xs flex items-center justify-center p-4 overflow-y-auto"
+      aria-label={tVoice("voiceModal.title")}
+      data-testid="voice-assistant-modal"
+      className="fixed inset-0 z-50 bg-[#1A1310]/45 backdrop-blur-xs flex items-center justify-center p-3 sm:p-4 overflow-y-auto"
     >
-      <div className="max-w-2xl w-full rounded-3xl bg-[#FFFDF7] dark:bg-[#1E1613] border-2 border-[#B89550]/75 shadow-2xl overflow-hidden my-6 flex flex-col max-h-[90vh]">
+      <div className="max-w-2xl w-full rounded-3xl bg-[#FFFDF7] border-2 border-[#B89550]/65 shadow-2xl overflow-hidden my-2 sm:my-4 flex flex-col max-h-[90dvh]">
         {/* Header */}
-        <div className="px-6 py-4 bg-[#FAF5E9] dark:bg-[#261B17] border-b border-[#B89550]/35 flex items-center justify-between gap-3">
-          <div>
-            <p className="font-cinzel text-[11px] font-bold uppercase tracking-widest text-[#8C6A18] dark:text-[#E5C55D]">
-              {t("header.brand")}
-            </p>
-            <h2 className="font-cinzel text-lg sm:text-xl font-bold text-maroon-900 dark:text-[#F5EFE4]">
-              {t("voiceModal.title")}
-            </h2>
+        <div className="px-5 sm:px-6 py-4 bg-[#FAF5E9] border-b border-[#B89550]/35 flex items-start justify-between gap-3">
+          <div className="flex items-start gap-3">
+            <div className="w-10 h-10 rounded-2xl bg-[#FFFDF7] border border-[#B89550]/55 flex items-center justify-center text-[#8C6A18] shadow-2xs shrink-0 mt-0.5">
+              <Mic className="w-5 h-5" />
+            </div>
+            <div>
+              <div className="flex flex-wrap items-center gap-2">
+                <h2 className="font-cinzel text-lg sm:text-xl font-bold text-maroon-900">
+                  {tVoice("voiceModal.title")}
+                </h2>
+                <span className="px-2.5 py-0.5 rounded-full bg-[#FFFDF7] border border-[#B89550]/55 font-cinzel text-[10px] font-bold tracking-wider uppercase text-[#8C6A18]">
+                  {tVoice("voiceModal.multiLanguage")}
+                </span>
+              </div>
+              <p className="font-serif text-xs sm:text-sm text-maroon-800/85 mt-0.5">
+                {tVoice("voiceModal.speakSubtitle")}
+              </p>
+            </div>
           </div>
 
+          <button
+            type="button"
+            onClick={handleClose}
+            data-testid="voice-modal-close"
+            aria-label={tVoice("daily.close")}
+            className="p-1.5 rounded-xl text-maroon-800 hover:bg-[#FFFDF7] border border-transparent hover:border-[#B89550]/40 transition-colors"
+          >
+            <X className="w-5 h-5" />
+          </button>
+        </div>
+
+        {/* Voice Language Selector Bar */}
+        <div className="px-5 sm:px-6 py-3 bg-[#FFFDF7] border-b border-[#B89550]/25 flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-2">
-            <span className="px-3 py-1 rounded-full bg-[#FFFDF7] dark:bg-[#1E1613] border border-[#B89550]/45 text-xs font-serif font-semibold text-maroon-900 dark:text-[#F5EFE4]">
-              {languageOption.nativeName} ({languageOption.locale})
-            </span>
-            <button
-              type="button"
-              onClick={handleClose}
-              aria-label={t("daily.close")}
-              className="p-1.5 rounded-xl text-maroon-800 dark:text-[#D7CBB8] hover:bg-[#FFFDF7] dark:hover:bg-[#1E1613]"
+            <Globe className="w-4 h-4 text-[#8C6A18]" />
+            <label
+              htmlFor="voice-language-select"
+              className="font-cinzel text-xs font-bold uppercase tracking-wider text-maroon-900"
             >
-              <X className="w-5 h-5" />
-            </button>
+              {tVoice("voiceModal.voiceLanguageLabel")}
+            </label>
+            <select
+              id="voice-language-select"
+              data-testid="voice-language-select"
+              value={voiceLang}
+              onChange={(e) => handleLanguageChange(resolveVoiceAssistantLanguage(e.target.value))}
+              className="rounded-xl bg-[#FAF5E9] border border-[#B89550]/50 px-3 py-1.5 text-xs sm:text-sm font-serif font-semibold text-maroon-950 focus:outline-none focus:border-[#B89550]"
+            >
+              {VOICE_ASSISTANT_LANGUAGES.map((opt) => (
+                <option key={opt.code} value={opt.code}>
+                  {opt.nativeName} ({opt.englishName})
+                </option>
+              ))}
+            </select>
+          </div>
+
+          {/* Speed & Greeting Replay Controls */}
+          <div className="flex flex-wrap items-center gap-1.5">
+            <div className="inline-flex items-center gap-1 rounded-full bg-[#FAF5E9] border border-[#B89550]/35 px-2 py-0.5 text-[11px] font-cinzel">
+              {[0.8, 0.95, 1.15].map((spd) => (
+                <button
+                  key={spd}
+                  type="button"
+                  onClick={() => setRate(spd)}
+                  aria-label={`Voice speed ${spd}x`}
+                  className={`px-2 py-0.5 rounded-full font-bold transition-colors ${
+                    Math.abs(rate - spd) < 0.05
+                      ? "bg-[#B89550] text-[#FFFDF7]"
+                      : "text-maroon-900/75 hover:text-maroon-950"
+                  }`}
+                >
+                  {spd}x
+                </button>
+              ))}
+            </div>
+            {greetingSupported && (
+              <button
+                type="button"
+                data-testid="voice-replay-greeting"
+                onClick={() =>
+                  speakWelcome(
+                    translateKey(voiceLang, "voiceModal.noVoiceInstalled", {
+                      lang: voiceLangOption.nativeName,
+                    })
+                  )
+                }
+                className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FAF5E9] hover:bg-[#F3E9D2] border border-[#B89550]/45 text-xs font-cinzel font-bold text-maroon-900 transition-colors"
+              >
+                <Volume2 className="w-3.5 h-3.5 text-[#8C6A18]" />
+                <span>{tVoice("voiceModal.replayGreeting")}</span>
+              </button>
+            )}
+            {isSpeaking && (
+              <button
+                type="button"
+                data-testid="voice-stop-greeting"
+                onClick={stopSpeaking}
+                className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#FFFDF7] border border-[#B89550]/45 text-xs font-cinzel font-bold text-maroon-900"
+              >
+                <Square className="w-3 h-3" />
+                <span>{tVoice("voiceModal.stopSpeaking")}</span>
+              </button>
+            )}
           </div>
         </div>
 
-        {/* Scrollable Conversation Body */}
-        <div className="flex-1 overflow-y-auto p-6 space-y-5">
-          {/* Welcome Greeting Card */}
-          <div className="rounded-2xl bg-[#FAF5E9]/80 dark:bg-[#261B17] border border-[#B89550]/35 p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-            <p className="font-serif text-sm sm:text-base text-maroon-950 dark:text-[#F5EFE4] leading-relaxed">
-              {languageOption.voiceGreeting}
-            </p>
-            <div className="flex flex-wrap items-center gap-2 shrink-0">
-              <div className="inline-flex items-center gap-1 rounded-full bg-[#FFFDF7] dark:bg-[#1E1613] border border-[#B89550]/35 px-2 py-1 text-[11px] font-cinzel">
-                {[0.8, 0.95, 1.15].map((spd) => (
-                  <button
-                    key={spd}
-                    type="button"
-                    onClick={() => setRate(spd)}
-                    aria-label={`Voice speed ${spd}x`}
-                    className={`px-2 py-0.5 rounded-full font-bold transition-colors ${
-                      Math.abs(rate - spd) < 0.05
-                        ? "bg-[#B89550] text-[#FFFDF7]"
-                        : "text-maroon-900/75 dark:text-[#F5EFE4]/75 hover:text-maroon-950"
-                    }`}
-                  >
-                    {spd}x
-                  </button>
-                ))}
-              </div>
-              <button
-                type="button"
-                onClick={() => speakWelcome(t("voiceModal.noVoiceInstalled"))}
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#FFFDF7] dark:bg-[#1E1613] border border-[#B89550]/45 text-xs font-cinzel font-bold text-maroon-900 dark:text-[#F5EFE4]"
+        {/* Scrollable Body */}
+        <div className="flex-1 overflow-y-auto p-5 sm:p-6 space-y-5">
+          {/* Greeting Text Banner (shown only for Telugu, English, and Hindi) */}
+          {greetingSupported && greeting.text && (
+            <div
+              dir={voiceLangOption.dir}
+              className="rounded-2xl bg-[#FAF5E9]/85 border border-[#B89550]/35 px-4 py-3 text-center"
+            >
+              <p
+                data-testid="voice-greeting-text"
+                className="font-serif text-sm sm:text-base text-maroon-950 leading-relaxed"
               >
-                <Volume2 className="w-3.5 h-3.5 text-[#8C6A18] dark:text-[#E5C55D]" />
-                <span>{t("voiceModal.replayGreeting")}</span>
-              </button>
-              {isLoadingLocalVoice && (
-                <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#FAF5E9] border border-[#B89550]/45 text-xs font-serif text-[#8C6A18]">
-                  <Loader2 className="w-3 h-3 animate-spin" />
-                  <span>{language === "te" ? "వాయిస్ లోడ్ అవుతోంది..." : "Loading voice..."}</span>
-                </span>
-              )}
-              {isSpeaking && (
-                <button
-                  type="button"
-                  onClick={stopSpeaking}
-                  aria-label={t("voiceModal.stopSpeaking")}
-                  className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-[#B89550] text-[#FFFDF7] text-xs font-cinzel font-bold"
-                >
-                  <Square className="w-3 h-3" />
-                  <span>{t("voiceModal.stopSpeaking")}</span>
-                </button>
-              )}
+                {greeting.text}
+              </p>
             </div>
-          </div>
+          )}
 
           {statusMessage && (
             <div
               role="status"
-              className="rounded-xl bg-[#FAF5E9] dark:bg-[#261B17] border border-[#B89550]/40 px-4 py-2.5 flex items-center justify-between gap-2 text-xs font-serif text-maroon-900 dark:text-[#F5EFE4]"
+              className="rounded-xl bg-[#FAF5E9] border border-[#B89550]/45 px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs font-serif text-maroon-900"
             >
               <span>{statusMessage}</span>
-              <button type="button" onClick={clearStatus} className="text-[#8C6A18] font-bold">
-                {t("daily.close")}
-              </button>
+              <div className="flex items-center gap-2">
+                {greetingSupported && (
+                  <button
+                    type="button"
+                    onClick={() =>
+                      speakWelcome(
+                        translateKey(voiceLang, "voiceModal.noVoiceInstalled", {
+                          lang: voiceLangOption.nativeName,
+                        })
+                      )
+                    }
+                    className="px-2.5 py-1 rounded-full bg-[#B89550] text-[#FFFDF7] font-cinzel text-[11px] font-bold"
+                  >
+                    Tap to Play
+                  </button>
+                )}
+                <button type="button" onClick={clearStatus} className="text-[#8C6A18] font-bold">
+                  {tVoice("daily.close")}
+                </button>
+              </div>
             </div>
           )}
 
-          {/* Microphone & Text Input Form */}
-          <form onSubmit={handleSubmitQuestion} className="space-y-3">
-            <div className="flex flex-wrap items-center gap-3">
-              <button
-                type="button"
-                onClick={handleMicToggle}
-                disabled={isSubmitting}
-                className={`inline-flex items-center gap-2 px-5 py-2.5 rounded-full font-cinzel text-xs font-bold shadow-xs transition-all ${
-                  isListening
-                    ? "bg-red-700 hover:bg-red-800 text-white"
-                    : "bg-[#B89550] hover:bg-[#9F7E3D] text-[#FFFDF7]"
-                }`}
-              >
-                {isListening ? (
-                  <>
-                    <MicOff className="w-4 h-4" />
-                    <span>{t("voiceModal.stopListening")}</span>
-                  </>
-                ) : (
-                  <>
-                    <Mic className="w-4 h-4" />
-                    <span>{t("voiceModal.startListening")}</span>
-                  </>
-                )}
-              </button>
+          {/* Large Central Microphone Button */}
+          <div className="flex flex-col items-center justify-center py-2 space-y-3">
+            <button
+              type="button"
+              data-testid="voice-central-mic"
+              onClick={handleMicToggle}
+              disabled={isSubmitting}
+              aria-pressed={isListening}
+              aria-label={
+                isListening ? tVoice("voiceModal.stopListening") : tVoice("voiceModal.startListening")
+              }
+              className={`relative w-20 h-20 rounded-full flex items-center justify-center transition-all shadow-lg disabled:opacity-50 ${
+                isListening
+                  ? "bg-red-700 hover:bg-red-800 text-white ring-4 ring-red-300/60 animate-pulse"
+                  : isRequestingPermission
+                  ? "bg-amber-600 text-white ring-4 ring-amber-300/60"
+                  : "bg-[#B89550] hover:bg-[#9F7E3D] text-[#FFFDF7] ring-4 ring-[#FAF5E9] hover:scale-105"
+              }`}
+            >
+              {isSubmitting ? (
+                <Loader2 className="w-8 h-8 animate-spin" />
+              ) : isListening ? (
+                <MicOff className="w-8 h-8" />
+              ) : (
+                <Mic className="w-8 h-8" />
+              )}
+            </button>
 
+            <div className="text-center space-y-1">
+              <p className="font-cinzel text-xs sm:text-sm font-bold text-maroon-900">
+                {isSubmitting
+                  ? tVoice("voiceModal.processing")
+                  : isListening
+                  ? tVoice("voiceModal.stopListening")
+                  : isRequestingPermission
+                  ? tVoice("ask.voicePermission")
+                  : tVoice("voiceModal.startListening")}
+              </p>
               {isListening && (
-                <span className="text-xs font-serif text-[#8C6A18] dark:text-[#E5C55D] animate-pulse">
-                  {t("voiceModal.listeningStatus")}
-                </span>
+                <p className="text-xs font-serif text-[#8C6A18] animate-pulse">
+                  {tVoice("voiceModal.listeningStatus")}
+                </p>
               )}
             </div>
+          </div>
 
-            {!recognitionSupported && (
-              <p className="text-xs font-serif text-maroon-800/80 dark:text-[#D7CBB8]">
-                {t("voiceModal.unsupportedBrowser")}
-              </p>
-            )}
+          {!recognitionSupported && (
+            <p className="text-xs font-serif text-center text-maroon-800/80">
+              {tVoice("voiceModal.unsupportedBrowser")}
+            </p>
+          )}
 
-            {recognitionError && (
-              <p className="text-xs font-serif text-red-700 dark:text-red-300 bg-red-50 dark:bg-red-950/30 border border-red-200 dark:border-red-800 rounded-xl px-3 py-2">
-                {recognitionError}
-              </p>
-            )}
+          {recognitionError && (
+            <p className="text-xs font-serif text-red-700 bg-red-50 border border-red-200 rounded-xl px-3.5 py-2 text-center">
+              {recognitionError}
+            </p>
+          )}
 
+          {/* Transcription / Question Input */}
+          <form onSubmit={handleSubmitQuestion} className="space-y-2.5">
             {interimTranscript && (
-              <div className="rounded-xl bg-[#FAF5E9]/70 dark:bg-[#261B17] border border-[#B89550]/30 px-4 py-2 text-xs font-serif text-maroon-800 dark:text-[#D7CBB8]">
-                <strong className="uppercase tracking-wider text-[10px] block text-[#8C6A18] dark:text-[#E5C55D]">
-                  {t("voiceModal.liveTranscript")}
+              <div
+                dir={voiceLangOption.dir}
+                className="rounded-xl bg-[#FAF5E9]/80 border border-[#B89550]/35 px-4 py-2 text-xs font-serif text-maroon-800"
+              >
+                <strong className="uppercase tracking-wider text-[10px] block text-[#8C6A18]">
+                  {tVoice("voiceModal.liveTranscript")}
                 </strong>
                 <span>{interimTranscript}</span>
               </div>
@@ -421,31 +566,33 @@ export const VoiceAssistantModal: React.FC<VoiceAssistantModalProps> = ({
             <div className="flex flex-col sm:flex-row gap-2">
               <input
                 type="text"
+                dir={voiceLangOption.dir}
                 value={finalTranscript}
                 onChange={(e) => {
                   clearSilenceTimer();
                   hasSpeechInSessionRef.current = false;
                   setFinalTranscript(e.target.value);
                 }}
-                placeholder={t("voiceModal.textFallbackPlaceholder")}
-                aria-label={t("voiceModal.recognizedQuestion")}
+                placeholder={tVoice("voiceModal.textFallbackPlaceholder")}
+                aria-label={tVoice("voiceModal.recognizedQuestion")}
                 disabled={isSubmitting}
-                className="flex-1 px-4 py-2.5 rounded-xl bg-[#FFFDF7] dark:bg-[#140F0D] border border-[#B89550]/45 text-sm font-serif text-maroon-950 dark:text-[#F5EFE4] focus:outline-none focus:border-[#B89550]"
+                className="flex-1 px-4 py-2.5 rounded-xl bg-[#FFFDF7] border border-[#B89550]/45 text-sm font-serif text-maroon-950 focus:outline-none focus:border-[#B89550]"
               />
               <button
                 type="submit"
+                data-testid="voice-submit-btn"
                 disabled={isSubmitting || !(finalTranscript || interimTranscript).trim()}
                 className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-maroon-800 hover:bg-maroon-900 text-[#FFFDF7] font-cinzel text-xs font-bold disabled:opacity-45 transition-colors"
               >
                 {isSubmitting ? (
                   <>
                     <Loader2 className="w-4 h-4 animate-spin" />
-                    <span>{t("voiceModal.processing")}</span>
+                    <span>{tVoice("voiceModal.processing")}</span>
                   </>
                 ) : (
                   <>
                     <Send className="w-3.5 h-3.5" />
-                    <span>{t("voiceModal.submitQuestion")}</span>
+                    <span>{tVoice("voiceModal.submitQuestion")}</span>
                   </>
                 )}
               </button>
@@ -453,70 +600,24 @@ export const VoiceAssistantModal: React.FC<VoiceAssistantModalProps> = ({
           </form>
 
           {apiError && (
-            <div className="rounded-xl bg-red-50 dark:bg-red-950/30 border border-red-300 dark:border-red-800 px-4 py-3 text-xs font-serif text-red-800 dark:text-red-300">
+            <div className="rounded-xl bg-red-50 border border-red-300 px-4 py-3 text-xs font-serif text-red-800">
               {apiError}
             </div>
           )}
 
-          {/* Backend Answer Display */}
+          {/* Answer Display (Text Only — No Answer Audio) */}
           {result && (
-            <section className="rounded-2xl bg-[#FAF5E9]/70 dark:bg-[#261B17] border border-[#B89550]/45 p-5 space-y-4">
+            <section
+              data-testid="voice-answer-display"
+              dir={voiceLangOption.dir}
+              className="rounded-2xl bg-[#FAF5E9]/85 border border-[#B89550]/45 p-5 space-y-4"
+            >
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#B89550]/25 pb-3">
                 <div className="flex items-center gap-2">
                   <BookOpen className="w-4 h-4 text-[#B89550]" />
-                  <span className="font-cinzel text-xs font-bold uppercase tracking-wider text-maroon-900 dark:text-[#F5EFE4]">
-                    {t("voiceModal.sourceVerified")}
+                  <span className="font-cinzel text-xs font-bold uppercase tracking-wider text-maroon-900">
+                    {tVoice("nav.sourceTitle")}
                   </span>
-                </div>
-
-                {/* Speech Controls for Answer */}
-                <div className="flex flex-wrap items-center gap-1.5">
-                  <button
-                    type="button"
-                    onClick={() =>
-                      speakText(result.spokenSummary, t("voiceModal.noVoiceInstalled"))
-                    }
-                    className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-[#B89550] text-[#FFFDF7] text-[11px] font-cinzel font-bold"
-                  >
-                    <Volume2 className="w-3 h-3" />
-                    <span>{t("voiceModal.speakAnswer")}</span>
-                  </button>
-                  {isSpeaking && !isPaused && (
-                    <button
-                      type="button"
-                      onClick={pauseSpeaking}
-                      className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#FFFDF7] dark:bg-[#1E1613] border border-[#B89550]/45 text-[11px] font-cinzel font-bold text-maroon-900 dark:text-[#F5EFE4]"
-                    >
-                      <Pause className="w-3 h-3" />
-                      <span>{t("voiceModal.pauseSpeech")}</span>
-                    </button>
-                  )}
-                  {isSpeaking && isPaused && (
-                    <button
-                      type="button"
-                      onClick={resumeSpeaking}
-                      className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#FFFDF7] dark:bg-[#1E1613] border border-[#B89550]/45 text-[11px] font-cinzel font-bold text-maroon-900 dark:text-[#F5EFE4]"
-                    >
-                      <Play className="w-3 h-3" />
-                      <span>{t("voiceModal.resumeSpeech")}</span>
-                    </button>
-                  )}
-                  {isLoadingLocalVoice && (
-                <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#FAF5E9] border border-[#B89550]/45 text-xs font-serif text-[#8C6A18]">
-                  <Loader2 className="w-3 h-3 animate-spin" />
-                  <span>{language === "te" ? "వాయిస్ లోడ్ అవుతోంది..." : "Loading voice..."}</span>
-                </span>
-              )}
-              {isSpeaking && (
-                    <button
-                      type="button"
-                      onClick={stopSpeaking}
-                      className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#FFFDF7] dark:bg-[#1E1613] border border-[#B89550]/45 text-[11px] font-cinzel font-bold text-maroon-900 dark:text-[#F5EFE4]"
-                    >
-                      <Square className="w-3 h-3" />
-                      <span>{t("voiceModal.stopSpeaking")}</span>
-                    </button>
-                  )}
                 </div>
               </div>
 
@@ -525,7 +626,7 @@ export const VoiceAssistantModal: React.FC<VoiceAssistantModalProps> = ({
                   {result.citations.map((c) => (
                     <span
                       key={c}
-                      className="px-2.5 py-0.5 rounded-full bg-[#FFFDF7] dark:bg-[#1E1613] border border-[#B89550]/40 font-cinzel text-[11px] font-bold text-[#8C6A18] dark:text-[#E5C55D]"
+                      className="px-2.5 py-0.5 rounded-full bg-[#FFFDF7] border border-[#B89550]/40 font-cinzel text-[11px] font-bold text-[#8C6A18]"
                     >
                       {c}
                     </span>
@@ -534,41 +635,65 @@ export const VoiceAssistantModal: React.FC<VoiceAssistantModalProps> = ({
               )}
 
               {result.sanskrit && (
-                <div className="rounded-xl bg-[#FFFDF7] dark:bg-[#1E1613] border border-[#B89550]/30 p-3.5">
-                  <p className="font-sanskrit text-sm sm:text-base text-maroon-950 dark:text-[#F5EFE4] whitespace-pre-line leading-relaxed">
+                <div className="rounded-xl bg-[#FFFDF7] border border-[#B89550]/30 p-3.5">
+                  <p className="font-sanskrit text-sm sm:text-base text-maroon-950 whitespace-pre-line leading-relaxed">
                     {result.sanskrit}
                   </p>
                 </div>
               )}
 
-              {language !== "en" && language !== "te" && (
-                <p className="text-[11px] font-serif italic text-[#8C6A18] dark:text-[#E5C55D]">
-                  {t("voiceModal.translationDisclaimer")}
+              {voiceLang !== "en" && voiceLang !== "te" && (
+                <p className="text-[11px] font-serif italic text-[#8C6A18]">
+                  {tVoice("voiceModal.translationDisclaimer")}
                 </p>
               )}
 
               {result.translation && (
-                <p className="font-serif text-sm text-maroon-900 dark:text-[#F5EFE4] leading-relaxed">
+                <p className="font-serif text-sm text-maroon-900 leading-relaxed">
                   {result.translation}
                 </p>
               )}
 
-              <p className="font-serif text-sm text-maroon-950/90 dark:text-[#D7CBB8] leading-relaxed whitespace-pre-line">
+              <p className="font-serif text-sm text-maroon-950/90 leading-relaxed whitespace-pre-line">
                 {result.spokenSummary}
               </p>
 
-              <div className="pt-2">
+              <div className="pt-1">
                 <button
                   type="button"
                   onClick={handleAskAnother}
-                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#FFFDF7] dark:bg-[#1E1613] border border-[#B89550]/50 text-xs font-cinzel font-bold text-maroon-900 dark:text-[#F5EFE4] hover:bg-[#F3E9D2]"
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#FFFDF7] border border-[#B89550]/50 text-xs font-cinzel font-bold text-maroon-900 hover:bg-[#F3E9D2]"
                 >
                   <RotateCcw className="w-3.5 h-3.5 text-[#8C6A18]" />
-                  <span>{t("voiceModal.askAnother")}</span>
+                  <span>{tVoice("voiceModal.askAnother")}</span>
                 </button>
               </div>
             </section>
           )}
+
+          {/* Example Voice Prompts */}
+          <div
+            data-testid="voice-example-prompts"
+            className="pt-3 border-t border-[#B89550]/25 space-y-2.5"
+          >
+            <p className="flex items-center gap-1.5 font-cinzel text-[11px] font-bold uppercase tracking-wider text-[#8C6A18]">
+              <Sparkles className="w-3.5 h-3.5" />
+              <span>Try asking by voice or tap an example</span>
+            </p>
+            <div className="flex flex-wrap gap-2">
+              {VOICE_EXAMPLE_PROMPTS.map((prompt) => (
+                <button
+                  key={prompt}
+                  type="button"
+                  disabled={isSubmitting}
+                  onClick={() => handleSelectExample(prompt)}
+                  className="px-3 py-1.5 rounded-full bg-[#FAF5E9] hover:bg-[#F3E9D2] border border-[#B89550]/45 text-xs font-serif text-maroon-900 transition-colors disabled:opacity-50"
+                >
+                  &ldquo;{prompt}&rdquo;
+                </button>
+              ))}
+            </div>
+          </div>
         </div>
       </div>
     </div>

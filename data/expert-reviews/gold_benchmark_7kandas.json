@@ -1,0 +1,643 @@
+{
+  "schemaVersion": 1,
+  "totalGold": 79,
+  "splitCounts": {
+    "train": 53,
+    "validation": 12,
+    "test": 14
+  },
+  "entries": [
+    {
+      "coordinate": "1.1.1",
+      "kandaName": "Bala Kanda",
+      "split": "train",
+      "sourceSanskrit": "तपस्स्वाध्याय निरतं तपस्वी वाग्विदां वरम् ।नारदं परिपप्रच्छ वाल्मीकिर्मुनिपुंगवम् ॥१-१-१॥",
+      "goldEn": "Sage Valmiki, devoted to asceticism and sacred study, inquired of Narada, the foremost of eloquent sages and preeminent among ascetics.",
+      "goldTe": "తపస్సు మరియు వేదాధ్యయనమునందు నిరంతరము నిమగ్నుడైన వాల్మీకి మహర్షి, వాగ్విదులలో శ్రేష్ఠుడైన నారద మునీంద్రుని ప్రశ్నించెను."
+    },
+    {
+      "coordinate": "1.2.15",
+      "kandaName": "Bala Kanda",
+      "split": "train",
+      "sourceSanskrit": "मा निषाद प्रतिष्ठाम्त्व ।मगमः शाश्वतीः समाः ।यत् क्रौङ्च मिथुनात् एक ।मवधीः काम मोहितम् ॥१-२-१५॥",
+      "goldEn": "O hunter, may you never achieve lasting renown, since you have slain one of this loving pair of Krauncha birds infatuated with joy.",
+      "goldTe": null
+    },
+    {
+      "coordinate": "1.18.8",
+      "kandaName": "Bala Kanda",
+      "split": "test",
+      "sourceSanskrit": "ततो यज्ञे समाप्ते तु ऋतूनाम् षट् समत्ययुः ।ततः च द्वादशे मासे चैत्रे नावमिके तिथौ ॥१-१८-८॥",
+      "goldEn": null,
+      "goldTe": "కౌసల్య దైవీ లక్షణములు కలవాడును, విష్ణువు యొక్క అంశయు, పరమ భాగ్యశాలియు, ఇక్ష్వాకు వంశమునకు ఆనందమును కలిగించువాడైన శ్రీరామునికి జన్మనిచ్చెను."
+    },
+    {
+      "coordinate": "1.22.12",
+      "kandaName": "Bala Kanda",
+      "split": "validation",
+      "sourceSanskrit": "मंत्र ग्रामम् गृहाण त्वम् बलाम् अतिबलाम् तथा ।न श्रमो न ज्वरो वा ते न रूपस्य विपर्ययः ॥१-२२-१२॥",
+      "goldEn": "Receive these sacred mantras, Bala and Atibala; by mastering them, neither fatigue, nor illness, nor deterioration of vigor shall ever touch you.",
+      "goldTe": null
+    },
+    {
+      "coordinate": "1.22.13",
+      "kandaName": "Bala Kanda",
+      "split": "train",
+      "sourceSanskrit": "न च सुप्तम् प्रमत्तम् वा धर्ष इष्यन्ति नैरृताः ।न बाह्वोः सदृशो वीर्ये पृथिव्याम् अस्ति कश्चन ॥१-२२-१३॥",
+      "goldEn": null,
+      "goldTe": "ఈ విద్యల ప్రభావము వలన నీవు నిద్రించుచున్నాను లేదా అప్రమత్తముగా ఉన్నాను రాక్షసులు నిన్ను జయించలేరు; బాహుబలములో నీకు సాటి ఎవ్వరూ ఉండరు."
+    },
+    {
+      "coordinate": "1.26.1",
+      "kandaName": "Bala Kanda",
+      "split": "train",
+      "sourceSanskrit": "मुनेर् वचनम् अक्लीबम् श्रुत्वा नरवरात्मजः ।राघवः प्राञ्जलिः भूत्वा प्रत्युवाच दृढव्रतः ॥१-२६-१॥",
+      "goldEn": "Hearing the resolute words of the sage, Rama, prince of men and steadfast in vows, folded his hands in reverence and replied with determination.",
+      "goldTe": "మునియొక్క నిర్భయమైన వాక్యములను విని, నరశ్రేష్ఠుడైన రాఘవుడు చేతులు జోడించి దృఢ సంకల్పముతో బదులిచ్చెను."
+    },
+    {
+      "coordinate": "1.26.5",
+      "kandaName": "Bala Kanda",
+      "split": "train",
+      "sourceSanskrit": "गो ब्राह्मण हितार्थाय देशस्य च हिताय च ।तव चैव अप्रमेयस्य वचनम् कर्तुम् उद्यतः ॥१-२६-५॥",
+      "goldEn": "For the welfare of cows and the learned, for the welfare of the land, and to execute the command of you whose greatness is immeasurable, O Vishvamitra, I am fully prepared.",
+      "goldTe": "గోవులకు, బ్రాహ్మణులకు, ఈ దేశమునకు హితమైనది చేయుటకు మరియు అమేయులైన మీ ఆజ్ఞను నిర్వర్తించుటకు నేను సిద్ధముగా ఉన్నాను."
+    },
+    {
+      "coordinate": "1.26.25",
+      "kandaName": "Bala Kanda",
+      "split": "train",
+      "sourceSanskrit": "अभि दुद्राव काकुत्स्थम् लक्षमणम् च विनेषुदी।ताम् आपतन्तीम् वेगेन विक्रान्ताम् अशनीम् इव ॥१-२६-२५॥",
+      "goldEn": "Roaring fiercely, she charged with great speed toward Rama and Lakshmana, resembling a terrible lightning bolt striking from the sky.",
+      "goldTe": "ఆమె భయంకరముగా గర్జిస్తూ, ఆకాశమునుండి పడుతున్న పిడుగువలె మహావేగముతో రాముడు, లక్ష్మణులపైకి దూసుకువచ్చెను."
+    },
+    {
+      "coordinate": "1.42.13",
+      "kandaName": "Bala Kanda",
+      "split": "train",
+      "sourceSanskrit": "ऊर्ध्व बाहुः पंच तपा मास आहारो जितेइन्द्रियः ।तस्य वर्ष सहस्राणि घोरे तपसि तिष्ठतः ॥१-४२-१३॥",
+      "goldEn": "With raised arms, enduring the five fires, eating once a month, master of his senses, Bhagiratha stood in intense penance for thousands of years.",
+      "goldTe": "బాహువులెత్తి, పంచాగ్నుల మధ్య నిలిచి, మాసమునకొక్కసారి ఆహారము స్వీకరిస్తూ, ఇంద్రియములను జయించిన భగీరథుడు వేలాది సంవత్సరములు కఠోర తపస్సు నాచరించెను."
+    },
+    {
+      "coordinate": "1.49.17",
+      "kandaName": "Bala Kanda",
+      "split": "train",
+      "sourceSanskrit": "शापस्य अन्तम् उपागम्य तेषाम् दर्शनम् आगता।राघवौ तु ततः तस्याः पादौ जगृहतुः मुदा ॥१-४९-१७॥",
+      "goldEn": "As her curse reached its end, she became visible to them; then the two Raghu princes joyfully touched Ahalya's feet in reverence.",
+      "goldTe": "శాపము అంతమొందగా ఆమె వారి కంటికి కనబడెను; అప్పుడు రామలక్ష్మణులు పరమ సంతోషముతో అహల్య పాదములను స్పృశించి గౌరవించిరి."
+    },
+    {
+      "coordinate": "1.66.13",
+      "kandaName": "Bala Kanda",
+      "split": "train",
+      "sourceSanskrit": "न्यासभूतम् तदा न्यस्तम् अस्माकम् पूर्वजे विभो ।अथ मे कृषतः क्षेत्रम् लांगलात् उत्थिता मम ॥१-६६-१३॥",
+      "goldEn": null,
+      "goldTe": "జనక మహారాజు పలికెను: 'యజ్ఞ భూమిని దున్నుచుండగా నాగటి చాలు నుండి ఒక కన్య ఉద్భవించెను. నాగటి చాలునందు లభించిన కారణమున ఆమె సీత అను పేరుతో ప్రసిద్ధి చెందెను.'"
+    },
+    {
+      "coordinate": "1.76.7",
+      "kandaName": "Bala Kanda",
+      "split": "train",
+      "sourceSanskrit": "इमाम् वा त्वत् गतिम् राम तपो बल समार्जितान् ।लोकान् अप्रतिमान् वा अपि हनिष्यामि यत् इच्छसि ॥१-७६-७॥",
+      "goldEn": "Take this path of mine, Rama — the worlds I gained through the might of ascetic practice — or I shall fight with you; choose what you will.",
+      "goldTe": "రామా! నా తపోబల సంపాదిత లోకములను నీవు గ్రహించు, లేదా నీకు ఇష్టమైనది చేయుటకు నేను సిద్ధముగా ఉన్నాను — నీ ఇచ్ఛవచ్చినట్లు ఎంచుకో."
+    },
+    {
+      "coordinate": "2.7.1",
+      "kandaName": "Ayodhya Kanda",
+      "split": "train",
+      "sourceSanskrit": "जञातिदासी यतो जाता कैकेय्या तु सहोषिता ।प्रासादं चन्द्रसङ्काशमारुरोह यदृच्छया ॥२-७-१॥",
+      "goldEn": "The hunchback maidservant, who had grown up with Kaikeyi from her family home, climbed to the top of the moon-like palace.",
+      "goldTe": "కైకేయితో పాటు పుట్టి పెరిగిన దాసి మంథర, చంద్రునివలె ప్రకాశించుచున్న ఆ మేడపైకి యాదృచ్ఛికముగా ఎక్కెను."
+    },
+    {
+      "coordinate": "2.19.1",
+      "kandaName": "Ayodhya Kanda",
+      "split": "test",
+      "sourceSanskrit": "तत् अप्रियम् अमित्रघ्नः वचनम् मरण उपमम् ।श्रुत्वा न विव्यथे रामः कैकेयीम् च इदम् अब्रवीत् ॥२-१९-१॥",
+      "goldEn": "Hearing those harsh and death-like words, Rama, slayer of foes, was not perturbed in the least, and calmly addressed Kaikeyi.",
+      "goldTe": null
+    },
+    {
+      "coordinate": "2.19.22",
+      "kandaName": "Ayodhya Kanda",
+      "split": "train",
+      "sourceSanskrit": "न हि अतः धर्म चरणम् किम्चित् अस्ति महत्तरम् ।यथा पितरि शुश्रूषा तस्य वा वचन क्रिया ॥२-१९-२२॥",
+      "goldEn": "There is indeed no greater practice of dharma in this world than serving one's father and executing his command.",
+      "goldTe": "తండ్రికి సేవ చేయుట, ఆయన ఆజ్ఞను పాలించుట కంటే మించిన ఉత్తమ ధర్మాచరణ ఈ లోకంలో మరొకటి లేదు."
+    },
+    {
+      "coordinate": "2.22.1",
+      "kandaName": "Ayodhya Kanda",
+      "split": "validation",
+      "sourceSanskrit": "अथ तम् व्यथया दीनम् सविशेषम् अमर्षितम् ।श्वसन्तम् इव नाग इन्द्रम् रोष विस्फारित ईक्षणम् ॥२-२२-१॥",
+      "goldEn": "Then Rama approached Lakshmana, who was downcast with agony, intensely indignant, hissing like a king cobra, his eyes wide with rage.",
+      "goldTe": "అప్పుడు దుఃఖముతో వ్యాకులపడి, ఆగ్రహముతో మండిపడుతూ, విషసర్పము వలె నిట్టూర్పులు విడుస్తున్న లక్ష్మణుని వద్దకు శ్రీరాముడు చేరెను."
+    },
+    {
+      "coordinate": "2.22.2",
+      "kandaName": "Ayodhya Kanda",
+      "split": "train",
+      "sourceSanskrit": "आसद्य रामः सौमित्रिम् सुह्Rदम् भ्रातरम् प्रियम् ।उवाच इदम् स धैर्येण धारयन् सत्त्वम् आत्मवान् ॥२-२२-२॥",
+      "goldEn": "Approaching Lakshmana, his dear brother and devoted friend, self-possessed Rama, upholding courage, spoke these gentle words.",
+      "goldTe": "తన ప్రియ సోదరుడు, పరమ మిత్రుడైన లక్ష్మణుని సమీపించి, ఆత్మజ్ఞానియైన శ్రీరాముడు ధైర్యమును వహించి ఈ మాటలను పలికెను."
+    },
+    {
+      "coordinate": "2.22.3",
+      "kandaName": "Ayodhya Kanda",
+      "split": "test",
+      "sourceSanskrit": "निगृह्य रोषं शोकं च खैर्यमाश्रित्य केवलम् ।अवमानम् निरस्येमम् गृहीत्वा हर्षमुत्तमम् ॥२-२२-३॥",
+      "goldEn": "Suppressing anger and grief, relying on steadfast fortitude alone, casting aside humiliation, embrace supreme joy.",
+      "goldTe": "క్రోధమును, శోకమును అదుపులో ఉంచుకొని, కేవలము ధైర్యమును ఆశ్రయించి, అవమానమును విడనాడి, పరమానందమును పొందుము."
+    },
+    {
+      "coordinate": "2.22.5",
+      "kandaName": "Ayodhya Kanda",
+      "split": "train",
+      "sourceSanskrit": "सौमित्रे यो अभिषेक अर्थे मम सम्भार सम्भ्रमः ।अभिषेक निवृत्ति अर्थे सो अस्तु सम्भार सम्भ्रमः ॥२-२२-५॥",
+      "goldEn": "O Lakshmana, the same eagerness that was shown in preparing for my consecration, let that very energy now be applied to ending those preparations peacefully.",
+      "goldTe": "లక్ష్మణా! నా పట్టాభిషేకము కొరకై ఏ ఉత్సాహముతో సన్నాహములు చేయబడినవో, ఆ ఉత్సాహమునే ఇప్పుడు ఆ సన్నాహములను ప్రశాంతముగా విరమించుటలో చూపుము."
+    },
+    {
+      "coordinate": "2.27.1",
+      "kandaName": "Ayodhya Kanda",
+      "split": "test",
+      "sourceSanskrit": "एवम् उक्ता तु वैदेही प्रिय अर्हा प्रिय वादिनी ।प्रणयात् एव सम्क्रुद्धा भर्तारम् इदम् अब्रवीत् ॥२-२७-१॥",
+      "goldEn": "Addressed thus by Rama, Vaidehi, who deserved only affection and spoke sweetly, addressed her husband with tender, loving indignation.",
+      "goldTe": "శ్రీరాముడు అలా పలుకగా, ఎల్లప్పుడూ మధురముగా మాట్లాడే సీతాదేవి ప్రేమతో కూడిన రోషముతో తన భర్తతో ఈ విధముగా పలికెను."
+    },
+    {
+      "coordinate": "2.31.2",
+      "kandaName": "Ayodhya Kanda",
+      "split": "test",
+      "sourceSanskrit": "स भ्रातुश्चरणौ गाढम् निपीड्य रघुनन्दनः ।सीतामुवाचातियशाम् राघवम् च महाव्रतम् ॥२-३१-२॥",
+      "goldEn": null,
+      "goldTe": "నీ వెనుక అరణ్యమునకు వచ్చుటకు నేను దృఢ సంకల్పముతో ఉన్నాను; చేతిలో ధనుస్సు ధరించి, నీ ముందర నడుస్తూ దారిని చూపుతాను."
+    },
+    {
+      "coordinate": "2.40.9",
+      "kandaName": "Ayodhya Kanda",
+      "split": "train",
+      "sourceSanskrit": "रामम् दशरथम् विद्धि माम् विद्धि जनक आत्मजाम् ।अयोध्याम् अटवीम् विद्धि गच्च तात यथा सुखम् ॥२-४०-९॥",
+      "goldEn": null,
+      "goldTe": "సుమిత్ర లక్ష్మణునితో పలికెను: 'రాముని నీ తండ్రి దశరథునిగా, సీతను నన్నుగా (నీ తల్లిగా), అరణ్యమును అయోధ్యగా భావించుము. నాయనా! సుఖముగా వెళ్లి రమ్ము!'"
+    },
+    {
+      "coordinate": "2.63.1",
+      "kandaName": "Ayodhya Kanda",
+      "split": "train",
+      "sourceSanskrit": "प्रतिबुद्धो मुहुर् तेन शोक उपहत चेतनः ।अथ राजा दशरथः स चिन्ताम् अभ्यपद्यत ॥२-६३-१॥",
+      "goldEn": "Repeatedly awakened by that memory, his mind tormented by grief, King Dasharatha fell into deep anguish.",
+      "goldTe": "ఆ జ్ఞాపకముచే మాటిమాటికి మేల్కొంటూ, శోకముచే మనస్సు కలతచెంది, మహారాజు దశరథుడు గాఢమైన వేదనలో మునిగిపోయెను."
+    },
+    {
+      "coordinate": "2.73.28",
+      "kandaName": "Ayodhya Kanda",
+      "split": "train",
+      "sourceSanskrit": "इति एवम् उक्त्वा भरतः महात्मा ।प्रिय इतरैः वाक्य गणैअः तुदम्स् ताम् ।शोक आतुरः च अपि ननाद भूयः ।सिम्हो यथा पर्वत गह्वरस्थः ॥२-७३-२८॥",
+      "goldEn": "Having spoken thus, wounding her with truthful, unpleasing words, great-souled Bharata roared in sorrow like a lion in a mountain cave.",
+      "goldTe": "ఈ విధముగా పలికి, అప్రియమైన సత్యవచనములతో ఆమెను నిందించి, శోకార్తుడైన మహాత్ముడు భరతుడు పర్వత గుహలోని సింహమువలె గర్జించెను."
+    },
+    {
+      "coordinate": "2.100.1",
+      "kandaName": "Ayodhya Kanda",
+      "split": "train",
+      "sourceSanskrit": "जटिलं चीरवसनं प्राञ्जलिं पतितं भुवि ।ददर्श रामो दुर्दर्शं युगान्ते भास्करं यथा ॥ २.१००.१॥",
+      "goldEn": "Rama beheld Bharata — with matted locks, wearing bark garments, with folded hands and prostrate on the ground — blazing like the sun at the end of an age, difficult to gaze upon.",
+      "goldTe": "శ్రీరాముడు జటలు ధరించి, నారచీర కట్టుకొని, చేతులు జోడించుకొని భూమిపై సాష్టాంగపడిన భరతుని చూసెను — యుగాంతమున సూర్యుడు వలె, సహించలేనంత తేజస్సుతో ప్రకాశించుచున్నాడు."
+    },
+    {
+      "coordinate": "2.100.15",
+      "kandaName": "Ayodhya Kanda",
+      "split": "train",
+      "sourceSanskrit": "इष्वस्त्रवरसम्पन्नमर्थशास्त्रविशारदम् ।सुधन्वानमुपाध्यायं कच्चित्त्वं तात मन्यसे ॥ २.१००.१५॥",
+      "goldEn": "Do you revere our preceptor Sudhanva, who is proficient in weaponry and the sciences of life and duty, with the utmost filial respect?",
+      "goldTe": "అస్త్రవిద్యా విశారదుడు, ధర్మశాస్త్ర పారంగతుడైన మన గురువు సుధన్వుని నీవు తగినవిధముగా పూజిస్తున్నావా?"
+    },
+    {
+      "coordinate": "2.100.23",
+      "kandaName": "Ayodhya Kanda",
+      "split": "test",
+      "sourceSanskrit": "कच्चित् सहस्रान् मूर्खाणामेकमिच्छसि पण्डितम् ।पण्डितो ह्यर्थकृच्छ्रेषु कुर्य्यान्नि:श्रेयसं महत् ॥ २.१००.२३॥",
+      "goldEn": "Do you prefer a single wise counselor over a thousand fools? For a wise person can bring the greatest prosperity during difficult crises.",
+      "goldTe": "వేయిమంది మూర్ఖులకంటే ఒక్క పండితుడైన మంత్రిని నీవు కోరుకుంటున్నావా? ఎందుకంటే ఆపత్కాలములలో వివేకవంతుడైన ఒక్కడే గొప్ప శ్రేయస్సును చేకూర్చగలడు."
+    },
+    {
+      "coordinate": "2.100.24",
+      "kandaName": "Ayodhya Kanda",
+      "split": "validation",
+      "sourceSanskrit": "सहस्राण्यपि मूर्खाणां यद्युपास्ते महीपति: ।अथवाप्ययुतान्येव नास्ति तेषु सहायता ॥ २.१००.२४॥",
+      "goldEn": null,
+      "goldTe": "బుద్ధిమంతుడు, శూరుడు, సమర్థుడు, వివేకవంతుడైన ఒక్క మంత్రి అయినా రాజుకు లేదా యువరాజుకు మహత్తరమైన సంపదను చేకూర్చగలడు."
+    },
+    {
+      "coordinate": "2.100.48",
+      "kandaName": "Ayodhya Kanda",
+      "split": "train",
+      "sourceSanskrit": "कच्चित्ते दयिता: सर्वे कृषिगोरक्षजीविन: ।वार्त्तायां संश्रितस्तात लोको हि सुखमेधते ॥ २.१००.४८॥",
+      "goldEn": null,
+      "goldTe": "వారికి రక్షణ కల్పించి, కష్టములను తొలగించి జీవనోపాధిని సమకూర్చుతున్నావా? రాజ్యములోని ప్రజలందరినీ ధర్మముగా రక్షించుట రాజుయొక్క కర్తవ్యము."
+    },
+    {
+      "coordinate": "2.100.58",
+      "kandaName": "Ayodhya Kanda",
+      "split": "train",
+      "sourceSanskrit": "गृहीतश्चैव पृष्टश्च काले दृष्ट: सकारण: ।कच्चिन्न मुच्यते चोरो धनलोभान्नरर्षभ ॥ २.१००.५८॥",
+      "goldEn": null,
+      "goldTe": "విజయులలో శ్రేష్ఠుడా! సమయజ్ఞుడవైన నీవు ధర్మము, అర్థము, కామములను తగిన కాలమున విభజించుకొని సమతుల్యముగా ఆచరిస్తున్నావా?"
+    },
+    {
+      "coordinate": "2.109.13",
+      "kandaName": "Ayodhya Kanda",
+      "split": "train",
+      "sourceSanskrit": "सत्यमेवेश्वरो लोके सत्यं पद्मा श्रिता सदा ।सत्यमूलानि सर्वाणि सत्यान्नास्ति परं पदम् ॥ २.१०९.१३॥",
+      "goldEn": "Truth alone is the supreme lord in the world; Lakshmi always dwells in truth; all things are rooted in truth; there is no higher state than truth.",
+      "goldTe": "లోకంలో సత్యమే పరమేశ్వరుడు; లక్ష్మీదేవి సదా సత్యమునందే నివసించును; సమస్తమూ సత్యమే మూలాధారం; సత్యము కంటే మించిన ఉన్నత స్థితి మరొకటి లేదు."
+    },
+    {
+      "coordinate": "2.112.21",
+      "kandaName": "Ayodhya Kanda",
+      "split": "train",
+      "sourceSanskrit": "अधिरोहार्य पादाभ्यां पादुके हेमभूषिते ।एते हि सर्वलोकस्य योगक्षेमं विधास्यत: ॥ २.११२.२१॥",
+      "goldEn": "O noble brother, step upon these gold-adorned wooden sandals with your feet; these shall sustain the welfare and protection of all the world.",
+      "goldTe": "ఓ పూజ్య సోదరా! బంగారముతో అలంకరింపబడిన ఈ పాదుకలపై నీ పాదములను ఉంచుము; ఇవియే సమస్త లోకముల యోగక్షేమములను సమకూర్చగలవు."
+    },
+    {
+      "coordinate": "2.112.26",
+      "kandaName": "Ayodhya Kanda",
+      "split": "train",
+      "sourceSanskrit": "तथेति च प्रतिज्ञाय तं परिष्वज्य सादरम् ।शत्रुघ्नं च परिष्वज्य भरतं चेदमब्रवीत् ॥ २.११२.२६॥",
+      "goldEn": null,
+      "goldTe": "ఆ విధముగా వాగ్దానం చేసి, శ్రీరాముడు భరతుని ప్రేమతో కౌగలించుకొని, శత్రుఘ్నుని కూడా కౌగలించుకొని, తిరిగి వచ్చేదానికి నిబద్ధతను తెలుపుతూ భరతునితో మాట్లాడెను."
+    },
+    {
+      "coordinate": "3.15.1",
+      "kandaName": "Aranya Kanda",
+      "split": "train",
+      "sourceSanskrit": "ततः पंचवटीम् गत्वा नाना व्याल मृगायुताम् ।उवाच भ्रातरम् रामो लक्ष्मणम् दीप्त तेजसम् ॥३-१५-१॥",
+      "goldEn": "Then Rama, having arrived at Panchavati which abounded with various serpents and forest creatures, addressed his radiant and resolute brother Lakshmana.",
+      "goldTe": "అనంతరము, నానావిధ సర్పములు మరియు మృగముల నివాసమైన పంచవటికి చేరిన తరువాత, శ్రీరాముడు తేజస్వియైన తన తమ్ముడు లక్ష్మణునితో ఇట్లు పలికెను."
+    },
+    {
+      "coordinate": "3.37.1",
+      "kandaName": "Aranya Kanda",
+      "split": "train",
+      "sourceSanskrit": "तत् श्रुत्वा राक्षसेन्द्रस्य वाक्यम् वाक्य विशारदः ।प्रत्युवाच महाप्राज्ञो मारीचो राक्षसेश्वरम् ॥३-३७-१॥",
+      "goldEn": "Hearing those words of the king of demons, the eloquent and mighty Maricha replied to the lord of demons with wise counsel.",
+      "goldTe": "రాక్షసరాజు మాటలను విని, వాక్చతురుడు మరియు మహాదేజస్వియైన మారీచుడు ఆ రాక్షసేశ్వరునికి హితమును బదులిచ్చెను."
+    },
+    {
+      "coordinate": "3.37.2",
+      "kandaName": "Aranya Kanda",
+      "split": "train",
+      "sourceSanskrit": "सुलभाः पुरुषा राजन् सततम् प्रिय वादिनः ।अप्रियस्य च पथ्यस्य वक्ता श्रोता च दुर्लभः ॥३-३७-२॥",
+      "goldEn": "O King, people who always speak agreeable words are easy to find; but one who speaks unpleasant yet beneficial truth, and one who listens to it, are exceedingly rare.",
+      "goldTe": null
+    },
+    {
+      "coordinate": "3.43.1",
+      "kandaName": "Aranya Kanda",
+      "split": "train",
+      "sourceSanskrit": "सा तम् संप्रेक्ष्य सुश्रोणी कुसुमानि विचिन्वती ।हेम राजत वर्णाभ्याम् पार्श्वाभ्याम् उपशोभितम् ॥३-४३-१॥",
+      "goldEn": "Gathering flowers, that fair-hipped one (Sita) beheld it (the deer), resplendent with sides of gold and silver hues.",
+      "goldTe": "పుష్పములను కోయుచున్న సుందరియైన సీతాదేవి, బంగారు మరియు వెండి వర్ణముల పార్శ్వములతో ప్రకాశించుచున్న ఆ మృగమును చూచెను."
+    },
+    {
+      "coordinate": "3.46.32",
+      "kandaName": "Aranya Kanda",
+      "split": "validation",
+      "sourceSanskrit": "एका चरसि कल्याणि घोरान् राक्षस सेवितान् ।इति प्रशस्ता वैदेही रावणेन दुरात्मना - महात्मना- ॥३-४६-३२॥",
+      "goldEn": "'O auspicious one, why do you wander alone in these dreadful forests frequented by rakshasas?' — thus was Vaidehi praised by the wicked-minded Ravana.",
+      "goldTe": "'ఓ కళ్యాణీ! భయంకర రాక్షసులు సంచరించే ఈ అడవిలో ఒంటరిగా ఎందుకు తిరుగుచున్నావు?' అని దుష్టబుద్ధియైన రావణునిచే వైదేహి ప్రశంసింపబడెను."
+    },
+    {
+      "coordinate": "3.46.34",
+      "kandaName": "Aranya Kanda",
+      "split": "validation",
+      "sourceSanskrit": "उपानीय आसनम् पूर्वम् पाद्येन अभिनिमंत्र्य च ।अब्रवीत् सिद्धम् इति एव तदा तम् सौम्य दर्शनम् ॥३-४६-३४॥",
+      "goldEn": "Having first offered him a seat and welcomed him with water for his feet, she politely invited him, saying food was prepared.",
+      "goldTe": "మొదట అతనికి ఆసనము ఇచ్చి, పాదములకు జలమునిచ్చి సత్కరించి, భోజనము సిద్ధముగా ఉన్నదని చెప్పి గౌరవముతో ఆహ్వానించెను."
+    },
+    {
+      "coordinate": "3.50.1",
+      "kandaName": "Aranya Kanda",
+      "split": "train",
+      "sourceSanskrit": "तम् शब्दम् अवसुप्तस्य जटायुः अथ शुश्रुवे ।निरैक्षत् रावणम् क्षिप्रम् वैदेहीम् च ददर्श सः ॥३-५०-१॥",
+      "goldEn": "Then Jatayu, who had been resting, heard that distressful cry. Opening his eyes immediately, he beheld Ravana carrying away Sita.",
+      "goldTe": "అప్పుడు నిద్రిస్తున్న జటాయువు ఆ ఆర్తనాదమును వినెను. వెంటనే కన్నులు తెరచి చూసి, సీతను అపహరిస్తున్న రావణుని చూసెను."
+    },
+    {
+      "coordinate": "3.50.12",
+      "kandaName": "Aranya Kanda",
+      "split": "validation",
+      "sourceSanskrit": "काम स्वभावो यः सः असौ न शक्यः तम् प्रमार्जितुम् ।न हि दुष्ट आत्मनाम् आर्यम् आवसति आलये चिरम् ॥३-५०-१२॥",
+      "goldEn": "It is not possible to wipe away the nature of one whose very disposition is driven by desire; for nobility does not dwell for long in the abode of the wicked-minded.",
+      "goldTe": "కోరికలే స్వభావంగా కలిగిన వ్యక్తిలో ఆ స్వభావాన్ని పూర్తిగా తొలగించడం సాధ్యం కాదు. ఎందుకంటే చెడు స్వభావం కలిగిన వారి దగ్గర మంచితనం ఎక్కువకాలం నిలవదు."
+    },
+    {
+      "coordinate": "3.50.21",
+      "kandaName": "Aranya Kanda",
+      "split": "test",
+      "sourceSanskrit": "वृद्धो अहम् त्वम् युवा धन्वी स रथः कवची शरी ।न च अपि आदाय कुशली वैदेहीम् न गमिष्यसि ॥३-५०-२१॥",
+      "goldEn": "I am aged, while you are young, armed with a bow, a chariot, armor, and arrows. Yet you shall not carry Vaidehi away unmolested while I live!",
+      "goldTe": "నేను వృద్ధుడను, నీవు రథము, కవచము, బాణములు ధరించిన యువకుడవు; అయినప్పటికీ నేనుండగా నీవు సీతను క్షేమముగా తీసుకొనిపోలేవు."
+    },
+    {
+      "coordinate": "3.74.1",
+      "kandaName": "Aranya Kanda",
+      "split": "train",
+      "sourceSanskrit": "तौ कबन्धेन तम् मार्गम् पम्पाया दर्शितम् वने ।आतस्थतुः दिशम् गृह्य प्रतीचीम् नृ वर आत्मजौ ॥३-७४-१॥",
+      "goldEn": "Taking the western direction, those two princes followed the forest path to Pampa that had been pointed out by Kabandha.",
+      "goldTe": "నరశ్రేష్ఠుని పుత్రులైన ఆ ఇద్దరు (రామలక్ష్మణులు), కబంధునిచే అడవిలో చూపబడిన పంపామార్గమును అనుసరించి పడమటి దిక్కుగా సాగిరి."
+    },
+    {
+      "coordinate": "4.1.1",
+      "kandaName": "Kishkindha Kanda",
+      "split": "train",
+      "sourceSanskrit": "स ताम् पुष्करिणीम् गत्वा पद्म उत्पल झषाकुलाम् ।रामः सौमित्रि सहितो विललाप अकुलेन्द्रियः ॥४-१-१॥",
+      "goldEn": "Arriving at that lake filled with lotuses, water-lilies, and fish, Rama, with senses agitated by intense grief, lamented in the company of Lakshmana.",
+      "goldTe": "తామరలు, కలువలు, చేపలతో నిండిన ఆ పంపా సరోవరమును చేరుకొని, శ్రీరాముడు ఇంద్రియములు కలతచెందగా లక్ష్మణునితో కలిసి విలపించెను."
+    },
+    {
+      "coordinate": "4.1.121",
+      "kandaName": "Kishkindha Kanda",
+      "split": "validation",
+      "sourceSanskrit": "उत्साहो बलवान् आर्य नास्ति उत्साहात् परम् बलम् ।सः उत्साहस्य हि लोकेषु न किंचित् अपि दुर्लभम् ॥४-१-१२१॥",
+      "goldEn": null,
+      "goldTe": "ఓ ఆర్య! ఉత్సాహమే గొప్ప బలము; ఉత్సాహమునకు మించిన శక్తి మరొకటి లేదు. ఉత్సాహముతో ప్రయత్నించే మానవునికి సమస్త లోకములందు లభించనిది ఏదీ లేదు."
+    },
+    {
+      "coordinate": "4.3.28",
+      "kandaName": "Kishkindha Kanda",
+      "split": "train",
+      "sourceSanskrit": "न अन् ऋग्वेद विनीतस्य न अ\\-\\-यजुर्वेद धारिणः ।न अ\\-\\-साम वेद विदुषः शक्यम् एवम् विभाषितुम् ॥४-३-२८॥",
+      "goldEn": null,
+      "goldTe": "శ్రీరాముడు లక్ష్మణునితో పలికెను: 'నిశ్చయముగా ఈ వానరుడు సమస్త వ్యాకరణమును క్షుణ్ణముగా అభ్యసించియున్నాడు; ఇంతసేపు విస్తారముగా మాట్లాడినను ఒక్క అపశబ్దమైనను ఇతని నోటినుండి రాలేదు!'"
+    },
+    {
+      "coordinate": "4.5.1",
+      "kandaName": "Kishkindha Kanda",
+      "split": "validation",
+      "sourceSanskrit": "ऋश्यमूकात् तु हनुमान् गत्वा तम् मलयम् गिरिम् ।आचचक्षे तदा वीरौ कपि राजाय राघवौ ॥४-५-१॥",
+      "goldEn": "Hanuman, returning from Rishyamuka to the Malaya mountain, presented both heroic sons of Raghu — Rama and Lakshmana — to the monkey king Sugriva.",
+      "goldTe": "హనుమంతుడు ఋష్యమూకం నుండి మలయ పర్వతమునకు వెళ్ళి, వానరరాజు సుగ్రీవునకు ఆ ఇరువురు రఘువంశ వీరులు — రాముడు మరియు లక్ష్మణుని — పరిచయం చేసెను."
+    },
+    {
+      "coordinate": "4.5.17",
+      "kandaName": "Kishkindha Kanda",
+      "split": "train",
+      "sourceSanskrit": "अन्योन्यम् अभिवीक्षन्तौ न तृप्तिम् अभिजग्मतुः ।त्वम् वयस्योऽसि हृद्यः मे हि एकम् दुःखम् सुखम् च नौ ॥४-५-१७॥",
+      "goldEn": "Gazing at each other, they were never satiated; (one said to the other:) 'You are my dear friend; our sorrow and joy are one.'",
+      "goldTe": "ఒకరినొకరు చూచుకుంటూ వారికి తృప్తి కలుగలేదు; 'నీవు నా హృదయమునకు ప్రియమైన మిత్రుడవు, మన ఇరువురి సుఖదుఃఖములు ఒకటే' అనిరి."
+    },
+    {
+      "coordinate": "4.5.18",
+      "kandaName": "Kishkindha Kanda",
+      "split": "train",
+      "sourceSanskrit": "सुग्रीवो राघवम् वाक्यम् इति उवाच प्रहृष्टवत् ।ततः सुपर्ण बहुलाम् भंक्त्वा शाखाम् सुपुष्पिताम् ॥४-५-१८॥",
+      "goldEn": null,
+      "goldTe": "అప్పుడు సుగ్రీవుడు ప్రహృష్టచిత్తుడై శ్రీరామునితో మాటలాడి, ఆకులూ పూలూ నిండిన ఒక కొమ్మను త్రుంచి ఆసనముగా వేసెను."
+    },
+    {
+      "coordinate": "4.14.1",
+      "kandaName": "Kishkindha Kanda",
+      "split": "validation",
+      "sourceSanskrit": "सर्वे ते त्वरितम् गत्वा किष्किन्धाम् वालिनः पालिताम् ।वृक्षैर् आत्मानम् आवृत्य व्यतिष्ठन् गहने वने ॥४-१४-१॥",
+      "goldEn": "Going swiftly to Kishkindha, ruled and protected by Vali, all of them concealed themselves behind trees in the dense forest and stood there.",
+      "goldTe": "వారందరూ వేగముగా వాలిచే పాలింపబడుతున్న కిష్కింధకు వెళ్ళి, దట్టమైన అడవిలో చెట్ల చాటున దాగి నిలబడిరి."
+    },
+    {
+      "coordinate": "4.18.1",
+      "kandaName": "Kishkindha Kanda",
+      "split": "validation",
+      "sourceSanskrit": "इत्युक्तः प्रश्रितं वाक्यं धर्मार्थसहितं हितम् ।परुषं वालिना रामो निहतेन विचेतसा ॥४-१८-१॥",
+      "goldEn": null,
+      "goldTe": "వాలి పలికిన ఆ కఠిన వాక్యములను విని, శ్రీరాముడు ఏమాత్రం కలతచెందక ధర్మము, యుక్తితో కూడిన హితవాక్యములతో బదులిచ్చెను."
+    },
+    {
+      "coordinate": "4.18.18",
+      "kandaName": "Kishkindha Kanda",
+      "split": "train",
+      "sourceSanskrit": "तत् एतत् कारणम् पश्य यत् अर्थम् त्वम् मया हतः ।भ्रातुर् वर्तसि भार्यायाम् त्यक्त्वा धर्मम् सनातनम् ॥४-१८-१८॥",
+      "goldEn": "Understand this as the reason why you have been slain by me: you lived with your living brother's wife, abandoning the eternal law of righteousness.",
+      "goldTe": "నేను నిన్ను వధించిన కారణమిది అని తెలుసుకో: నీవు జీవించి ఉన్న నీ తమ్ముని భార్యతో కాపురం చేసి, సనాతన ధర్మమును విడిచిపెట్టావు."
+    },
+    {
+      "coordinate": "4.30.1",
+      "kandaName": "Kishkindha Kanda",
+      "split": "train",
+      "sourceSanskrit": "गुहाम् प्रविष्टे सुग्रीवे विमुक्ते गगने घनैः ।वर्ष रात्रे स्थितो रामः काम शोक अभिपीडितः ॥४-३०-१॥",
+      "goldEn": null,
+      "goldTe": "అప్పుడు శ్రీరాముడు మేఘములు తొలగిపోయి, నిర్మలమై శరచ్చంద్రుని కాంతులతో ప్రకాశిస్తున్న శరత్కాల ఆకాశమును చూసెను."
+    },
+    {
+      "coordinate": "4.34.1",
+      "kandaName": "Kishkindha Kanda",
+      "split": "validation",
+      "sourceSanskrit": "तम् अप्रतिहतम् क्रुद्धम् प्रविष्टम् पुरुषर्षभम् ।सुग्रीवो लक्ष्मणम् दृष्ट्वा बभूव व्यथित इन्द्रियः ॥४-३४-१॥",
+      "goldEn": "Seeing that foremost of men (Lakshmana) stride in with his advance unchecked and his wrath unquelled, Sugriva was seized with anguish and his senses reeled in distress.",
+      "goldTe": "ఎవరూ అడ్డుకోలేక, కోపం చల్లారకుండా లోపలికి వస్తున్న ఆ పురుషశ్రేష్ఠుడు (లక్ష్మణుడు)ని చూసి, సుగ్రీవుడు ఇంద్రియాలన్నీ వేదనతో నిండాయి, మనస్సు కలవరపాటుకు గురయ్యింది."
+    },
+    {
+      "coordinate": "4.56.1",
+      "kandaName": "Kishkindha Kanda",
+      "split": "test",
+      "sourceSanskrit": "उपविष्टाः तु ते सर्वे यस्मिन् प्रायम् गिरि स्थले ।हरयो गृध्र राजः च तम् देशम् उपचक्रमे ॥४-५६-१॥",
+      "goldEn": "All those monkeys were seated in that mountain fastness where they had resolved to fast unto death, and the king of vultures (Sampati) approached that place.",
+      "goldTe": "ఆ పర్వత ప్రాంతమున మరణపణంతో నిరాహారదీక్ష చేపట్టిన వానరులందరూ కూర్చుండగా, గృధ్రరాజు సంపాతి ఆ ప్రదేశమునకు చేరుకొనెను."
+    },
+    {
+      "coordinate": "4.66.1",
+      "kandaName": "Kishkindha Kanda",
+      "split": "train",
+      "sourceSanskrit": "अनेक शत साहस्रीम् विषण्णाम् हरि वाहिनीम् ।जांबवान् समुदीक्ष्य एवम् हनुमंतम् अथ अब्रवीत् ॥४-६६-१॥",
+      "goldEn": null,
+      "goldTe": "అనేక లక్షల వానరులు నిరాశలో కూలబడి ఉండగా, జాంబవంతుడు ఆ పరిస్థితిని గమనించి, హనుమంతుని అతని అంతర్గత శక్తిని జాగృతం చేయుటకై ఇట్లు పలికెను."
+    },
+    {
+      "coordinate": "4.66.7",
+      "kandaName": "Kishkindha Kanda",
+      "split": "test",
+      "sourceSanskrit": "बलम् बुद्धिः च तेजः च सत्त्वम् च हरि सत्तम ।विशिष्टम् सर्व भूतेषु किम् आत्मानम् न सज्जसे ॥४-६६-७॥",
+      "goldEn": "O foremost of monkeys, in strength, intelligence, radiance, and courage you surpass all living beings; why do you not realize your own potential?",
+      "goldTe": null
+    },
+    {
+      "coordinate": "5.1.1",
+      "kandaName": "Sundara Kanda",
+      "split": "train",
+      "sourceSanskrit": "ततो रावणनीतायाः सीतायाः शत्रुकर्शनः ।इयेष पदमन्वेष्टुं चारणाचरिते पथि ॥५-१-१॥",
+      "goldEn": "Then Hanuman, the tormentor of foes, resolved to trace the footsteps of Sita who had been carried away by Ravana, and set forth along the sky-path that divine wanderers traverse.",
+      "goldTe": "అప్పుడు శత్రువులకు పీడకుడైన హనుమంతుడు, రావణుడు తీసుకెళ్ళిన సీతమ్మ జాడలను అన్వేషించాలని నిశ్చయించుకొని, దివ్యచారణులు ఆకాశమార్గమున సంచరించు పంథాలో ముందుకు సాగెను."
+    },
+    {
+      "coordinate": "5.11.1",
+      "kandaName": "Sundara Kanda",
+      "split": "validation",
+      "sourceSanskrit": "अवधूय च ताम् बुद्धिम् बभूव अवस्थितः तदा ।जगाम च अपराम् चिन्ताम् सीताम् प्रति महा कपिः ॥५-११-१॥",
+      "goldEn": "Shaking off that despondent thought, the great monkey became resolute and steadfast, directing his mind to fresh plans for finding Sita.",
+      "goldTe": "ఆ నిరాశా ఆలోచనను పక్కకు నెట్టి, మహాకపి హనుమంతుడు నిశ్చయముతో స్థిరపడి, సీతమ్మను వెతకుటకై కొత్త ఆలోచనలవైపు మనస్సు నిలిపెను."
+    },
+    {
+      "coordinate": "5.11.41",
+      "kandaName": "Sundara Kanda",
+      "split": "train",
+      "sourceSanskrit": "न तु मे मनसः किम्चिद् वैकृत्यम् उपपद्यते ।मनो हि हेतुः सर्वेषाम् इन्द्रियाणाम् प्रवर्तते ॥५-११-४१॥",
+      "goldEn": "Not the slightest perversion has arisen in my mind. For the mind alone is the cause in the functioning of all the senses.",
+      "goldTe": "నా మనస్సులో ఏమాత్రము వికారము కలుగలేదు; ఇంద్రియములన్నింటి ప్రవర్తనకు మనస్సే మూలకారణము."
+    },
+    {
+      "coordinate": "5.13.1",
+      "kandaName": "Sundara Kanda",
+      "split": "test",
+      "sourceSanskrit": "विमानात् तु सुसम्क्रम्य प्राकारम् हरि यूथपः ।हनूमान् वेगवान् आसीद् यथा विद्युद् घन अन्तरे ॥५-१३-१॥",
+      "goldEn": null,
+      "goldTe": "హనుమంతుడు, వానరసేన నాయకుడు, విమానము నుండి ప్రాకారమునకు మేఘముల మధ్య మెరుపువలె వేగముగా దిగి, తన అన్వేషణను విడువకుండా ముందుకు సాగెను."
+    },
+    {
+      "coordinate": "5.13.58",
+      "kandaName": "Sundara Kanda",
+      "split": "train",
+      "sourceSanskrit": "सम्प्रदास्यामि रामाया यथा सिद्धिम् तपस्विने ।स मुहूर्तम् इव ध्यात्वा चिन्ता विग्रथित इन्द्रियः ॥५-१३-५८॥",
+      "goldEn": "I shall deliver news of success to the ascetic Rama — reflecting thus for a moment, with his senses bound by anxious thought (Hanuman stood).",
+      "goldTe": "తపస్వియైన శ్రీరామునికి ఈ కార్యసిద్ధిని నివేదింతును అనుచు, చింతచేత ఇంద్రియములు బంధింపబడినవాడై హనుమంతుడు ఒక క్షణకాలము ధ్యానించెను."
+    },
+    {
+      "coordinate": "5.15.40",
+      "kandaName": "Sundara Kanda",
+      "split": "train",
+      "sourceSanskrit": "ताम् समीक्ष्य विशाल अक्षीम् राज पुत्रीम् अनिन्दिताम् ।तर्कयाम् आस सीता इति कारणैः उपपादयन् ॥५-१५-४०॥",
+      "goldEn": null,
+      "goldTe": "విశాలమైన నేత్రములు గల, దోషరహితురాలైన ఆ రాజకుమారిని చూసి, హనుమంతుడు సమస్త లక్షణములను పరిశీలించి ఆమె నిశ్చయముగా సీతాదేవియే అని నిర్ధారించుకొనెను."
+    },
+    {
+      "coordinate": "5.21.1",
+      "kandaName": "Sundara Kanda",
+      "split": "train",
+      "sourceSanskrit": "इत्युक्त्वा मैथिलीं राजा रावणः शत्रुरावणः ।सन्दिश्य च ततः सर्वा राक्षसीर्निर्जगाम ह ।। ५.२१.१।।।।",
+      "goldEn": "Having thus threatened Maithili (Sita), King Ravana issued instructions to all the demonesses standing guard and then departed from the Ashoka grove.",
+      "goldTe": "ఈ విధముగా మైథిలి (సీత)కి బెదిరించిన తర్వాత, రాక్షసరాజు రావణుడు అన్ని రాక్షస స్త్రీలకు ఆజ్ఞలు ఇచ్చి అక్కడ నుండి నిష్క్రమించెను."
+    },
+    {
+      "coordinate": "5.52.13",
+      "kandaName": "Sundara Kanda",
+      "split": "test",
+      "sourceSanskrit": "प्रसीद लङ्केश्वर राक्षसेन्द्र धर्मार्थयुक्तं वचनं शृणुष्व ।दूता न वध्याः समयेषु राजन् सर्वेषु सर्वत्र वदन्ति सन्तः ।। ५.५२.१३।।।।",
+      "goldEn": null,
+      "goldTe": "ఓ లంకాధీశ్వరా! ప్రసన్నుడవై ధర్మయుక్తమైన మాటలను వినుము; వివేకవంతులైన రాజులందు దౌత్యకార్యమున వచ్చిన దూతను చంపుట ఎక్కడా ధర్మముగా పరిగణింపబడలేదు."
+    },
+    {
+      "coordinate": "5.55.1",
+      "kandaName": "Sundara Kanda",
+      "split": "train",
+      "sourceSanskrit": "लङ्कां समस्तां सन्दीप्य लाङ्गूलाग्निं महाबलः ।निर्वापयामास तदा समुद्रे हरिसत्तमः ।। 5.55.1 ।।।।",
+      "goldEn": "Having set all of Lanka ablaze with the fire of his tail, the mighty and foremost of monkeys (Hanuman) then extinguished his tail-fire in the ocean.",
+      "goldTe": "తన తోక నిప్పుతో సమస్త లంకను దహించిన తర్వాత, మహాబలవంతుడైన వానరశ్రేష్ఠుడు హనుమంతుడు ఆ తోక నిప్పును సముద్రంలో చల్లార్చుకొనెను."
+    },
+    {
+      "coordinate": "6.17.1",
+      "kandaName": "Yuddha Kanda",
+      "split": "train",
+      "sourceSanskrit": "इति उक्त्वा परुषम् वाक्यम् रावणम् रावण अनुजः ।आजगाम मुहूर्तेन यत्र रामः सलक्ष्मणः ॥६-१७-१॥।।",
+      "goldEn": "Having spoken those bold and truthful words to Ravana, his younger brother Vibhishana departed and in a moment arrived where Rama stood with Lakshmana.",
+      "goldTe": "ఆ విధముగా రావణునితో స్పష్టమైన వాక్యాలు పలికిన తర్వాత, తమ్ముడు విభీషణుడు అక్కడి నుండి వెళ్ళి, క్షణకాలంలో రాముడు లక్ష్మణునితో ఉన్న చోటికి చేరుకొనెను."
+    },
+    {
+      "coordinate": "6.18.3",
+      "kandaName": "Yuddha Kanda",
+      "split": "test",
+      "sourceSanskrit": "पादयोः शरण अन्वेषी चतुर्भिः सह राक्षसैः ।अब्रवीच् च तदा रामम् वाक्यम् तत्र विभीषणः ॥६-१९-३॥।।",
+      "goldEn": "Seeking refuge at his feet along with four rakshasas, Vibhishana then spoke these words to Rama.",
+      "goldTe": "నలుగురు రాక్షసులతో కలిసి శ్రీరాముని పాదముల వద్ద శరణు కోరుతూ, విభీషణుడు అప్పుడు రామునితో ఈ మాటలను పలికెను."
+    },
+    {
+      "coordinate": "6.22.45",
+      "kandaName": "Yuddha Kanda",
+      "split": "train",
+      "sourceSanskrit": "एष सेतुम् महाउत्साहः करोतु मयि वानरः ।तम् अहम् धारयिष्यामि तथा हि एष यथा पिता ॥६-२२-४५॥।।",
+      "goldEn": "Let this energetic Vanara (Nala) construct the bridge over me; I shall bear and support it, for he is skilled like his father (Vishwakarma).",
+      "goldTe": "మహా ఉత్సాహవంతుడైన ఈ నలుడను వానరుడు నాపై సేతువును నిర్మించుగాక; ఇతడు తన తండ్రి (విశ్వకర్మ) వలె సమర్థుడు గనుక నేను ఆ సేతువును ధరింతును."
+    },
+    {
+      "coordinate": "6.74.32",
+      "kandaName": "Yuddha Kanda",
+      "split": "train",
+      "sourceSanskrit": "तस्य वानरशार्दूल चतस्रो मूर्ध्निसम्भवाः।द्रक्ष्यस्योषधयो दीप्ता दीपयन्त्यो दिशो दश ।। ६.७४.३२ ।।",
+      "goldEn": null,
+      "goldTe": "ఓ వానరశ్రేష్ఠుడా! ఆ మహా ద్రోణ పర్వత శిఖరముపై కాంతివంతముగా ప్రకాశించే నాలుగు దివ్యమైన సంజీవని మూలికలు ఉన్నవి."
+    },
+    {
+      "coordinate": "6.107.1",
+      "kandaName": "Yuddha Kanda",
+      "split": "train",
+      "sourceSanskrit": "।। आदित्यहृदयप्रारम्भः ।।ततो युद्धपरिश्रन्तं समरे चिन्तया स्थितम् ।रावणं चाग्रतो दृष्ट्वा युद्धाय समुपस्थितम् ।। ६.१०७.१ ।।",
+      "goldEn": "Then, exhausted in battle and standing in deep thought on the field, Rama beheld Ravana standing before him, ready for combat.",
+      "goldTe": "అప్పుడు యుద్ధమున అలసి, రణరంగమున చింతతో నిలబడి ఉన్న శ్రీరాముడు ఎదురుగా యుద్ధమునకు సిద్ధమై నిలచిన రావణుని చూచెను."
+    },
+    {
+      "coordinate": "6.112.26",
+      "kandaName": "Yuddha Kanda",
+      "split": "train",
+      "sourceSanskrit": "मरणान्तानि वैराणि निर्वृत्तं नः प्रयोजनम् ।क्रियतामस्य संस्कारो ममाप्येष यथा तव ।। ६.११२.२६ ।।",
+      "goldEn": "Enmities end with death; our purpose has been fulfilled. Let his funeral rites be performed; he is as much mine as yours.",
+      "goldTe": null
+    },
+    {
+      "coordinate": "7.16.26",
+      "kandaName": "Uttara Kanda",
+      "split": "train",
+      "sourceSanskrit": "चालनात्पर्वतस्यैव गणा देवस्य कम्पिताः ।चचाल पार्वती चापि तदा ऽ ऽश्लिष्टा महेश्वरम् ।। ७.१६.२६ ॥",
+      "goldEn": null,
+      "goldTe": "రావణుడు కైలాసమును కదిలించగా శివగణములు భయముతో వణకెను, పార్వతీదేవి పరమశివుని కౌగిలించుకొని ఆశ్చర్యచకితురాలయ్యెను."
+    },
+    {
+      "coordinate": "7.36.47",
+      "kandaName": "Uttara Kanda",
+      "split": "train",
+      "sourceSanskrit": "ससूत्रवृत्त्यर्थपदं महार्थं ससङ्ग्रहं साद्ध्यति वै कपीन्द्रः ।नह्यस्य कश्चित्सदृशो ऽस्ति शास्त्रे वैशारदे च्छन्दगतौ तथैव ।। ७.३६.४७ ॥",
+      "goldEn": null,
+      "goldTe": "ఈ వానరశ్రేష్ఠుడు సూత్రములు, వృత్తులు, పదములు మరియు సమగ్ర అర్థములతో కూడిన శాస్త్రములను అభ్యసించెను. సమస్త శాస్త్రములలో, పాండిత్యములో, ఛందస్సులో ఇతనికి సాటియైనవాడు ఎవ్వరూ లేరు."
+    },
+    {
+      "coordinate": "7.49.1",
+      "kandaName": "Uttara Kanda",
+      "split": "train",
+      "sourceSanskrit": "सीतां तु रुदतीं दृष्ट्वा ते तत्र मुनिदारकाः ।प्राद्रवन्यत्र भगवानास्ते वाल्मीकिरुग्रधीः ।। ७.४९.१ ॥",
+      "goldEn": null,
+      "goldTe": "ఏడుస్తున్న సీతాదేవిని చూసి, అక్కడున్న మునికుమారులు పూజ్యుడైన వాల్మీకి మహర్షి ఉన్న చోటికి వేగముగా పరుగెత్తిరి."
+    },
+    {
+      "coordinate": "7.49.10",
+      "kandaName": "Uttara Kanda",
+      "split": "train",
+      "sourceSanskrit": "तां सीतां शोकभारार्तां वाल्मीकिर्मुनिपुङ्गवः ।उवाच मधुरां वाणीं ह्लादयन्निव तेजसा ।। ७.४९.१० ॥",
+      "goldEn": null,
+      "goldTe": "దుఃఖభారముతో విలపిస్తున్న సీతాదేవిని చూచి, మునిశ్రేష్ఠుడైన వాల్మీకి ఆమెను ఓదారుస్తూ మధురమైన, ఆప్యాయతతో కూడిన మాటలను పలికెను."
+    },
+    {
+      "coordinate": "7.53.1",
+      "kandaName": "Uttara Kanda",
+      "split": "test",
+      "sourceSanskrit": "लक्ष्मणस्य तु तद्वाक्यं निशम्य परमाद्भुतम् ।सुप्रीतश्चाभवद्रामो वाक्यमेतदुवाच ह ।। ७.५३.१ ॥",
+      "goldEn": "Hearing Lakshmana's extraordinarily wonderful words, Rama became greatly pleased and spoke these words in reply.",
+      "goldTe": "లక్ష్మణుని అద్భుతమైన మాటలు విన్న శ్రీరాముడు అత్యంత సంతుష్టుడై ఈ వాక్యములు పలికెను."
+    },
+    {
+      "coordinate": "7.68.1",
+      "kandaName": "Uttara Kanda",
+      "split": "test",
+      "sourceSanskrit": "कथां कथयतां तेषां जयं चाकाङ्क्षतां शुभम् ।व्यतीता रजनी शीघ्रं शत्रुघ्नस्य महात्मनः ।। ७.६८.१ ॥",
+      "goldEn": null,
+      "goldTe": "శుభకరమైన విజయమును కాంక్షిస్తూ సంభాషిస్తుండగా, మహాత్ముడైన శత్రుఘ్నునికి ఆ రాత్రి శుభప్రదముగా గడచెను."
+    },
+    {
+      "coordinate": "7.111.11",
+      "kandaName": "Uttara Kanda",
+      "split": "train",
+      "sourceSanskrit": "अश्वमेधसहस्रस्य वाजपेयायुतस्य च ।लभते श्रावणादेव सर्गस्यैकस्य मानवः ।। ७.१११.११ ॥",
+      "goldEn": null,
+      "goldTe": "పవిత్రమైన మనస్సుతో రామాయణమును శ్రవణము చేయు మానవుడు వేలాది అశ్వమేధ మరియు వాజపేయ యాగములను చేసినంతటి పరమ పుణ్యమును పొందును."
+    }
+  ]
+}

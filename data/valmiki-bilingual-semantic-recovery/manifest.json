@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "generatorVersion": "recovery-mission-v1",
+  "generatedAt": "2026-12-17T07:34:26.782Z",
+  "elapsedMs": 6941,
+  "totalShlokas": 22681,
+  "unrecoverableCount": 0,
+  "englishCounts": {
+    "COMPLETE_VERIFIED": 54,
+    "COMPLETE_HIGH_CONFIDENCE": 8,
+    "COMPLETE_REVIEW_REQUIRED": 176,
+    "THEMATIC": 6429,
+    "PARTIAL": 10803,
+    "LEXICAL_FRAGMENT": 3164,
+    "INSUFFICIENT_EVIDENCE": 2047
+  },
+  "teluguCounts": {
+    "COMPLETE_VERIFIED": 73,
+    "COMPLETE_HIGH_CONFIDENCE": 7,
+    "COMPLETE_REVIEW_REQUIRED": 137,
+    "THEMATIC": 4923,
+    "PARTIAL": 12759,
+    "LEXICAL_FRAGMENT": 2777,
+    "INSUFFICIENT_EVIDENCE": 2005
+  },
+  "englishMeaningfulCount": 20634,
+  "teluguMeaningfulCount": 20676
+}

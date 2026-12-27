@@ -1,0 +1,1455 @@
+{
+  "schemaVersion": 1,
+  "humanVerified": false,
+  "sentenceOrder": "SOV (Subject -> Modifiers+Object -> Indirect/Location -> Finite Verb/Predicate)",
+  "vibhaktiToTeluguCaseMarkers": {
+    "1": "ప్రథమా విభక్తి (కర్త — Nominative: -డు / -లు / bare stem)",
+    "2": "ద్వితీయా విభక్తి (కర్మ — Accusative: -ని / -ను)",
+    "3": "తృతీయా విభక్తి (కరణ/కర్త — Instrumental: -చేత / -తో)",
+    "4": "చతుర్థీ విభక్తి (సంప్రదాన — Dative: -కు / -కొరకు)",
+    "5": "పంచమీ విభక్తి (అపాదాన — Ablative: -నుండి / -కంటె)",
+    "6": "షష్ఠీ విభక్తి (సంబంధ — Genitive: -యొక్క)",
+    "7": "సప్తమీ విభక్తి (అధికరణ — Locative: -లో / -యందు)",
+    "8": "సంబోధన (Vocative: ఓ ...!)"
+  },
+  "negationRules": {
+    "sanskritMarkers": [
+      "न",
+      "मा",
+      "नहि",
+      "नो",
+      "नैव",
+      "नास्ति"
+    ],
+    "teluguRealization": "లేదు / కాదు / వద్దు (placed at clause-final predicate)"
+  },
+  "modifierPlacement": "Adjectival and participial modifiers precede the modified noun in Telugu.",
+  "groundedLexiconCount": 285,
+  "groundedLexicon": {
+    "स": {
+      "te": "అతడు",
+      "pos": "pronoun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "ते": {
+      "te": "వారు",
+      "pos": "pronoun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "इव": {
+      "te": "వలె",
+      "pos": "particle",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "मे": {
+      "te": "నాకు, నా యొక్క",
+      "pos": "pronoun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "ततः": {
+      "te": "అటుపిమ్మట",
+      "pos": "particle",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "यथा": {
+      "te": "ఏ విధముగా",
+      "pos": "particle",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "तस्य": {
+      "te": "అతని యొక్క",
+      "pos": "pronoun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "मम": {
+      "te": "నా యొక్క",
+      "pos": "pronoun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "तदा": {
+      "te": "అప్పుడు",
+      "pos": "particle",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "तथा": {
+      "te": "ఆ విధముగా",
+      "pos": "particle",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "दृष्ट्वा": {
+      "te": "చూసి",
+      "pos": "verb",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "श्रुत्वा": {
+      "te": "విని",
+      "pos": "verb",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "तत्र": {
+      "te": "అక్కడ",
+      "pos": "particle",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "ततो": {
+      "te": "అటుపిమ్మట",
+      "pos": "particle",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "तम्": {
+      "te": "అతనిని",
+      "pos": "pronoun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "मया": {
+      "te": "నా చేత",
+      "pos": "pronoun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "तत्": {
+      "te": "అది",
+      "pos": "pronoun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "सर्वे": {
+      "te": "అందరూ",
+      "pos": "pronoun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "अहम्": {
+      "te": "నేను",
+      "pos": "pronoun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "सा": {
+      "te": "ఆమె",
+      "pos": "pronoun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "त्वम्": {
+      "te": "నీవు",
+      "pos": "pronoun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "एवम्": {
+      "te": "ఈ విధముగా",
+      "pos": "particle",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "तव": {
+      "te": "నీ యొక్క",
+      "pos": "pronoun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "इदम्": {
+      "te": "ఇది",
+      "pos": "pronoun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "अब्रवीत्": {
+      "te": "చెప్పెను",
+      "pos": "verb",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "त्वया": {
+      "te": "నీ చేత",
+      "pos": "pronoun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "तं": {
+      "te": "అతనిని",
+      "pos": "pronoun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "माम्": {
+      "te": "నన్ను",
+      "pos": "pronoun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "अथ": {
+      "te": "అటుపిమ్మట",
+      "pos": "particle",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "तेन": {
+      "te": "అతని చేత",
+      "pos": "pronoun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "नाम": {
+      "te": "పేరుగల",
+      "pos": "particle",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "यदि": {
+      "te": "ఒకవేళ",
+      "pos": "particle",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "उवाच": {
+      "te": "పలికెను",
+      "pos": "verb",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "वै": {
+      "te": "నిశ్చయముగా",
+      "pos": "particle",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "ताम्": {
+      "te": "ఆమెను",
+      "pos": "pronoun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "वाक्यम्": {
+      "te": "మాటలు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "ह": {
+      "te": "నిశ్చయముగా",
+      "pos": "particle",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "पुनः": {
+      "te": "మరల",
+      "pos": "particle",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "कृत्वा": {
+      "te": "చేసి",
+      "pos": "verb",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "वचनम्": {
+      "te": "మాట",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "अद्य": {
+      "te": "ఈ రోజు",
+      "pos": "particle",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "ददर्श": {
+      "te": "చూసెను",
+      "pos": "verb",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "तौ": {
+      "te": "వారిద్దరు",
+      "pos": "pronoun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "किम्": {
+      "te": "ఏమిటి",
+      "pos": "pronoun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "वचः": {
+      "te": "మాట",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "एष": {
+      "te": "ఇతడు",
+      "pos": "pronoun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "इह": {
+      "te": "ఇక్కడ",
+      "pos": "particle",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "अयम्": {
+      "te": "ఇతడు",
+      "pos": "pronoun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "सो": {
+      "te": "అతడు",
+      "pos": "pronoun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "त्वं": {
+      "te": "నీవు",
+      "pos": "pronoun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "त्वाम्": {
+      "te": "నిన్ను",
+      "pos": "pronoun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "रणे": {
+      "te": "యుద్ధములో",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "भविष्यति": {
+      "te": "అవుతుంది",
+      "pos": "verb",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "मां": {
+      "te": "నన్ను",
+      "pos": "pronoun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "प्रति": {
+      "te": "వైపు",
+      "pos": "particle",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "रावणः": {
+      "te": "రావణుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "गत्वा": {
+      "te": "వెళ్లి",
+      "pos": "verb",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "रावणस्य": {
+      "te": "రావణుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "हनुमान्": {
+      "te": "హనుమంతుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "राक्षस": {
+      "te": "రాక్షసుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "अत्र": {
+      "te": "ఇక్కడ",
+      "pos": "particle",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "रावणो": {
+      "te": "రావణుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "वानर": {
+      "te": "వానరుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "रावणं": {
+      "te": "రావణుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "सुग्रीवः": {
+      "te": "సుగ్రీవుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "राक्षसः": {
+      "te": "రాక్షసుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "युद्धे": {
+      "te": "యుద్ధము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "सुग्रीवो": {
+      "te": "సుగ్రీవుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "भरतः": {
+      "te": "భరతుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "रावणम्": {
+      "te": "రావణుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "अस्ति": {
+      "te": "ఉన్నది",
+      "pos": "verb",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "कौसल्या": {
+      "te": "కౌసల్య",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "सुग्रीवम्": {
+      "te": "సుగ్రీవుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "रावण": {
+      "te": "రావణుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "विभीषणः": {
+      "te": "విభీషణుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "लङ्कां": {
+      "te": "లంక",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "सुग्रीव": {
+      "te": "సుగ్రీవుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "आसीत्": {
+      "te": "ఉండెను",
+      "pos": "verb",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "अग्नि": {
+      "te": "అగ్ని",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "नदीम्": {
+      "te": "నది",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "स्थितः": {
+      "te": "నిలిచియున్నాడు",
+      "pos": "verb",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "लङ्का": {
+      "te": "లంక",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "ऋषि": {
+      "te": "ఋషి",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "सूर्य": {
+      "te": "సూర్యుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "भरत": {
+      "te": "భరతుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "भरतं": {
+      "te": "భరతుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "भरतस्य": {
+      "te": "భరతుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "शर": {
+      "te": "బాణము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "भरतो": {
+      "te": "భరతుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "भरतम्": {
+      "te": "భరతుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "राक्षसम्": {
+      "te": "రాక్షసుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "पर्वत": {
+      "te": "పర్వతము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "चन्द्र": {
+      "te": "చంద్రుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "नदी": {
+      "te": "నది",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "सुग्रीवस्य": {
+      "te": "సుగ్రీవుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "पापम्": {
+      "te": "పాపము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "वचो": {
+      "te": "మాట",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "सुग्रीवेण": {
+      "te": "సుగ్రీవుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "पाप": {
+      "te": "పాపము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "दशरथो": {
+      "te": "దశరథుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "समुद्रस्य": {
+      "te": "సముద్రము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "भवति": {
+      "te": "ఉంటుంది, అవుతుంది",
+      "pos": "verb",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "दशरथः": {
+      "te": "దశరథుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "वृक्ष": {
+      "te": "చెట్టు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "दशरथस्य": {
+      "te": "దశరథుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "पर्वतम्": {
+      "te": "పర్వతము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "कौसल्याम्": {
+      "te": "కౌసల్య",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "गुरु": {
+      "te": "గురువు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "पर्वतः": {
+      "te": "పర్వతము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "युद्धं": {
+      "te": "యుద్ధము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "सुग्रीवं": {
+      "te": "సుగ్రీవుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "शत्रु": {
+      "te": "శత్రువు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "राक्षसं": {
+      "te": "రాక్షసుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "विभीषणम्": {
+      "te": "విభీషణుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "अयोध्याम्": {
+      "te": "అయోధ్య",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "अग्निम्": {
+      "te": "అగ్ని",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "बाण": {
+      "te": "బాణము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "शरम्": {
+      "te": "బాణము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "दशरथ": {
+      "te": "దశరథుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "वायु": {
+      "te": "వాయువు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "राक्षसो": {
+      "te": "రాక్షసుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "पुण्य": {
+      "te": "పుణ్యము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "पृथिवी": {
+      "te": "భూమి",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "राक्षसस्य": {
+      "te": "రాక్షసుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "समुद्रम्": {
+      "te": "సముద్రము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "वानरम्": {
+      "te": "వానరుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "स्थितो": {
+      "te": "నిలిచియున్నాడు",
+      "pos": "verb",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "गच्छति": {
+      "te": "వెళుతున్నాడు",
+      "pos": "verb",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "भरते": {
+      "te": "భరతుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "पृथिवीम्": {
+      "te": "భూమి",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "वायुः": {
+      "te": "వాయువు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "युद्धम्": {
+      "te": "యుద్ధము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "युद्ध": {
+      "te": "యుద్ధము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "युद्धाय": {
+      "te": "యుద్ధము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "पश्यति": {
+      "te": "చూస్తున్నాడు",
+      "pos": "verb",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "ऋषिः": {
+      "te": "ఋషి",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "अयोध्या": {
+      "te": "అయోధ్య",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "गुरुः": {
+      "te": "గురువు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "अयोध्यां": {
+      "te": "అయోధ్య",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "पृथिवीं": {
+      "te": "భూమి",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "लङ्काम्": {
+      "te": "లంక",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "समुद्र": {
+      "te": "సముద్రము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "पुण्यम्": {
+      "te": "పుణ్యము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "तत्त्वम्": {
+      "te": "అది నీవు",
+      "pos": "compound_noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "करोति": {
+      "te": "చేస్తున్నాడు",
+      "pos": "verb",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "शरेण": {
+      "te": "బాణము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "मित्र": {
+      "te": "మిత్రుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "पापं": {
+      "te": "పాపము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "पुनःपुनः": {
+      "te": "మరల మరల",
+      "pos": "compound_noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "ऋषिभिः": {
+      "te": "ఋషి",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "दशरथम्": {
+      "te": "దశరథుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "सुग्रीवे": {
+      "te": "సుగ్రీవుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "विभीषणवचः": {
+      "te": "విభీషణుడు మాట",
+      "pos": "compound_noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "विभीषण": {
+      "te": "విభీషణుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "वानरो": {
+      "te": "వానరుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "वानरं": {
+      "te": "వానరుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "सूर्यः": {
+      "te": "సూర్యుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "पर्वते": {
+      "te": "పర్వతము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "पर्वतस्य": {
+      "te": "పర్వతము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "पापे": {
+      "te": "పాపము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "पापस्य": {
+      "te": "పాపము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "मित्रम्": {
+      "te": "మిత్రుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "नदीः": {
+      "te": "నది",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "एषो": {
+      "te": "ఇతడు",
+      "pos": "pronoun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "सूर्यो": {
+      "te": "సూర్యుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "भरताय": {
+      "te": "భరతుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "किष्किन्धाम्": {
+      "te": "కిష్కింధ",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "विभीषणो": {
+      "te": "విభీషణుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "ऋषिम्": {
+      "te": "ఋషి",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "पुण्ये": {
+      "te": "పుణ్యము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "शरः": {
+      "te": "బాణము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "नदीं": {
+      "te": "నది",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "सूर्यम्": {
+      "te": "సూర్యుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "रावणे": {
+      "te": "రావణుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "विभीषणस्य": {
+      "te": "విభీషణుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "वानरेण": {
+      "te": "వానరుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "सुग्रीवाय": {
+      "te": "సుగ్రీవుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "अग्निः": {
+      "te": "అగ్ని",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "कीर्तिः": {
+      "te": "కీర్తి",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "सूर्ये": {
+      "te": "సూర్యుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "राक्षसे": {
+      "te": "రాక్షసుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "समुद्रे": {
+      "te": "సముద్రము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "शत्रुं": {
+      "te": "శత్రువు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "समुद्रः": {
+      "te": "సముద్రము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "शत्रुम्": {
+      "te": "శత్రువు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "शत्रुः": {
+      "te": "శత్రువు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "सूर्यस्य": {
+      "te": "సూర్యుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "रावणाय": {
+      "te": "రావణుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "अथो": {
+      "te": "అటుపిమ్మట",
+      "pos": "particle",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "प्रीतिः": {
+      "te": "ప్రేమ",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "वृक्षम्": {
+      "te": "చెట్టు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "समुद्रं": {
+      "te": "సముద్రము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "पुण्यः": {
+      "te": "పుణ్యము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "आनन्द": {
+      "te": "ఆనందము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "कौसल्यां": {
+      "te": "కౌసల్య",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "गुरुम्": {
+      "te": "గురువు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "किष्किन्धां": {
+      "te": "కిష్కింధ",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "तत्तस्य": {
+      "te": "అది అతని యొక్క",
+      "pos": "compound_noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "विभीषणं": {
+      "te": "విభీషణుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "दशरथं": {
+      "te": "దశరథుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "तत्तथा": {
+      "te": "అది ఆ విధముగా",
+      "pos": "compound_noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "चन्द्रेण": {
+      "te": "చంద్రుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "चन्द्रम्": {
+      "te": "చంద్రుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "पुण्यं": {
+      "te": "పుణ్యము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "पर्वतं": {
+      "te": "పర్వతము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "शरो": {
+      "te": "బాణము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "वृक्षं": {
+      "te": "చెట్టు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "शरं": {
+      "te": "బాణము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "दशरथे": {
+      "te": "దశరథుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "तत्तदा": {
+      "te": "అది అప్పుడు",
+      "pos": "compound_noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "तत्त्वया": {
+      "te": "అది నీ చేత",
+      "pos": "compound_noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "पापो": {
+      "te": "పాపము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "चन्द्रं": {
+      "te": "చంద్రుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "पापः": {
+      "te": "పాపము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "वृक्षेण": {
+      "te": "చెట్టు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "किष्किन्धा": {
+      "te": "కిష్కింధ",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "शत्रुभिः": {
+      "te": "శత్రువు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "वानरस्य": {
+      "te": "వానరుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "समुद्रेण": {
+      "te": "సముద్రము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "प्रतिमाम्": {
+      "te": "వైపు నన్ను",
+      "pos": "compound_noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "ममम्": {
+      "te": "నా యొక్క",
+      "pos": "pronoun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "तत्ते": {
+      "te": "అది వారు",
+      "pos": "compound_noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "सूर्येण": {
+      "te": "సూర్యుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "वृक्षः": {
+      "te": "చెట్టు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "वृक्षो": {
+      "te": "చెట్టు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "बाणम्": {
+      "te": "బాణము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "अग्निं": {
+      "te": "అగ్ని",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "बाणस्य": {
+      "te": "బాణము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "बाणः": {
+      "te": "బాణము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "वृक्षे": {
+      "te": "చెట్టు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "पर्वतो": {
+      "te": "పర్వతము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "चन्द्रे": {
+      "te": "చంద్రుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "बाणो": {
+      "te": "బాణము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "मित्रस्य": {
+      "te": "మిత్రుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "समुद्रो": {
+      "te": "సముద్రము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "हनुमान्नाम": {
+      "te": "హనుమంతుడు పేరుగల",
+      "pos": "compound_noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "मित्रो": {
+      "te": "మిత్రుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "अब्रवीत्तत्र": {
+      "te": "చెప్పెను అక్కడ",
+      "pos": "compound_noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "तत्त्वं": {
+      "te": "అది నీవు",
+      "pos": "compound_noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "राक्षसाय": {
+      "te": "రాక్షసుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "प्रतिमे": {
+      "te": "వైపు నాకు",
+      "pos": "compound_noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "ऋषिं": {
+      "te": "ఋషి",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "पुण्यो": {
+      "te": "పుణ్యము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "वानरे": {
+      "te": "వానరుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "युद्धस्य": {
+      "te": "యుద్ధము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "मित्रं": {
+      "te": "మిత్రుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "दशरथाय": {
+      "te": "దశరథుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "सूर्यं": {
+      "te": "సూర్యుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "गुरुं": {
+      "te": "గురువు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "मित्रः": {
+      "te": "మిత్రుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "राक्षसत्वम्": {
+      "te": "రాక్షసుడు నీవు",
+      "pos": "compound_noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "तस्यम्": {
+      "te": "అతని యొక్క",
+      "pos": "pronoun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "चन्द्रस्य": {
+      "te": "చంద్రుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "अत्रते": {
+      "te": "ఇక్కడ వారు",
+      "pos": "compound_noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "यदिः": {
+      "te": "ఒకవేళ",
+      "pos": "particle",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "सात्वम्": {
+      "te": "ఆమె నీవు",
+      "pos": "compound_noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "अद्यम्": {
+      "te": "ఈ రోజు",
+      "pos": "particle",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "बाणे": {
+      "te": "బాణము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "आनन्दम्": {
+      "te": "ఆనందము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "मित्रे": {
+      "te": "మిత్రుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "अग्निभिः": {
+      "te": "అగ్ని",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "मयायथा": {
+      "te": "నా చేత ఏ విధముగా",
+      "pos": "compound_noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "मेम्": {
+      "te": "నాకు, నా యొక్క",
+      "pos": "pronoun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "राक्षसताम्": {
+      "te": "రాక్షసుడు ఆమెను",
+      "pos": "compound_noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "वृक्षस्य": {
+      "te": "చెట్టు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "वाक्यम्तम्": {
+      "te": "మాటలు అతనిని",
+      "pos": "compound_noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "अस्तित्वम्": {
+      "te": "ఉన్నది నీవు",
+      "pos": "compound_noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "सूर्याय": {
+      "te": "సూర్యుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "चन्द्रो": {
+      "te": "చంద్రుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "चन्द्रः": {
+      "te": "చంద్రుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "प्रतिसूर्य": {
+      "te": "వైపు సూర్యుడు",
+      "pos": "compound_noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "सामया": {
+      "te": "ఆమె నా చేత",
+      "pos": "compound_noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "मित्रत्वं": {
+      "te": "మిత్రుడు నీవు",
+      "pos": "compound_noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "मयाः": {
+      "te": "నా చేత",
+      "pos": "pronoun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "अब्रवीत्तम्": {
+      "te": "చెప్పెను అతనిని",
+      "pos": "compound_noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "एषः": {
+      "te": "ఇతడు",
+      "pos": "pronoun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "ददर्शं": {
+      "te": "చూసెను",
+      "pos": "verb",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "बाणं": {
+      "te": "బాణము",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "विभीषणाय": {
+      "te": "విభీషణుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "विभीषणे": {
+      "te": "విభీషణుడు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "नदीभिः": {
+      "te": "నది",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "तथास्य": {
+      "te": "ఆ విధముగా",
+      "pos": "particle",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "वायुं": {
+      "te": "వాయువు",
+      "pos": "noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "तदास्य": {
+      "te": "అప్పుడు",
+      "pos": "particle",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    },
+    "वचःश्रुत्वा": {
+      "te": "మాట విని",
+      "pos": "compound_noun",
+      "provenance": "data/knowledge-base/sanskrit_lexicon.json"
+    }
+  }
+}

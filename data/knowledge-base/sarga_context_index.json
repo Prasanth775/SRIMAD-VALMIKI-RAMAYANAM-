@@ -1,0 +1,8909 @@
+{
+  "totalSargas": 636,
+  "sargas": {
+    "1.1": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 1,
+      "shlokaCount": 100,
+      "verifiedCount": 1,
+      "needsReviewCount": 0,
+      "pendingCount": 99,
+      "sampleCoordinates": [
+        "1.1.1",
+        "1.1.2",
+        "1.1.3"
+      ]
+    },
+    "1.2": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 2,
+      "shlokaCount": 43,
+      "verifiedCount": 1,
+      "needsReviewCount": 0,
+      "pendingCount": 42,
+      "sampleCoordinates": [
+        "1.2.1",
+        "1.2.2",
+        "1.2.3"
+      ]
+    },
+    "1.3": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 3,
+      "shlokaCount": 39,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 39,
+      "sampleCoordinates": [
+        "1.3.1",
+        "1.3.2",
+        "1.3.3"
+      ]
+    },
+    "1.4": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 4,
+      "shlokaCount": 36,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 36,
+      "sampleCoordinates": [
+        "1.4.1",
+        "1.4.2",
+        "1.4.3"
+      ]
+    },
+    "1.5": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 5,
+      "shlokaCount": 23,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 23,
+      "sampleCoordinates": [
+        "1.5.1",
+        "1.5.2",
+        "1.5.3"
+      ]
+    },
+    "1.6": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 6,
+      "shlokaCount": 28,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 28,
+      "sampleCoordinates": [
+        "1.6.1",
+        "1.6.2",
+        "1.6.3"
+      ]
+    },
+    "1.7": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 7,
+      "shlokaCount": 24,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 24,
+      "sampleCoordinates": [
+        "1.7.1",
+        "1.7.2",
+        "1.7.3"
+      ]
+    },
+    "1.8": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 8,
+      "shlokaCount": 24,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 24,
+      "sampleCoordinates": [
+        "1.8.1",
+        "1.8.2",
+        "1.8.3"
+      ]
+    },
+    "1.9": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 9,
+      "shlokaCount": 20,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 20,
+      "sampleCoordinates": [
+        "1.9.1",
+        "1.9.2",
+        "1.9.3"
+      ]
+    },
+    "1.10": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 10,
+      "shlokaCount": 33,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 33,
+      "sampleCoordinates": [
+        "1.10.1",
+        "1.10.2",
+        "1.10.3"
+      ]
+    },
+    "1.11": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 11,
+      "shlokaCount": 31,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 31,
+      "sampleCoordinates": [
+        "1.11.1",
+        "1.11.2",
+        "1.11.3"
+      ]
+    },
+    "1.12": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 12,
+      "shlokaCount": 22,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 22,
+      "sampleCoordinates": [
+        "1.12.1",
+        "1.12.2",
+        "1.12.3"
+      ]
+    },
+    "1.13": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 13,
+      "shlokaCount": 41,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 41,
+      "sampleCoordinates": [
+        "1.13.1",
+        "1.13.2",
+        "1.13.3"
+      ]
+    },
+    "1.14": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 14,
+      "shlokaCount": 60,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 60,
+      "sampleCoordinates": [
+        "1.14.1",
+        "1.14.2",
+        "1.14.3"
+      ]
+    },
+    "1.15": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 15,
+      "shlokaCount": 34,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 34,
+      "sampleCoordinates": [
+        "1.15.1",
+        "1.15.2",
+        "1.15.3"
+      ]
+    },
+    "1.16": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 16,
+      "shlokaCount": 32,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 32,
+      "sampleCoordinates": [
+        "1.16.1",
+        "1.16.2",
+        "1.16.3"
+      ]
+    },
+    "1.17": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 17,
+      "shlokaCount": 37,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 37,
+      "sampleCoordinates": [
+        "1.17.1",
+        "1.17.2",
+        "1.17.3"
+      ]
+    },
+    "1.18": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 18,
+      "shlokaCount": 59,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 59,
+      "sampleCoordinates": [
+        "1.18.1",
+        "1.18.2",
+        "1.18.3"
+      ]
+    },
+    "1.19": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 19,
+      "shlokaCount": 22,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 22,
+      "sampleCoordinates": [
+        "1.19.1",
+        "1.19.2",
+        "1.19.3"
+      ]
+    },
+    "1.20": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 20,
+      "shlokaCount": 28,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 28,
+      "sampleCoordinates": [
+        "1.20.1",
+        "1.20.2",
+        "1.20.3"
+      ]
+    },
+    "1.21": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 21,
+      "shlokaCount": 22,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 22,
+      "sampleCoordinates": [
+        "1.21.1",
+        "1.21.2",
+        "1.21.3"
+      ]
+    },
+    "1.22": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 22,
+      "shlokaCount": 23,
+      "verifiedCount": 1,
+      "needsReviewCount": 1,
+      "pendingCount": 21,
+      "sampleCoordinates": [
+        "1.22.1",
+        "1.22.2",
+        "1.22.3"
+      ]
+    },
+    "1.23": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 23,
+      "shlokaCount": 22,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 22,
+      "sampleCoordinates": [
+        "1.23.1",
+        "1.23.2",
+        "1.23.3"
+      ]
+    },
+    "1.24": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 24,
+      "shlokaCount": 32,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 32,
+      "sampleCoordinates": [
+        "1.24.1",
+        "1.24.2",
+        "1.24.3"
+      ]
+    },
+    "1.25": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 25,
+      "shlokaCount": 22,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 22,
+      "sampleCoordinates": [
+        "1.25.1",
+        "1.25.2",
+        "1.25.3"
+      ]
+    },
+    "1.26": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 26,
+      "shlokaCount": 36,
+      "verifiedCount": 3,
+      "needsReviewCount": 0,
+      "pendingCount": 33,
+      "sampleCoordinates": [
+        "1.26.1",
+        "1.26.2",
+        "1.26.3"
+      ]
+    },
+    "1.27": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 27,
+      "shlokaCount": 28,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 28,
+      "sampleCoordinates": [
+        "1.27.1",
+        "1.27.2",
+        "1.27.3"
+      ]
+    },
+    "1.28": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 28,
+      "shlokaCount": 22,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 22,
+      "sampleCoordinates": [
+        "1.28.1",
+        "1.28.2",
+        "1.28.3"
+      ]
+    },
+    "1.29": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 29,
+      "shlokaCount": 32,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 32,
+      "sampleCoordinates": [
+        "1.29.1",
+        "1.29.2",
+        "1.29.3"
+      ]
+    },
+    "1.30": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 30,
+      "shlokaCount": 26,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 26,
+      "sampleCoordinates": [
+        "1.30.1",
+        "1.30.2",
+        "1.30.3"
+      ]
+    },
+    "1.31": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 31,
+      "shlokaCount": 24,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 24,
+      "sampleCoordinates": [
+        "1.31.1",
+        "1.31.2",
+        "1.31.3"
+      ]
+    },
+    "1.32": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 32,
+      "shlokaCount": 26,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 26,
+      "sampleCoordinates": [
+        "1.32.1",
+        "1.32.2",
+        "1.32.3"
+      ]
+    },
+    "1.33": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 33,
+      "shlokaCount": 26,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 26,
+      "sampleCoordinates": [
+        "1.33.1",
+        "1.33.2",
+        "1.33.3"
+      ]
+    },
+    "1.34": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 34,
+      "shlokaCount": 23,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 23,
+      "sampleCoordinates": [
+        "1.34.1",
+        "1.34.2",
+        "1.34.3"
+      ]
+    },
+    "1.35": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 35,
+      "shlokaCount": 24,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 24,
+      "sampleCoordinates": [
+        "1.35.1",
+        "1.35.2",
+        "1.35.3"
+      ]
+    },
+    "1.36": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 36,
+      "shlokaCount": 26,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 26,
+      "sampleCoordinates": [
+        "1.36.1",
+        "1.36.2",
+        "1.36.3"
+      ]
+    },
+    "1.37": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 37,
+      "shlokaCount": 32,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 32,
+      "sampleCoordinates": [
+        "1.37.1",
+        "1.37.2",
+        "1.37.3"
+      ]
+    },
+    "1.38": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 38,
+      "shlokaCount": 24,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 24,
+      "sampleCoordinates": [
+        "1.38.1",
+        "1.38.2",
+        "1.38.3"
+      ]
+    },
+    "1.39": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 39,
+      "shlokaCount": 25,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 25,
+      "sampleCoordinates": [
+        "1.39.1",
+        "1.39.2",
+        "1.39.3"
+      ]
+    },
+    "1.40": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 40,
+      "shlokaCount": 30,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 30,
+      "sampleCoordinates": [
+        "1.40.1",
+        "1.40.2",
+        "1.40.3"
+      ]
+    },
+    "1.41": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 41,
+      "shlokaCount": 26,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 26,
+      "sampleCoordinates": [
+        "1.41.1",
+        "1.41.2",
+        "1.41.3"
+      ]
+    },
+    "1.42": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 42,
+      "shlokaCount": 25,
+      "verifiedCount": 1,
+      "needsReviewCount": 0,
+      "pendingCount": 24,
+      "sampleCoordinates": [
+        "1.42.1",
+        "1.42.2",
+        "1.42.3"
+      ]
+    },
+    "1.43": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 43,
+      "shlokaCount": 40,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 40,
+      "sampleCoordinates": [
+        "1.43.1",
+        "1.43.2",
+        "1.43.3"
+      ]
+    },
+    "1.44": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 44,
+      "shlokaCount": 23,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 23,
+      "sampleCoordinates": [
+        "1.44.1",
+        "1.44.2",
+        "1.44.3"
+      ]
+    },
+    "1.45": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 45,
+      "shlokaCount": 45,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 45,
+      "sampleCoordinates": [
+        "1.45.1",
+        "1.45.2",
+        "1.45.3"
+      ]
+    },
+    "1.46": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 46,
+      "shlokaCount": 23,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 23,
+      "sampleCoordinates": [
+        "1.46.1",
+        "1.46.2",
+        "1.46.3"
+      ]
+    },
+    "1.47": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 47,
+      "shlokaCount": 22,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 22,
+      "sampleCoordinates": [
+        "1.47.1",
+        "1.47.2",
+        "1.47.3"
+      ]
+    },
+    "1.48": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 48,
+      "shlokaCount": 34,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 34,
+      "sampleCoordinates": [
+        "1.48.1",
+        "1.48.2",
+        "1.48.3"
+      ]
+    },
+    "1.49": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 49,
+      "shlokaCount": 22,
+      "verifiedCount": 1,
+      "needsReviewCount": 0,
+      "pendingCount": 21,
+      "sampleCoordinates": [
+        "1.49.1",
+        "1.49.2",
+        "1.49.3"
+      ]
+    },
+    "1.50": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 50,
+      "shlokaCount": 25,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 25,
+      "sampleCoordinates": [
+        "1.50.1",
+        "1.50.2",
+        "1.50.3"
+      ]
+    },
+    "1.51": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 51,
+      "shlokaCount": 28,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 28,
+      "sampleCoordinates": [
+        "1.51.1",
+        "1.51.2",
+        "1.51.3"
+      ]
+    },
+    "1.52": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 52,
+      "shlokaCount": 23,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 23,
+      "sampleCoordinates": [
+        "1.52.1",
+        "1.52.2",
+        "1.52.3"
+      ]
+    },
+    "1.53": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 53,
+      "shlokaCount": 25,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 25,
+      "sampleCoordinates": [
+        "1.53.1",
+        "1.53.2",
+        "1.53.3"
+      ]
+    },
+    "1.54": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 54,
+      "shlokaCount": 23,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 23,
+      "sampleCoordinates": [
+        "1.54.1",
+        "1.54.2",
+        "1.54.3"
+      ]
+    },
+    "1.55": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 55,
+      "shlokaCount": 28,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 28,
+      "sampleCoordinates": [
+        "1.55.1",
+        "1.55.2",
+        "1.55.3"
+      ]
+    },
+    "1.56": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 56,
+      "shlokaCount": 24,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 24,
+      "sampleCoordinates": [
+        "1.56.1",
+        "1.56.2",
+        "1.56.3"
+      ]
+    },
+    "1.57": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 57,
+      "shlokaCount": 24,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 24,
+      "sampleCoordinates": [
+        "1.57.1",
+        "1.57.2",
+        "1.57.3"
+      ]
+    },
+    "1.58": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 58,
+      "shlokaCount": 22,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 22,
+      "sampleCoordinates": [
+        "1.58.1",
+        "1.58.2",
+        "1.58.3"
+      ]
+    },
+    "1.59": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 59,
+      "shlokaCount": 22,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 22,
+      "sampleCoordinates": [
+        "1.59.1",
+        "1.59.2",
+        "1.59.3"
+      ]
+    },
+    "1.60": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 60,
+      "shlokaCount": 34,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 34,
+      "sampleCoordinates": [
+        "1.60.1",
+        "1.60.2",
+        "1.60.3"
+      ]
+    },
+    "1.61": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 61,
+      "shlokaCount": 24,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 24,
+      "sampleCoordinates": [
+        "1.61.1",
+        "1.61.2",
+        "1.61.3"
+      ]
+    },
+    "1.62": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 62,
+      "shlokaCount": 28,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 28,
+      "sampleCoordinates": [
+        "1.62.1",
+        "1.62.2",
+        "1.62.3"
+      ]
+    },
+    "1.63": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 63,
+      "shlokaCount": 26,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 26,
+      "sampleCoordinates": [
+        "1.63.1",
+        "1.63.2",
+        "1.63.3"
+      ]
+    },
+    "1.64": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 64,
+      "shlokaCount": 20,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 20,
+      "sampleCoordinates": [
+        "1.64.1",
+        "1.64.2",
+        "1.64.3"
+      ]
+    },
+    "1.65": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 65,
+      "shlokaCount": 40,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 40,
+      "sampleCoordinates": [
+        "1.65.1",
+        "1.65.2",
+        "1.65.3"
+      ]
+    },
+    "1.66": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 66,
+      "shlokaCount": 26,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 26,
+      "sampleCoordinates": [
+        "1.66.1",
+        "1.66.2",
+        "1.66.3"
+      ]
+    },
+    "1.67": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 67,
+      "shlokaCount": 27,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 27,
+      "sampleCoordinates": [
+        "1.67.1",
+        "1.67.2",
+        "1.67.3"
+      ]
+    },
+    "1.68": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 68,
+      "shlokaCount": 19,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 19,
+      "sampleCoordinates": [
+        "1.68.1",
+        "1.68.2",
+        "1.68.3"
+      ]
+    },
+    "1.69": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 69,
+      "shlokaCount": 19,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 19,
+      "sampleCoordinates": [
+        "1.69.1",
+        "1.69.2",
+        "1.69.3"
+      ]
+    },
+    "1.73": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 73,
+      "shlokaCount": 40,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 40,
+      "sampleCoordinates": [
+        "1.73.1",
+        "1.73.2",
+        "1.73.3"
+      ]
+    },
+    "1.74": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 74,
+      "shlokaCount": 24,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 24,
+      "sampleCoordinates": [
+        "1.74.1",
+        "1.74.2",
+        "1.74.3"
+      ]
+    },
+    "1.75": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 75,
+      "shlokaCount": 28,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 28,
+      "sampleCoordinates": [
+        "1.75.1",
+        "1.75.2",
+        "1.75.3"
+      ]
+    },
+    "1.76": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 76,
+      "shlokaCount": 24,
+      "verifiedCount": 1,
+      "needsReviewCount": 1,
+      "pendingCount": 22,
+      "sampleCoordinates": [
+        "1.76.1",
+        "1.76.2",
+        "1.76.3"
+      ]
+    },
+    "1.77": {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "sarga": 77,
+      "shlokaCount": 29,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 29,
+      "sampleCoordinates": [
+        "1.77.1",
+        "1.77.2",
+        "1.77.3"
+      ]
+    },
+    "2.1": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 1,
+      "shlokaCount": 50,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 50,
+      "sampleCoordinates": [
+        "2.1.1",
+        "2.1.2",
+        "2.1.3"
+      ]
+    },
+    "2.2": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 2,
+      "shlokaCount": 54,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 54,
+      "sampleCoordinates": [
+        "2.2.1",
+        "2.2.2",
+        "2.2.3"
+      ]
+    },
+    "2.3": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 3,
+      "shlokaCount": 49,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 49,
+      "sampleCoordinates": [
+        "2.3.1",
+        "2.3.2",
+        "2.3.3"
+      ]
+    },
+    "2.4": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 4,
+      "shlokaCount": 45,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 45,
+      "sampleCoordinates": [
+        "2.4.1",
+        "2.4.2",
+        "2.4.3"
+      ]
+    },
+    "2.5": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 5,
+      "shlokaCount": 26,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 26,
+      "sampleCoordinates": [
+        "2.5.1",
+        "2.5.2",
+        "2.5.3"
+      ]
+    },
+    "2.6": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 6,
+      "shlokaCount": 28,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 28,
+      "sampleCoordinates": [
+        "2.6.1",
+        "2.6.2",
+        "2.6.3"
+      ]
+    },
+    "2.7": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 7,
+      "shlokaCount": 36,
+      "verifiedCount": 1,
+      "needsReviewCount": 0,
+      "pendingCount": 35,
+      "sampleCoordinates": [
+        "2.7.1",
+        "2.7.2",
+        "2.7.3"
+      ]
+    },
+    "2.8": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 8,
+      "shlokaCount": 39,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 39,
+      "sampleCoordinates": [
+        "2.8.1",
+        "2.8.2",
+        "2.8.3"
+      ]
+    },
+    "2.9": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 9,
+      "shlokaCount": 66,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 66,
+      "sampleCoordinates": [
+        "2.9.1",
+        "2.9.2",
+        "2.9.3"
+      ]
+    },
+    "2.10": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 10,
+      "shlokaCount": 41,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 41,
+      "sampleCoordinates": [
+        "2.10.1",
+        "2.10.2",
+        "2.10.3"
+      ]
+    },
+    "2.11": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 11,
+      "shlokaCount": 29,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 29,
+      "sampleCoordinates": [
+        "2.11.1",
+        "2.11.2",
+        "2.11.3"
+      ]
+    },
+    "2.12": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 12,
+      "shlokaCount": 114,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 114,
+      "sampleCoordinates": [
+        "2.12.1",
+        "2.12.2",
+        "2.12.3"
+      ]
+    },
+    "2.13": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 13,
+      "shlokaCount": 26,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 26,
+      "sampleCoordinates": [
+        "2.13.1",
+        "2.13.2",
+        "2.13.3"
+      ]
+    },
+    "2.14": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 14,
+      "shlokaCount": 68,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 68,
+      "sampleCoordinates": [
+        "2.14.1",
+        "2.14.2",
+        "2.14.3"
+      ]
+    },
+    "2.15": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 15,
+      "shlokaCount": 49,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 49,
+      "sampleCoordinates": [
+        "2.15.1",
+        "2.15.2",
+        "2.15.3"
+      ]
+    },
+    "2.16": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 16,
+      "shlokaCount": 47,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 47,
+      "sampleCoordinates": [
+        "2.16.1",
+        "2.16.2",
+        "2.16.3"
+      ]
+    },
+    "2.17": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 17,
+      "shlokaCount": 22,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 22,
+      "sampleCoordinates": [
+        "2.17.1",
+        "2.17.2",
+        "2.17.3"
+      ]
+    },
+    "2.18": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 18,
+      "shlokaCount": 41,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 41,
+      "sampleCoordinates": [
+        "2.18.1",
+        "2.18.2",
+        "2.18.3"
+      ]
+    },
+    "2.19": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 19,
+      "shlokaCount": 40,
+      "verifiedCount": 2,
+      "needsReviewCount": 0,
+      "pendingCount": 38,
+      "sampleCoordinates": [
+        "2.19.1",
+        "2.19.2",
+        "2.19.3"
+      ]
+    },
+    "2.20": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 20,
+      "shlokaCount": 55,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 55,
+      "sampleCoordinates": [
+        "2.20.1",
+        "2.20.2",
+        "2.20.3"
+      ]
+    },
+    "2.21": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 21,
+      "shlokaCount": 63,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 63,
+      "sampleCoordinates": [
+        "2.21.1",
+        "2.21.2",
+        "2.21.3"
+      ]
+    },
+    "2.22": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 22,
+      "shlokaCount": 30,
+      "verifiedCount": 4,
+      "needsReviewCount": 0,
+      "pendingCount": 26,
+      "sampleCoordinates": [
+        "2.22.1",
+        "2.22.2",
+        "2.22.3"
+      ]
+    },
+    "2.23": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 23,
+      "shlokaCount": 41,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 41,
+      "sampleCoordinates": [
+        "2.23.1",
+        "2.23.2",
+        "2.23.3"
+      ]
+    },
+    "2.24": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 24,
+      "shlokaCount": 37,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 37,
+      "sampleCoordinates": [
+        "2.24.1",
+        "2.24.2",
+        "2.24.3"
+      ]
+    },
+    "2.25": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 25,
+      "shlokaCount": 47,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 47,
+      "sampleCoordinates": [
+        "2.25.1",
+        "2.25.2",
+        "2.25.3"
+      ]
+    },
+    "2.26": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 26,
+      "shlokaCount": 38,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 38,
+      "sampleCoordinates": [
+        "2.26.1",
+        "2.26.2",
+        "2.26.3"
+      ]
+    },
+    "2.27": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 27,
+      "shlokaCount": 23,
+      "verifiedCount": 1,
+      "needsReviewCount": 0,
+      "pendingCount": 22,
+      "sampleCoordinates": [
+        "2.27.1",
+        "2.27.2",
+        "2.27.3"
+      ]
+    },
+    "2.28": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 28,
+      "shlokaCount": 26,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 26,
+      "sampleCoordinates": [
+        "2.28.1",
+        "2.28.2",
+        "2.28.3"
+      ]
+    },
+    "2.29": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 29,
+      "shlokaCount": 24,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 24,
+      "sampleCoordinates": [
+        "2.29.1",
+        "2.29.2",
+        "2.29.3"
+      ]
+    },
+    "2.30": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 30,
+      "shlokaCount": 47,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 47,
+      "sampleCoordinates": [
+        "2.30.1",
+        "2.30.2",
+        "2.30.3"
+      ]
+    },
+    "2.31": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 31,
+      "shlokaCount": 35,
+      "verifiedCount": 0,
+      "needsReviewCount": 1,
+      "pendingCount": 34,
+      "sampleCoordinates": [
+        "2.31.1",
+        "2.31.2",
+        "2.31.3"
+      ]
+    },
+    "2.32": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 32,
+      "shlokaCount": 44,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 44,
+      "sampleCoordinates": [
+        "2.32.1",
+        "2.32.2",
+        "2.32.3"
+      ]
+    },
+    "2.33": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 33,
+      "shlokaCount": 31,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 31,
+      "sampleCoordinates": [
+        "2.33.1",
+        "2.33.2",
+        "2.33.3"
+      ]
+    },
+    "2.34": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 34,
+      "shlokaCount": 61,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 61,
+      "sampleCoordinates": [
+        "2.34.1",
+        "2.34.2",
+        "2.34.3"
+      ]
+    },
+    "2.35": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 35,
+      "shlokaCount": 37,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 37,
+      "sampleCoordinates": [
+        "2.35.1",
+        "2.35.2",
+        "2.35.3"
+      ]
+    },
+    "2.36": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 36,
+      "shlokaCount": 33,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 33,
+      "sampleCoordinates": [
+        "2.36.1",
+        "2.36.2",
+        "2.36.3"
+      ]
+    },
+    "2.37": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 37,
+      "shlokaCount": 37,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 37,
+      "sampleCoordinates": [
+        "2.37.1",
+        "2.37.2",
+        "2.37.3"
+      ]
+    },
+    "2.38": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 38,
+      "shlokaCount": 18,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 18,
+      "sampleCoordinates": [
+        "2.38.1",
+        "2.38.2",
+        "2.38.3"
+      ]
+    },
+    "2.39": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 39,
+      "shlokaCount": 41,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 41,
+      "sampleCoordinates": [
+        "2.39.1",
+        "2.39.2",
+        "2.39.3"
+      ]
+    },
+    "2.40": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 40,
+      "shlokaCount": 51,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 51,
+      "sampleCoordinates": [
+        "2.40.1",
+        "2.40.2",
+        "2.40.3"
+      ]
+    },
+    "2.41": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 41,
+      "shlokaCount": 21,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 21,
+      "sampleCoordinates": [
+        "2.41.1",
+        "2.41.2",
+        "2.41.3"
+      ]
+    },
+    "2.42": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 42,
+      "shlokaCount": 34,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 34,
+      "sampleCoordinates": [
+        "2.42.1",
+        "2.42.2",
+        "2.42.3"
+      ]
+    },
+    "2.43": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 43,
+      "shlokaCount": 21,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 21,
+      "sampleCoordinates": [
+        "2.43.1",
+        "2.43.2",
+        "2.43.3"
+      ]
+    },
+    "2.44": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 44,
+      "shlokaCount": 31,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 31,
+      "sampleCoordinates": [
+        "2.44.1",
+        "2.44.2",
+        "2.44.3"
+      ]
+    },
+    "2.45": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 45,
+      "shlokaCount": 33,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 33,
+      "sampleCoordinates": [
+        "2.45.1",
+        "2.45.2",
+        "2.45.3"
+      ]
+    },
+    "2.46": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 46,
+      "shlokaCount": 34,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 34,
+      "sampleCoordinates": [
+        "2.46.1",
+        "2.46.2",
+        "2.46.3"
+      ]
+    },
+    "2.47": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 47,
+      "shlokaCount": 19,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 19,
+      "sampleCoordinates": [
+        "2.47.1",
+        "2.47.2",
+        "2.47.3"
+      ]
+    },
+    "2.48": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 48,
+      "shlokaCount": 37,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 37,
+      "sampleCoordinates": [
+        "2.48.1",
+        "2.48.2",
+        "2.48.3"
+      ]
+    },
+    "2.49": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 49,
+      "shlokaCount": 18,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 18,
+      "sampleCoordinates": [
+        "2.49.1",
+        "2.49.2",
+        "2.49.3"
+      ]
+    },
+    "2.50": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 50,
+      "shlokaCount": 51,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 51,
+      "sampleCoordinates": [
+        "2.50.1",
+        "2.50.2",
+        "2.50.3"
+      ]
+    },
+    "2.51": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 51,
+      "shlokaCount": 27,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 27,
+      "sampleCoordinates": [
+        "2.51.1",
+        "2.51.2",
+        "2.51.3"
+      ]
+    },
+    "2.52": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 52,
+      "shlokaCount": 102,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 102,
+      "sampleCoordinates": [
+        "2.52.1",
+        "2.52.2",
+        "2.52.3"
+      ]
+    },
+    "2.53": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 53,
+      "shlokaCount": 35,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 35,
+      "sampleCoordinates": [
+        "2.53.1",
+        "2.53.2",
+        "2.53.3"
+      ]
+    },
+    "2.54": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 54,
+      "shlokaCount": 43,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 43,
+      "sampleCoordinates": [
+        "2.54.1",
+        "2.54.2",
+        "2.54.3"
+      ]
+    },
+    "2.55": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 55,
+      "shlokaCount": 34,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 34,
+      "sampleCoordinates": [
+        "2.55.1",
+        "2.55.2",
+        "2.55.3"
+      ]
+    },
+    "2.56": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 56,
+      "shlokaCount": 38,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 38,
+      "sampleCoordinates": [
+        "2.56.1",
+        "2.56.2",
+        "2.56.3"
+      ]
+    },
+    "2.57": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 57,
+      "shlokaCount": 34,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 34,
+      "sampleCoordinates": [
+        "2.57.1",
+        "2.57.2",
+        "2.57.3"
+      ]
+    },
+    "2.58": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 58,
+      "shlokaCount": 37,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 37,
+      "sampleCoordinates": [
+        "2.58.1",
+        "2.58.2",
+        "2.58.3"
+      ]
+    },
+    "2.59": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 59,
+      "shlokaCount": 34,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 34,
+      "sampleCoordinates": [
+        "2.59.1",
+        "2.59.2",
+        "2.59.3"
+      ]
+    },
+    "2.60": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 60,
+      "shlokaCount": 23,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 23,
+      "sampleCoordinates": [
+        "2.60.1",
+        "2.60.2",
+        "2.60.3"
+      ]
+    },
+    "2.61": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 61,
+      "shlokaCount": 27,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 27,
+      "sampleCoordinates": [
+        "2.61.1",
+        "2.61.2",
+        "2.61.3"
+      ]
+    },
+    "2.62": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 62,
+      "shlokaCount": 21,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 21,
+      "sampleCoordinates": [
+        "2.62.1",
+        "2.62.2",
+        "2.62.3"
+      ]
+    },
+    "2.63": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 63,
+      "shlokaCount": 56,
+      "verifiedCount": 1,
+      "needsReviewCount": 0,
+      "pendingCount": 55,
+      "sampleCoordinates": [
+        "2.63.1",
+        "2.63.2",
+        "2.63.3"
+      ]
+    },
+    "2.64": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 64,
+      "shlokaCount": 79,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 79,
+      "sampleCoordinates": [
+        "2.64.1",
+        "2.64.2",
+        "2.64.3"
+      ]
+    },
+    "2.65": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 65,
+      "shlokaCount": 29,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 29,
+      "sampleCoordinates": [
+        "2.65.1",
+        "2.65.2",
+        "2.65.3"
+      ]
+    },
+    "2.66": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 66,
+      "shlokaCount": 29,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 29,
+      "sampleCoordinates": [
+        "2.66.1",
+        "2.66.2",
+        "2.66.3"
+      ]
+    },
+    "2.67": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 67,
+      "shlokaCount": 38,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 38,
+      "sampleCoordinates": [
+        "2.67.1",
+        "2.67.2",
+        "2.67.3"
+      ]
+    },
+    "2.68": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 68,
+      "shlokaCount": 22,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 22,
+      "sampleCoordinates": [
+        "2.68.1",
+        "2.68.2",
+        "2.68.3"
+      ]
+    },
+    "2.69": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 69,
+      "shlokaCount": 21,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 21,
+      "sampleCoordinates": [
+        "2.69.1",
+        "2.69.2",
+        "2.69.3"
+      ]
+    },
+    "2.70": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 70,
+      "shlokaCount": 30,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 30,
+      "sampleCoordinates": [
+        "2.70.1",
+        "2.70.2",
+        "2.70.3"
+      ]
+    },
+    "2.71": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 71,
+      "shlokaCount": 47,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 47,
+      "sampleCoordinates": [
+        "2.71.1",
+        "2.71.2",
+        "2.71.3"
+      ]
+    },
+    "2.72": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 72,
+      "shlokaCount": 54,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 54,
+      "sampleCoordinates": [
+        "2.72.1",
+        "2.72.2",
+        "2.72.3"
+      ]
+    },
+    "2.73": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 73,
+      "shlokaCount": 28,
+      "verifiedCount": 1,
+      "needsReviewCount": 0,
+      "pendingCount": 27,
+      "sampleCoordinates": [
+        "2.73.1",
+        "2.73.2",
+        "2.73.3"
+      ]
+    },
+    "2.74": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 74,
+      "shlokaCount": 36,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 36,
+      "sampleCoordinates": [
+        "2.74.1",
+        "2.74.2",
+        "2.74.3"
+      ]
+    },
+    "2.75": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 75,
+      "shlokaCount": 65,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 65,
+      "sampleCoordinates": [
+        "2.75.1",
+        "2.75.2",
+        "2.75.3"
+      ]
+    },
+    "2.76": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 76,
+      "shlokaCount": 23,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 23,
+      "sampleCoordinates": [
+        "2.76.1",
+        "2.76.2",
+        "2.76.3"
+      ]
+    },
+    "2.77": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 77,
+      "shlokaCount": 27,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 27,
+      "sampleCoordinates": [
+        "2.77.1",
+        "2.77.2",
+        "2.77.3"
+      ]
+    },
+    "2.78": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 78,
+      "shlokaCount": 26,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 26,
+      "sampleCoordinates": [
+        "2.78.1",
+        "2.78.2",
+        "2.78.3"
+      ]
+    },
+    "2.79": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 79,
+      "shlokaCount": 17,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 17,
+      "sampleCoordinates": [
+        "2.79.1",
+        "2.79.2",
+        "2.79.3"
+      ]
+    },
+    "2.80": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 80,
+      "shlokaCount": 22,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 22,
+      "sampleCoordinates": [
+        "2.80.1",
+        "2.80.2",
+        "2.80.3"
+      ]
+    },
+    "2.81": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 81,
+      "shlokaCount": 16,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 16,
+      "sampleCoordinates": [
+        "2.81.1",
+        "2.81.2",
+        "2.81.3"
+      ]
+    },
+    "2.82": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 82,
+      "shlokaCount": 32,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 32,
+      "sampleCoordinates": [
+        "2.82.1",
+        "2.82.2",
+        "2.82.3"
+      ]
+    },
+    "2.83": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 83,
+      "shlokaCount": 26,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 26,
+      "sampleCoordinates": [
+        "2.83.1",
+        "2.83.2",
+        "2.83.3"
+      ]
+    },
+    "2.84": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 84,
+      "shlokaCount": 18,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 18,
+      "sampleCoordinates": [
+        "2.84.1",
+        "2.84.2",
+        "2.84.3"
+      ]
+    },
+    "2.85": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 85,
+      "shlokaCount": 22,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 22,
+      "sampleCoordinates": [
+        "2.85.1",
+        "2.85.2",
+        "2.85.3"
+      ]
+    },
+    "2.86": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 86,
+      "shlokaCount": 25,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 25,
+      "sampleCoordinates": [
+        "2.86.1",
+        "2.86.2",
+        "2.86.3"
+      ]
+    },
+    "2.87": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 87,
+      "shlokaCount": 24,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 24,
+      "sampleCoordinates": [
+        "2.87.1",
+        "2.87.2",
+        "2.87.3"
+      ]
+    },
+    "2.88": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 88,
+      "shlokaCount": 30,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 30,
+      "sampleCoordinates": [
+        "2.88.1",
+        "2.88.2",
+        "2.88.3"
+      ]
+    },
+    "2.89": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 89,
+      "shlokaCount": 22,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 22,
+      "sampleCoordinates": [
+        "2.89.1",
+        "2.89.2",
+        "2.89.3"
+      ]
+    },
+    "2.90": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 90,
+      "shlokaCount": 24,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 24,
+      "sampleCoordinates": [
+        "2.90.1",
+        "2.90.2",
+        "2.90.3"
+      ]
+    },
+    "2.91": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 91,
+      "shlokaCount": 83,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 83,
+      "sampleCoordinates": [
+        "2.91.1",
+        "2.91.2",
+        "2.91.3"
+      ]
+    },
+    "2.92": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 92,
+      "shlokaCount": 39,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 39,
+      "sampleCoordinates": [
+        "2.92.1",
+        "2.92.2",
+        "2.92.3"
+      ]
+    },
+    "2.93": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 93,
+      "shlokaCount": 27,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 27,
+      "sampleCoordinates": [
+        "2.93.1",
+        "2.93.2",
+        "2.93.3"
+      ]
+    },
+    "2.94": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 94,
+      "shlokaCount": 27,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 27,
+      "sampleCoordinates": [
+        "2.94.1",
+        "2.94.2",
+        "2.94.3"
+      ]
+    },
+    "2.95": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 95,
+      "shlokaCount": 19,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 19,
+      "sampleCoordinates": [
+        "2.95.1",
+        "2.95.2",
+        "2.95.3"
+      ]
+    },
+    "2.96": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 96,
+      "shlokaCount": 31,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 31,
+      "sampleCoordinates": [
+        "2.96.1",
+        "2.96.2",
+        "2.96.3"
+      ]
+    },
+    "2.97": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 97,
+      "shlokaCount": 31,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 31,
+      "sampleCoordinates": [
+        "2.97.1",
+        "2.97.2",
+        "2.97.3"
+      ]
+    },
+    "2.98": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 98,
+      "shlokaCount": 18,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 18,
+      "sampleCoordinates": [
+        "2.98.1",
+        "2.98.2",
+        "2.98.3"
+      ]
+    },
+    "2.99": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 99,
+      "shlokaCount": 42,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 42,
+      "sampleCoordinates": [
+        "2.99.1",
+        "2.99.2",
+        "2.99.3"
+      ]
+    },
+    "2.100": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 100,
+      "shlokaCount": 77,
+      "verifiedCount": 3,
+      "needsReviewCount": 3,
+      "pendingCount": 71,
+      "sampleCoordinates": [
+        "2.100.1",
+        "2.100.2",
+        "2.100.3"
+      ]
+    },
+    "2.101": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 101,
+      "shlokaCount": 9,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 9,
+      "sampleCoordinates": [
+        "2.101.1",
+        "2.101.2",
+        "2.101.3"
+      ]
+    },
+    "2.102": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 102,
+      "shlokaCount": 49,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 49,
+      "sampleCoordinates": [
+        "2.102.1",
+        "2.102.2",
+        "2.102.3"
+      ]
+    },
+    "2.103": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 103,
+      "shlokaCount": 32,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 32,
+      "sampleCoordinates": [
+        "2.103.1",
+        "2.103.2",
+        "2.103.3"
+      ]
+    },
+    "2.104": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 104,
+      "shlokaCount": 27,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 27,
+      "sampleCoordinates": [
+        "2.104.1",
+        "2.104.2",
+        "2.104.3"
+      ]
+    },
+    "2.105": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 105,
+      "shlokaCount": 46,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 46,
+      "sampleCoordinates": [
+        "2.105.1",
+        "2.105.2",
+        "2.105.3"
+      ]
+    },
+    "2.106": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 106,
+      "shlokaCount": 35,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 35,
+      "sampleCoordinates": [
+        "2.106.1",
+        "2.106.2",
+        "2.106.3"
+      ]
+    },
+    "2.107": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 107,
+      "shlokaCount": 19,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 19,
+      "sampleCoordinates": [
+        "2.107.1",
+        "2.107.2",
+        "2.107.3"
+      ]
+    },
+    "2.108": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 108,
+      "shlokaCount": 18,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 18,
+      "sampleCoordinates": [
+        "2.108.1",
+        "2.108.2",
+        "2.108.3"
+      ]
+    },
+    "2.109": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 109,
+      "shlokaCount": 39,
+      "verifiedCount": 1,
+      "needsReviewCount": 0,
+      "pendingCount": 38,
+      "sampleCoordinates": [
+        "2.109.1",
+        "2.109.2",
+        "2.109.3"
+      ]
+    },
+    "2.110": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 110,
+      "shlokaCount": 34,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 34,
+      "sampleCoordinates": [
+        "2.110.1",
+        "2.110.2",
+        "2.110.3"
+      ]
+    },
+    "2.111": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 111,
+      "shlokaCount": 32,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 32,
+      "sampleCoordinates": [
+        "2.111.1",
+        "2.111.2",
+        "2.111.3"
+      ]
+    },
+    "2.112": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 112,
+      "shlokaCount": 31,
+      "verifiedCount": 1,
+      "needsReviewCount": 1,
+      "pendingCount": 29,
+      "sampleCoordinates": [
+        "2.112.1",
+        "2.112.2",
+        "2.112.3"
+      ]
+    },
+    "2.113": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 113,
+      "shlokaCount": 25,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 25,
+      "sampleCoordinates": [
+        "2.113.1",
+        "2.113.2",
+        "2.113.3"
+      ]
+    },
+    "2.114": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 114,
+      "shlokaCount": 31,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 31,
+      "sampleCoordinates": [
+        "2.114.1",
+        "2.114.2",
+        "2.114.3"
+      ]
+    },
+    "2.115": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 115,
+      "shlokaCount": 27,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 27,
+      "sampleCoordinates": [
+        "2.115.1",
+        "2.115.2",
+        "2.115.3"
+      ]
+    },
+    "2.116": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 116,
+      "shlokaCount": 26,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 26,
+      "sampleCoordinates": [
+        "2.116.1",
+        "2.116.2",
+        "2.116.3"
+      ]
+    },
+    "2.117": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 117,
+      "shlokaCount": 27,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 27,
+      "sampleCoordinates": [
+        "2.117.1",
+        "2.117.2",
+        "2.117.3"
+      ]
+    },
+    "2.118": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 118,
+      "shlokaCount": 54,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 54,
+      "sampleCoordinates": [
+        "2.118.1",
+        "2.118.2",
+        "2.118.3"
+      ]
+    },
+    "2.119": {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "sarga": 119,
+      "shlokaCount": 21,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 21,
+      "sampleCoordinates": [
+        "2.119.1",
+        "2.119.2",
+        "2.119.3"
+      ]
+    },
+    "3.1": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 1,
+      "shlokaCount": 23,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 23,
+      "sampleCoordinates": [
+        "3.1.1",
+        "3.1.2",
+        "3.1.3"
+      ]
+    },
+    "3.2": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 2,
+      "shlokaCount": 26,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 26,
+      "sampleCoordinates": [
+        "3.2.1",
+        "3.2.2",
+        "3.2.3"
+      ]
+    },
+    "3.3": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 3,
+      "shlokaCount": 26,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 26,
+      "sampleCoordinates": [
+        "3.3.1",
+        "3.3.2",
+        "3.3.3"
+      ]
+    },
+    "3.4": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 4,
+      "shlokaCount": 34,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 34,
+      "sampleCoordinates": [
+        "3.4.1",
+        "3.4.2",
+        "3.4.3"
+      ]
+    },
+    "3.5": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 5,
+      "shlokaCount": 43,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 43,
+      "sampleCoordinates": [
+        "3.5.1",
+        "3.5.2",
+        "3.5.3"
+      ]
+    },
+    "3.6": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 6,
+      "shlokaCount": 26,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 26,
+      "sampleCoordinates": [
+        "3.6.1",
+        "3.6.2",
+        "3.6.3"
+      ]
+    },
+    "3.7": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 7,
+      "shlokaCount": 25,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 25,
+      "sampleCoordinates": [
+        "3.7.1",
+        "3.7.2",
+        "3.7.3"
+      ]
+    },
+    "3.8": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 8,
+      "shlokaCount": 20,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 20,
+      "sampleCoordinates": [
+        "3.8.1",
+        "3.8.2",
+        "3.8.3"
+      ]
+    },
+    "3.9": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 9,
+      "shlokaCount": 33,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 33,
+      "sampleCoordinates": [
+        "3.9.1",
+        "3.9.2",
+        "3.9.3"
+      ]
+    },
+    "3.10": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 10,
+      "shlokaCount": 22,
+      "verifiedCount": 1,
+      "needsReviewCount": 0,
+      "pendingCount": 21,
+      "sampleCoordinates": [
+        "3.10.1",
+        "3.10.2",
+        "3.10.3"
+      ]
+    },
+    "3.11": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 11,
+      "shlokaCount": 94,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 94,
+      "sampleCoordinates": [
+        "3.11.1",
+        "3.11.2",
+        "3.11.3"
+      ]
+    },
+    "3.12": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 12,
+      "shlokaCount": 37,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 37,
+      "sampleCoordinates": [
+        "3.12.1",
+        "3.12.2",
+        "3.12.3"
+      ]
+    },
+    "3.13": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 13,
+      "shlokaCount": 25,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 25,
+      "sampleCoordinates": [
+        "3.13.1",
+        "3.13.2",
+        "3.13.3"
+      ]
+    },
+    "3.14": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 14,
+      "shlokaCount": 36,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 36,
+      "sampleCoordinates": [
+        "3.14.1",
+        "3.14.2",
+        "3.14.3"
+      ]
+    },
+    "3.15": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 15,
+      "shlokaCount": 30,
+      "verifiedCount": 1,
+      "needsReviewCount": 0,
+      "pendingCount": 29,
+      "sampleCoordinates": [
+        "3.15.1",
+        "3.15.2",
+        "3.15.3"
+      ]
+    },
+    "3.16": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 16,
+      "shlokaCount": 43,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 43,
+      "sampleCoordinates": [
+        "3.16.1",
+        "3.16.2",
+        "3.16.3"
+      ]
+    },
+    "3.17": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 17,
+      "shlokaCount": 29,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 29,
+      "sampleCoordinates": [
+        "3.17.1",
+        "3.17.2",
+        "3.17.3"
+      ]
+    },
+    "3.18": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 18,
+      "shlokaCount": 26,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 26,
+      "sampleCoordinates": [
+        "3.18.1",
+        "3.18.2",
+        "3.18.3"
+      ]
+    },
+    "3.19": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 19,
+      "shlokaCount": 27,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 27,
+      "sampleCoordinates": [
+        "3.19.1",
+        "3.19.2",
+        "3.19.3"
+      ]
+    },
+    "3.20": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 20,
+      "shlokaCount": 25,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 25,
+      "sampleCoordinates": [
+        "3.20.1",
+        "3.20.2",
+        "3.20.3"
+      ]
+    },
+    "3.21": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 21,
+      "shlokaCount": 22,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 22,
+      "sampleCoordinates": [
+        "3.21.1",
+        "3.21.2",
+        "3.21.3"
+      ]
+    },
+    "3.22": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 22,
+      "shlokaCount": 24,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 24,
+      "sampleCoordinates": [
+        "3.22.1",
+        "3.22.2",
+        "3.22.3"
+      ]
+    },
+    "3.23": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 23,
+      "shlokaCount": 34,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 34,
+      "sampleCoordinates": [
+        "3.23.1",
+        "3.23.2",
+        "3.23.3"
+      ]
+    },
+    "3.25": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 25,
+      "shlokaCount": 47,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 47,
+      "sampleCoordinates": [
+        "3.25.1",
+        "3.25.2",
+        "3.25.3"
+      ]
+    },
+    "3.26": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 26,
+      "shlokaCount": 38,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 38,
+      "sampleCoordinates": [
+        "3.26.1",
+        "3.26.2",
+        "3.26.3"
+      ]
+    },
+    "3.27": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 27,
+      "shlokaCount": 20,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 20,
+      "sampleCoordinates": [
+        "3.27.1",
+        "3.27.2",
+        "3.27.3"
+      ]
+    },
+    "3.28": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 28,
+      "shlokaCount": 33,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 33,
+      "sampleCoordinates": [
+        "3.28.1",
+        "3.28.2",
+        "3.28.3"
+      ]
+    },
+    "3.29": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 29,
+      "shlokaCount": 28,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 28,
+      "sampleCoordinates": [
+        "3.29.1",
+        "3.29.2",
+        "3.29.3"
+      ]
+    },
+    "3.30": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 30,
+      "shlokaCount": 41,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 41,
+      "sampleCoordinates": [
+        "3.30.1",
+        "3.30.2",
+        "3.30.3"
+      ]
+    },
+    "3.31": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 31,
+      "shlokaCount": 50,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 50,
+      "sampleCoordinates": [
+        "3.31.1",
+        "3.31.2",
+        "3.31.3"
+      ]
+    },
+    "3.32": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 32,
+      "shlokaCount": 25,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 25,
+      "sampleCoordinates": [
+        "3.32.1",
+        "3.32.2",
+        "3.32.3"
+      ]
+    },
+    "3.33": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 33,
+      "shlokaCount": 24,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 24,
+      "sampleCoordinates": [
+        "3.33.1",
+        "3.33.2",
+        "3.33.3"
+      ]
+    },
+    "3.34": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 34,
+      "shlokaCount": 36,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 36,
+      "sampleCoordinates": [
+        "3.34.1",
+        "3.34.2",
+        "3.34.3"
+      ]
+    },
+    "3.35": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 35,
+      "shlokaCount": 42,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 42,
+      "sampleCoordinates": [
+        "3.35.1",
+        "3.35.2",
+        "3.35.3"
+      ]
+    },
+    "3.36": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 36,
+      "shlokaCount": 24,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 24,
+      "sampleCoordinates": [
+        "3.36.1",
+        "3.36.2",
+        "3.36.3"
+      ]
+    },
+    "3.37": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 37,
+      "shlokaCount": 25,
+      "verifiedCount": 2,
+      "needsReviewCount": 0,
+      "pendingCount": 23,
+      "sampleCoordinates": [
+        "3.37.1",
+        "3.37.2",
+        "3.37.3"
+      ]
+    },
+    "3.38": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 38,
+      "shlokaCount": 33,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 33,
+      "sampleCoordinates": [
+        "3.38.1",
+        "3.38.2",
+        "3.38.3"
+      ]
+    },
+    "3.39": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 39,
+      "shlokaCount": 25,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 25,
+      "sampleCoordinates": [
+        "3.39.1",
+        "3.39.2",
+        "3.39.3"
+      ]
+    },
+    "3.40": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 40,
+      "shlokaCount": 27,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 27,
+      "sampleCoordinates": [
+        "3.40.1",
+        "3.40.2",
+        "3.40.3"
+      ]
+    },
+    "3.41": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 41,
+      "shlokaCount": 20,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 20,
+      "sampleCoordinates": [
+        "3.41.1",
+        "3.41.2",
+        "3.41.3"
+      ]
+    },
+    "3.42": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 42,
+      "shlokaCount": 35,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 35,
+      "sampleCoordinates": [
+        "3.42.1",
+        "3.42.2",
+        "3.42.3"
+      ]
+    },
+    "3.43": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 43,
+      "shlokaCount": 51,
+      "verifiedCount": 1,
+      "needsReviewCount": 0,
+      "pendingCount": 50,
+      "sampleCoordinates": [
+        "3.43.1",
+        "3.43.2",
+        "3.43.3"
+      ]
+    },
+    "3.44": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 44,
+      "shlokaCount": 27,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 27,
+      "sampleCoordinates": [
+        "3.44.1",
+        "3.44.2",
+        "3.44.3"
+      ]
+    },
+    "3.45": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 45,
+      "shlokaCount": 40,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 40,
+      "sampleCoordinates": [
+        "3.45.1",
+        "3.45.2",
+        "3.45.3"
+      ]
+    },
+    "3.46": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 46,
+      "shlokaCount": 37,
+      "verifiedCount": 2,
+      "needsReviewCount": 0,
+      "pendingCount": 35,
+      "sampleCoordinates": [
+        "3.46.1",
+        "3.46.2",
+        "3.46.3"
+      ]
+    },
+    "3.47": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 47,
+      "shlokaCount": 50,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 50,
+      "sampleCoordinates": [
+        "3.47.1",
+        "3.47.2",
+        "3.47.3"
+      ]
+    },
+    "3.48": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 48,
+      "shlokaCount": 24,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 24,
+      "sampleCoordinates": [
+        "3.48.1",
+        "3.48.2",
+        "3.48.3"
+      ]
+    },
+    "3.49": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 49,
+      "shlokaCount": 40,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 40,
+      "sampleCoordinates": [
+        "3.49.1",
+        "3.49.2",
+        "3.49.3"
+      ]
+    },
+    "3.50": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 50,
+      "shlokaCount": 28,
+      "verifiedCount": 3,
+      "needsReviewCount": 0,
+      "pendingCount": 25,
+      "sampleCoordinates": [
+        "3.50.1",
+        "3.50.2",
+        "3.50.3"
+      ]
+    },
+    "3.51": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 51,
+      "shlokaCount": 46,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 46,
+      "sampleCoordinates": [
+        "3.51.1",
+        "3.51.2",
+        "3.51.3"
+      ]
+    },
+    "3.52": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 52,
+      "shlokaCount": 44,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 44,
+      "sampleCoordinates": [
+        "3.52.1",
+        "3.52.2",
+        "3.52.3"
+      ]
+    },
+    "3.53": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 53,
+      "shlokaCount": 26,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 26,
+      "sampleCoordinates": [
+        "3.53.1",
+        "3.53.2",
+        "3.53.3"
+      ]
+    },
+    "3.54": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 54,
+      "shlokaCount": 30,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 30,
+      "sampleCoordinates": [
+        "3.54.1",
+        "3.54.2",
+        "3.54.3"
+      ]
+    },
+    "3.55": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 55,
+      "shlokaCount": 37,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 37,
+      "sampleCoordinates": [
+        "3.55.1",
+        "3.55.2",
+        "3.55.3"
+      ]
+    },
+    "3.56": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 56,
+      "shlokaCount": 36,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 36,
+      "sampleCoordinates": [
+        "3.56.1",
+        "3.56.2",
+        "3.56.3"
+      ]
+    },
+    "3.57": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 57,
+      "shlokaCount": 23,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 23,
+      "sampleCoordinates": [
+        "3.57.1",
+        "3.57.2",
+        "3.57.3"
+      ]
+    },
+    "3.58": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 58,
+      "shlokaCount": 20,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 20,
+      "sampleCoordinates": [
+        "3.58.1",
+        "3.58.2",
+        "3.58.3"
+      ]
+    },
+    "3.59": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 59,
+      "shlokaCount": 27,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 27,
+      "sampleCoordinates": [
+        "3.59.1",
+        "3.59.2",
+        "3.59.3"
+      ]
+    },
+    "3.60": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 60,
+      "shlokaCount": 38,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 38,
+      "sampleCoordinates": [
+        "3.60.1",
+        "3.60.2",
+        "3.60.3"
+      ]
+    },
+    "3.61": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 61,
+      "shlokaCount": 31,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 31,
+      "sampleCoordinates": [
+        "3.61.1",
+        "3.61.2",
+        "3.61.3"
+      ]
+    },
+    "3.62": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 62,
+      "shlokaCount": 20,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 20,
+      "sampleCoordinates": [
+        "3.62.1",
+        "3.62.2",
+        "3.62.3"
+      ]
+    },
+    "3.63": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 63,
+      "shlokaCount": 20,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 20,
+      "sampleCoordinates": [
+        "3.63.1",
+        "3.63.2",
+        "3.63.3"
+      ]
+    },
+    "3.64": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 64,
+      "shlokaCount": 77,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 77,
+      "sampleCoordinates": [
+        "3.64.1",
+        "3.64.2",
+        "3.64.3"
+      ]
+    },
+    "3.65": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 65,
+      "shlokaCount": 16,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 16,
+      "sampleCoordinates": [
+        "3.65.1",
+        "3.65.2",
+        "3.65.3"
+      ]
+    },
+    "3.66": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 66,
+      "shlokaCount": 21,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 21,
+      "sampleCoordinates": [
+        "3.66.1",
+        "3.66.2",
+        "3.66.3"
+      ]
+    },
+    "3.67": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 67,
+      "shlokaCount": 29,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 29,
+      "sampleCoordinates": [
+        "3.67.1",
+        "3.67.2",
+        "3.67.3"
+      ]
+    },
+    "3.68": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 68,
+      "shlokaCount": 38,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 38,
+      "sampleCoordinates": [
+        "3.68.1",
+        "3.68.2",
+        "3.68.3"
+      ]
+    },
+    "3.69": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 69,
+      "shlokaCount": 51,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 51,
+      "sampleCoordinates": [
+        "3.69.1",
+        "3.69.2",
+        "3.69.3"
+      ]
+    },
+    "3.70": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 70,
+      "shlokaCount": 19,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 19,
+      "sampleCoordinates": [
+        "3.70.1",
+        "3.70.2",
+        "3.70.3"
+      ]
+    },
+    "3.71": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 71,
+      "shlokaCount": 34,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 34,
+      "sampleCoordinates": [
+        "3.71.1",
+        "3.71.2",
+        "3.71.3"
+      ]
+    },
+    "3.72": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 72,
+      "shlokaCount": 27,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 27,
+      "sampleCoordinates": [
+        "3.72.1",
+        "3.72.2",
+        "3.72.3"
+      ]
+    },
+    "3.73": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 73,
+      "shlokaCount": 46,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 46,
+      "sampleCoordinates": [
+        "3.73.1",
+        "3.73.2",
+        "3.73.3"
+      ]
+    },
+    "3.74": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 74,
+      "shlokaCount": 35,
+      "verifiedCount": 1,
+      "needsReviewCount": 0,
+      "pendingCount": 34,
+      "sampleCoordinates": [
+        "3.74.1",
+        "3.74.2",
+        "3.74.3"
+      ]
+    },
+    "3.75": {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "sarga": 75,
+      "shlokaCount": 30,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 30,
+      "sampleCoordinates": [
+        "3.75.1",
+        "3.75.2",
+        "3.75.3"
+      ]
+    },
+    "4.1": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 1,
+      "shlokaCount": 130,
+      "verifiedCount": 1,
+      "needsReviewCount": 1,
+      "pendingCount": 128,
+      "sampleCoordinates": [
+        "4.1.1",
+        "4.1.2",
+        "4.1.3"
+      ]
+    },
+    "4.2": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 2,
+      "shlokaCount": 29,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 29,
+      "sampleCoordinates": [
+        "4.2.1",
+        "4.2.2",
+        "4.2.3"
+      ]
+    },
+    "4.3": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 3,
+      "shlokaCount": 39,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 39,
+      "sampleCoordinates": [
+        "4.3.1",
+        "4.3.2",
+        "4.3.3"
+      ]
+    },
+    "4.4": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 4,
+      "shlokaCount": 35,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 35,
+      "sampleCoordinates": [
+        "4.4.1",
+        "4.4.2",
+        "4.4.3"
+      ]
+    },
+    "4.5": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 5,
+      "shlokaCount": 31,
+      "verifiedCount": 2,
+      "needsReviewCount": 1,
+      "pendingCount": 28,
+      "sampleCoordinates": [
+        "4.5.1",
+        "4.5.2",
+        "4.5.3"
+      ]
+    },
+    "4.6": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 6,
+      "shlokaCount": 27,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 27,
+      "sampleCoordinates": [
+        "4.6.1",
+        "4.6.2",
+        "4.6.3"
+      ]
+    },
+    "4.7": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 7,
+      "shlokaCount": 25,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 25,
+      "sampleCoordinates": [
+        "4.7.1",
+        "4.7.2",
+        "4.7.3"
+      ]
+    },
+    "4.8": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 8,
+      "shlokaCount": 46,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 46,
+      "sampleCoordinates": [
+        "4.8.1",
+        "4.8.2",
+        "4.8.3"
+      ]
+    },
+    "4.9": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 9,
+      "shlokaCount": 27,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 27,
+      "sampleCoordinates": [
+        "4.9.1",
+        "4.9.2",
+        "4.9.3"
+      ]
+    },
+    "4.10": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 10,
+      "shlokaCount": 35,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 35,
+      "sampleCoordinates": [
+        "4.10.1",
+        "4.10.2",
+        "4.10.3"
+      ]
+    },
+    "4.12": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 12,
+      "shlokaCount": 42,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 42,
+      "sampleCoordinates": [
+        "4.12.1",
+        "4.12.2",
+        "4.12.3"
+      ]
+    },
+    "4.13": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 13,
+      "shlokaCount": 30,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 30,
+      "sampleCoordinates": [
+        "4.13.1",
+        "4.13.2",
+        "4.13.3"
+      ]
+    },
+    "4.14": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 14,
+      "shlokaCount": 22,
+      "verifiedCount": 1,
+      "needsReviewCount": 0,
+      "pendingCount": 21,
+      "sampleCoordinates": [
+        "4.14.1",
+        "4.14.2",
+        "4.14.3"
+      ]
+    },
+    "4.15": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 15,
+      "shlokaCount": 31,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 31,
+      "sampleCoordinates": [
+        "4.15.1",
+        "4.15.2",
+        "4.15.3"
+      ]
+    },
+    "4.16": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 16,
+      "shlokaCount": 39,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 39,
+      "sampleCoordinates": [
+        "4.16.1",
+        "4.16.2",
+        "4.16.3"
+      ]
+    },
+    "4.17": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 17,
+      "shlokaCount": 54,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 54,
+      "sampleCoordinates": [
+        "4.17.1",
+        "4.17.2",
+        "4.17.3"
+      ]
+    },
+    "4.18": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 18,
+      "shlokaCount": 66,
+      "verifiedCount": 1,
+      "needsReviewCount": 1,
+      "pendingCount": 64,
+      "sampleCoordinates": [
+        "4.18.1",
+        "4.18.2",
+        "4.18.3"
+      ]
+    },
+    "4.19": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 19,
+      "shlokaCount": 28,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 28,
+      "sampleCoordinates": [
+        "4.19.1",
+        "4.19.2",
+        "4.19.3"
+      ]
+    },
+    "4.20": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 20,
+      "shlokaCount": 26,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 26,
+      "sampleCoordinates": [
+        "4.20.1",
+        "4.20.2",
+        "4.20.3"
+      ]
+    },
+    "4.21": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 21,
+      "shlokaCount": 16,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 16,
+      "sampleCoordinates": [
+        "4.21.1",
+        "4.21.2",
+        "4.21.3"
+      ]
+    },
+    "4.22": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 22,
+      "shlokaCount": 32,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 32,
+      "sampleCoordinates": [
+        "4.22.1",
+        "4.22.2",
+        "4.22.3"
+      ]
+    },
+    "4.23": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 23,
+      "shlokaCount": 30,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 30,
+      "sampleCoordinates": [
+        "4.23.1",
+        "4.23.2",
+        "4.23.3"
+      ]
+    },
+    "4.24": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 24,
+      "shlokaCount": 44,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 44,
+      "sampleCoordinates": [
+        "4.24.1",
+        "4.24.2",
+        "4.24.3"
+      ]
+    },
+    "4.25": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 25,
+      "shlokaCount": 54,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 54,
+      "sampleCoordinates": [
+        "4.25.1",
+        "4.25.2",
+        "4.25.3"
+      ]
+    },
+    "4.26": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 26,
+      "shlokaCount": 42,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 42,
+      "sampleCoordinates": [
+        "4.26.1",
+        "4.26.2",
+        "4.26.3"
+      ]
+    },
+    "4.27": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 27,
+      "shlokaCount": 48,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 48,
+      "sampleCoordinates": [
+        "4.27.1",
+        "4.27.2",
+        "4.27.3"
+      ]
+    },
+    "4.28": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 28,
+      "shlokaCount": 66,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 66,
+      "sampleCoordinates": [
+        "4.28.1",
+        "4.28.2",
+        "4.28.3"
+      ]
+    },
+    "4.29": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 29,
+      "shlokaCount": 33,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 33,
+      "sampleCoordinates": [
+        "4.29.1",
+        "4.29.2",
+        "4.29.3"
+      ]
+    },
+    "4.30": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 30,
+      "shlokaCount": 84,
+      "verifiedCount": 0,
+      "needsReviewCount": 1,
+      "pendingCount": 83,
+      "sampleCoordinates": [
+        "4.30.1",
+        "4.30.2",
+        "4.30.3"
+      ]
+    },
+    "4.31": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 31,
+      "shlokaCount": 51,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 51,
+      "sampleCoordinates": [
+        "4.31.1",
+        "4.31.2",
+        "4.31.3"
+      ]
+    },
+    "4.32": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 32,
+      "shlokaCount": 22,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 22,
+      "sampleCoordinates": [
+        "4.32.1",
+        "4.32.2",
+        "4.32.3"
+      ]
+    },
+    "4.33": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 33,
+      "shlokaCount": 66,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 66,
+      "sampleCoordinates": [
+        "4.33.1",
+        "4.33.2",
+        "4.33.3"
+      ]
+    },
+    "4.34": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 34,
+      "shlokaCount": 19,
+      "verifiedCount": 1,
+      "needsReviewCount": 0,
+      "pendingCount": 18,
+      "sampleCoordinates": [
+        "4.34.1",
+        "4.34.2",
+        "4.34.3"
+      ]
+    },
+    "4.35": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 35,
+      "shlokaCount": 23,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 23,
+      "sampleCoordinates": [
+        "4.35.1",
+        "4.35.2",
+        "4.35.3"
+      ]
+    },
+    "4.36": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 36,
+      "shlokaCount": 20,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 20,
+      "sampleCoordinates": [
+        "4.36.1",
+        "4.36.2",
+        "4.36.3"
+      ]
+    },
+    "4.37": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 37,
+      "shlokaCount": 37,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 37,
+      "sampleCoordinates": [
+        "4.37.1",
+        "4.37.2",
+        "4.37.3"
+      ]
+    },
+    "4.38": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 38,
+      "shlokaCount": 34,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 34,
+      "sampleCoordinates": [
+        "4.38.1",
+        "4.38.2",
+        "4.38.3"
+      ]
+    },
+    "4.39": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 39,
+      "shlokaCount": 44,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 44,
+      "sampleCoordinates": [
+        "4.39.1",
+        "4.39.2",
+        "4.39.3"
+      ]
+    },
+    "4.40": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 40,
+      "shlokaCount": 71,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 71,
+      "sampleCoordinates": [
+        "4.40.1",
+        "4.40.2",
+        "4.40.3"
+      ]
+    },
+    "4.41": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 41,
+      "shlokaCount": 49,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 49,
+      "sampleCoordinates": [
+        "4.41.1",
+        "4.41.2",
+        "4.41.3"
+      ]
+    },
+    "4.42": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 42,
+      "shlokaCount": 58,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 58,
+      "sampleCoordinates": [
+        "4.42.1",
+        "4.42.2",
+        "4.42.3"
+      ]
+    },
+    "4.43": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 43,
+      "shlokaCount": 62,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 62,
+      "sampleCoordinates": [
+        "4.43.1",
+        "4.43.2",
+        "4.43.3"
+      ]
+    },
+    "4.44": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 44,
+      "shlokaCount": 17,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 17,
+      "sampleCoordinates": [
+        "4.44.1",
+        "4.44.2",
+        "4.44.3"
+      ]
+    },
+    "4.45": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 45,
+      "shlokaCount": 17,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 17,
+      "sampleCoordinates": [
+        "4.45.1",
+        "4.45.2",
+        "4.45.3"
+      ]
+    },
+    "4.46": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 46,
+      "shlokaCount": 24,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 24,
+      "sampleCoordinates": [
+        "4.46.1",
+        "4.46.2",
+        "4.46.3"
+      ]
+    },
+    "4.47": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 47,
+      "shlokaCount": 14,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 14,
+      "sampleCoordinates": [
+        "4.47.1",
+        "4.47.2",
+        "4.47.3"
+      ]
+    },
+    "4.48": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 48,
+      "shlokaCount": 24,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 24,
+      "sampleCoordinates": [
+        "4.48.1",
+        "4.48.2",
+        "4.48.3"
+      ]
+    },
+    "4.49": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 49,
+      "shlokaCount": 22,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 22,
+      "sampleCoordinates": [
+        "4.49.1",
+        "4.49.2",
+        "4.49.3"
+      ]
+    },
+    "4.50": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 50,
+      "shlokaCount": 41,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 41,
+      "sampleCoordinates": [
+        "4.50.1",
+        "4.50.2",
+        "4.50.3"
+      ]
+    },
+    "4.51": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 51,
+      "shlokaCount": 19,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 19,
+      "sampleCoordinates": [
+        "4.51.1",
+        "4.51.2",
+        "4.51.3"
+      ]
+    },
+    "4.52": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 52,
+      "shlokaCount": 32,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 32,
+      "sampleCoordinates": [
+        "4.52.1",
+        "4.52.2",
+        "4.52.3"
+      ]
+    },
+    "4.53": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 53,
+      "shlokaCount": 27,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 27,
+      "sampleCoordinates": [
+        "4.53.1",
+        "4.53.2",
+        "4.53.3"
+      ]
+    },
+    "4.54": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 54,
+      "shlokaCount": 22,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 22,
+      "sampleCoordinates": [
+        "4.54.1",
+        "4.54.2",
+        "4.54.3"
+      ]
+    },
+    "4.55": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 55,
+      "shlokaCount": 23,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 23,
+      "sampleCoordinates": [
+        "4.55.1",
+        "4.55.2",
+        "4.55.3"
+      ]
+    },
+    "4.56": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 56,
+      "shlokaCount": 24,
+      "verifiedCount": 1,
+      "needsReviewCount": 0,
+      "pendingCount": 23,
+      "sampleCoordinates": [
+        "4.56.1",
+        "4.56.2",
+        "4.56.3"
+      ]
+    },
+    "4.57": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 57,
+      "shlokaCount": 19,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 19,
+      "sampleCoordinates": [
+        "4.57.1",
+        "4.57.2",
+        "4.57.3"
+      ]
+    },
+    "4.58": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 58,
+      "shlokaCount": 37,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 37,
+      "sampleCoordinates": [
+        "4.58.1",
+        "4.58.2",
+        "4.58.3"
+      ]
+    },
+    "4.59": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 59,
+      "shlokaCount": 28,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 28,
+      "sampleCoordinates": [
+        "4.59.1",
+        "4.59.2",
+        "4.59.3"
+      ]
+    },
+    "4.60": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 60,
+      "shlokaCount": 21,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 21,
+      "sampleCoordinates": [
+        "4.60.1",
+        "4.60.2",
+        "4.60.3"
+      ]
+    },
+    "4.61": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 61,
+      "shlokaCount": 17,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 17,
+      "sampleCoordinates": [
+        "4.61.1",
+        "4.61.2",
+        "4.61.3"
+      ]
+    },
+    "4.62": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 62,
+      "shlokaCount": 15,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 15,
+      "sampleCoordinates": [
+        "4.62.1",
+        "4.62.2",
+        "4.62.3"
+      ]
+    },
+    "4.63": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 63,
+      "shlokaCount": 15,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 15,
+      "sampleCoordinates": [
+        "4.63.1",
+        "4.63.2",
+        "4.63.3"
+      ]
+    },
+    "4.64": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 64,
+      "shlokaCount": 22,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 22,
+      "sampleCoordinates": [
+        "4.64.1",
+        "4.64.2",
+        "4.64.3"
+      ]
+    },
+    "4.66": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 66,
+      "shlokaCount": 38,
+      "verifiedCount": 1,
+      "needsReviewCount": 1,
+      "pendingCount": 36,
+      "sampleCoordinates": [
+        "4.66.1",
+        "4.66.2",
+        "4.66.3"
+      ]
+    },
+    "4.67": {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "sarga": 67,
+      "shlokaCount": 49,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 49,
+      "sampleCoordinates": [
+        "4.67.1",
+        "4.67.2",
+        "4.67.3"
+      ]
+    },
+    "5.1": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 1,
+      "shlokaCount": 210,
+      "verifiedCount": 1,
+      "needsReviewCount": 0,
+      "pendingCount": 209,
+      "sampleCoordinates": [
+        "5.1.1",
+        "5.1.2",
+        "5.1.3"
+      ]
+    },
+    "5.2": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 2,
+      "shlokaCount": 58,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 58,
+      "sampleCoordinates": [
+        "5.2.1",
+        "5.2.2",
+        "5.2.3"
+      ]
+    },
+    "5.3": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 3,
+      "shlokaCount": 51,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 51,
+      "sampleCoordinates": [
+        "5.3.1",
+        "5.3.2",
+        "5.3.3"
+      ]
+    },
+    "5.4": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 4,
+      "shlokaCount": 30,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 30,
+      "sampleCoordinates": [
+        "5.4.1",
+        "5.4.2",
+        "5.4.3"
+      ]
+    },
+    "5.5": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 5,
+      "shlokaCount": 27,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 27,
+      "sampleCoordinates": [
+        "5.5.1",
+        "5.5.2",
+        "5.5.3"
+      ]
+    },
+    "5.6": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 6,
+      "shlokaCount": 45,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 45,
+      "sampleCoordinates": [
+        "5.6.1",
+        "5.6.2",
+        "5.6.3"
+      ]
+    },
+    "5.7": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 7,
+      "shlokaCount": 17,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 17,
+      "sampleCoordinates": [
+        "5.7.1",
+        "5.7.2",
+        "5.7.3"
+      ]
+    },
+    "5.8": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 8,
+      "shlokaCount": 7,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 7,
+      "sampleCoordinates": [
+        "5.8.1",
+        "5.8.2",
+        "5.8.3"
+      ]
+    },
+    "5.9": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 9,
+      "shlokaCount": 73,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 73,
+      "sampleCoordinates": [
+        "5.9.1",
+        "5.9.2",
+        "5.9.3"
+      ]
+    },
+    "5.10": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 10,
+      "shlokaCount": 54,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 54,
+      "sampleCoordinates": [
+        "5.10.1",
+        "5.10.2",
+        "5.10.3"
+      ]
+    },
+    "5.11": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 11,
+      "shlokaCount": 47,
+      "verifiedCount": 2,
+      "needsReviewCount": 0,
+      "pendingCount": 45,
+      "sampleCoordinates": [
+        "5.11.1",
+        "5.11.2",
+        "5.11.3"
+      ]
+    },
+    "5.12": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 12,
+      "shlokaCount": 25,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 25,
+      "sampleCoordinates": [
+        "5.12.1",
+        "5.12.2",
+        "5.12.3"
+      ]
+    },
+    "5.13": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 13,
+      "shlokaCount": 69,
+      "verifiedCount": 1,
+      "needsReviewCount": 3,
+      "pendingCount": 65,
+      "sampleCoordinates": [
+        "5.13.1",
+        "5.13.2",
+        "5.13.3"
+      ]
+    },
+    "5.14": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 14,
+      "shlokaCount": 52,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 52,
+      "sampleCoordinates": [
+        "5.14.1",
+        "5.14.2",
+        "5.14.3"
+      ]
+    },
+    "5.15": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 15,
+      "shlokaCount": 54,
+      "verifiedCount": 0,
+      "needsReviewCount": 1,
+      "pendingCount": 53,
+      "sampleCoordinates": [
+        "5.15.1",
+        "5.15.2",
+        "5.15.3"
+      ]
+    },
+    "5.16": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 16,
+      "shlokaCount": 32,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 32,
+      "sampleCoordinates": [
+        "5.16.1",
+        "5.16.2",
+        "5.16.3"
+      ]
+    },
+    "5.17": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 17,
+      "shlokaCount": 32,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 32,
+      "sampleCoordinates": [
+        "5.17.1",
+        "5.17.2",
+        "5.17.3"
+      ]
+    },
+    "5.18": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 18,
+      "shlokaCount": 32,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 32,
+      "sampleCoordinates": [
+        "5.18.1",
+        "5.18.2",
+        "5.18.3"
+      ]
+    },
+    "5.19": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 19,
+      "shlokaCount": 29,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 29,
+      "sampleCoordinates": [
+        "5.19.1",
+        "5.19.2",
+        "5.19.3"
+      ]
+    },
+    "5.20": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 20,
+      "shlokaCount": 42,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 42,
+      "sampleCoordinates": [
+        "5.20.1",
+        "5.20.2",
+        "5.20.3"
+      ]
+    },
+    "5.21": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 21,
+      "shlokaCount": 19,
+      "verifiedCount": 1,
+      "needsReviewCount": 0,
+      "pendingCount": 18,
+      "sampleCoordinates": [
+        "5.21.1",
+        "5.21.2",
+        "5.21.3"
+      ]
+    },
+    "5.22": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 22,
+      "shlokaCount": 42,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 42,
+      "sampleCoordinates": [
+        "5.22.1",
+        "5.22.2",
+        "5.22.3"
+      ]
+    },
+    "5.23": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 23,
+      "shlokaCount": 20,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 20,
+      "sampleCoordinates": [
+        "5.23.1",
+        "5.23.2",
+        "5.23.3"
+      ]
+    },
+    "5.24": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 24,
+      "shlokaCount": 49,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 49,
+      "sampleCoordinates": [
+        "5.24.1",
+        "5.24.2",
+        "5.24.3"
+      ]
+    },
+    "5.25": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 25,
+      "shlokaCount": 20,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 20,
+      "sampleCoordinates": [
+        "5.25.1",
+        "5.25.2",
+        "5.25.3"
+      ]
+    },
+    "5.26": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 26,
+      "shlokaCount": 51,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 51,
+      "sampleCoordinates": [
+        "5.26.1",
+        "5.26.2",
+        "5.26.3"
+      ]
+    },
+    "5.27": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 27,
+      "shlokaCount": 51,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 51,
+      "sampleCoordinates": [
+        "5.27.1",
+        "5.27.2",
+        "5.27.3"
+      ]
+    },
+    "5.28": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 28,
+      "shlokaCount": 20,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 20,
+      "sampleCoordinates": [
+        "5.28.1",
+        "5.28.2",
+        "5.28.3"
+      ]
+    },
+    "5.29": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 29,
+      "shlokaCount": 8,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 8,
+      "sampleCoordinates": [
+        "5.29.1",
+        "5.29.2",
+        "5.29.3"
+      ]
+    },
+    "5.30": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 30,
+      "shlokaCount": 44,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 44,
+      "sampleCoordinates": [
+        "5.30.1",
+        "5.30.2",
+        "5.30.3"
+      ]
+    },
+    "5.31": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 31,
+      "shlokaCount": 19,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 19,
+      "sampleCoordinates": [
+        "5.31.1",
+        "5.31.2",
+        "5.31.3"
+      ]
+    },
+    "5.32": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 32,
+      "shlokaCount": 14,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 14,
+      "sampleCoordinates": [
+        "5.32.1",
+        "5.32.2",
+        "5.32.3"
+      ]
+    },
+    "5.33": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 33,
+      "shlokaCount": 32,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 32,
+      "sampleCoordinates": [
+        "5.33.1",
+        "5.33.2",
+        "5.33.3"
+      ]
+    },
+    "5.34": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 34,
+      "shlokaCount": 41,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 41,
+      "sampleCoordinates": [
+        "5.34.1",
+        "5.34.2",
+        "5.34.3"
+      ]
+    },
+    "5.35": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 35,
+      "shlokaCount": 89,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 89,
+      "sampleCoordinates": [
+        "5.35.1",
+        "5.35.2",
+        "5.35.3"
+      ]
+    },
+    "5.36": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 36,
+      "shlokaCount": 47,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 47,
+      "sampleCoordinates": [
+        "5.36.1",
+        "5.36.2",
+        "5.36.3"
+      ]
+    },
+    "5.37": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 37,
+      "shlokaCount": 65,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 65,
+      "sampleCoordinates": [
+        "5.37.1",
+        "5.37.2",
+        "5.37.3"
+      ]
+    },
+    "5.38": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 38,
+      "shlokaCount": 73,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 73,
+      "sampleCoordinates": [
+        "5.38.1",
+        "5.38.2",
+        "5.38.3"
+      ]
+    },
+    "5.39": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 39,
+      "shlokaCount": 54,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 54,
+      "sampleCoordinates": [
+        "5.39.1",
+        "5.39.2",
+        "5.39.3"
+      ]
+    },
+    "5.40": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 40,
+      "shlokaCount": 25,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 25,
+      "sampleCoordinates": [
+        "5.40.1",
+        "5.40.2",
+        "5.40.3"
+      ]
+    },
+    "5.41": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 41,
+      "shlokaCount": 21,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 21,
+      "sampleCoordinates": [
+        "5.41.1",
+        "5.41.2",
+        "5.41.3"
+      ]
+    },
+    "5.42": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 42,
+      "shlokaCount": 43,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 43,
+      "sampleCoordinates": [
+        "5.42.1",
+        "5.42.2",
+        "5.42.3"
+      ]
+    },
+    "5.43": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 43,
+      "shlokaCount": 24,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 24,
+      "sampleCoordinates": [
+        "5.43.1",
+        "5.43.2",
+        "5.43.3"
+      ]
+    },
+    "5.44": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 44,
+      "shlokaCount": 20,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 20,
+      "sampleCoordinates": [
+        "5.44.1",
+        "5.44.2",
+        "5.44.3"
+      ]
+    },
+    "5.45": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 45,
+      "shlokaCount": 17,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 17,
+      "sampleCoordinates": [
+        "5.45.1",
+        "5.45.2",
+        "5.45.3"
+      ]
+    },
+    "5.46": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 46,
+      "shlokaCount": 39,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 39,
+      "sampleCoordinates": [
+        "5.46.1",
+        "5.46.2",
+        "5.46.3"
+      ]
+    },
+    "5.47": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 47,
+      "shlokaCount": 38,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 38,
+      "sampleCoordinates": [
+        "5.47.1",
+        "5.47.2",
+        "5.47.3"
+      ]
+    },
+    "5.48": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 48,
+      "shlokaCount": 62,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 62,
+      "sampleCoordinates": [
+        "5.48.1",
+        "5.48.2",
+        "5.48.3"
+      ]
+    },
+    "5.49": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 49,
+      "shlokaCount": 20,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 20,
+      "sampleCoordinates": [
+        "5.49.1",
+        "5.49.2",
+        "5.49.3"
+      ]
+    },
+    "5.50": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 50,
+      "shlokaCount": 19,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 19,
+      "sampleCoordinates": [
+        "5.50.1",
+        "5.50.2",
+        "5.50.3"
+      ]
+    },
+    "5.51": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 51,
+      "shlokaCount": 46,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 46,
+      "sampleCoordinates": [
+        "5.51.1",
+        "5.51.2",
+        "5.51.3"
+      ]
+    },
+    "5.52": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 52,
+      "shlokaCount": 26,
+      "verifiedCount": 1,
+      "needsReviewCount": 0,
+      "pendingCount": 25,
+      "sampleCoordinates": [
+        "5.52.1",
+        "5.52.2",
+        "5.52.3"
+      ]
+    },
+    "5.53": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 53,
+      "shlokaCount": 45,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 45,
+      "sampleCoordinates": [
+        "5.53.1",
+        "5.53.2",
+        "5.53.3"
+      ]
+    },
+    "5.54": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 54,
+      "shlokaCount": 51,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 51,
+      "sampleCoordinates": [
+        "5.54.1",
+        "5.54.2",
+        "5.54.3"
+      ]
+    },
+    "5.55": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 55,
+      "shlokaCount": 35,
+      "verifiedCount": 1,
+      "needsReviewCount": 0,
+      "pendingCount": 34,
+      "sampleCoordinates": [
+        "5.55.1",
+        "5.55.2",
+        "5.55.3"
+      ]
+    },
+    "5.56": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 56,
+      "shlokaCount": 34,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 34,
+      "sampleCoordinates": [
+        "5.56.1",
+        "5.56.2",
+        "5.56.3"
+      ]
+    },
+    "5.57": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 57,
+      "shlokaCount": 51,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 51,
+      "sampleCoordinates": [
+        "5.57.1",
+        "5.57.2",
+        "5.57.3"
+      ]
+    },
+    "5.58": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 58,
+      "shlokaCount": 167,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 167,
+      "sampleCoordinates": [
+        "5.58.1",
+        "5.58.2",
+        "5.58.3"
+      ]
+    },
+    "5.59": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 59,
+      "shlokaCount": 36,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 36,
+      "sampleCoordinates": [
+        "5.59.1",
+        "5.59.2",
+        "5.59.3"
+      ]
+    },
+    "5.60": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 60,
+      "shlokaCount": 7,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 7,
+      "sampleCoordinates": [
+        "5.60.1",
+        "5.60.2",
+        "5.60.3"
+      ]
+    },
+    "5.61": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 61,
+      "shlokaCount": 23,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 23,
+      "sampleCoordinates": [
+        "5.61.1",
+        "5.61.2",
+        "5.61.3"
+      ]
+    },
+    "5.62": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 62,
+      "shlokaCount": 40,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 40,
+      "sampleCoordinates": [
+        "5.62.1",
+        "5.62.2",
+        "5.62.3"
+      ]
+    },
+    "5.63": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 63,
+      "shlokaCount": 29,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 29,
+      "sampleCoordinates": [
+        "5.63.1",
+        "5.63.2",
+        "5.63.3"
+      ]
+    },
+    "5.64": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 64,
+      "shlokaCount": 39,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 39,
+      "sampleCoordinates": [
+        "5.64.1",
+        "5.64.2",
+        "5.64.3"
+      ]
+    },
+    "5.65": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 65,
+      "shlokaCount": 27,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 27,
+      "sampleCoordinates": [
+        "5.65.1",
+        "5.65.2",
+        "5.65.3"
+      ]
+    },
+    "5.66": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 66,
+      "shlokaCount": 15,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 15,
+      "sampleCoordinates": [
+        "5.66.1",
+        "5.66.2",
+        "5.66.3"
+      ]
+    },
+    "5.67": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 67,
+      "shlokaCount": 38,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 38,
+      "sampleCoordinates": [
+        "5.67.1",
+        "5.67.2",
+        "5.67.3"
+      ]
+    },
+    "5.68": {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "sarga": 68,
+      "shlokaCount": 29,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 29,
+      "sampleCoordinates": [
+        "5.68.1",
+        "5.68.2",
+        "5.68.3"
+      ]
+    },
+    "6.1": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 1,
+      "shlokaCount": 19,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 19,
+      "sampleCoordinates": [
+        "6.1.1",
+        "6.1.2",
+        "6.1.3"
+      ]
+    },
+    "6.2": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 2,
+      "shlokaCount": 25,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 25,
+      "sampleCoordinates": [
+        "6.2.1",
+        "6.2.2",
+        "6.2.3"
+      ]
+    },
+    "6.3": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 3,
+      "shlokaCount": 34,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 34,
+      "sampleCoordinates": [
+        "6.3.1",
+        "6.3.2",
+        "6.3.3"
+      ]
+    },
+    "6.5": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 5,
+      "shlokaCount": 23,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 23,
+      "sampleCoordinates": [
+        "6.5.1",
+        "6.5.2",
+        "6.5.3"
+      ]
+    },
+    "6.6": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 6,
+      "shlokaCount": 19,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 19,
+      "sampleCoordinates": [
+        "6.6.1",
+        "6.6.2",
+        "6.6.3"
+      ]
+    },
+    "6.7": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 7,
+      "shlokaCount": 25,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 25,
+      "sampleCoordinates": [
+        "6.7.1",
+        "6.7.2",
+        "6.7.3"
+      ]
+    },
+    "6.8": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 8,
+      "shlokaCount": 24,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 24,
+      "sampleCoordinates": [
+        "6.8.1",
+        "6.8.2",
+        "6.8.3"
+      ]
+    },
+    "6.9": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 9,
+      "shlokaCount": 25,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 25,
+      "sampleCoordinates": [
+        "6.9.1",
+        "6.9.2",
+        "6.9.3"
+      ]
+    },
+    "6.10": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 10,
+      "shlokaCount": 33,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 33,
+      "sampleCoordinates": [
+        "6.10.1",
+        "6.10.2",
+        "6.10.3"
+      ]
+    },
+    "6.11": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 11,
+      "shlokaCount": 32,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 32,
+      "sampleCoordinates": [
+        "6.11.1",
+        "6.11.2",
+        "6.11.3"
+      ]
+    },
+    "6.12": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 12,
+      "shlokaCount": 40,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 40,
+      "sampleCoordinates": [
+        "6.12.1",
+        "6.12.2",
+        "6.12.3"
+      ]
+    },
+    "6.13": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 13,
+      "shlokaCount": 21,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 21,
+      "sampleCoordinates": [
+        "6.13.1",
+        "6.13.2",
+        "6.13.3"
+      ]
+    },
+    "6.14": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 14,
+      "shlokaCount": 22,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 22,
+      "sampleCoordinates": [
+        "6.14.1",
+        "6.14.2",
+        "6.14.3"
+      ]
+    },
+    "6.15": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 15,
+      "shlokaCount": 14,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 14,
+      "sampleCoordinates": [
+        "6.15.1",
+        "6.15.2",
+        "6.15.3"
+      ]
+    },
+    "6.16": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 16,
+      "shlokaCount": 27,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 27,
+      "sampleCoordinates": [
+        "6.16.1",
+        "6.16.2",
+        "6.16.3"
+      ]
+    },
+    "6.17": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 17,
+      "shlokaCount": 68,
+      "verifiedCount": 1,
+      "needsReviewCount": 0,
+      "pendingCount": 67,
+      "sampleCoordinates": [
+        "6.17.1",
+        "6.17.2",
+        "6.17.3"
+      ]
+    },
+    "6.18": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 18,
+      "shlokaCount": 42,
+      "verifiedCount": 1,
+      "needsReviewCount": 0,
+      "pendingCount": 41,
+      "sampleCoordinates": [
+        "6.18.1",
+        "6.18.2",
+        "6.18.3"
+      ]
+    },
+    "6.19": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 19,
+      "shlokaCount": 44,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 44,
+      "sampleCoordinates": [
+        "6.19.1",
+        "6.19.2",
+        "6.19.3"
+      ]
+    },
+    "6.20": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 20,
+      "shlokaCount": 36,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 36,
+      "sampleCoordinates": [
+        "6.20.1",
+        "6.20.2",
+        "6.20.3"
+      ]
+    },
+    "6.21": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 21,
+      "shlokaCount": 35,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 35,
+      "sampleCoordinates": [
+        "6.21.1",
+        "6.21.2",
+        "6.21.3"
+      ]
+    },
+    "6.22": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 22,
+      "shlokaCount": 87,
+      "verifiedCount": 1,
+      "needsReviewCount": 0,
+      "pendingCount": 86,
+      "sampleCoordinates": [
+        "6.22.1",
+        "6.22.2",
+        "6.22.3"
+      ]
+    },
+    "6.23": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 23,
+      "shlokaCount": 16,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 16,
+      "sampleCoordinates": [
+        "6.23.1",
+        "6.23.2",
+        "6.23.3"
+      ]
+    },
+    "6.24": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 24,
+      "shlokaCount": 45,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 45,
+      "sampleCoordinates": [
+        "6.24.1",
+        "6.24.2",
+        "6.24.3"
+      ]
+    },
+    "6.25": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 25,
+      "shlokaCount": 45,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 45,
+      "sampleCoordinates": [
+        "6.25.1",
+        "6.25.2",
+        "6.25.3"
+      ]
+    },
+    "6.26": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 26,
+      "shlokaCount": 48,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 48,
+      "sampleCoordinates": [
+        "6.26.1",
+        "6.26.2",
+        "6.26.3"
+      ]
+    },
+    "6.27": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 27,
+      "shlokaCount": 48,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 48,
+      "sampleCoordinates": [
+        "6.27.1",
+        "6.27.2",
+        "6.27.3"
+      ]
+    },
+    "6.28": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 28,
+      "shlokaCount": 44,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 44,
+      "sampleCoordinates": [
+        "6.28.1",
+        "6.28.2",
+        "6.28.3"
+      ]
+    },
+    "6.29": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 29,
+      "shlokaCount": 30,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 30,
+      "sampleCoordinates": [
+        "6.29.1",
+        "6.29.2",
+        "6.29.3"
+      ]
+    },
+    "6.30": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 30,
+      "shlokaCount": 35,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 35,
+      "sampleCoordinates": [
+        "6.30.1",
+        "6.30.2",
+        "6.30.3"
+      ]
+    },
+    "6.31": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 31,
+      "shlokaCount": 35,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 35,
+      "sampleCoordinates": [
+        "6.31.1",
+        "6.31.2",
+        "6.31.3"
+      ]
+    },
+    "6.32": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 32,
+      "shlokaCount": 44,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 44,
+      "sampleCoordinates": [
+        "6.32.1",
+        "6.32.2",
+        "6.32.3"
+      ]
+    },
+    "6.33": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 33,
+      "shlokaCount": 39,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 39,
+      "sampleCoordinates": [
+        "6.33.1",
+        "6.33.2",
+        "6.33.3"
+      ]
+    },
+    "6.34": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 34,
+      "shlokaCount": 28,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 28,
+      "sampleCoordinates": [
+        "6.34.1",
+        "6.34.2",
+        "6.34.3"
+      ]
+    },
+    "6.35": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 35,
+      "shlokaCount": 38,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 38,
+      "sampleCoordinates": [
+        "6.35.1",
+        "6.35.2",
+        "6.35.3"
+      ]
+    },
+    "6.36": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 36,
+      "shlokaCount": 22,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 22,
+      "sampleCoordinates": [
+        "6.36.1",
+        "6.36.2",
+        "6.36.3"
+      ]
+    },
+    "6.37": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 37,
+      "shlokaCount": 38,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 38,
+      "sampleCoordinates": [
+        "6.37.1",
+        "6.37.2",
+        "6.37.3"
+      ]
+    },
+    "6.38": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 38,
+      "shlokaCount": 19,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 19,
+      "sampleCoordinates": [
+        "6.38.1",
+        "6.38.2",
+        "6.38.3"
+      ]
+    },
+    "6.39": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 39,
+      "shlokaCount": 29,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 29,
+      "sampleCoordinates": [
+        "6.39.1",
+        "6.39.2",
+        "6.39.3"
+      ]
+    },
+    "6.40": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 40,
+      "shlokaCount": 30,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 30,
+      "sampleCoordinates": [
+        "6.40.1",
+        "6.40.2",
+        "6.40.3"
+      ]
+    },
+    "6.41": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 41,
+      "shlokaCount": 99,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 99,
+      "sampleCoordinates": [
+        "6.41.1",
+        "6.41.2",
+        "6.41.3"
+      ]
+    },
+    "6.42": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 42,
+      "shlokaCount": 47,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 47,
+      "sampleCoordinates": [
+        "6.42.1",
+        "6.42.2",
+        "6.42.3"
+      ]
+    },
+    "6.43": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 43,
+      "shlokaCount": 45,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 45,
+      "sampleCoordinates": [
+        "6.43.1",
+        "6.43.2",
+        "6.43.3"
+      ]
+    },
+    "6.44": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 44,
+      "shlokaCount": 41,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 41,
+      "sampleCoordinates": [
+        "6.44.1",
+        "6.44.2",
+        "6.44.3"
+      ]
+    },
+    "6.45": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 45,
+      "shlokaCount": 28,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 28,
+      "sampleCoordinates": [
+        "6.45.1",
+        "6.45.2",
+        "6.45.3"
+      ]
+    },
+    "6.46": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 46,
+      "shlokaCount": 50,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 50,
+      "sampleCoordinates": [
+        "6.46.1",
+        "6.46.2",
+        "6.46.3"
+      ]
+    },
+    "6.47": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 47,
+      "shlokaCount": 23,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 23,
+      "sampleCoordinates": [
+        "6.47.1",
+        "6.47.2",
+        "6.47.3"
+      ]
+    },
+    "6.48": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 48,
+      "shlokaCount": 37,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 37,
+      "sampleCoordinates": [
+        "6.48.1",
+        "6.48.2",
+        "6.48.3"
+      ]
+    },
+    "6.49": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 49,
+      "shlokaCount": 33,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 33,
+      "sampleCoordinates": [
+        "6.49.1",
+        "6.49.2",
+        "6.49.3"
+      ]
+    },
+    "6.50": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 50,
+      "shlokaCount": 65,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 65,
+      "sampleCoordinates": [
+        "6.50.1",
+        "6.50.2",
+        "6.50.3"
+      ]
+    },
+    "6.51": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 51,
+      "shlokaCount": 36,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 36,
+      "sampleCoordinates": [
+        "6.51.1",
+        "6.51.2",
+        "6.51.3"
+      ]
+    },
+    "6.52": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 52,
+      "shlokaCount": 39,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 39,
+      "sampleCoordinates": [
+        "6.52.1",
+        "6.52.2",
+        "6.52.3"
+      ]
+    },
+    "6.53": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 53,
+      "shlokaCount": 32,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 32,
+      "sampleCoordinates": [
+        "6.53.1",
+        "6.53.2",
+        "6.53.3"
+      ]
+    },
+    "6.54": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 54,
+      "shlokaCount": 38,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 38,
+      "sampleCoordinates": [
+        "6.54.1",
+        "6.54.2",
+        "6.54.3"
+      ]
+    },
+    "6.55": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 55,
+      "shlokaCount": 31,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 31,
+      "sampleCoordinates": [
+        "6.55.1",
+        "6.55.2",
+        "6.55.3"
+      ]
+    },
+    "6.56": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 56,
+      "shlokaCount": 39,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 39,
+      "sampleCoordinates": [
+        "6.56.1",
+        "6.56.2",
+        "6.56.3"
+      ]
+    },
+    "6.57": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 57,
+      "shlokaCount": 46,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 46,
+      "sampleCoordinates": [
+        "6.57.1",
+        "6.57.2",
+        "6.57.3"
+      ]
+    },
+    "6.58": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 58,
+      "shlokaCount": 60,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 60,
+      "sampleCoordinates": [
+        "6.58.1",
+        "6.58.2",
+        "6.58.3"
+      ]
+    },
+    "6.59": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 59,
+      "shlokaCount": 146,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 146,
+      "sampleCoordinates": [
+        "6.59.1",
+        "6.59.2",
+        "6.59.3"
+      ]
+    },
+    "6.60": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 60,
+      "shlokaCount": 99,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 99,
+      "sampleCoordinates": [
+        "6.60.1",
+        "6.60.2",
+        "6.60.3"
+      ]
+    },
+    "6.61": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 61,
+      "shlokaCount": 41,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 41,
+      "sampleCoordinates": [
+        "6.61.1",
+        "6.61.2",
+        "6.61.3"
+      ]
+    },
+    "6.62": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 62,
+      "shlokaCount": 24,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 24,
+      "sampleCoordinates": [
+        "6.62.1",
+        "6.62.2",
+        "6.62.3"
+      ]
+    },
+    "6.63": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 63,
+      "shlokaCount": 58,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 58,
+      "sampleCoordinates": [
+        "6.63.1",
+        "6.63.2",
+        "6.63.3"
+      ]
+    },
+    "6.64": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 64,
+      "shlokaCount": 58,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 58,
+      "sampleCoordinates": [
+        "6.64.1",
+        "6.64.2",
+        "6.64.3"
+      ]
+    },
+    "6.65": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 65,
+      "shlokaCount": 59,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 59,
+      "sampleCoordinates": [
+        "6.65.1",
+        "6.65.2",
+        "6.65.3"
+      ]
+    },
+    "6.66": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 66,
+      "shlokaCount": 59,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 59,
+      "sampleCoordinates": [
+        "6.66.1",
+        "6.66.2",
+        "6.66.3"
+      ]
+    },
+    "6.68": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 68,
+      "shlokaCount": 25,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 25,
+      "sampleCoordinates": [
+        "6.68.1",
+        "6.68.2",
+        "6.68.3"
+      ]
+    },
+    "6.69": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 69,
+      "shlokaCount": 101,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 101,
+      "sampleCoordinates": [
+        "6.69.1",
+        "6.69.2",
+        "6.69.3"
+      ]
+    },
+    "6.70": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 70,
+      "shlokaCount": 63,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 63,
+      "sampleCoordinates": [
+        "6.70.1",
+        "6.70.2",
+        "6.70.3"
+      ]
+    },
+    "6.71": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 71,
+      "shlokaCount": 62,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 62,
+      "sampleCoordinates": [
+        "6.71.1",
+        "6.71.2",
+        "6.71.3"
+      ]
+    },
+    "6.72": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 72,
+      "shlokaCount": 20,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 20,
+      "sampleCoordinates": [
+        "6.72.1",
+        "6.72.2",
+        "6.72.3"
+      ]
+    },
+    "6.73": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 73,
+      "shlokaCount": 70,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 70,
+      "sampleCoordinates": [
+        "6.73.1",
+        "6.73.2",
+        "6.73.3"
+      ]
+    },
+    "6.74": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 74,
+      "shlokaCount": 79,
+      "verifiedCount": 1,
+      "needsReviewCount": 1,
+      "pendingCount": 77,
+      "sampleCoordinates": [
+        "6.74.1",
+        "6.74.2",
+        "6.74.3"
+      ]
+    },
+    "6.75": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 75,
+      "shlokaCount": 71,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 71,
+      "sampleCoordinates": [
+        "6.75.1",
+        "6.75.2",
+        "6.75.3"
+      ]
+    },
+    "6.76": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 76,
+      "shlokaCount": 94,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 94,
+      "sampleCoordinates": [
+        "6.76.1",
+        "6.76.2",
+        "6.76.3"
+      ]
+    },
+    "6.77": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 77,
+      "shlokaCount": 26,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 26,
+      "sampleCoordinates": [
+        "6.77.1",
+        "6.77.2",
+        "6.77.3"
+      ]
+    },
+    "6.78": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 78,
+      "shlokaCount": 22,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 22,
+      "sampleCoordinates": [
+        "6.78.1",
+        "6.78.2",
+        "6.78.3"
+      ]
+    },
+    "6.79": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 79,
+      "shlokaCount": 41,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 41,
+      "sampleCoordinates": [
+        "6.79.1",
+        "6.79.2",
+        "6.79.3"
+      ]
+    },
+    "6.80": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 80,
+      "shlokaCount": 44,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 44,
+      "sampleCoordinates": [
+        "6.80.1",
+        "6.80.2",
+        "6.80.3"
+      ]
+    },
+    "6.81": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 81,
+      "shlokaCount": 37,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 37,
+      "sampleCoordinates": [
+        "6.81.1",
+        "6.81.2",
+        "6.81.3"
+      ]
+    },
+    "6.82": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 82,
+      "shlokaCount": 30,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 30,
+      "sampleCoordinates": [
+        "6.82.1",
+        "6.82.2",
+        "6.82.3"
+      ]
+    },
+    "6.83": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 83,
+      "shlokaCount": 45,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 45,
+      "sampleCoordinates": [
+        "6.83.1",
+        "6.83.2",
+        "6.83.3"
+      ]
+    },
+    "6.84": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 84,
+      "shlokaCount": 23,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 23,
+      "sampleCoordinates": [
+        "6.84.1",
+        "6.84.2",
+        "6.84.3"
+      ]
+    },
+    "6.85": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 85,
+      "shlokaCount": 37,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 37,
+      "sampleCoordinates": [
+        "6.85.1",
+        "6.85.2",
+        "6.85.3"
+      ]
+    },
+    "6.86": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 86,
+      "shlokaCount": 35,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 35,
+      "sampleCoordinates": [
+        "6.86.1",
+        "6.86.2",
+        "6.86.3"
+      ]
+    },
+    "6.87": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 87,
+      "shlokaCount": 31,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 31,
+      "sampleCoordinates": [
+        "6.87.1",
+        "6.87.2",
+        "6.87.3"
+      ]
+    },
+    "6.88": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 88,
+      "shlokaCount": 41,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 41,
+      "sampleCoordinates": [
+        "6.88.1",
+        "6.88.2",
+        "6.88.3"
+      ]
+    },
+    "6.89": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 89,
+      "shlokaCount": 42,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 42,
+      "sampleCoordinates": [
+        "6.89.1",
+        "6.89.2",
+        "6.89.3"
+      ]
+    },
+    "6.90": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 90,
+      "shlokaCount": 55,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 55,
+      "sampleCoordinates": [
+        "6.90.1",
+        "6.90.2",
+        "6.90.3"
+      ]
+    },
+    "6.91": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 91,
+      "shlokaCount": 99,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 99,
+      "sampleCoordinates": [
+        "6.91.1",
+        "6.91.2",
+        "6.91.3"
+      ]
+    },
+    "6.92": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 92,
+      "shlokaCount": 29,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 29,
+      "sampleCoordinates": [
+        "6.92.1",
+        "6.92.2",
+        "6.92.3"
+      ]
+    },
+    "6.93": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 93,
+      "shlokaCount": 68,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 68,
+      "sampleCoordinates": [
+        "6.93.1",
+        "6.93.2",
+        "6.93.3"
+      ]
+    },
+    "6.94": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 94,
+      "shlokaCount": 40,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 40,
+      "sampleCoordinates": [
+        "6.94.1",
+        "6.94.2",
+        "6.94.3"
+      ]
+    },
+    "6.95": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 95,
+      "shlokaCount": 41,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 41,
+      "sampleCoordinates": [
+        "6.95.1",
+        "6.95.2",
+        "6.95.3"
+      ]
+    },
+    "6.96": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 96,
+      "shlokaCount": 47,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 47,
+      "sampleCoordinates": [
+        "6.96.1",
+        "6.96.2",
+        "6.96.3"
+      ]
+    },
+    "6.97": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 97,
+      "shlokaCount": 37,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 37,
+      "sampleCoordinates": [
+        "6.97.1",
+        "6.97.2",
+        "6.97.3"
+      ]
+    },
+    "6.98": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 98,
+      "shlokaCount": 37,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 37,
+      "sampleCoordinates": [
+        "6.98.1",
+        "6.98.2",
+        "6.98.3"
+      ]
+    },
+    "6.99": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 99,
+      "shlokaCount": 27,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 27,
+      "sampleCoordinates": [
+        "6.99.1",
+        "6.99.2",
+        "6.99.3"
+      ]
+    },
+    "6.100": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 100,
+      "shlokaCount": 52,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 52,
+      "sampleCoordinates": [
+        "6.100.1",
+        "6.100.2",
+        "6.100.3"
+      ]
+    },
+    "6.101": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 101,
+      "shlokaCount": 64,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 64,
+      "sampleCoordinates": [
+        "6.101.1",
+        "6.101.2",
+        "6.101.3"
+      ]
+    },
+    "6.102": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 102,
+      "shlokaCount": 44,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 44,
+      "sampleCoordinates": [
+        "6.102.1",
+        "6.102.2",
+        "6.102.3"
+      ]
+    },
+    "6.103": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 103,
+      "shlokaCount": 37,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 37,
+      "sampleCoordinates": [
+        "6.103.1",
+        "6.103.2",
+        "6.103.3"
+      ]
+    },
+    "6.104": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 104,
+      "shlokaCount": 33,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 33,
+      "sampleCoordinates": [
+        "6.104.1",
+        "6.104.2",
+        "6.104.3"
+      ]
+    },
+    "6.105": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 105,
+      "shlokaCount": 31,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 31,
+      "sampleCoordinates": [
+        "6.105.1",
+        "6.105.2",
+        "6.105.3"
+      ]
+    },
+    "6.106": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 106,
+      "shlokaCount": 30,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 30,
+      "sampleCoordinates": [
+        "6.106.1",
+        "6.106.2",
+        "6.106.3"
+      ]
+    },
+    "6.107": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 107,
+      "shlokaCount": 32,
+      "verifiedCount": 1,
+      "needsReviewCount": 0,
+      "pendingCount": 31,
+      "sampleCoordinates": [
+        "6.107.1",
+        "6.107.2",
+        "6.107.3"
+      ]
+    },
+    "6.108": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 108,
+      "shlokaCount": 36,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 36,
+      "sampleCoordinates": [
+        "6.108.1",
+        "6.108.2",
+        "6.108.3"
+      ]
+    },
+    "6.109": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 109,
+      "shlokaCount": 30,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 30,
+      "sampleCoordinates": [
+        "6.109.1",
+        "6.109.2",
+        "6.109.3"
+      ]
+    },
+    "6.110": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 110,
+      "shlokaCount": 39,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 39,
+      "sampleCoordinates": [
+        "6.110.1",
+        "6.110.2",
+        "6.110.3"
+      ]
+    },
+    "6.111": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 111,
+      "shlokaCount": 34,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 34,
+      "sampleCoordinates": [
+        "6.111.1",
+        "6.111.2",
+        "6.111.3"
+      ]
+    },
+    "6.112": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 112,
+      "shlokaCount": 27,
+      "verifiedCount": 1,
+      "needsReviewCount": 0,
+      "pendingCount": 26,
+      "sampleCoordinates": [
+        "6.112.1",
+        "6.112.2",
+        "6.112.3"
+      ]
+    },
+    "6.113": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 113,
+      "shlokaCount": 27,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 27,
+      "sampleCoordinates": [
+        "6.113.1",
+        "6.113.2",
+        "6.113.3"
+      ]
+    },
+    "6.115": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 115,
+      "shlokaCount": 26,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 26,
+      "sampleCoordinates": [
+        "6.115.1",
+        "6.115.2",
+        "6.115.3"
+      ]
+    },
+    "6.116": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 116,
+      "shlokaCount": 52,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 52,
+      "sampleCoordinates": [
+        "6.116.1",
+        "6.116.2",
+        "6.116.3"
+      ]
+    },
+    "6.117": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 117,
+      "shlokaCount": 37,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 37,
+      "sampleCoordinates": [
+        "6.117.1",
+        "6.117.2",
+        "6.117.3"
+      ]
+    },
+    "6.118": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 118,
+      "shlokaCount": 26,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 26,
+      "sampleCoordinates": [
+        "6.118.1",
+        "6.118.2",
+        "6.118.3"
+      ]
+    },
+    "6.119": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 119,
+      "shlokaCount": 35,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 35,
+      "sampleCoordinates": [
+        "6.119.1",
+        "6.119.2",
+        "6.119.3"
+      ]
+    },
+    "6.120": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 120,
+      "shlokaCount": 35,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 35,
+      "sampleCoordinates": [
+        "6.120.1",
+        "6.120.2",
+        "6.120.3"
+      ]
+    },
+    "6.121": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 121,
+      "shlokaCount": 24,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 24,
+      "sampleCoordinates": [
+        "6.121.1",
+        "6.121.2",
+        "6.121.3"
+      ]
+    },
+    "6.122": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 122,
+      "shlokaCount": 38,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 38,
+      "sampleCoordinates": [
+        "6.122.1",
+        "6.122.2",
+        "6.122.3"
+      ]
+    },
+    "6.123": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 123,
+      "shlokaCount": 25,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 25,
+      "sampleCoordinates": [
+        "6.123.1",
+        "6.123.2",
+        "6.123.3"
+      ]
+    },
+    "6.124": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 124,
+      "shlokaCount": 28,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 28,
+      "sampleCoordinates": [
+        "6.124.1",
+        "6.124.2",
+        "6.124.3"
+      ]
+    },
+    "6.125": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 125,
+      "shlokaCount": 30,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 30,
+      "sampleCoordinates": [
+        "6.125.1",
+        "6.125.2",
+        "6.125.3"
+      ]
+    },
+    "6.126": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 126,
+      "shlokaCount": 52,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 52,
+      "sampleCoordinates": [
+        "6.126.1",
+        "6.126.2",
+        "6.126.3"
+      ]
+    },
+    "6.127": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 127,
+      "shlokaCount": 23,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 23,
+      "sampleCoordinates": [
+        "6.127.1",
+        "6.127.2",
+        "6.127.3"
+      ]
+    },
+    "6.128": {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "sarga": 128,
+      "shlokaCount": 46,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 46,
+      "sampleCoordinates": [
+        "6.128.1",
+        "6.128.2",
+        "6.128.3"
+      ]
+    },
+    "7.1": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 1,
+      "shlokaCount": 43,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 43,
+      "sampleCoordinates": [
+        "7.1.1",
+        "7.1.2",
+        "7.1.3"
+      ]
+    },
+    "7.2": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 2,
+      "shlokaCount": 34,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 34,
+      "sampleCoordinates": [
+        "7.2.1",
+        "7.2.2",
+        "7.2.3"
+      ]
+    },
+    "7.3": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 3,
+      "shlokaCount": 36,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 36,
+      "sampleCoordinates": [
+        "7.3.1",
+        "7.3.2",
+        "7.3.3"
+      ]
+    },
+    "7.4": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 4,
+      "shlokaCount": 32,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 32,
+      "sampleCoordinates": [
+        "7.4.1",
+        "7.4.2",
+        "7.4.3"
+      ]
+    },
+    "7.5": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 5,
+      "shlokaCount": 47,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 47,
+      "sampleCoordinates": [
+        "7.5.1",
+        "7.5.2",
+        "7.5.3"
+      ]
+    },
+    "7.6": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 6,
+      "shlokaCount": 71,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 71,
+      "sampleCoordinates": [
+        "7.6.1",
+        "7.6.2",
+        "7.6.3"
+      ]
+    },
+    "7.7": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 7,
+      "shlokaCount": 55,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 55,
+      "sampleCoordinates": [
+        "7.7.1",
+        "7.7.2",
+        "7.7.3"
+      ]
+    },
+    "7.8": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 8,
+      "shlokaCount": 29,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 29,
+      "sampleCoordinates": [
+        "7.8.1",
+        "7.8.2",
+        "7.8.3"
+      ]
+    },
+    "7.9": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 9,
+      "shlokaCount": 48,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 48,
+      "sampleCoordinates": [
+        "7.9.1",
+        "7.9.2",
+        "7.9.3"
+      ]
+    },
+    "7.10": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 10,
+      "shlokaCount": 49,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 49,
+      "sampleCoordinates": [
+        "7.10.1",
+        "7.10.2",
+        "7.10.3"
+      ]
+    },
+    "7.11": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 11,
+      "shlokaCount": 52,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 52,
+      "sampleCoordinates": [
+        "7.11.1",
+        "7.11.2",
+        "7.11.3"
+      ]
+    },
+    "7.12": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 12,
+      "shlokaCount": 32,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 32,
+      "sampleCoordinates": [
+        "7.12.1",
+        "7.12.2",
+        "7.12.3"
+      ]
+    },
+    "7.13": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 13,
+      "shlokaCount": 42,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 42,
+      "sampleCoordinates": [
+        "7.13.1",
+        "7.13.2",
+        "7.13.3"
+      ]
+    },
+    "7.14": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 14,
+      "shlokaCount": 30,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 30,
+      "sampleCoordinates": [
+        "7.14.1",
+        "7.14.2",
+        "7.14.3"
+      ]
+    },
+    "7.15": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 15,
+      "shlokaCount": 45,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 45,
+      "sampleCoordinates": [
+        "7.15.1",
+        "7.15.2",
+        "7.15.3"
+      ]
+    },
+    "7.16": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 16,
+      "shlokaCount": 50,
+      "verifiedCount": 0,
+      "needsReviewCount": 1,
+      "pendingCount": 49,
+      "sampleCoordinates": [
+        "7.16.1",
+        "7.16.2",
+        "7.16.3"
+      ]
+    },
+    "7.17": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 17,
+      "shlokaCount": 43,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 43,
+      "sampleCoordinates": [
+        "7.17.1",
+        "7.17.2",
+        "7.17.3"
+      ]
+    },
+    "7.18": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 18,
+      "shlokaCount": 36,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 36,
+      "sampleCoordinates": [
+        "7.18.1",
+        "7.18.2",
+        "7.18.3"
+      ]
+    },
+    "7.19": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 19,
+      "shlokaCount": 32,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 32,
+      "sampleCoordinates": [
+        "7.19.1",
+        "7.19.2",
+        "7.19.3"
+      ]
+    },
+    "7.20": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 20,
+      "shlokaCount": 32,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 32,
+      "sampleCoordinates": [
+        "7.20.1",
+        "7.20.2",
+        "7.20.3"
+      ]
+    },
+    "7.21": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 21,
+      "shlokaCount": 46,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 46,
+      "sampleCoordinates": [
+        "7.21.1",
+        "7.21.2",
+        "7.21.3"
+      ]
+    },
+    "7.22": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 22,
+      "shlokaCount": 50,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 50,
+      "sampleCoordinates": [
+        "7.22.1",
+        "7.22.2",
+        "7.22.3"
+      ]
+    },
+    "7.23": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 23,
+      "shlokaCount": 54,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 54,
+      "sampleCoordinates": [
+        "7.23.1",
+        "7.23.2",
+        "7.23.3"
+      ]
+    },
+    "7.24": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 24,
+      "shlokaCount": 42,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 42,
+      "sampleCoordinates": [
+        "7.24.1",
+        "7.24.2",
+        "7.24.3"
+      ]
+    },
+    "7.25": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 25,
+      "shlokaCount": 52,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 52,
+      "sampleCoordinates": [
+        "7.25.1",
+        "7.25.2",
+        "7.25.3"
+      ]
+    },
+    "7.26": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 26,
+      "shlokaCount": 61,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 61,
+      "sampleCoordinates": [
+        "7.26.1",
+        "7.26.2",
+        "7.26.3"
+      ]
+    },
+    "7.27": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 27,
+      "shlokaCount": 50,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 50,
+      "sampleCoordinates": [
+        "7.27.1",
+        "7.27.2",
+        "7.27.3"
+      ]
+    },
+    "7.28": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 28,
+      "shlokaCount": 49,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 49,
+      "sampleCoordinates": [
+        "7.28.1",
+        "7.28.2",
+        "7.28.3"
+      ]
+    },
+    "7.29": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 29,
+      "shlokaCount": 42,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 42,
+      "sampleCoordinates": [
+        "7.29.1",
+        "7.29.2",
+        "7.29.3"
+      ]
+    },
+    "7.30": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 30,
+      "shlokaCount": 55,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 55,
+      "sampleCoordinates": [
+        "7.30.1",
+        "7.30.2",
+        "7.30.3"
+      ]
+    },
+    "7.31": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 31,
+      "shlokaCount": 43,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 43,
+      "sampleCoordinates": [
+        "7.31.1",
+        "7.31.2",
+        "7.31.3"
+      ]
+    },
+    "7.32": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 32,
+      "shlokaCount": 73,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 73,
+      "sampleCoordinates": [
+        "7.32.1",
+        "7.32.2",
+        "7.32.3"
+      ]
+    },
+    "7.33": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 33,
+      "shlokaCount": 23,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 23,
+      "sampleCoordinates": [
+        "7.33.1",
+        "7.33.2",
+        "7.33.3"
+      ]
+    },
+    "7.34": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 34,
+      "shlokaCount": 46,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 46,
+      "sampleCoordinates": [
+        "7.34.1",
+        "7.34.2",
+        "7.34.3"
+      ]
+    },
+    "7.35": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 35,
+      "shlokaCount": 65,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 65,
+      "sampleCoordinates": [
+        "7.35.1",
+        "7.35.2",
+        "7.35.3"
+      ]
+    },
+    "7.36": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 36,
+      "shlokaCount": 63,
+      "verifiedCount": 0,
+      "needsReviewCount": 1,
+      "pendingCount": 62,
+      "sampleCoordinates": [
+        "7.36.1",
+        "7.36.2",
+        "7.36.3"
+      ]
+    },
+    "7.37": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 37,
+      "shlokaCount": 24,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 24,
+      "sampleCoordinates": [
+        "7.37.1",
+        "7.37.2",
+        "7.37.3"
+      ]
+    },
+    "7.38": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 38,
+      "shlokaCount": 33,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 33,
+      "sampleCoordinates": [
+        "7.38.1",
+        "7.38.2",
+        "7.38.3"
+      ]
+    },
+    "7.39": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 39,
+      "shlokaCount": 30,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 30,
+      "sampleCoordinates": [
+        "7.39.1",
+        "7.39.2",
+        "7.39.3"
+      ]
+    },
+    "7.40": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 40,
+      "shlokaCount": 30,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 30,
+      "sampleCoordinates": [
+        "7.40.1",
+        "7.40.2",
+        "7.40.3"
+      ]
+    },
+    "7.41": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 41,
+      "shlokaCount": 22,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 22,
+      "sampleCoordinates": [
+        "7.41.1",
+        "7.41.2",
+        "7.41.3"
+      ]
+    },
+    "7.42": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 42,
+      "shlokaCount": 36,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 36,
+      "sampleCoordinates": [
+        "7.42.1",
+        "7.42.2",
+        "7.42.3"
+      ]
+    },
+    "7.43": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 43,
+      "shlokaCount": 23,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 23,
+      "sampleCoordinates": [
+        "7.43.1",
+        "7.43.2",
+        "7.43.3"
+      ]
+    },
+    "7.44": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 44,
+      "shlokaCount": 21,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 21,
+      "sampleCoordinates": [
+        "7.44.1",
+        "7.44.2",
+        "7.44.3"
+      ]
+    },
+    "7.45": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 45,
+      "shlokaCount": 25,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 25,
+      "sampleCoordinates": [
+        "7.45.1",
+        "7.45.2",
+        "7.45.3"
+      ]
+    },
+    "7.46": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 46,
+      "shlokaCount": 34,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 34,
+      "sampleCoordinates": [
+        "7.46.1",
+        "7.46.2",
+        "7.46.3"
+      ]
+    },
+    "7.47": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 47,
+      "shlokaCount": 18,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 18,
+      "sampleCoordinates": [
+        "7.47.1",
+        "7.47.2",
+        "7.47.3"
+      ]
+    },
+    "7.48": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 48,
+      "shlokaCount": 26,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 26,
+      "sampleCoordinates": [
+        "7.48.1",
+        "7.48.2",
+        "7.48.3"
+      ]
+    },
+    "7.49": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 49,
+      "shlokaCount": 24,
+      "verifiedCount": 0,
+      "needsReviewCount": 2,
+      "pendingCount": 22,
+      "sampleCoordinates": [
+        "7.49.1",
+        "7.49.2",
+        "7.49.3"
+      ]
+    },
+    "7.50": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 50,
+      "shlokaCount": 20,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 20,
+      "sampleCoordinates": [
+        "7.50.1",
+        "7.50.2",
+        "7.50.3"
+      ]
+    },
+    "7.51": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 51,
+      "shlokaCount": 32,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 32,
+      "sampleCoordinates": [
+        "7.51.1",
+        "7.51.2",
+        "7.51.3"
+      ]
+    },
+    "7.52": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 52,
+      "shlokaCount": 19,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 19,
+      "sampleCoordinates": [
+        "7.52.1",
+        "7.52.2",
+        "7.52.3"
+      ]
+    },
+    "7.53": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 53,
+      "shlokaCount": 26,
+      "verifiedCount": 1,
+      "needsReviewCount": 0,
+      "pendingCount": 25,
+      "sampleCoordinates": [
+        "7.53.1",
+        "7.53.2",
+        "7.53.3"
+      ]
+    },
+    "7.54": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 54,
+      "shlokaCount": 19,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 19,
+      "sampleCoordinates": [
+        "7.54.1",
+        "7.54.2",
+        "7.54.3"
+      ]
+    },
+    "7.55": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 55,
+      "shlokaCount": 21,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 21,
+      "sampleCoordinates": [
+        "7.55.1",
+        "7.55.2",
+        "7.55.3"
+      ]
+    },
+    "7.56": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 56,
+      "shlokaCount": 29,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 29,
+      "sampleCoordinates": [
+        "7.56.1",
+        "7.56.2",
+        "7.56.3"
+      ]
+    },
+    "7.57": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 57,
+      "shlokaCount": 20,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 20,
+      "sampleCoordinates": [
+        "7.57.1",
+        "7.57.2",
+        "7.57.3"
+      ]
+    },
+    "7.58": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 58,
+      "shlokaCount": 25,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 25,
+      "sampleCoordinates": [
+        "7.58.1",
+        "7.58.2",
+        "7.58.3"
+      ]
+    },
+    "7.59": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 59,
+      "shlokaCount": 23,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 23,
+      "sampleCoordinates": [
+        "7.59.1",
+        "7.59.2",
+        "7.59.3"
+      ]
+    },
+    "7.60": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 60,
+      "shlokaCount": 18,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 18,
+      "sampleCoordinates": [
+        "7.60.1",
+        "7.60.2",
+        "7.60.3"
+      ]
+    },
+    "7.61": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 61,
+      "shlokaCount": 25,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 25,
+      "sampleCoordinates": [
+        "7.61.1",
+        "7.61.2",
+        "7.61.3"
+      ]
+    },
+    "7.62": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 62,
+      "shlokaCount": 21,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 21,
+      "sampleCoordinates": [
+        "7.62.1",
+        "7.62.2",
+        "7.62.3"
+      ]
+    },
+    "7.63": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 63,
+      "shlokaCount": 31,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 31,
+      "sampleCoordinates": [
+        "7.63.1",
+        "7.63.2",
+        "7.63.3"
+      ]
+    },
+    "7.64": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 64,
+      "shlokaCount": 18,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 18,
+      "sampleCoordinates": [
+        "7.64.1",
+        "7.64.2",
+        "7.64.3"
+      ]
+    },
+    "7.65": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 65,
+      "shlokaCount": 39,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 39,
+      "sampleCoordinates": [
+        "7.65.1",
+        "7.65.2",
+        "7.65.3"
+      ]
+    },
+    "7.66": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 66,
+      "shlokaCount": 17,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 17,
+      "sampleCoordinates": [
+        "7.66.1",
+        "7.66.2",
+        "7.66.3"
+      ]
+    },
+    "7.67": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 67,
+      "shlokaCount": 26,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 26,
+      "sampleCoordinates": [
+        "7.67.1",
+        "7.67.2",
+        "7.67.3"
+      ]
+    },
+    "7.68": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 68,
+      "shlokaCount": 20,
+      "verifiedCount": 0,
+      "needsReviewCount": 1,
+      "pendingCount": 19,
+      "sampleCoordinates": [
+        "7.68.1",
+        "7.68.2",
+        "7.68.3"
+      ]
+    },
+    "7.69": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 69,
+      "shlokaCount": 40,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 40,
+      "sampleCoordinates": [
+        "7.69.1",
+        "7.69.2",
+        "7.69.3"
+      ]
+    },
+    "7.70": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 70,
+      "shlokaCount": 17,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 17,
+      "sampleCoordinates": [
+        "7.70.1",
+        "7.70.2",
+        "7.70.3"
+      ]
+    },
+    "7.71": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 71,
+      "shlokaCount": 24,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 24,
+      "sampleCoordinates": [
+        "7.71.1",
+        "7.71.2",
+        "7.71.3"
+      ]
+    },
+    "7.72": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 72,
+      "shlokaCount": 21,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 21,
+      "sampleCoordinates": [
+        "7.72.1",
+        "7.72.2",
+        "7.72.3"
+      ]
+    },
+    "7.73": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 73,
+      "shlokaCount": 19,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 19,
+      "sampleCoordinates": [
+        "7.73.1",
+        "7.73.2",
+        "7.73.3"
+      ]
+    },
+    "7.74": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 74,
+      "shlokaCount": 33,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 33,
+      "sampleCoordinates": [
+        "7.74.1",
+        "7.74.2",
+        "7.74.3"
+      ]
+    },
+    "7.75": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 75,
+      "shlokaCount": 19,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 19,
+      "sampleCoordinates": [
+        "7.75.1",
+        "7.75.2",
+        "7.75.3"
+      ]
+    },
+    "7.76": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 76,
+      "shlokaCount": 52,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 52,
+      "sampleCoordinates": [
+        "7.76.1",
+        "7.76.2",
+        "7.76.3"
+      ]
+    },
+    "7.77": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 77,
+      "shlokaCount": 22,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 22,
+      "sampleCoordinates": [
+        "7.77.1",
+        "7.77.2",
+        "7.77.3"
+      ]
+    },
+    "7.78": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 78,
+      "shlokaCount": 30,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 30,
+      "sampleCoordinates": [
+        "7.78.1",
+        "7.78.2",
+        "7.78.3"
+      ]
+    },
+    "7.79": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 79,
+      "shlokaCount": 20,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 20,
+      "sampleCoordinates": [
+        "7.79.1",
+        "7.79.2",
+        "7.79.3"
+      ]
+    },
+    "7.80": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 80,
+      "shlokaCount": 18,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 18,
+      "sampleCoordinates": [
+        "7.80.1",
+        "7.80.2",
+        "7.80.3"
+      ]
+    },
+    "7.81": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 81,
+      "shlokaCount": 22,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 22,
+      "sampleCoordinates": [
+        "7.81.1",
+        "7.81.2",
+        "7.81.3"
+      ]
+    },
+    "7.82": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 82,
+      "shlokaCount": 20,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 20,
+      "sampleCoordinates": [
+        "7.82.1",
+        "7.82.2",
+        "7.82.3"
+      ]
+    },
+    "7.83": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 83,
+      "shlokaCount": 20,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 20,
+      "sampleCoordinates": [
+        "7.83.1",
+        "7.83.2",
+        "7.83.3"
+      ]
+    },
+    "7.84": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 84,
+      "shlokaCount": 18,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 18,
+      "sampleCoordinates": [
+        "7.84.1",
+        "7.84.2",
+        "7.84.3"
+      ]
+    },
+    "7.85": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 85,
+      "shlokaCount": 22,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 22,
+      "sampleCoordinates": [
+        "7.85.1",
+        "7.85.2",
+        "7.85.3"
+      ]
+    },
+    "7.86": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 86,
+      "shlokaCount": 21,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 21,
+      "sampleCoordinates": [
+        "7.86.1",
+        "7.86.2",
+        "7.86.3"
+      ]
+    },
+    "7.87": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 87,
+      "shlokaCount": 29,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 29,
+      "sampleCoordinates": [
+        "7.87.1",
+        "7.87.2",
+        "7.87.3"
+      ]
+    },
+    "7.88": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 88,
+      "shlokaCount": 24,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 24,
+      "sampleCoordinates": [
+        "7.88.1",
+        "7.88.2",
+        "7.88.3"
+      ]
+    },
+    "7.89": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 89,
+      "shlokaCount": 25,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 25,
+      "sampleCoordinates": [
+        "7.89.1",
+        "7.89.2",
+        "7.89.3"
+      ]
+    },
+    "7.90": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 90,
+      "shlokaCount": 24,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 24,
+      "sampleCoordinates": [
+        "7.90.1",
+        "7.90.2",
+        "7.90.3"
+      ]
+    },
+    "7.91": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 91,
+      "shlokaCount": 26,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 26,
+      "sampleCoordinates": [
+        "7.91.1",
+        "7.91.2",
+        "7.91.3"
+      ]
+    },
+    "7.92": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 92,
+      "shlokaCount": 19,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 19,
+      "sampleCoordinates": [
+        "7.92.1",
+        "7.92.2",
+        "7.92.3"
+      ]
+    },
+    "7.93": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 93,
+      "shlokaCount": 19,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 19,
+      "sampleCoordinates": [
+        "7.93.1",
+        "7.93.2",
+        "7.93.3"
+      ]
+    },
+    "7.94": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 94,
+      "shlokaCount": 32,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 32,
+      "sampleCoordinates": [
+        "7.94.1",
+        "7.94.2",
+        "7.94.3"
+      ]
+    },
+    "7.95": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 95,
+      "shlokaCount": 16,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 16,
+      "sampleCoordinates": [
+        "7.95.1",
+        "7.95.2",
+        "7.95.3"
+      ]
+    },
+    "7.96": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 96,
+      "shlokaCount": 24,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 24,
+      "sampleCoordinates": [
+        "7.96.1",
+        "7.96.2",
+        "7.96.3"
+      ]
+    },
+    "7.97": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 97,
+      "shlokaCount": 27,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 27,
+      "sampleCoordinates": [
+        "7.97.1",
+        "7.97.2",
+        "7.97.3"
+      ]
+    },
+    "7.98": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 98,
+      "shlokaCount": 27,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 27,
+      "sampleCoordinates": [
+        "7.98.1",
+        "7.98.2",
+        "7.98.3"
+      ]
+    },
+    "7.99": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 99,
+      "shlokaCount": 20,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 20,
+      "sampleCoordinates": [
+        "7.99.1",
+        "7.99.2",
+        "7.99.3"
+      ]
+    },
+    "7.100": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 100,
+      "shlokaCount": 25,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 25,
+      "sampleCoordinates": [
+        "7.100.1",
+        "7.100.2",
+        "7.100.3"
+      ]
+    },
+    "7.101": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 101,
+      "shlokaCount": 18,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 18,
+      "sampleCoordinates": [
+        "7.101.1",
+        "7.101.2",
+        "7.101.3"
+      ]
+    },
+    "7.102": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 102,
+      "shlokaCount": 17,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 17,
+      "sampleCoordinates": [
+        "7.102.1",
+        "7.102.2",
+        "7.102.3"
+      ]
+    },
+    "7.103": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 103,
+      "shlokaCount": 17,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 17,
+      "sampleCoordinates": [
+        "7.103.1",
+        "7.103.2",
+        "7.103.3"
+      ]
+    },
+    "7.104": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 104,
+      "shlokaCount": 19,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 19,
+      "sampleCoordinates": [
+        "7.104.1",
+        "7.104.2",
+        "7.104.3"
+      ]
+    },
+    "7.105": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 105,
+      "shlokaCount": 18,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 18,
+      "sampleCoordinates": [
+        "7.105.1",
+        "7.105.2",
+        "7.105.3"
+      ]
+    },
+    "7.106": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 106,
+      "shlokaCount": 18,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 18,
+      "sampleCoordinates": [
+        "7.106.1",
+        "7.106.2",
+        "7.106.3"
+      ]
+    },
+    "7.107": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 107,
+      "shlokaCount": 21,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 21,
+      "sampleCoordinates": [
+        "7.107.1",
+        "7.107.2",
+        "7.107.3"
+      ]
+    },
+    "7.108": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 108,
+      "shlokaCount": 38,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 38,
+      "sampleCoordinates": [
+        "7.108.1",
+        "7.108.2",
+        "7.108.3"
+      ]
+    },
+    "7.109": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 109,
+      "shlokaCount": 22,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 22,
+      "sampleCoordinates": [
+        "7.109.1",
+        "7.109.2",
+        "7.109.3"
+      ]
+    },
+    "7.110": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 110,
+      "shlokaCount": 28,
+      "verifiedCount": 0,
+      "needsReviewCount": 0,
+      "pendingCount": 28,
+      "sampleCoordinates": [
+        "7.110.1",
+        "7.110.2",
+        "7.110.3"
+      ]
+    },
+    "7.111": {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "sarga": 111,
+      "shlokaCount": 25,
+      "verifiedCount": 0,
+      "needsReviewCount": 1,
+      "pendingCount": 24,
+      "sampleCoordinates": [
+        "7.111.1",
+        "7.111.2",
+        "7.111.3"
+      ]
+    }
+  }
+}

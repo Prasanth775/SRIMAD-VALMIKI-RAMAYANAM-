@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { lookupVerifiedShloka } from "../grounding/shloka-verification-engine";
 import { getShlokaTranslation } from "./shlokaTranslator";
+import { getParallelMeaningByCoordinate } from "./local-smt-aligner";
 import {
   computeSanskritSourceHash,
   getCachedShlokaTranslation,
@@ -48,6 +49,46 @@ interface LocalApprovedVerse {
 }
 
 const approvedVerseIndexCache = new Map<HybridTargetLanguage, LocalApprovedVerse[]>();
+const generatedPackCache = new Map<string, Record<string, HybridTranslationRecord> | null>();
+
+function getGeneratedBatchRecord(
+  kanda: number,
+  coordinate: string,
+  sourceHash: string,
+  targetLang: HybridTargetLanguage
+): HybridTranslationRecord | null {
+  const slug = KANDA_SLUGS[kanda];
+  if (!slug) return null;
+  const cacheKey = `${targetLang}:${kanda}`;
+  let records = generatedPackCache.get(cacheKey);
+  if (records === undefined) {
+    const p = path.join(
+      process.cwd(),
+      "data",
+      "shloka-translations",
+      "generated",
+      targetLang,
+      `${kanda}_${slug}.json`
+    );
+    if (!fs.existsSync(p)) {
+      generatedPackCache.set(cacheKey, null);
+      return null;
+    }
+    try {
+      const parsed = JSON.parse(fs.readFileSync(p, "utf-8"));
+      const recMap: Record<string, HybridTranslationRecord> | null =
+        parsed && typeof parsed.records === "object" ? parsed.records : null;
+      records = recMap;
+      generatedPackCache.set(cacheKey, recMap);
+    } catch {
+      generatedPackCache.set(cacheKey, null);
+      return null;
+    }
+  }
+  const rec = records?.[coordinate];
+  if (rec && rec.sourceHash === sourceHash) return rec;
+  return null;
+}
 
 function getApprovedVerseIndex(targetLang: HybridTargetLanguage): LocalApprovedVerse[] {
   const cached = approvedVerseIndexCache.get(targetLang);
@@ -187,6 +228,7 @@ export async function translateSingleShlokaOnDemand(
         sourceHash,
         targetLanguage: targetLang,
         translationText: existingApproved.translation,
+        isCompleteTranslation: true,
         provider: "local_verified_corpus",
         providerVersion: "approved-corpus-v1",
         status: "approved",
@@ -199,7 +241,78 @@ export async function translateSingleShlokaOnDemand(
     };
   }
 
-  // 3. Check persistent local cache
+  // 2b. Check existing explanatoryMeaning in static pack (surface honestly as PENDING_REVIEW)
+  if (
+    existingApproved &&
+    existingApproved.explanatoryAvailable &&
+    existingApproved.explanatoryMeaning
+  ) {
+    return {
+      ok: true,
+      fromCache: true,
+      record: {
+        kanda: verified.kandaName,
+        kandaNumber: kanda,
+        sarga,
+        shloka,
+        coordinate,
+        originalSanskrit: verified.originalSanskrit,
+        sourceHash,
+        targetLanguage: targetLang,
+        translationText:
+          targetLang === "te"
+            ? "ఈ శ్లోకానికి పూర్తి ప్రత్యక్ష అనువాదం ఇంకా అందుబాటులో లేదు. క్రింద వివరణాత్మక అర్థం (పూర్తి అనువాదం కాదు) ఇవ్వబడింది."
+            : "Complete direct verse translation is not yet available for this shloka. An explanatory note (not a complete translation) is shown below.",
+        explanatoryText: existingApproved.explanatoryMeaning,
+        isCompleteTranslation: false,
+        provider: "local_verified_explanatory",
+        providerVersion: "explanatory-corpus-v1",
+        status: "pending_review",
+        generatedAt: new Date().toISOString(),
+        reviewInfo: {
+          requiresHumanReview: true,
+          note: "Explanatory verse meaning from verified local corpus; pending direct verse-level review.",
+        },
+      },
+    };
+  }
+
+  // 3. Check single-coordinate verified incident shlokaMeaning (surface honestly as PENDING_REVIEW)
+  const incidentParallel = getParallelMeaningByCoordinate(coordinate);
+  const parallelText =
+    targetLang === "te" ? incidentParallel?.telugu : incidentParallel?.english;
+  if (parallelText && parallelText.trim().length > 0) {
+    return {
+      ok: true,
+      fromCache: false,
+      record: {
+        kanda: verified.kandaName,
+        kandaNumber: kanda,
+        sarga,
+        shloka,
+        coordinate,
+        originalSanskrit: verified.originalSanskrit,
+        sourceHash,
+        targetLanguage: targetLang,
+        translationText:
+          targetLang === "te"
+            ? "ఈ శ్లోకానికి పూర్తి ప్రత్యక్ష అనువాదం ఇంకా అందుబాటులో లేదు. క్రింద సంబంధిత వివరణాత్మక అర్థం (పూర్తి అనువాదం కాదు) ఇవ్వబడింది."
+            : "Complete direct verse translation is not yet available for this shloka. A related explanatory note (not a complete translation) is shown below.",
+        explanatoryText: parallelText.trim(),
+        isCompleteTranslation: false,
+        provider: "local_incident_parallel",
+        providerVersion: "incident-parallel-v1",
+        status: "pending_review",
+        generatedAt: new Date().toISOString(),
+        reviewInfo: {
+          requiresHumanReview: true,
+          note: "Matched from verified single-coordinate incident shlokaMeaning; pending direct verse-level review.",
+        },
+      },
+    };
+  }
+
+  // 4. Check persistent local cache and pre-computed batch pack
   if (!params.bypassCache) {
     const cached = getCachedShlokaTranslation(
       { coordinate, sourceHash, targetLanguage: targetLang },
@@ -210,6 +323,15 @@ export async function translateSingleShlokaOnDemand(
         ok: true,
         fromCache: true,
         record: cached,
+      };
+    }
+
+    const batchRec = getGeneratedBatchRecord(kanda, coordinate, sourceHash, targetLang);
+    if (batchRec) {
+      return {
+        ok: true,
+        fromCache: true,
+        record: batchRec,
       };
     }
   }
@@ -227,6 +349,7 @@ export async function translateSingleShlokaOnDemand(
       sourceHash,
       targetLanguage: targetLang,
       translationText: refrainMatch.translation,
+      isCompleteTranslation: false,
       provider: "local_refrain_similarity",
       providerVersion: "local-refrain-v1",
       status: "pending_review",
@@ -261,6 +384,7 @@ export async function translateSingleShlokaOnDemand(
           ? "స్థానిక సంస్కృత నిఘంటువులో ఈ శ్లోక పదాలకు అనువాదం అందుబాటులో లేదు."
           : "Local Sanskrit lexicon coverage is insufficient to translate this shloka."
         : nlp.translationText,
+    isCompleteTranslation: nlp.status === "generated",
     provider: nlp.provider,
     providerVersion: nlp.providerVersion,
     status: nlp.status,

@@ -12,7 +12,8 @@
     "dataset:validate": "tsx scripts/validate-dataset.ts",
     "dataset:prepare": "tsx scripts/prepare-dataset.ts",
     "train:assess": "tsx scripts/train-or-prepare-model.ts",
-    "evaluate:model": "tsx scripts/evaluate-model.ts"
+    "evaluate:model": "tsx scripts/evaluate-model.ts",
+    "ramayana:translate:all": "tsx scripts/batch-translate-all.ts"
   },
   "dependencies": {
     "@mintplex-labs/piper-tts-web": "^1.0.5",

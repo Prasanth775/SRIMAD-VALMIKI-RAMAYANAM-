@@ -1,0 +1,5748 @@
+{
+  "stats": {
+    "generatedAt": "2026-12-16T09:55:41.829Z",
+    "totalUniqueShlokas": 22681,
+    "totalSargas": 636,
+    "uniqueCorpusTokens": 74074,
+    "knownLexiconAndMorphTokens": 637,
+    "uniqueTokenCoveragePercent": 0.86,
+    "totalTokenOccurrences": 253330,
+    "resolvedTokenOccurrences": 66153,
+    "occurrenceCoveragePercent": 26.11
+  },
+  "entries": [
+    {
+      "token": "च",
+      "frequencyInCorpus": 7453,
+      "role": "particle",
+      "en": "and (connective)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "न",
+      "frequencyInCorpus": 3119,
+      "role": "particle",
+      "en": "not, no (negation)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "स",
+      "frequencyInCorpus": 2622,
+      "role": "pronoun",
+      "en": "he, that one",
+      "te": "అతడు",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "तु",
+      "frequencyInCorpus": 2148,
+      "role": "particle",
+      "en": "but, however (contrastive)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "ते",
+      "frequencyInCorpus": 1516,
+      "role": "pronoun",
+      "en": "they, those / to you",
+      "te": "వారు",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "हि",
+      "frequencyInCorpus": 1439,
+      "role": "particle",
+      "en": "indeed, verily, because",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "इव",
+      "frequencyInCorpus": 1175,
+      "role": "particle",
+      "en": "like, as if",
+      "te": "వలె",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "मे",
+      "frequencyInCorpus": 977,
+      "role": "pronoun",
+      "en": "my, to me",
+      "te": "నాకు, నా యొక్క",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "ततः",
+      "frequencyInCorpus": 973,
+      "role": "particle",
+      "en": "then, thereafter",
+      "te": "అటుపిమ్మట",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "यथा",
+      "frequencyInCorpus": 947,
+      "role": "particle",
+      "en": "just as",
+      "te": "ఏ విధముగా",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "अपि",
+      "frequencyInCorpus": 925,
+      "role": "particle",
+      "en": "also, even, though",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "तस्य",
+      "frequencyInCorpus": 873,
+      "role": "pronoun",
+      "en": "his, of him",
+      "te": "అతని యొక్క",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "मम",
+      "frequencyInCorpus": 803,
+      "role": "pronoun",
+      "en": "my, of me",
+      "te": "నా యొక్క",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "एव",
+      "frequencyInCorpus": 789,
+      "role": "particle",
+      "en": "alone, only, just, verily",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "वा",
+      "frequencyInCorpus": 772,
+      "role": "particle",
+      "en": "or (disjunctive)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "तदा",
+      "frequencyInCorpus": 760,
+      "role": "particle",
+      "en": "then, at that time",
+      "te": "అప్పుడు",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "इति",
+      "frequencyInCorpus": 737,
+      "role": "particle",
+      "en": "thus (closing quotation marker)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "तथा",
+      "frequencyInCorpus": 728,
+      "role": "particle",
+      "en": "so, thus",
+      "te": "ఆ విధముగా",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "दृष्ट्वा",
+      "frequencyInCorpus": 715,
+      "role": "verb",
+      "en": "having seen",
+      "te": "చూసి",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "श्रुत्वा",
+      "frequencyInCorpus": 678,
+      "role": "verb",
+      "en": "having heard",
+      "te": "విని",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "तत्र",
+      "frequencyInCorpus": 664,
+      "role": "particle",
+      "en": "there",
+      "te": "అక్కడ",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "ततो",
+      "frequencyInCorpus": 664,
+      "role": "particle",
+      "en": "then, thereafter",
+      "te": "అటుపిమ్మట",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "तम्",
+      "frequencyInCorpus": 632,
+      "role": "pronoun",
+      "en": "him, that",
+      "te": "అతనిని",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "मया",
+      "frequencyInCorpus": 631,
+      "role": "pronoun",
+      "en": "by me",
+      "te": "నా చేత",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "तत्",
+      "frequencyInCorpus": 607,
+      "role": "pronoun",
+      "en": "that",
+      "te": "అది",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "सर्वे",
+      "frequencyInCorpus": 601,
+      "role": "pronoun",
+      "en": "all",
+      "te": "అందరూ",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "अहम्",
+      "frequencyInCorpus": 594,
+      "role": "pronoun",
+      "en": "I",
+      "te": "నేను",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "सा",
+      "frequencyInCorpus": 583,
+      "role": "pronoun",
+      "en": "she, that woman",
+      "te": "ఆమె",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "राम",
+      "frequencyInCorpus": 563,
+      "role": "noun",
+      "en": "Rama (the pleasing one)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "राजा",
+      "frequencyInCorpus": 488,
+      "role": "noun",
+      "en": "the king",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "त्वम्",
+      "frequencyInCorpus": 484,
+      "role": "pronoun",
+      "en": "you",
+      "te": "నీవు",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "एवम्",
+      "frequencyInCorpus": 473,
+      "role": "particle",
+      "en": "thus, in this way",
+      "te": "ఈ విధముగా",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "तव",
+      "frequencyInCorpus": 462,
+      "role": "pronoun",
+      "en": "your, of you",
+      "te": "నీ యొక్క",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "इदम्",
+      "frequencyInCorpus": 455,
+      "role": "pronoun",
+      "en": "this",
+      "te": "ఇది",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "अब्रवीत्",
+      "frequencyInCorpus": 434,
+      "role": "verb",
+      "en": "said, replied",
+      "te": "చెప్పెను",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "चैव",
+      "frequencyInCorpus": 428,
+      "role": "particle",
+      "en": "and (connective) alone",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "रामः",
+      "frequencyInCorpus": 416,
+      "role": "noun",
+      "en": "Rama (nominative)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "त्वया",
+      "frequencyInCorpus": 415,
+      "role": "pronoun",
+      "en": "by you",
+      "te": "నీ చేత",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "तं",
+      "frequencyInCorpus": 415,
+      "role": "pronoun",
+      "en": "him, that",
+      "te": "అతనిని",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "माम्",
+      "frequencyInCorpus": 396,
+      "role": "pronoun",
+      "en": "me",
+      "te": "నన్ను",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "अथ",
+      "frequencyInCorpus": 393,
+      "role": "particle",
+      "en": "now, then",
+      "te": "అటుపిమ్మట",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "तेन",
+      "frequencyInCorpus": 376,
+      "role": "pronoun",
+      "en": "by him, therefore",
+      "te": "అతని చేత",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "रामस्य",
+      "frequencyInCorpus": 372,
+      "role": "noun",
+      "en": "Rama (the pleasing one)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "नाम",
+      "frequencyInCorpus": 368,
+      "role": "particle",
+      "en": "indeed, by name",
+      "te": "పేరుగల",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "यदि",
+      "frequencyInCorpus": 359,
+      "role": "particle",
+      "en": "if",
+      "te": "ఒకవేళ",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "उवाच",
+      "frequencyInCorpus": 357,
+      "role": "verb",
+      "en": "spoke, said",
+      "te": "పలికెను",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "वै",
+      "frequencyInCorpus": 344,
+      "role": "particle",
+      "en": "indeed",
+      "te": "నిశ్చయముగా",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "ताम्",
+      "frequencyInCorpus": 340,
+      "role": "pronoun",
+      "en": "her, that",
+      "te": "ఆమెను",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "वाक्यम्",
+      "frequencyInCorpus": 339,
+      "role": "noun",
+      "en": "words, speech",
+      "te": "మాటలు",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "रामो",
+      "frequencyInCorpus": 336,
+      "role": "noun",
+      "en": "Rama (nominative)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "ह",
+      "frequencyInCorpus": 318,
+      "role": "particle",
+      "en": "indeed",
+      "te": "నిశ్చయముగా",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "पुनः",
+      "frequencyInCorpus": 317,
+      "role": "particle",
+      "en": "again",
+      "te": "మరల",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "सर्व",
+      "frequencyInCorpus": 316,
+      "role": "pronoun",
+      "en": "all, every, whole",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "कृत्वा",
+      "frequencyInCorpus": 316,
+      "role": "verb",
+      "en": "having done",
+      "te": "చేసి",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "रामम्",
+      "frequencyInCorpus": 310,
+      "role": "noun",
+      "en": "Rama (the pleasing one)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "वचनम्",
+      "frequencyInCorpus": 303,
+      "role": "noun",
+      "en": "words, utterance",
+      "te": "మాట",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "अद्य",
+      "frequencyInCorpus": 296,
+      "role": "particle",
+      "en": "today",
+      "te": "ఈ రోజు",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "सीता",
+      "frequencyInCorpus": 293,
+      "role": "noun",
+      "en": "Sita (the furrow; name of Rama's consort)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "ददर्श",
+      "frequencyInCorpus": 290,
+      "role": "verb",
+      "en": "saw, beheld",
+      "te": "చూసెను",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "राघव",
+      "frequencyInCorpus": 282,
+      "role": "noun",
+      "en": "descendant of Raghu (Rama)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "तौ",
+      "frequencyInCorpus": 282,
+      "role": "pronoun",
+      "en": "those two",
+      "te": "వారిద్దరు",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "राघवः",
+      "frequencyInCorpus": 277,
+      "role": "noun",
+      "en": "descendant of Raghu (Rama)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "किम्",
+      "frequencyInCorpus": 267,
+      "role": "pronoun",
+      "en": "what, why",
+      "te": "ఏమిటి",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "वचः",
+      "frequencyInCorpus": 260,
+      "role": "noun",
+      "en": "speech, words",
+      "te": "మాట",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "वनम्",
+      "frequencyInCorpus": 257,
+      "role": "noun",
+      "en": "forest, woodland",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "एष",
+      "frequencyInCorpus": 248,
+      "role": "pronoun",
+      "en": "this one",
+      "te": "ఇతడు",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "इह",
+      "frequencyInCorpus": 242,
+      "role": "particle",
+      "en": "here, in this world",
+      "te": "ఇక్కడ",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "अयम्",
+      "frequencyInCorpus": 238,
+      "role": "pronoun",
+      "en": "this one",
+      "te": "ఇతడు",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "सो",
+      "frequencyInCorpus": 238,
+      "role": "pronoun",
+      "en": "he, that one",
+      "te": "అతడు",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "त्वं",
+      "frequencyInCorpus": 232,
+      "role": "pronoun",
+      "en": "you",
+      "te": "నీవు",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "त्वाम्",
+      "frequencyInCorpus": 218,
+      "role": "pronoun",
+      "en": "you",
+      "te": "నిన్ను",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "वने",
+      "frequencyInCorpus": 212,
+      "role": "noun",
+      "en": "forest, woodland",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "लक्ष्मण",
+      "frequencyInCorpus": 208,
+      "role": "noun",
+      "en": "Lakshmana (of auspicious marks)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "रणे",
+      "frequencyInCorpus": 201,
+      "role": "noun",
+      "en": "in battle",
+      "te": "యుద్ధములో",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "भविष्यति",
+      "frequencyInCorpus": 201,
+      "role": "verb",
+      "en": "will be, shall become",
+      "te": "అవుతుంది",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "मां",
+      "frequencyInCorpus": 201,
+      "role": "pronoun",
+      "en": "me",
+      "te": "నన్ను",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "प्रति",
+      "frequencyInCorpus": 199,
+      "role": "particle",
+      "en": "towards, regarding",
+      "te": "వైపు",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "रामेण",
+      "frequencyInCorpus": 199,
+      "role": "noun",
+      "en": "Rama (the pleasing one)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सर्वम्",
+      "frequencyInCorpus": 199,
+      "role": "pronoun",
+      "en": "all, every, whole",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "राज",
+      "frequencyInCorpus": 197,
+      "role": "noun",
+      "en": "king, royal",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "रावणः",
+      "frequencyInCorpus": 185,
+      "role": "noun",
+      "en": "Ravana",
+      "te": "రావణుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "धर्म",
+      "frequencyInCorpus": 183,
+      "role": "noun",
+      "en": "righteousness, moral duty, cosmic order",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "जगाम",
+      "frequencyInCorpus": 180,
+      "role": "verb",
+      "en": "went, departed (perfect)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "गत्वा",
+      "frequencyInCorpus": 179,
+      "role": "verb",
+      "en": "having gone",
+      "te": "వెళ్లి",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "परम",
+      "frequencyInCorpus": 179,
+      "role": "adjective",
+      "en": "supreme, highest, ultimate",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "लक्ष्मणः",
+      "frequencyInCorpus": 175,
+      "role": "noun",
+      "en": "Lakshmana (of auspicious marks)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "रामं",
+      "frequencyInCorpus": 173,
+      "role": "noun",
+      "en": "Rama (the pleasing one)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "रावणस्य",
+      "frequencyInCorpus": 171,
+      "role": "noun",
+      "en": "Ravana",
+      "te": "రావణుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सीताम्",
+      "frequencyInCorpus": 167,
+      "role": "noun",
+      "en": "Sita (accusative)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "शोक",
+      "frequencyInCorpus": 166,
+      "role": "noun",
+      "en": "grief, sorrow, lamentation",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "महत्",
+      "frequencyInCorpus": 160,
+      "role": "adjective",
+      "en": "great, large (neuter)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "एतत्",
+      "frequencyInCorpus": 157,
+      "role": "pronoun",
+      "en": "this (neuter)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पुत्र",
+      "frequencyInCorpus": 155,
+      "role": "noun",
+      "en": "son",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "वन",
+      "frequencyInCorpus": 154,
+      "role": "noun",
+      "en": "forest, woodland",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "हनुमान्",
+      "frequencyInCorpus": 153,
+      "role": "noun",
+      "en": "Hanuman",
+      "te": "హనుమంతుడు",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "राक्षस",
+      "frequencyInCorpus": 140,
+      "role": "noun",
+      "en": "rakshasa, demon",
+      "te": "రాక్షసుడు",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "लोके",
+      "frequencyInCorpus": 139,
+      "role": "noun",
+      "en": "in the world (locative of loka)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "अत्र",
+      "frequencyInCorpus": 138,
+      "role": "particle",
+      "en": "here",
+      "te": "ఇక్కడ",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "रावणो",
+      "frequencyInCorpus": 138,
+      "role": "noun",
+      "en": "Ravana",
+      "te": "రావణుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "राघवम्",
+      "frequencyInCorpus": 138,
+      "role": "noun",
+      "en": "descendant of Raghu (Rama)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "लक्ष्मणम्",
+      "frequencyInCorpus": 134,
+      "role": "noun",
+      "en": "Lakshmana (of auspicious marks)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "वीर्यवान्",
+      "frequencyInCorpus": 132,
+      "role": "adjective",
+      "en": "possessing valour, heroic",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "वानर",
+      "frequencyInCorpus": 132,
+      "role": "noun",
+      "en": "vanara, monkey",
+      "te": "వానరుడు",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "अर्थम्",
+      "frequencyInCorpus": 130,
+      "role": "noun",
+      "en": "purpose, wealth, meaning",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "एवं",
+      "frequencyInCorpus": 127,
+      "role": "particle",
+      "en": "alone, only, just, verily",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "चापि",
+      "frequencyInCorpus": 127,
+      "role": "particle",
+      "en": "and (connective) also",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "बलम्",
+      "frequencyInCorpus": 126,
+      "role": "noun",
+      "en": "strength (accusative)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पिता",
+      "frequencyInCorpus": 122,
+      "role": "noun",
+      "en": "father",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "काम",
+      "frequencyInCorpus": 118,
+      "role": "noun",
+      "en": "desire, love",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "काले",
+      "frequencyInCorpus": 118,
+      "role": "noun",
+      "en": "time, destiny, death",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "महान्",
+      "frequencyInCorpus": 114,
+      "role": "adjective",
+      "en": "great, mighty (masc. nom.)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पश्यामि",
+      "frequencyInCorpus": 112,
+      "role": "verb",
+      "en": "I see",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "रावणं",
+      "frequencyInCorpus": 109,
+      "role": "noun",
+      "en": "Ravana",
+      "te": "రావణుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सुग्रीवः",
+      "frequencyInCorpus": 103,
+      "role": "noun",
+      "en": "Sugriva",
+      "te": "సుగ్రీవుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "राघवस्य",
+      "frequencyInCorpus": 103,
+      "role": "noun",
+      "en": "descendant of Raghu (Rama)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "राक्षसः",
+      "frequencyInCorpus": 103,
+      "role": "noun",
+      "en": "rakshasa, demon",
+      "te": "రాక్షసుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "युद्धे",
+      "frequencyInCorpus": 100,
+      "role": "noun",
+      "en": "battle, war",
+      "te": "యుద్ధము",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "तथैव",
+      "frequencyInCorpus": 99,
+      "role": "particle",
+      "en": "so alone",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सदा",
+      "frequencyInCorpus": 98,
+      "role": "particle",
+      "en": "always, ever",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सर्वं",
+      "frequencyInCorpus": 97,
+      "role": "pronoun",
+      "en": "all, every, whole",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "भयम्",
+      "frequencyInCorpus": 94,
+      "role": "noun",
+      "en": "fear, danger",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सुग्रीवो",
+      "frequencyInCorpus": 91,
+      "role": "noun",
+      "en": "Sugriva",
+      "te": "సుగ్రీవుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सत्य",
+      "frequencyInCorpus": 90,
+      "role": "noun",
+      "en": "truth, that which is real",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "भरतः",
+      "frequencyInCorpus": 90,
+      "role": "noun",
+      "en": "Bharata",
+      "te": "భరతుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "राघवो",
+      "frequencyInCorpus": 88,
+      "role": "noun",
+      "en": "descendant of Raghu (Rama)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "काल",
+      "frequencyInCorpus": 87,
+      "role": "noun",
+      "en": "time, destiny, death",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "भार्या",
+      "frequencyInCorpus": 86,
+      "role": "noun",
+      "en": "wife, one to be maintained",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "रावणम्",
+      "frequencyInCorpus": 86,
+      "role": "noun",
+      "en": "Ravana",
+      "te": "రావణుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पुत्रम्",
+      "frequencyInCorpus": 86,
+      "role": "noun",
+      "en": "son",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पुत्रः",
+      "frequencyInCorpus": 86,
+      "role": "noun",
+      "en": "son (nominative)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "अस्ति",
+      "frequencyInCorpus": 84,
+      "role": "verb",
+      "en": "is, exists",
+      "te": "ఉన్నది",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "कौसल्या",
+      "frequencyInCorpus": 83,
+      "role": "noun",
+      "en": "Kausalya",
+      "te": "కౌసల్య",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "सुग्रीवम्",
+      "frequencyInCorpus": 82,
+      "role": "noun",
+      "en": "Sugriva",
+      "te": "సుగ్రీవుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "बल",
+      "frequencyInCorpus": 82,
+      "role": "noun",
+      "en": "strength, power, force",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "लक्ष्मणो",
+      "frequencyInCorpus": 81,
+      "role": "noun",
+      "en": "Lakshmana (of auspicious marks)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "रावण",
+      "frequencyInCorpus": 79,
+      "role": "noun",
+      "en": "Ravana",
+      "te": "రావణుడు",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "वानरः",
+      "frequencyInCorpus": 79,
+      "role": "noun",
+      "en": "monkey, Vanara being",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "विभीषणः",
+      "frequencyInCorpus": 79,
+      "role": "noun",
+      "en": "Vibhishana",
+      "te": "విభీషణుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "रामे",
+      "frequencyInCorpus": 77,
+      "role": "noun",
+      "en": "Rama (the pleasing one)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "समीक्ष्य",
+      "frequencyInCorpus": 77,
+      "role": "verb",
+      "en": "having observed, having examined (gerund)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "लङ्कां",
+      "frequencyInCorpus": 77,
+      "role": "noun",
+      "en": "Lanka",
+      "te": "లంక",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पुत्रो",
+      "frequencyInCorpus": 76,
+      "role": "noun",
+      "en": "son (nominative)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "लक्ष्मणं",
+      "frequencyInCorpus": 76,
+      "role": "noun",
+      "en": "Lakshmana (of auspicious marks)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सुग्रीव",
+      "frequencyInCorpus": 71,
+      "role": "noun",
+      "en": "Sugriva",
+      "te": "సుగ్రీవుడు",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "परम्",
+      "frequencyInCorpus": 67,
+      "role": "adjective",
+      "en": "highest, supreme (accusative)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सीतां",
+      "frequencyInCorpus": 67,
+      "role": "noun",
+      "en": "Sita (the furrow; name of Rama's consort)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "आसीत्",
+      "frequencyInCorpus": 66,
+      "role": "verb",
+      "en": "was",
+      "te": "ఉండెను",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "अग्नि",
+      "frequencyInCorpus": 65,
+      "role": "noun",
+      "en": "fire",
+      "te": "అగ్ని",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "शुभम्",
+      "frequencyInCorpus": 65,
+      "role": "adjective",
+      "en": "auspicious, good, beautiful",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "धर्मम्",
+      "frequencyInCorpus": 64,
+      "role": "noun",
+      "en": "righteousness, moral duty, cosmic order",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "नदीम्",
+      "frequencyInCorpus": 64,
+      "role": "noun",
+      "en": "river",
+      "te": "నది",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "स्थितः",
+      "frequencyInCorpus": 64,
+      "role": "verb",
+      "en": "stood, remained",
+      "te": "నిలిచియున్నాడు",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "बलं",
+      "frequencyInCorpus": 64,
+      "role": "noun",
+      "en": "strength, power, force",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "धर्मेण",
+      "frequencyInCorpus": 63,
+      "role": "noun",
+      "en": "righteousness, moral duty, cosmic order",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "लङ्का",
+      "frequencyInCorpus": 63,
+      "role": "noun",
+      "en": "Lanka",
+      "te": "లంక",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "ऋषि",
+      "frequencyInCorpus": 63,
+      "role": "noun",
+      "en": "seer, sage",
+      "te": "ఋషి",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "राघवं",
+      "frequencyInCorpus": 63,
+      "role": "noun",
+      "en": "descendant of Raghu (Rama)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "लक्ष्मणस्य",
+      "frequencyInCorpus": 59,
+      "role": "noun",
+      "en": "Lakshmana (of auspicious marks)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "रामाय",
+      "frequencyInCorpus": 58,
+      "role": "noun",
+      "en": "Rama (the pleasing one)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "आत्मा",
+      "frequencyInCorpus": 57,
+      "role": "noun",
+      "en": "the self, soul",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सूर्य",
+      "frequencyInCorpus": 57,
+      "role": "noun",
+      "en": "sun",
+      "te": "సూర్యుడు",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "कालम्",
+      "frequencyInCorpus": 56,
+      "role": "noun",
+      "en": "time, destiny, death",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "माता",
+      "frequencyInCorpus": 56,
+      "role": "noun",
+      "en": "mother",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "अथवा",
+      "frequencyInCorpus": 56,
+      "role": "compound_noun",
+      "en": "now or (disjunctive)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "भरत",
+      "frequencyInCorpus": 55,
+      "role": "noun",
+      "en": "Bharata",
+      "te": "భరతుడు",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "भरतं",
+      "frequencyInCorpus": 55,
+      "role": "noun",
+      "en": "Bharata",
+      "te": "భరతుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "अर्थ",
+      "frequencyInCorpus": 54,
+      "role": "noun",
+      "en": "purpose, wealth, meaning",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "हितम्",
+      "frequencyInCorpus": 54,
+      "role": "compound_noun",
+      "en": "indeed him",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "भरतस्य",
+      "frequencyInCorpus": 53,
+      "role": "noun",
+      "en": "Bharata",
+      "te": "భరతుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "शर",
+      "frequencyInCorpus": 52,
+      "role": "noun",
+      "en": "arrow",
+      "te": "బాణము",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "भरतो",
+      "frequencyInCorpus": 51,
+      "role": "noun",
+      "en": "Bharata",
+      "te": "భరతుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "भरतम्",
+      "frequencyInCorpus": 51,
+      "role": "noun",
+      "en": "Bharata",
+      "te": "భరతుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "शुभ",
+      "frequencyInCorpus": 50,
+      "role": "adjective",
+      "en": "auspicious, good, beautiful",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "राक्षसम्",
+      "frequencyInCorpus": 49,
+      "role": "noun",
+      "en": "rakshasa, demon",
+      "te": "రాక్షసుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पर्वत",
+      "frequencyInCorpus": 49,
+      "role": "noun",
+      "en": "mountain",
+      "te": "పర్వతము",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "सत्यम्",
+      "frequencyInCorpus": 49,
+      "role": "noun",
+      "en": "truth (accusative/neuter)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सर्वाणि",
+      "frequencyInCorpus": 49,
+      "role": "pronoun",
+      "en": "all (neuter plural)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "चन्द्र",
+      "frequencyInCorpus": 49,
+      "role": "noun",
+      "en": "moon",
+      "te": "చంద్రుడు",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "नदी",
+      "frequencyInCorpus": 49,
+      "role": "noun",
+      "en": "river",
+      "te": "నది",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "सुग्रीवस्य",
+      "frequencyInCorpus": 48,
+      "role": "noun",
+      "en": "Sugriva",
+      "te": "సుగ్రీవుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पापम्",
+      "frequencyInCorpus": 47,
+      "role": "noun",
+      "en": "sin, wrong",
+      "te": "పాపము",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "नास्ति",
+      "frequencyInCorpus": 46,
+      "role": "verb",
+      "en": "there is not, does not exist",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "वचो",
+      "frequencyInCorpus": 46,
+      "role": "noun",
+      "en": "speech, words",
+      "te": "మాట",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सुग्रीवेण",
+      "frequencyInCorpus": 45,
+      "role": "noun",
+      "en": "Sugriva",
+      "te": "సుగ్రీవుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "भय",
+      "frequencyInCorpus": 45,
+      "role": "noun",
+      "en": "fear, danger",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "धर्मे",
+      "frequencyInCorpus": 45,
+      "role": "noun",
+      "en": "righteousness, moral duty, cosmic order",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पदम्",
+      "frequencyInCorpus": 44,
+      "role": "noun",
+      "en": "foot, step, state, position",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "आत्मानम्",
+      "frequencyInCorpus": 44,
+      "role": "noun",
+      "en": "oneself, the self",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "धर्मः",
+      "frequencyInCorpus": 44,
+      "role": "noun",
+      "en": "righteousness (nominative)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "कामम्",
+      "frequencyInCorpus": 43,
+      "role": "noun",
+      "en": "desire, love",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "बुद्धिः",
+      "frequencyInCorpus": 43,
+      "role": "noun",
+      "en": "intellect (nominative)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पाप",
+      "frequencyInCorpus": 42,
+      "role": "noun",
+      "en": "sin, wrong",
+      "te": "పాపము",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "दशरथो",
+      "frequencyInCorpus": 42,
+      "role": "noun",
+      "en": "Dasharatha",
+      "te": "దశరథుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "कालो",
+      "frequencyInCorpus": 42,
+      "role": "noun",
+      "en": "time, destiny, death",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "समुद्रस्य",
+      "frequencyInCorpus": 41,
+      "role": "noun",
+      "en": "ocean",
+      "te": "సముద్రము",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "भवति",
+      "frequencyInCorpus": 41,
+      "role": "verb",
+      "en": "is, becomes",
+      "te": "ఉంటుంది, అవుతుంది",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "आस",
+      "frequencyInCorpus": 39,
+      "role": "verb",
+      "en": "was (aorist of as)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "राघवेण",
+      "frequencyInCorpus": 39,
+      "role": "noun",
+      "en": "descendant of Raghu (Rama)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "क्रोध",
+      "frequencyInCorpus": 38,
+      "role": "noun",
+      "en": "anger, wrath",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "यावत्",
+      "frequencyInCorpus": 38,
+      "role": "particle",
+      "en": "as long as, until, while",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "दिव्य",
+      "frequencyInCorpus": 38,
+      "role": "adjective",
+      "en": "divine, heavenly",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "दशरथः",
+      "frequencyInCorpus": 37,
+      "role": "noun",
+      "en": "Dasharatha",
+      "te": "దశరథుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "वृक्ष",
+      "frequencyInCorpus": 37,
+      "role": "noun",
+      "en": "tree",
+      "te": "చెట్టు",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "दशरथस्य",
+      "frequencyInCorpus": 37,
+      "role": "noun",
+      "en": "Dasharatha",
+      "te": "దశరథుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पर्वतम्",
+      "frequencyInCorpus": 37,
+      "role": "noun",
+      "en": "mountain",
+      "te": "పర్వతము",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "विक्रमः",
+      "frequencyInCorpus": 36,
+      "role": "noun",
+      "en": "step, valour, prowess",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "कौसल्याम्",
+      "frequencyInCorpus": 36,
+      "role": "noun",
+      "en": "Kausalya",
+      "te": "కౌసల్య",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "गुरु",
+      "frequencyInCorpus": 36,
+      "role": "noun",
+      "en": "teacher, preceptor",
+      "te": "గురువు",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "वनं",
+      "frequencyInCorpus": 36,
+      "role": "noun",
+      "en": "forest, woodland",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पर्वतः",
+      "frequencyInCorpus": 36,
+      "role": "noun",
+      "en": "mountain",
+      "te": "పర్వతము",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "युद्धं",
+      "frequencyInCorpus": 36,
+      "role": "noun",
+      "en": "battle, war",
+      "te": "యుద్ధము",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "भार्याम्",
+      "frequencyInCorpus": 35,
+      "role": "noun",
+      "en": "wife, one to be maintained",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "शोकम्",
+      "frequencyInCorpus": 35,
+      "role": "noun",
+      "en": "grief, sorrow, lamentation",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "दिव्यम्",
+      "frequencyInCorpus": 35,
+      "role": "adjective",
+      "en": "divine, heavenly",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "परमम्",
+      "frequencyInCorpus": 34,
+      "role": "adjective",
+      "en": "supreme, highest, ultimate",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "कालस्य",
+      "frequencyInCorpus": 34,
+      "role": "noun",
+      "en": "time, destiny, death",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "परमं",
+      "frequencyInCorpus": 34,
+      "role": "adjective",
+      "en": "supreme, highest, ultimate",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सुग्रीवं",
+      "frequencyInCorpus": 33,
+      "role": "noun",
+      "en": "Sugriva",
+      "te": "సుగ్రీవుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "हिते",
+      "frequencyInCorpus": 32,
+      "role": "compound_noun",
+      "en": "indeed they",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पराक्रमः",
+      "frequencyInCorpus": 32,
+      "role": "noun",
+      "en": "valour, prowess, heroic effort",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "शत्रु",
+      "frequencyInCorpus": 31,
+      "role": "noun",
+      "en": "enemy",
+      "te": "శత్రువు",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "कामं",
+      "frequencyInCorpus": 31,
+      "role": "noun",
+      "en": "desire, love",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "राक्षसं",
+      "frequencyInCorpus": 31,
+      "role": "noun",
+      "en": "rakshasa, demon",
+      "te": "రాక్షసుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पुत्रस्य",
+      "frequencyInCorpus": 30,
+      "role": "noun",
+      "en": "son",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "राघवे",
+      "frequencyInCorpus": 29,
+      "role": "noun",
+      "en": "descendant of Raghu (Rama)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "विभीषणम्",
+      "frequencyInCorpus": 29,
+      "role": "noun",
+      "en": "Vibhishana",
+      "te": "విభీషణుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "अयोध्याम्",
+      "frequencyInCorpus": 29,
+      "role": "noun",
+      "en": "Ayodhya",
+      "te": "అయోధ్య",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "बुद्धि",
+      "frequencyInCorpus": 29,
+      "role": "noun",
+      "en": "intellect, discernment, understanding",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "कालः",
+      "frequencyInCorpus": 29,
+      "role": "noun",
+      "en": "time, destiny, death",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "भयं",
+      "frequencyInCorpus": 29,
+      "role": "noun",
+      "en": "fear, danger",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सर्वस्य",
+      "frequencyInCorpus": 28,
+      "role": "pronoun",
+      "en": "all, every, whole",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "दिव्यं",
+      "frequencyInCorpus": 28,
+      "role": "adjective",
+      "en": "divine, heavenly",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "अग्निम्",
+      "frequencyInCorpus": 27,
+      "role": "noun",
+      "en": "fire",
+      "te": "అగ్ని",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "बाण",
+      "frequencyInCorpus": 27,
+      "role": "noun",
+      "en": "arrow",
+      "te": "బాణము",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "शरम्",
+      "frequencyInCorpus": 27,
+      "role": "noun",
+      "en": "arrow",
+      "te": "బాణము",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पुत्रं",
+      "frequencyInCorpus": 27,
+      "role": "noun",
+      "en": "son",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "दशरथ",
+      "frequencyInCorpus": 26,
+      "role": "noun",
+      "en": "Dasharatha",
+      "te": "దశరథుడు",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "शुभे",
+      "frequencyInCorpus": 26,
+      "role": "adjective",
+      "en": "auspicious, good, beautiful",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "राजस्य",
+      "frequencyInCorpus": 26,
+      "role": "noun",
+      "en": "king, royal",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "वायु",
+      "frequencyInCorpus": 25,
+      "role": "noun",
+      "en": "wind",
+      "te": "వాయువు",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "राक्षसो",
+      "frequencyInCorpus": 25,
+      "role": "noun",
+      "en": "rakshasa, demon",
+      "te": "రాక్షసుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पुण्य",
+      "frequencyInCorpus": 25,
+      "role": "noun",
+      "en": "virtue, merit",
+      "te": "పుణ్యము",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "अर्थे",
+      "frequencyInCorpus": 25,
+      "role": "noun",
+      "en": "purpose, wealth, meaning",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "तेजः",
+      "frequencyInCorpus": 24,
+      "role": "noun",
+      "en": "radiance (nominative)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पृथिवी",
+      "frequencyInCorpus": 24,
+      "role": "noun",
+      "en": "earth",
+      "te": "భూమి",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "यशस्विनीम्",
+      "frequencyInCorpus": 24,
+      "role": "adjective",
+      "en": "glorious, renowned (accusative feminine)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "धर्मो",
+      "frequencyInCorpus": 24,
+      "role": "noun",
+      "en": "righteousness (nominative)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "राघवाय",
+      "frequencyInCorpus": 24,
+      "role": "noun",
+      "en": "descendant of Raghu (Rama)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "बुद्धिम्",
+      "frequencyInCorpus": 24,
+      "role": "noun",
+      "en": "intellect, discernment, understanding",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सत्यं",
+      "frequencyInCorpus": 24,
+      "role": "noun",
+      "en": "truth, that which is real",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "राक्षसस्य",
+      "frequencyInCorpus": 24,
+      "role": "noun",
+      "en": "rakshasa, demon",
+      "te": "రాక్షసుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पराक्रमम्",
+      "frequencyInCorpus": 23,
+      "role": "noun",
+      "en": "valour, prowess, heroic effort",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "समुद्रम्",
+      "frequencyInCorpus": 23,
+      "role": "noun",
+      "en": "ocean",
+      "te": "సముద్రము",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "विक्रमम्",
+      "frequencyInCorpus": 23,
+      "role": "noun",
+      "en": "step, valour, prowess",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "वानरम्",
+      "frequencyInCorpus": 23,
+      "role": "noun",
+      "en": "vanara, monkey",
+      "te": "వానరుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "स्थितो",
+      "frequencyInCorpus": 23,
+      "role": "verb",
+      "en": "stood, remained",
+      "te": "నిలిచియున్నాడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "गच्छति",
+      "frequencyInCorpus": 23,
+      "role": "verb",
+      "en": "goes",
+      "te": "వెళుతున్నాడు",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "आर्य",
+      "frequencyInCorpus": 22,
+      "role": "noun",
+      "en": "noble one, O honourable sir",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "भरते",
+      "frequencyInCorpus": 22,
+      "role": "noun",
+      "en": "Bharata",
+      "te": "భరతుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "कामः",
+      "frequencyInCorpus": 22,
+      "role": "noun",
+      "en": "desire, love",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पृथिवीम्",
+      "frequencyInCorpus": 22,
+      "role": "noun",
+      "en": "earth",
+      "te": "భూమి",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "धर्मं",
+      "frequencyInCorpus": 22,
+      "role": "noun",
+      "en": "righteousness, moral duty, cosmic order",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "वायुः",
+      "frequencyInCorpus": 21,
+      "role": "noun",
+      "en": "wind",
+      "te": "వాయువు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "युद्धम्",
+      "frequencyInCorpus": 21,
+      "role": "noun",
+      "en": "battle, war",
+      "te": "యుద్ధము",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "राजम्",
+      "frequencyInCorpus": 21,
+      "role": "noun",
+      "en": "king, royal",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "क्षमा",
+      "frequencyInCorpus": 20,
+      "role": "noun",
+      "en": "patience, forgiveness, forbearance",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "युद्ध",
+      "frequencyInCorpus": 20,
+      "role": "noun",
+      "en": "battle, war",
+      "te": "యుద్ధము",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "विशाल",
+      "frequencyInCorpus": 20,
+      "role": "adjective",
+      "en": "wide, broad, large",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "परा",
+      "frequencyInCorpus": 20,
+      "role": "adjective",
+      "en": "highest, supreme, distant",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "शुभं",
+      "frequencyInCorpus": 20,
+      "role": "adjective",
+      "en": "auspicious, good, beautiful",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "युद्धाय",
+      "frequencyInCorpus": 20,
+      "role": "noun",
+      "en": "battle, war",
+      "te": "యుద్ధము",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पश्यति",
+      "frequencyInCorpus": 19,
+      "role": "verb",
+      "en": "sees, beholds",
+      "te": "చూస్తున్నాడు",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "ऋषिः",
+      "frequencyInCorpus": 19,
+      "role": "noun",
+      "en": "seer, sage",
+      "te": "ఋషి",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "अयोध्या",
+      "frequencyInCorpus": 19,
+      "role": "noun",
+      "en": "Ayodhya",
+      "te": "అయోధ్య",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "पुत्रेण",
+      "frequencyInCorpus": 19,
+      "role": "noun",
+      "en": "son",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "गुरुः",
+      "frequencyInCorpus": 18,
+      "role": "noun",
+      "en": "teacher, preceptor",
+      "te": "గురువు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "बले",
+      "frequencyInCorpus": 18,
+      "role": "noun",
+      "en": "strength, power, force",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "अयोध्यां",
+      "frequencyInCorpus": 18,
+      "role": "noun",
+      "en": "Ayodhya",
+      "te": "అయోధ్య",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "हितं",
+      "frequencyInCorpus": 18,
+      "role": "compound_noun",
+      "en": "indeed him",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पृथिवीं",
+      "frequencyInCorpus": 18,
+      "role": "noun",
+      "en": "earth",
+      "te": "భూమి",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "आर्यो",
+      "frequencyInCorpus": 18,
+      "role": "noun",
+      "en": "noble one, O honourable sir",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "विक्रमेण",
+      "frequencyInCorpus": 18,
+      "role": "noun",
+      "en": "step, valour, prowess",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "लङ्काम्",
+      "frequencyInCorpus": 18,
+      "role": "noun",
+      "en": "Lanka",
+      "te": "లంక",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "समुद्र",
+      "frequencyInCorpus": 17,
+      "role": "noun",
+      "en": "ocean",
+      "te": "సముద్రము",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "पुण्यम्",
+      "frequencyInCorpus": 17,
+      "role": "noun",
+      "en": "virtue, merit",
+      "te": "పుణ్యము",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "शोकः",
+      "frequencyInCorpus": 17,
+      "role": "noun",
+      "en": "grief, sorrow, lamentation",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "तेजो",
+      "frequencyInCorpus": 17,
+      "role": "noun",
+      "en": "radiance (nominative)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "तत्त्वम्",
+      "frequencyInCorpus": 17,
+      "role": "compound_noun",
+      "en": "that you",
+      "te": "అది నీవు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "करोति",
+      "frequencyInCorpus": 17,
+      "role": "verb",
+      "en": "does, performs",
+      "te": "చేస్తున్నాడు",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "शरेण",
+      "frequencyInCorpus": 16,
+      "role": "noun",
+      "en": "arrow",
+      "te": "బాణము",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "मित्र",
+      "frequencyInCorpus": 16,
+      "role": "noun",
+      "en": "friend",
+      "te": "మిత్రుడు",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "पापं",
+      "frequencyInCorpus": 16,
+      "role": "noun",
+      "en": "sin, wrong",
+      "te": "పాపము",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "राजो",
+      "frequencyInCorpus": 16,
+      "role": "noun",
+      "en": "king, royal",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "जाम्बवान्",
+      "frequencyInCorpus": 16,
+      "role": "noun",
+      "en": "Jambavan (the bear king)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पुनःपुनः",
+      "frequencyInCorpus": 16,
+      "role": "compound_noun",
+      "en": "again again",
+      "te": "మరల మరల",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "ऋषिभिः",
+      "frequencyInCorpus": 15,
+      "role": "noun",
+      "en": "seer, sage",
+      "te": "ఋషి",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "विक्रम",
+      "frequencyInCorpus": 15,
+      "role": "noun",
+      "en": "step, valour, prowess",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "दशरथम्",
+      "frequencyInCorpus": 15,
+      "role": "noun",
+      "en": "Dasharatha",
+      "te": "దశరథుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "कामो",
+      "frequencyInCorpus": 15,
+      "role": "noun",
+      "en": "desire, love",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "शोको",
+      "frequencyInCorpus": 15,
+      "role": "noun",
+      "en": "grief, sorrow, lamentation",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सत्त्व",
+      "frequencyInCorpus": 15,
+      "role": "noun",
+      "en": "being, goodness, courage, purity",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "कालं",
+      "frequencyInCorpus": 15,
+      "role": "noun",
+      "en": "time, destiny, death",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सुग्रीवे",
+      "frequencyInCorpus": 15,
+      "role": "noun",
+      "en": "Sugriva",
+      "te": "సుగ్రీవుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "विभीषणवचः",
+      "frequencyInCorpus": 15,
+      "role": "compound_noun",
+      "en": "Vibhishana speech",
+      "te": "విభీషణుడు మాట",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "धर्मस्य",
+      "frequencyInCorpus": 14,
+      "role": "noun",
+      "en": "righteousness, moral duty, cosmic order",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "विभीषण",
+      "frequencyInCorpus": 14,
+      "role": "noun",
+      "en": "Vibhishana",
+      "te": "విభీషణుడు",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "वानरो",
+      "frequencyInCorpus": 14,
+      "role": "noun",
+      "en": "monkey, Vanara being",
+      "te": "వానరుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "लोको",
+      "frequencyInCorpus": 14,
+      "role": "noun",
+      "en": "world (nominative)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सर्वो",
+      "frequencyInCorpus": 14,
+      "role": "pronoun",
+      "en": "all, every, whole",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "लक्ष्मणे",
+      "frequencyInCorpus": 14,
+      "role": "noun",
+      "en": "Lakshmana (of auspicious marks)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "वानरं",
+      "frequencyInCorpus": 14,
+      "role": "noun",
+      "en": "vanara, monkey",
+      "te": "వానరుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सेतुम्",
+      "frequencyInCorpus": 13,
+      "role": "noun",
+      "en": "bridge, causeway",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सूर्यः",
+      "frequencyInCorpus": 13,
+      "role": "noun",
+      "en": "sun",
+      "te": "సూర్యుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पर्वते",
+      "frequencyInCorpus": 13,
+      "role": "noun",
+      "en": "mountain",
+      "te": "పర్వతము",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पर्वतस्य",
+      "frequencyInCorpus": 13,
+      "role": "noun",
+      "en": "mountain",
+      "te": "పర్వతము",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पापे",
+      "frequencyInCorpus": 13,
+      "role": "noun",
+      "en": "sin, wrong",
+      "te": "పాపము",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "कामस्य",
+      "frequencyInCorpus": 13,
+      "role": "noun",
+      "en": "desire, love",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पापस्य",
+      "frequencyInCorpus": 13,
+      "role": "noun",
+      "en": "sin, wrong",
+      "te": "పాపము",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "बुद्धिं",
+      "frequencyInCorpus": 13,
+      "role": "noun",
+      "en": "intellect, discernment, understanding",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "मित्रम्",
+      "frequencyInCorpus": 13,
+      "role": "noun",
+      "en": "friend",
+      "te": "మిత్రుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "नदीः",
+      "frequencyInCorpus": 12,
+      "role": "noun",
+      "en": "river",
+      "te": "నది",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "अगस्त्यम्",
+      "frequencyInCorpus": 12,
+      "role": "noun",
+      "en": "Agastya (the sage who moves mountains)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "बलस्य",
+      "frequencyInCorpus": 12,
+      "role": "noun",
+      "en": "strength, power, force",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सत्त्वम्",
+      "frequencyInCorpus": 12,
+      "role": "noun",
+      "en": "essential being, fortitude",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "एषो",
+      "frequencyInCorpus": 12,
+      "role": "pronoun",
+      "en": "this one",
+      "te": "ఇతడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सूर्यो",
+      "frequencyInCorpus": 12,
+      "role": "noun",
+      "en": "sun",
+      "te": "సూర్యుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "भरताय",
+      "frequencyInCorpus": 12,
+      "role": "noun",
+      "en": "Bharata",
+      "te": "భరతుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "किष्किन्धाम्",
+      "frequencyInCorpus": 12,
+      "role": "noun",
+      "en": "Kishkindha",
+      "te": "కిష్కింధ",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "विभीषणो",
+      "frequencyInCorpus": 12,
+      "role": "noun",
+      "en": "Vibhishana",
+      "te": "విభీషణుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "अगस्त्य",
+      "frequencyInCorpus": 11,
+      "role": "noun",
+      "en": "Agastya (the sage who moves mountains)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "ऋषिम्",
+      "frequencyInCorpus": 11,
+      "role": "noun",
+      "en": "seer, sage",
+      "te": "ఋషి",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पुण्ये",
+      "frequencyInCorpus": 11,
+      "role": "noun",
+      "en": "virtue, merit",
+      "te": "పుణ్యము",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "शरः",
+      "frequencyInCorpus": 11,
+      "role": "noun",
+      "en": "arrow",
+      "te": "బాణము",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "भार्यां",
+      "frequencyInCorpus": 11,
+      "role": "noun",
+      "en": "wife, one to be maintained",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "अर्थः",
+      "frequencyInCorpus": 11,
+      "role": "noun",
+      "en": "purpose, wealth, meaning",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "अर्थो",
+      "frequencyInCorpus": 11,
+      "role": "noun",
+      "en": "purpose, wealth, meaning",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "राजः",
+      "frequencyInCorpus": 11,
+      "role": "noun",
+      "en": "king, royal",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "नदीं",
+      "frequencyInCorpus": 11,
+      "role": "noun",
+      "en": "river",
+      "te": "నది",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "लोकः",
+      "frequencyInCorpus": 10,
+      "role": "noun",
+      "en": "world (nominative)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "दिव्ये",
+      "frequencyInCorpus": 10,
+      "role": "adjective",
+      "en": "divine, heavenly",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "क्रोधम्",
+      "frequencyInCorpus": 10,
+      "role": "noun",
+      "en": "anger, wrath",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "राजपुत्र",
+      "frequencyInCorpus": 10,
+      "role": "compound_noun",
+      "en": "king son",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सर्वः",
+      "frequencyInCorpus": 10,
+      "role": "pronoun",
+      "en": "all, every, whole",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सूर्यम्",
+      "frequencyInCorpus": 10,
+      "role": "noun",
+      "en": "sun",
+      "te": "సూర్యుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "वनस्य",
+      "frequencyInCorpus": 10,
+      "role": "noun",
+      "en": "forest, woodland",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "वासो",
+      "frequencyInCorpus": 10,
+      "role": "compound_noun",
+      "en": "or (disjunctive) he",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "तत्तु",
+      "frequencyInCorpus": 10,
+      "role": "compound_noun",
+      "en": "that but",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "एतत्ते",
+      "frequencyInCorpus": 10,
+      "role": "compound_noun",
+      "en": "this (neuter) they",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "वाम्",
+      "frequencyInCorpus": 10,
+      "role": "particle",
+      "en": "or (disjunctive)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "रावणे",
+      "frequencyInCorpus": 10,
+      "role": "noun",
+      "en": "Ravana",
+      "te": "రావణుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "विभीषणस्य",
+      "frequencyInCorpus": 10,
+      "role": "noun",
+      "en": "Vibhishana",
+      "te": "విభీషణుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "क्रोधो",
+      "frequencyInCorpus": 9,
+      "role": "noun",
+      "en": "anger (nominative)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "वानरेण",
+      "frequencyInCorpus": 9,
+      "role": "noun",
+      "en": "vanara, monkey",
+      "te": "వానరుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सुग्रीवाय",
+      "frequencyInCorpus": 9,
+      "role": "noun",
+      "en": "Sugriva",
+      "te": "సుగ్రీవుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पराक्रमे",
+      "frequencyInCorpus": 9,
+      "role": "noun",
+      "en": "valour, prowess, heroic effort",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "परमो",
+      "frequencyInCorpus": 9,
+      "role": "adjective",
+      "en": "supreme, highest, ultimate",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "अग्निः",
+      "frequencyInCorpus": 9,
+      "role": "noun",
+      "en": "fire",
+      "te": "అగ్ని",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "कीर्तिः",
+      "frequencyInCorpus": 9,
+      "role": "noun",
+      "en": "fame, renown",
+      "te": "కీర్తి",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "क्रोधः",
+      "frequencyInCorpus": 9,
+      "role": "noun",
+      "en": "anger (nominative)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सूर्ये",
+      "frequencyInCorpus": 9,
+      "role": "noun",
+      "en": "sun",
+      "te": "సూర్యుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "शोकं",
+      "frequencyInCorpus": 9,
+      "role": "noun",
+      "en": "grief, sorrow, lamentation",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "बलः",
+      "frequencyInCorpus": 9,
+      "role": "noun",
+      "en": "strength, power, force",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "राक्षसे",
+      "frequencyInCorpus": 9,
+      "role": "noun",
+      "en": "rakshasa, demon",
+      "te": "రాక్షసుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "बभञ्ज",
+      "frequencyInCorpus": 9,
+      "role": "verb",
+      "en": "broke, shattered (perfect)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "समुद्रे",
+      "frequencyInCorpus": 9,
+      "role": "noun",
+      "en": "ocean",
+      "te": "సముద్రము",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "लक्ष्मणाय",
+      "frequencyInCorpus": 9,
+      "role": "noun",
+      "en": "Lakshmana (of auspicious marks)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "परां",
+      "frequencyInCorpus": 9,
+      "role": "adjective",
+      "en": "highest, supreme, distant",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "शत्रुं",
+      "frequencyInCorpus": 9,
+      "role": "noun",
+      "en": "enemy",
+      "te": "శత్రువు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "समुद्रः",
+      "frequencyInCorpus": 8,
+      "role": "noun",
+      "en": "ocean",
+      "te": "సముద్రము",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पराम्",
+      "frequencyInCorpus": 8,
+      "role": "adjective",
+      "en": "highest, supreme, distant",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "शत्रुम्",
+      "frequencyInCorpus": 8,
+      "role": "noun",
+      "en": "enemy",
+      "te": "శత్రువు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "शत्रुः",
+      "frequencyInCorpus": 8,
+      "role": "noun",
+      "en": "enemy",
+      "te": "శత్రువు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "चिन्तयाम्",
+      "frequencyInCorpus": 8,
+      "role": "verb",
+      "en": "reflected, pondered (periphrastic)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पुत्रे",
+      "frequencyInCorpus": 8,
+      "role": "noun",
+      "en": "son",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "धैर्यम्",
+      "frequencyInCorpus": 8,
+      "role": "noun",
+      "en": "fortitude, steadiness, patience",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "क्रोधं",
+      "frequencyInCorpus": 8,
+      "role": "noun",
+      "en": "anger, wrath",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सूर्यस्य",
+      "frequencyInCorpus": 8,
+      "role": "noun",
+      "en": "sun",
+      "te": "సూర్యుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "रावणाय",
+      "frequencyInCorpus": 8,
+      "role": "noun",
+      "en": "Ravana",
+      "te": "రావణుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "धैर्येण",
+      "frequencyInCorpus": 7,
+      "role": "noun",
+      "en": "fortitude, steadiness, patience",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "अथो",
+      "frequencyInCorpus": 7,
+      "role": "particle",
+      "en": "now, then",
+      "te": "అటుపిమ్మట",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "प्रीतिः",
+      "frequencyInCorpus": 7,
+      "role": "noun",
+      "en": "affection, love",
+      "te": "ప్రేమ",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "कारणैः",
+      "frequencyInCorpus": 7,
+      "role": "noun",
+      "en": "by reasons, by causes (instrumental plural)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "परमः",
+      "frequencyInCorpus": 7,
+      "role": "adjective",
+      "en": "supreme, highest, ultimate",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "आर्ये",
+      "frequencyInCorpus": 7,
+      "role": "noun",
+      "en": "noble one, O honourable sir",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "शोकस्य",
+      "frequencyInCorpus": 7,
+      "role": "noun",
+      "en": "grief, sorrow, lamentation",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "वृक्षम्",
+      "frequencyInCorpus": 7,
+      "role": "noun",
+      "en": "tree",
+      "te": "చెట్టు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "विक्रमे",
+      "frequencyInCorpus": 7,
+      "role": "noun",
+      "en": "step, valour, prowess",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "समुद्रं",
+      "frequencyInCorpus": 7,
+      "role": "noun",
+      "en": "ocean",
+      "te": "సముద్రము",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सत्ये",
+      "frequencyInCorpus": 6,
+      "role": "noun",
+      "en": "truth, that which is real",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पुण्यः",
+      "frequencyInCorpus": 6,
+      "role": "noun",
+      "en": "virtue, merit",
+      "te": "పుణ్యము",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "अगस्त्यो",
+      "frequencyInCorpus": 6,
+      "role": "noun",
+      "en": "Agastya (the sage who moves mountains)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "आनन्द",
+      "frequencyInCorpus": 6,
+      "role": "noun",
+      "en": "joy, bliss",
+      "te": "ఆనందము",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "भये",
+      "frequencyInCorpus": 6,
+      "role": "noun",
+      "en": "fear, danger",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "कौसल्यां",
+      "frequencyInCorpus": 6,
+      "role": "noun",
+      "en": "Kausalya",
+      "te": "కౌసల్య",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "भार्याः",
+      "frequencyInCorpus": 6,
+      "role": "noun",
+      "en": "wife, one to be maintained",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "गुरुम्",
+      "frequencyInCorpus": 6,
+      "role": "noun",
+      "en": "teacher, preceptor",
+      "te": "గురువు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "आर्यम्",
+      "frequencyInCorpus": 6,
+      "role": "noun",
+      "en": "noble one, O honourable sir",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "आर्येण",
+      "frequencyInCorpus": 6,
+      "role": "noun",
+      "en": "noble one, O honourable sir",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "किष्किन्धां",
+      "frequencyInCorpus": 6,
+      "role": "noun",
+      "en": "Kishkindha",
+      "te": "కిష్కింధ",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "तत्तस्य",
+      "frequencyInCorpus": 6,
+      "role": "compound_noun",
+      "en": "that his",
+      "te": "అది అతని యొక్క",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "राजपुत्रः",
+      "frequencyInCorpus": 6,
+      "role": "compound_noun",
+      "en": "king son (nominative)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "विभीषणं",
+      "frequencyInCorpus": 6,
+      "role": "noun",
+      "en": "Vibhishana",
+      "te": "విభీషణుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "अगस्त्यस्य",
+      "frequencyInCorpus": 5,
+      "role": "noun",
+      "en": "Agastya (the sage who moves mountains)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सर्वेण",
+      "frequencyInCorpus": 5,
+      "role": "pronoun",
+      "en": "all, every, whole",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "शोके",
+      "frequencyInCorpus": 5,
+      "role": "noun",
+      "en": "grief, sorrow, lamentation",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पुत्राय",
+      "frequencyInCorpus": 5,
+      "role": "noun",
+      "en": "son",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "अर्थाय",
+      "frequencyInCorpus": 5,
+      "role": "noun",
+      "en": "purpose, wealth, meaning",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "दिव्यः",
+      "frequencyInCorpus": 5,
+      "role": "adjective",
+      "en": "divine, heavenly",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "दशरथं",
+      "frequencyInCorpus": 5,
+      "role": "noun",
+      "en": "Dasharatha",
+      "te": "దశరథుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "वातेन",
+      "frequencyInCorpus": 5,
+      "role": "compound_noun",
+      "en": "or (disjunctive) by him",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "तत्तथा",
+      "frequencyInCorpus": 5,
+      "role": "compound_noun",
+      "en": "that so",
+      "te": "అది ఆ విధముగా",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "चन्द्रेण",
+      "frequencyInCorpus": 5,
+      "role": "noun",
+      "en": "moon",
+      "te": "చంద్రుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "आत्मानो",
+      "frequencyInCorpus": 5,
+      "role": "noun",
+      "en": "oneself, the self",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "चन्द्रम्",
+      "frequencyInCorpus": 5,
+      "role": "noun",
+      "en": "moon",
+      "te": "చంద్రుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "आत्मानं",
+      "frequencyInCorpus": 5,
+      "role": "noun",
+      "en": "oneself, the self",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पुण्यं",
+      "frequencyInCorpus": 5,
+      "role": "noun",
+      "en": "virtue, merit",
+      "te": "పుణ్యము",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सत्यपराक्रम",
+      "frequencyInCorpus": 5,
+      "role": "compound_noun",
+      "en": "truth valour",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पर्वतं",
+      "frequencyInCorpus": 5,
+      "role": "noun",
+      "en": "mountain",
+      "te": "పర్వతము",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "शरो",
+      "frequencyInCorpus": 5,
+      "role": "noun",
+      "en": "arrow",
+      "te": "బాణము",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "वृक्षं",
+      "frequencyInCorpus": 5,
+      "role": "noun",
+      "en": "tree",
+      "te": "చెట్టు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "शरं",
+      "frequencyInCorpus": 5,
+      "role": "noun",
+      "en": "arrow",
+      "te": "బాణము",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "वासा",
+      "frequencyInCorpus": 4,
+      "role": "compound_noun",
+      "en": "or (disjunctive) she",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "अगस्त्यः",
+      "frequencyInCorpus": 4,
+      "role": "noun",
+      "en": "Agastya (the sage who moves mountains)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "विशाले",
+      "frequencyInCorpus": 4,
+      "role": "adjective",
+      "en": "wide, broad, large",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "बलो",
+      "frequencyInCorpus": 4,
+      "role": "noun",
+      "en": "strength, power, force",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "दशरथे",
+      "frequencyInCorpus": 4,
+      "role": "noun",
+      "en": "Dasharatha",
+      "te": "దశరథుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "राममाता",
+      "frequencyInCorpus": 4,
+      "role": "compound_noun",
+      "en": "Rama (the pleasing one) mother",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "तत्तदा",
+      "frequencyInCorpus": 4,
+      "role": "compound_noun",
+      "en": "that then",
+      "te": "అది అప్పుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "तत्त्वया",
+      "frequencyInCorpus": 4,
+      "role": "compound_noun",
+      "en": "that by you",
+      "te": "అది నీ చేత",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "हितेन",
+      "frequencyInCorpus": 4,
+      "role": "compound_noun",
+      "en": "indeed by him",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "आर्यः",
+      "frequencyInCorpus": 4,
+      "role": "noun",
+      "en": "noble one, O honourable sir",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "आर्यस्य",
+      "frequencyInCorpus": 4,
+      "role": "noun",
+      "en": "noble one, O honourable sir",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सत्त्वः",
+      "frequencyInCorpus": 4,
+      "role": "noun",
+      "en": "being, goodness, courage, purity",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पराक्रमं",
+      "frequencyInCorpus": 4,
+      "role": "noun",
+      "en": "valour, prowess, heroic effort",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पापो",
+      "frequencyInCorpus": 4,
+      "role": "noun",
+      "en": "sin, wrong",
+      "te": "పాపము",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "चन्द्रं",
+      "frequencyInCorpus": 4,
+      "role": "noun",
+      "en": "moon",
+      "te": "చంద్రుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सत्त्वस्य",
+      "frequencyInCorpus": 4,
+      "role": "noun",
+      "en": "being, goodness, courage, purity",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पापः",
+      "frequencyInCorpus": 4,
+      "role": "noun",
+      "en": "sin, wrong",
+      "te": "పాపము",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सेतुः",
+      "frequencyInCorpus": 4,
+      "role": "noun",
+      "en": "bridge, causeway",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "वृक्षेण",
+      "frequencyInCorpus": 4,
+      "role": "noun",
+      "en": "tree",
+      "te": "చెట్టు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "राजाय",
+      "frequencyInCorpus": 4,
+      "role": "noun",
+      "en": "king, royal",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "किष्किन्धा",
+      "frequencyInCorpus": 4,
+      "role": "noun",
+      "en": "Kishkindha",
+      "te": "కిష్కింధ",
+      "source": "local_sanskrit_lexicon",
+      "confidence": 0.9
+    },
+    {
+      "token": "शत्रुभिः",
+      "frequencyInCorpus": 4,
+      "role": "noun",
+      "en": "enemy",
+      "te": "శత్రువు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "अनिन्दिताम्",
+      "frequencyInCorpus": 4,
+      "role": "adjective",
+      "en": "blameless, faultless one (accusative feminine)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "भार्यात्वं",
+      "frequencyInCorpus": 4,
+      "role": "compound_noun",
+      "en": "wife you",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "वानरस्य",
+      "frequencyInCorpus": 4,
+      "role": "noun",
+      "en": "vanara, monkey",
+      "te": "వానరుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सत्त्वं",
+      "frequencyInCorpus": 4,
+      "role": "noun",
+      "en": "being, goodness, courage, purity",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "एतत्तु",
+      "frequencyInCorpus": 4,
+      "role": "compound_noun",
+      "en": "this (neuter) but",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "हनुमत्",
+      "frequencyInCorpus": 3,
+      "role": "noun",
+      "en": "Hanuman (stem form)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "समुद्रेण",
+      "frequencyInCorpus": 3,
+      "role": "noun",
+      "en": "ocean",
+      "te": "సముద్రము",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "नीति",
+      "frequencyInCorpus": 3,
+      "role": "noun",
+      "en": "policy, statecraft, ethical conduct",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पुत्रत्वम्",
+      "frequencyInCorpus": 3,
+      "role": "compound_noun",
+      "en": "son you",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "मोक्षेण",
+      "frequencyInCorpus": 3,
+      "role": "noun",
+      "en": "liberation, release from cycle",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "प्रतिमाम्",
+      "frequencyInCorpus": 3,
+      "role": "compound_noun",
+      "en": "towards me",
+      "te": "వైపు నన్ను",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "राजभिः",
+      "frequencyInCorpus": 3,
+      "role": "noun",
+      "en": "king, royal",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "तत्रापि",
+      "frequencyInCorpus": 3,
+      "role": "particle",
+      "en": "there also",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "ममम्",
+      "frequencyInCorpus": 3,
+      "role": "pronoun",
+      "en": "my, of me",
+      "te": "నా యొక్క",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "तत्ते",
+      "frequencyInCorpus": 3,
+      "role": "compound_noun",
+      "en": "that they",
+      "te": "అది వారు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सूर्येण",
+      "frequencyInCorpus": 3,
+      "role": "noun",
+      "en": "sun",
+      "te": "సూర్యుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सत्त्वे",
+      "frequencyInCorpus": 3,
+      "role": "noun",
+      "en": "being, goodness, courage, purity",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "वृक्षः",
+      "frequencyInCorpus": 3,
+      "role": "noun",
+      "en": "tree",
+      "te": "చెట్టు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "वृक्षो",
+      "frequencyInCorpus": 3,
+      "role": "noun",
+      "en": "tree",
+      "te": "చెట్టు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "बाणम्",
+      "frequencyInCorpus": 3,
+      "role": "noun",
+      "en": "arrow",
+      "te": "బాణము",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "अग्निं",
+      "frequencyInCorpus": 3,
+      "role": "noun",
+      "en": "fire",
+      "te": "అగ్ని",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सेतुं",
+      "frequencyInCorpus": 3,
+      "role": "noun",
+      "en": "bridge, causeway",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "बाणस्य",
+      "frequencyInCorpus": 3,
+      "role": "noun",
+      "en": "arrow",
+      "te": "బాణము",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "शुभः",
+      "frequencyInCorpus": 3,
+      "role": "adjective",
+      "en": "auspicious, good, beautiful",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "अर्थस्य",
+      "frequencyInCorpus": 3,
+      "role": "noun",
+      "en": "purpose, wealth, meaning",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "बाणः",
+      "frequencyInCorpus": 3,
+      "role": "noun",
+      "en": "arrow",
+      "te": "బాణము",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "वृक्षे",
+      "frequencyInCorpus": 3,
+      "role": "noun",
+      "en": "tree",
+      "te": "చెట్టు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पर्वतो",
+      "frequencyInCorpus": 3,
+      "role": "noun",
+      "en": "mountain",
+      "te": "పర్వతము",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "चन्द्रे",
+      "frequencyInCorpus": 3,
+      "role": "noun",
+      "en": "moon",
+      "te": "చంద్రుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "बाणो",
+      "frequencyInCorpus": 3,
+      "role": "noun",
+      "en": "arrow",
+      "te": "బాణము",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "विक्रमो",
+      "frequencyInCorpus": 3,
+      "role": "noun",
+      "en": "step, valour, prowess",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "मित्रस्य",
+      "frequencyInCorpus": 3,
+      "role": "noun",
+      "en": "friend",
+      "te": "మిత్రుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "समुद्रो",
+      "frequencyInCorpus": 3,
+      "role": "noun",
+      "en": "ocean",
+      "te": "సముద్రము",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "हनुमान्नाम",
+      "frequencyInCorpus": 3,
+      "role": "compound_noun",
+      "en": "Hanuman indeed",
+      "te": "హనుమంతుడు పేరుగల",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सत्यो",
+      "frequencyInCorpus": 3,
+      "role": "noun",
+      "en": "truth, that which is real",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "तर्कयाम्",
+      "frequencyInCorpus": 3,
+      "role": "verb",
+      "en": "reasoned, deduced (periphrastic)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "महत्तेन",
+      "frequencyInCorpus": 3,
+      "role": "compound_noun",
+      "en": "great by him",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "धैर्यं",
+      "frequencyInCorpus": 3,
+      "role": "noun",
+      "en": "fortitude, steadiness, patience",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "विक्रमं",
+      "frequencyInCorpus": 3,
+      "role": "noun",
+      "en": "step, valour, prowess",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सेतु",
+      "frequencyInCorpus": 3,
+      "role": "noun",
+      "en": "bridge, causeway",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "मित्रो",
+      "frequencyInCorpus": 3,
+      "role": "noun",
+      "en": "friend",
+      "te": "మిత్రుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "अब्रवीत्तत्र",
+      "frequencyInCorpus": 3,
+      "role": "compound_noun",
+      "en": "said there",
+      "te": "చెప్పెను అక్కడ",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "तत्त्वं",
+      "frequencyInCorpus": 3,
+      "role": "compound_noun",
+      "en": "that you",
+      "te": "అది నీవు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "राक्षसाय",
+      "frequencyInCorpus": 2,
+      "role": "noun",
+      "en": "rakshasa, demon",
+      "te": "రాక్షసుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "धर्मपरा",
+      "frequencyInCorpus": 2,
+      "role": "compound_noun",
+      "en": "righteousness highest",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "प्रतिमे",
+      "frequencyInCorpus": 2,
+      "role": "compound_noun",
+      "en": "towards my",
+      "te": "వైపు నాకు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "विशालस्य",
+      "frequencyInCorpus": 2,
+      "role": "adjective",
+      "en": "wide, broad, large",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "उत्साहो",
+      "frequencyInCorpus": 2,
+      "role": "noun",
+      "en": "enthusiasm (nominative)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सत्यस्य",
+      "frequencyInCorpus": 2,
+      "role": "noun",
+      "en": "truth, that which is real",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "परमेण",
+      "frequencyInCorpus": 2,
+      "role": "adjective",
+      "en": "supreme, highest, ultimate",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "वनः",
+      "frequencyInCorpus": 2,
+      "role": "noun",
+      "en": "forest, woodland",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "महान्तम्",
+      "frequencyInCorpus": 2,
+      "role": "compound_noun",
+      "en": "great him",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "राजे",
+      "frequencyInCorpus": 2,
+      "role": "noun",
+      "en": "king, royal",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "राजते",
+      "frequencyInCorpus": 2,
+      "role": "compound_noun",
+      "en": "king they",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "ऋषिं",
+      "frequencyInCorpus": 2,
+      "role": "noun",
+      "en": "seer, sage",
+      "te": "ఋషి",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "आर्यं",
+      "frequencyInCorpus": 2,
+      "role": "noun",
+      "en": "noble one, O honourable sir",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सत्यमेव",
+      "frequencyInCorpus": 2,
+      "role": "noun",
+      "en": "truth alone, verily truth",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पुण्यो",
+      "frequencyInCorpus": 2,
+      "role": "noun",
+      "en": "virtue, merit",
+      "te": "పుణ్యము",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "उत्साहम्",
+      "frequencyInCorpus": 2,
+      "role": "noun",
+      "en": "enthusiasm, vigour, determined effort",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "भयः",
+      "frequencyInCorpus": 2,
+      "role": "noun",
+      "en": "fear, danger",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "क्षमाम्",
+      "frequencyInCorpus": 2,
+      "role": "noun",
+      "en": "patience, forgiveness, forbearance",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "आर्यपुत्र",
+      "frequencyInCorpus": 2,
+      "role": "compound_noun",
+      "en": "noble one son",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "दिव्यो",
+      "frequencyInCorpus": 2,
+      "role": "adjective",
+      "en": "divine, heavenly",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "विशालम्",
+      "frequencyInCorpus": 2,
+      "role": "adjective",
+      "en": "wide, broad, large",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सत्त्वो",
+      "frequencyInCorpus": 2,
+      "role": "noun",
+      "en": "being, goodness, courage, purity",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "क्रोधस्य",
+      "frequencyInCorpus": 2,
+      "role": "noun",
+      "en": "anger, wrath",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पराक्रम",
+      "frequencyInCorpus": 2,
+      "role": "noun",
+      "en": "valour, prowess, heroic effort",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "वानरे",
+      "frequencyInCorpus": 2,
+      "role": "noun",
+      "en": "vanara, monkey",
+      "te": "వానరుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "उत्साहः",
+      "frequencyInCorpus": 2,
+      "role": "noun",
+      "en": "enthusiasm (nominative)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "आत्मानः",
+      "frequencyInCorpus": 2,
+      "role": "noun",
+      "en": "oneself, the self",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "वायुपुत्रः",
+      "frequencyInCorpus": 2,
+      "role": "compound_noun",
+      "en": "wind son (nominative)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "युद्धस्य",
+      "frequencyInCorpus": 2,
+      "role": "noun",
+      "en": "battle, war",
+      "te": "యుద్ధము",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "क्षमां",
+      "frequencyInCorpus": 2,
+      "role": "noun",
+      "en": "patience, forgiveness, forbearance",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "यथाबलम्",
+      "frequencyInCorpus": 2,
+      "role": "compound_noun",
+      "en": "just as strength (accusative)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "मित्रं",
+      "frequencyInCorpus": 2,
+      "role": "noun",
+      "en": "friend",
+      "te": "మిత్రుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "दशरथाय",
+      "frequencyInCorpus": 2,
+      "role": "noun",
+      "en": "Dasharatha",
+      "te": "దశరథుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पराक्रमो",
+      "frequencyInCorpus": 2,
+      "role": "noun",
+      "en": "valour, prowess, heroic effort",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "मोक्षं",
+      "frequencyInCorpus": 2,
+      "role": "noun",
+      "en": "liberation, release from cycle",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "शौर्यं",
+      "frequencyInCorpus": 2,
+      "role": "noun",
+      "en": "heroism, bravery",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "अगस्त्यं",
+      "frequencyInCorpus": 2,
+      "role": "noun",
+      "en": "Agastya (the sage who moves mountains)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सूर्यं",
+      "frequencyInCorpus": 2,
+      "role": "noun",
+      "en": "sun",
+      "te": "సూర్యుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "गुरुं",
+      "frequencyInCorpus": 2,
+      "role": "noun",
+      "en": "teacher, preceptor",
+      "te": "గురువు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "मित्रः",
+      "frequencyInCorpus": 2,
+      "role": "noun",
+      "en": "friend",
+      "te": "మిత్రుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "तत्पिता",
+      "frequencyInCorpus": 2,
+      "role": "compound_noun",
+      "en": "that father",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "क्रोधे",
+      "frequencyInCorpus": 1,
+      "role": "noun",
+      "en": "anger, wrath",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सीताभिः",
+      "frequencyInCorpus": 1,
+      "role": "noun",
+      "en": "Sita (the furrow; name of Rama's consort)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "ऋषिपुत्रः",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "seer son (nominative)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "ऋषिपुत्र",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "seer son",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "रामभिः",
+      "frequencyInCorpus": 1,
+      "role": "noun",
+      "en": "Rama (the pleasing one)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "राक्षसत्वम्",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "rakshasa you",
+      "te": "రాక్షసుడు నీవు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "तस्यम्",
+      "frequencyInCorpus": 1,
+      "role": "pronoun",
+      "en": "his, of him",
+      "te": "అతని యొక్క",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "महत्त्वम्",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "great you",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "मोक्षे",
+      "frequencyInCorpus": 1,
+      "role": "noun",
+      "en": "liberation, release from cycle",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "चन्द्रस्य",
+      "frequencyInCorpus": 1,
+      "role": "noun",
+      "en": "moon",
+      "te": "చంద్రుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "अत्रते",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "here they",
+      "te": "ఇక్కడ వారు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "एतत्समीक्ष्य",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "this (neuter) having observed",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "वामम",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "or (disjunctive) my",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "अपिते",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "also they",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "तत्सत्यम्",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "that truth (accusative/neuter)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "शोकाय",
+      "frequencyInCorpus": 1,
+      "role": "noun",
+      "en": "grief, sorrow, lamentation",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "आसम्",
+      "frequencyInCorpus": 1,
+      "role": "verb",
+      "en": "was (aorist of as)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "यदिः",
+      "frequencyInCorpus": 1,
+      "role": "particle",
+      "en": "if",
+      "te": "ఒకవేళ",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सत्यः",
+      "frequencyInCorpus": 1,
+      "role": "noun",
+      "en": "truth, that which is real",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सात्वम्",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "she you",
+      "te": "ఆమె నీవు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "वनाय",
+      "frequencyInCorpus": 1,
+      "role": "noun",
+      "en": "forest, woodland",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "भार्यावचनम्",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "wife words",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "तेजस्तव",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "radiance your",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "महान्लोके",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "great in the world (locative of loka)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "क्षमाक्षमा",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "patience patience",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "अद्यम्",
+      "frequencyInCorpus": 1,
+      "role": "particle",
+      "en": "today",
+      "te": "ఈ రోజు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "कामएव",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "desire alone",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "बाणे",
+      "frequencyInCorpus": 1,
+      "role": "noun",
+      "en": "arrow",
+      "te": "బాణము",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "आनन्दम्",
+      "frequencyInCorpus": 1,
+      "role": "noun",
+      "en": "joy, bliss",
+      "te": "ఆనందము",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "राजत्वम्",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "king you",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "मित्रे",
+      "frequencyInCorpus": 1,
+      "role": "noun",
+      "en": "friend",
+      "te": "మిత్రుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सर्वएव",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "all alone",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "अर्थं",
+      "frequencyInCorpus": 1,
+      "role": "noun",
+      "en": "purpose, wealth, meaning",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "राजधर्म",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "king righteousness",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "तथाहि",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "so indeed",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सत्यविक्रम",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "truth step",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "कामे",
+      "frequencyInCorpus": 1,
+      "role": "noun",
+      "en": "desire, love",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "वातम्",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "or (disjunctive) him",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "अग्निभिः",
+      "frequencyInCorpus": 1,
+      "role": "noun",
+      "en": "fire",
+      "te": "అగ్ని",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "वातस्य",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "or (disjunctive) his",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "परम्धर्म",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "highest righteousness",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "मयायथा",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "by me just as",
+      "te": "నా చేత ఏ విధముగా",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "वामे",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "or (disjunctive) my",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "मोक्षः",
+      "frequencyInCorpus": 1,
+      "role": "noun",
+      "en": "liberation, release from cycle",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "भयपरा",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "fear highest",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "शौर्यम्",
+      "frequencyInCorpus": 1,
+      "role": "noun",
+      "en": "heroism, bravery",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "धैर्यस्य",
+      "frequencyInCorpus": 1,
+      "role": "noun",
+      "en": "fortitude, steadiness, patience",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "तदाजगाम",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "then went",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "मेम्",
+      "frequencyInCorpus": 1,
+      "role": "pronoun",
+      "en": "my, to me",
+      "te": "నాకు, నా యొక్క",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "उत्साहस्य",
+      "frequencyInCorpus": 1,
+      "role": "noun",
+      "en": "enthusiasm, vigour, determined effort",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "उत्साह",
+      "frequencyInCorpus": 1,
+      "role": "noun",
+      "en": "enthusiasm, vigour, determined effort",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "राक्षसताम्",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "rakshasa her",
+      "te": "రాక్షసుడు ఆమెను",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "वृक्षस्य",
+      "frequencyInCorpus": 1,
+      "role": "noun",
+      "en": "tree",
+      "te": "చెట్టు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "शौर्य",
+      "frequencyInCorpus": 1,
+      "role": "noun",
+      "en": "heroism, bravery",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "हिताम्",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "indeed her",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "वाक्यम्तम्",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "words him",
+      "te": "మాటలు అతనిని",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "तस्यकाल",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "his time",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "परमे",
+      "frequencyInCorpus": 1,
+      "role": "adjective",
+      "en": "supreme, highest, ultimate",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "शुभस्य",
+      "frequencyInCorpus": 1,
+      "role": "adjective",
+      "en": "auspicious, good, beautiful",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "एवे",
+      "frequencyInCorpus": 1,
+      "role": "particle",
+      "en": "alone, only, just, verily",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "अस्तित्वम्",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "is you",
+      "te": "ఉన్నది నీవు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सत्त्वम्विशाल",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "essential being wide",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "भयस्य",
+      "frequencyInCorpus": 1,
+      "role": "noun",
+      "en": "fear, danger",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "क्षमाः",
+      "frequencyInCorpus": 1,
+      "role": "noun",
+      "en": "patience, forgiveness, forbearance",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "राजतम्",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "king him",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सीताताम्",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "Sita (the furrow; name of Rama's consort) her",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "कामाय",
+      "frequencyInCorpus": 1,
+      "role": "noun",
+      "en": "desire, love",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सूर्याय",
+      "frequencyInCorpus": 1,
+      "role": "noun",
+      "en": "sun",
+      "te": "సూర్యుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "चन्द्रो",
+      "frequencyInCorpus": 1,
+      "role": "noun",
+      "en": "moon",
+      "te": "చంద్రుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "चन्द्रः",
+      "frequencyInCorpus": 1,
+      "role": "noun",
+      "en": "moon",
+      "te": "చంద్రుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पराः",
+      "frequencyInCorpus": 1,
+      "role": "adjective",
+      "en": "highest, supreme, distant",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "उपपादयन्",
+      "frequencyInCorpus": 1,
+      "role": "verb",
+      "en": "establishing, substantiating (present participle)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "प्रतिसूर्य",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "towards sun",
+      "te": "వైపు సూర్యుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "महान्तस्य",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "great his",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "यदिवा",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "if or (disjunctive)",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सामया",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "she by me",
+      "te": "ఆమె నా చేత",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "मित्रत्वं",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "friend you",
+      "te": "మిత్రుడు నీవు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "विक्रमस्य",
+      "frequencyInCorpus": 1,
+      "role": "noun",
+      "en": "step, valour, prowess",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "मयाः",
+      "frequencyInCorpus": 1,
+      "role": "pronoun",
+      "en": "by me",
+      "te": "నా చేత",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "वाहि",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "or (disjunctive) indeed",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "परामाम्",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "highest me",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "अब्रवीत्तम्",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "said him",
+      "te": "చెప్పెను అతనిని",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "शौर्येण",
+      "frequencyInCorpus": 1,
+      "role": "noun",
+      "en": "heroism, bravery",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "एषः",
+      "frequencyInCorpus": 1,
+      "role": "pronoun",
+      "en": "this one",
+      "te": "ఇతడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "विशालः",
+      "frequencyInCorpus": 1,
+      "role": "adjective",
+      "en": "wide, broad, large",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "भयो",
+      "frequencyInCorpus": 1,
+      "role": "noun",
+      "en": "fear, danger",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "मोक्ष",
+      "frequencyInCorpus": 1,
+      "role": "noun",
+      "en": "liberation, release from cycle",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पराक्रमेण",
+      "frequencyInCorpus": 1,
+      "role": "noun",
+      "en": "valour, prowess, heroic effort",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "राजतेन",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "king by him",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "ददर्शं",
+      "frequencyInCorpus": 1,
+      "role": "verb",
+      "en": "saw, beheld",
+      "te": "చూసెను",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "बाणं",
+      "frequencyInCorpus": 1,
+      "role": "noun",
+      "en": "arrow",
+      "te": "బాణము",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पापपराक्रम",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "sin valour",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "वातं",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "or (disjunctive) him",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "विभीषणाय",
+      "frequencyInCorpus": 1,
+      "role": "noun",
+      "en": "Vibhishana",
+      "te": "విభీషణుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पराक्रमस्य",
+      "frequencyInCorpus": 1,
+      "role": "noun",
+      "en": "valour, prowess, heroic effort",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "रामत्वं",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "Rama (the pleasing one) you",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "महत्त्वया",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "great by you",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "विभीषणे",
+      "frequencyInCorpus": 1,
+      "role": "noun",
+      "en": "Vibhishana",
+      "te": "విభీషణుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "शुभो",
+      "frequencyInCorpus": 1,
+      "role": "adjective",
+      "en": "auspicious, good, beautiful",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "मोक्षो",
+      "frequencyInCorpus": 1,
+      "role": "noun",
+      "en": "liberation, release from cycle",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "अब्रवीत्तु",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "said but",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "सत्यवचः",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "truth speech",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "नदीभिः",
+      "frequencyInCorpus": 1,
+      "role": "noun",
+      "en": "river",
+      "te": "నది",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "तथास्य",
+      "frequencyInCorpus": 1,
+      "role": "particle",
+      "en": "so, thus",
+      "te": "ఆ విధముగా",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "वायुं",
+      "frequencyInCorpus": 1,
+      "role": "noun",
+      "en": "wind",
+      "te": "వాయువు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "तदास्य",
+      "frequencyInCorpus": 1,
+      "role": "particle",
+      "en": "then, at that time",
+      "te": "అప్పుడు",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "वचःश्रुत्वा",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "speech having heard",
+      "te": "మాట విని",
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "पुत्रत्वं",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "son you",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "तेजस्तु",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "radiance but",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    },
+    {
+      "token": "यावत्तव",
+      "frequencyInCorpus": 1,
+      "role": "compound_noun",
+      "en": "as long as your",
+      "te": null,
+      "source": "sanskrit_morphology_analyzer",
+      "confidence": 0.75
+    }
+  ]
+}

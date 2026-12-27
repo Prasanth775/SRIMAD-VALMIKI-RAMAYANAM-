@@ -1,0 +1,153 @@
+{
+  "startedAt": "2026-12-16T04:24:21.884Z",
+  "totalUniqueCoordinates": 22681,
+  "languages": {
+    "en": {
+      "approved": 57,
+      "generated": 0,
+      "pending_review": 23,
+      "partial": 20151,
+      "unavailable": 2450,
+      "failed": 0
+    },
+    "te": {
+      "approved": 57,
+      "generated": 0,
+      "pending_review": 23,
+      "partial": 20006,
+      "unavailable": 2595,
+      "failed": 0
+    }
+  },
+  "perKanda": {
+    "1": {
+      "kandaName": "Bala Kanda",
+      "uniqueCoordinates": 2173,
+      "en": {
+        "approved": 9,
+        "generated": 0,
+        "pending_review": 2,
+        "partial": 2123,
+        "unavailable": 39
+      },
+      "te": {
+        "approved": 9,
+        "generated": 0,
+        "pending_review": 2,
+        "partial": 2111,
+        "unavailable": 51
+      }
+    },
+    "2": {
+      "kandaName": "Ayodhya Kanda",
+      "uniqueCoordinates": 4307,
+      "en": {
+        "approved": 15,
+        "generated": 0,
+        "pending_review": 5,
+        "partial": 3868,
+        "unavailable": 419
+      },
+      "te": {
+        "approved": 15,
+        "generated": 0,
+        "pending_review": 5,
+        "partial": 3852,
+        "unavailable": 435
+      }
+    },
+    "3": {
+      "kandaName": "Aranya Kanda",
+      "uniqueCoordinates": 2421,
+      "en": {
+        "approved": 11,
+        "generated": 0,
+        "pending_review": 0,
+        "partial": 2338,
+        "unavailable": 72
+      },
+      "te": {
+        "approved": 11,
+        "generated": 0,
+        "pending_review": 0,
+        "partial": 2331,
+        "unavailable": 79
+      }
+    },
+    "4": {
+      "kandaName": "Kishkindha Kanda",
+      "uniqueCoordinates": 2334,
+      "en": {
+        "approved": 8,
+        "generated": 0,
+        "pending_review": 5,
+        "partial": 2257,
+        "unavailable": 64
+      },
+      "te": {
+        "approved": 8,
+        "generated": 0,
+        "pending_review": 5,
+        "partial": 2247,
+        "unavailable": 74
+      }
+    },
+    "5": {
+      "kandaName": "Sundara Kanda",
+      "uniqueCoordinates": 2810,
+      "en": {
+        "approved": 7,
+        "generated": 0,
+        "pending_review": 4,
+        "partial": 2394,
+        "unavailable": 405
+      },
+      "te": {
+        "approved": 7,
+        "generated": 0,
+        "pending_review": 4,
+        "partial": 2363,
+        "unavailable": 436
+      }
+    },
+    "6": {
+      "kandaName": "Yuddha Kanda",
+      "uniqueCoordinates": 5173,
+      "en": {
+        "approved": 6,
+        "generated": 0,
+        "pending_review": 1,
+        "partial": 4240,
+        "unavailable": 926
+      },
+      "te": {
+        "approved": 6,
+        "generated": 0,
+        "pending_review": 1,
+        "partial": 4194,
+        "unavailable": 972
+      }
+    },
+    "7": {
+      "kandaName": "Uttara Kanda",
+      "uniqueCoordinates": 3463,
+      "en": {
+        "approved": 1,
+        "generated": 0,
+        "pending_review": 6,
+        "partial": 2931,
+        "unavailable": 525
+      },
+      "te": {
+        "approved": 1,
+        "generated": 0,
+        "pending_review": 6,
+        "partial": 2908,
+        "unavailable": 548
+      }
+    }
+  },
+  "failedCoordinates": [],
+  "completedAt": "2026-12-16T04:24:32.044Z",
+  "elapsedMs": 10160
+}

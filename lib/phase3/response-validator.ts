@@ -99,7 +99,9 @@ export function validatePhase3Response(answer: Phase3Answer): Phase3ValidationRe
   if (answer.responseType !== "GUIDANCE") {
     const hasMessage =
       (answer.responseType === "CLARIFICATION" && Boolean(answer.clarificationQuestion)) ||
-      (answer.responseType === "NO_MATCH" && Boolean(answer.noMatchMessage)) ||
+      (answer.responseType === "NO_MATCH" &&
+        (Boolean(answer.noMatchMessage) ||
+          Boolean(answer.defaultStoriesFallback?.stories?.length))) ||
       (answer.responseType === "FOLLOW_UP" && Boolean(answer.followUpAnswer?.replyText));
 
     return {
