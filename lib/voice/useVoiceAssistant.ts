@@ -86,6 +86,7 @@ export function useVoiceAssistant(language: SupportedLanguage) {
   const localAudioRef = useRef<HTMLAudioElement | null>(null);
   const localAudioUrlRef = useRef<string | null>(null);
   const piperSpeakSeqRef = useRef(0);
+  const speechWatchdogRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   // Speech recognition state
   const [recognitionSupported, setRecognitionSupported] = useState(false);
@@ -180,6 +181,10 @@ export function useVoiceAssistant(language: SupportedLanguage) {
 
   const stopSpeaking = useCallback(() => {
     piperSpeakSeqRef.current += 1;
+    if (speechWatchdogRef.current) {
+      clearTimeout(speechWatchdogRef.current);
+      speechWatchdogRef.current = null;
+    }
     if (typeof window !== "undefined" && "speechSynthesis" in window) {
       window.speechSynthesis.cancel();
     }
@@ -273,11 +278,37 @@ export function useVoiceAssistant(language: SupportedLanguage) {
           };
 
           await audio.play();
-        } catch {
+        } catch (err: any) {
           if (piperSpeakSeqRef.current !== seq) return;
           setIsLoadingLocalVoice(false);
           setIsSpeaking(false);
           setIsPaused(false);
+          const isAutoplayBlocked =
+            err?.name === "NotAllowedError" ||
+            /notallowed|interact|autoplay|user gesture/i.test(String(err?.message || ""));
+          if (isAutoplayBlocked) {
+            setStatusMessage("స్వాగత సందేశాన్ని వినడానికి 'Tap to Play' పై నొక్కండి.");
+            return;
+          }
+          // Fallback to browser SpeechSynthesis if a compatible Telugu voice is available
+          if (typeof window !== "undefined" && "speechSynthesis" in window) {
+            const synthVoices = window.speechSynthesis.getVoices() || [];
+            const teMatch = selectCompatibleVoice(synthVoices, "te-IN");
+            if (teMatch.anyCompatibleMatch) {
+              const u = new SpeechSynthesisUtterance(trimmed);
+              u.lang = "te-IN";
+              u.rate = rate;
+              if (teMatch.voice) u.voice = teMatch.voice;
+              u.onstart = () => {
+                setIsSpeaking(true);
+                setStatusMessage("");
+              };
+              u.onend = () => setIsSpeaking(false);
+              u.onerror = () => setIsSpeaking(false);
+              window.speechSynthesis.speak(u);
+              return;
+            }
+          }
           setStatusMessage(
             (unavailableTemplate || "తెలుగు ఆఫ్‌లైన్ వాయిస్ లోడ్ కాలేదు. టెక్స్ట్ సమాధానం క్రింద ఉంది.").replace(
               "{lang}",
@@ -342,16 +373,30 @@ export function useVoiceAssistant(language: SupportedLanguage) {
         utterance.voice = match.voice;
       }
 
+      let started = false;
       utterance.onstart = () => {
+        started = true;
+        if (speechWatchdogRef.current) {
+          clearTimeout(speechWatchdogRef.current);
+          speechWatchdogRef.current = null;
+        }
         setIsSpeaking(true);
         setIsPaused(false);
         setStatusMessage("");
       };
       utterance.onend = () => {
+        if (speechWatchdogRef.current) {
+          clearTimeout(speechWatchdogRef.current);
+          speechWatchdogRef.current = null;
+        }
         setIsSpeaking(false);
         setIsPaused(false);
       };
       utterance.onerror = () => {
+        if (speechWatchdogRef.current) {
+          clearTimeout(speechWatchdogRef.current);
+          speechWatchdogRef.current = null;
+        }
         setIsSpeaking(false);
         setIsPaused(false);
         const msg = (
@@ -361,8 +406,16 @@ export function useVoiceAssistant(language: SupportedLanguage) {
         setStatusMessage(msg);
       };
 
-      setIsSpeaking(true);
       window.speechSynthesis.speak(utterance);
+      // If mobile/desktop browser blocks autoplay outside user gesture, clear stuck state and prompt tap
+      speechWatchdogRef.current = setTimeout(() => {
+        speechWatchdogRef.current = null;
+        if (!started && typeof window !== "undefined" && !window.speechSynthesis.speaking) {
+          setIsSpeaking(false);
+          setIsPaused(false);
+          setStatusMessage("Tap 'Tap to Play' to hear the welcome message.");
+        }
+      }, 900);
       return true;
     },
     [language, rate, voices, stopSpeaking, speakWithLocalPiperTelugu]
@@ -445,10 +498,13 @@ export function useVoiceAssistant(language: SupportedLanguage) {
       stopSpeaking();
 
       const meta = getLanguageOption(language);
+      const isMobileUa =
+        typeof navigator !== "undefined" &&
+        /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
       const rec: SpeechRecognitionInstance = new SpeechRec();
       rec.lang = meta.locale;
       rec.interimResults = true;
-      rec.continuous = Boolean(errorMessages?.continuous);
+      rec.continuous = isMobileUa ? false : Boolean(errorMessages?.continuous);
       rec.maxAlternatives = 3;
 
       setRecognitionError("");
@@ -498,6 +554,10 @@ export function useVoiceAssistant(language: SupportedLanguage) {
         if (errCode === "not-allowed" || errCode === "service-not-allowed") {
           setRecognitionError(
             errorMessages?.permission || "Microphone permission denied."
+          );
+        } else if (errCode === "audio-capture") {
+          setRecognitionError(
+            errorMessages?.permission || "No microphone detected. Please check device permissions."
           );
         } else if (errCode === "no-speech") {
           setRecognitionError(

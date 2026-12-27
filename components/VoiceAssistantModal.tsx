@@ -135,6 +135,8 @@ export const VoiceAssistantModal: React.FC<VoiceAssistantModalProps> = ({
   const submittedSessionRef = useRef(false);
   const isSubmittingRef = useRef(false);
   const lastSeqRef = useRef(finalResultSeq);
+  const speakWelcomeRef = useRef(speakWelcome);
+  speakWelcomeRef.current = speakWelcome;
 
   function clearSilenceTimer() {
     if (silenceTimerRef.current) {
@@ -157,7 +159,7 @@ export const VoiceAssistantModal: React.FC<VoiceAssistantModalProps> = ({
     if (greetedLangRef.current !== voiceLang) {
       greetedLangRef.current = voiceLang;
       if (greetingSupported) {
-        speakWelcome(
+        speakWelcomeRef.current(
           translateKey(voiceLang, "voiceModal.noVoiceInstalled", {
             lang: voiceLangOption.nativeName,
           })
@@ -167,7 +169,7 @@ export const VoiceAssistantModal: React.FC<VoiceAssistantModalProps> = ({
         clearStatus();
       }
     }
-  }, [open, voiceLang, greetingSupported, voiceLangOption.nativeName, speakWelcome, stopSpeaking, clearStatus, stopListening]);
+  }, [open, voiceLang, greetingSupported, voiceLangOption.nativeName, stopSpeaking, clearStatus, stopListening]);
 
   // Cleanup on unmount
   useEffect(() => {
@@ -335,11 +337,11 @@ export const VoiceAssistantModal: React.FC<VoiceAssistantModalProps> = ({
       aria-modal="true"
       aria-label={tVoice("voiceModal.title")}
       data-testid="voice-assistant-modal"
-      className="fixed inset-0 z-50 bg-[#1A1310]/45 backdrop-blur-xs flex items-center justify-center p-3 sm:p-4 overflow-y-auto"
+      className="fixed inset-0 z-50 bg-[#1A1310]/45 backdrop-blur-xs flex items-center justify-center p-2 sm:p-4 overflow-y-auto"
     >
-      <div className="max-w-2xl w-full rounded-3xl bg-[#FFFDF7] border-2 border-[#B89550]/65 shadow-2xl overflow-hidden my-2 sm:my-4 flex flex-col max-h-[90dvh]">
+      <div className="max-w-2xl w-full rounded-2xl sm:rounded-3xl bg-[#FFFDF7] border-2 border-[#B89550]/65 shadow-2xl overflow-hidden my-1 sm:my-4 flex flex-col max-h-[92dvh] sm:max-h-[90dvh]">
         {/* Header */}
-        <div className="px-5 sm:px-6 py-4 bg-[#FAF5E9] border-b border-[#B89550]/35 flex items-start justify-between gap-3">
+        <div className="px-4 sm:px-6 py-3 sm:py-4 bg-[#FAF5E9] border-b border-[#B89550]/35 flex items-start justify-between gap-2.5 sm:gap-3">
           <div className="flex items-start gap-3">
             <div className="w-10 h-10 rounded-2xl bg-[#FFFDF7] border border-[#B89550]/55 flex items-center justify-center text-[#8C6A18] shadow-2xs shrink-0 mt-0.5">
               <Mic className="w-5 h-5" />
@@ -532,6 +534,16 @@ export const VoiceAssistantModal: React.FC<VoiceAssistantModalProps> = ({
               {isListening && (
                 <p className="text-xs font-serif text-[#8C6A18] animate-pulse">
                   {tVoice("voiceModal.listeningStatus")}
+                </p>
+              )}
+              {!isListening && (isLoadingLocalVoice || isSpeaking) && (
+                <p className="text-xs font-serif text-[#8C6A18] flex items-center justify-center gap-1.5">
+                  {isLoadingLocalVoice ? (
+                    <Loader2 className="w-3.5 h-3.5 animate-spin" />
+                  ) : (
+                    <Volume2 className="w-3.5 h-3.5 animate-pulse" />
+                  )}
+                  <span>{isLoadingLocalVoice ? "Loading voice..." : "Speaking greeting..."}</span>
                 </p>
               )}
             </div>

@@ -342,7 +342,7 @@ export const GlobalSearchBar: React.FC<GlobalSearchBarProps> = ({ variant }) => 
       </div>
 
       {isOpen && query.trim().length > 0 && (
-        <div className="absolute left-0 right-0 top-full mt-1.5 z-50 rounded-2xl bg-[#FFFDF7] dark:bg-[#1A1310] border border-[#B89550]/60 shadow-2xl overflow-hidden text-left">
+        <div className="absolute left-0 w-[calc(100vw-1.25rem)] max-w-[420px] sm:max-w-none sm:w-auto sm:right-0 top-full mt-1.5 z-50 rounded-2xl bg-[#FFFDF7] dark:bg-[#1A1310] border border-[#B89550]/60 shadow-2xl overflow-hidden text-left">
           {renderResultsList()}
         </div>
       )}
