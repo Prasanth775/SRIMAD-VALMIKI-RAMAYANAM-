@@ -12,6 +12,17 @@ export type Phase3ResponseType =
   | "CLARIFICATION"
   | "FOLLOW_UP";
 
+export type AnswerIntentFormat =
+  | "PERSON_IDENTITY"
+  | "PERSON_DESCRIPTION"
+  | "CHARACTER_QUALITIES"
+  | "RELATIONSHIP"
+  | "DIRECT_FACTUAL"
+  | "STORY_INCIDENT"
+  | "DHARMA_GUIDANCE"
+  | "SHLOKA_EXPLANATION"
+  | "GENERAL_RAMAYANA";
+
 export interface Phase3UnderstoodSection {
   mainProblem: string;
   actualSituation: string;
@@ -159,6 +170,7 @@ export interface Phase3DefaultStoriesFallback {
 
 export interface Phase3Answer {
   responseType: Phase3ResponseType;
+  answerIntent?: AnswerIntentFormat;
   detectedLanguage: QueryLanguage;
   /** Section A: Exact question submitted by the user */
   yourQuestion: string;

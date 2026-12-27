@@ -6,7 +6,7 @@ import { AppProviders } from "@/components/AppProviders";
 export const metadata: Metadata = {
   title: "Srimad Valmiki Ramayanam — A Journey Through Eternal Dharma",
   description:
-    "Explore all seven Kandas, Sargas, and verified Shlokas of Srimad Valmiki Ramayanam, and seek source-grounded Dharma guidance.",
+    "Explore all seven Kandas, Sargas, and Shlokas of Srimad Valmiki Ramayanam, and seek Dharma guidance.",
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "any" },

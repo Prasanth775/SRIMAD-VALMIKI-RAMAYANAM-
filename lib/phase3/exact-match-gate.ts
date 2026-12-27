@@ -179,12 +179,25 @@ export function evaluateExactMatchGate(answer: Phase3Answer): ExactMatchGateResu
   const understood = answer.whatSystemUnderstood;
   const internalLabel = mapInternalLabel(top);
 
-  const isFactual = understood.situationType === "factual_ramayana";
+  const isFactualEntity =
+    top.incidentId.startsWith("FACT_") &&
+    Boolean(
+      answer.answerIntent &&
+        [
+          "DIRECT_FACTUAL",
+          "PERSON_IDENTITY",
+          "PERSON_DESCRIPTION",
+          "CHARACTER_QUALITIES",
+          "RELATIONSHIP",
+        ].includes(answer.answerIntent)
+    );
+  const isFactual = understood.situationType === "factual_ramayana" || isFactualEntity;
   const userProblemUnderstood =
-    Boolean(understood.mainProblem?.trim()) &&
-    Boolean(understood.actualSituation?.trim()) &&
-    understood.situationType !== "out_of_domain" &&
-    understood.situationType !== "underspecified_emotion";
+    isFactualEntity ||
+    (Boolean(understood.mainProblem?.trim()) &&
+      Boolean(understood.actualSituation?.trim()) &&
+      understood.situationType !== "out_of_domain" &&
+      understood.situationType !== "underspecified_emotion");
 
   const rootCauseIdentified =
     isFactual ||

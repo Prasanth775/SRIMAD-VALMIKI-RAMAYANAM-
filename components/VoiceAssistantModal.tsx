@@ -1,16 +1,15 @@
 "use client";
 
 import React, { useEffect, useRef, useState } from "react";
+import { useRouter } from "next/navigation";
 import {
   Mic,
   MicOff,
   Volume2,
   Square,
   Send,
-  RotateCcw,
   X,
   Loader2,
-  BookOpen,
   Globe,
   Sparkles,
 } from "lucide-react";
@@ -18,24 +17,20 @@ import { useI18n } from "@/lib/i18n/I18nContext";
 import {
   getLanguageOption,
   translateKey,
-  type SupportedLanguage,
 } from "@/lib/i18n/translations";
 import {
   getGreetingForLanguage,
   hasVoiceGreetingSupport,
   useVoiceAssistant,
 } from "@/lib/voice/useVoiceAssistant";
-import {
-  extractVoiceAnswerSummary,
-  resolveHeaderVoiceQuestion,
-  type VoiceBackendResult,
-} from "@/lib/voice/header-voice-qa";
+import { extractVoiceAnswerSummary } from "@/lib/voice/header-voice-qa";
 
 export { extractVoiceAnswerSummary };
 
 interface VoiceAssistantModalProps {
   open: boolean;
   onClose: () => void;
+  onSubmitQuestion?: (question: string) => void;
 }
 
 export const VOICE_SILENCE_AUTO_SUBMIT_MS = 4000;
@@ -84,7 +79,9 @@ export function isUnclearVoiceTranscript(raw: string): boolean {
 export const VoiceAssistantModal: React.FC<VoiceAssistantModalProps> = ({
   open,
   onClose,
+  onSubmitQuestion,
 }) => {
+  const router = useRouter();
   const { language, setLanguage } = useI18n();
   const [voiceLang, setVoiceLang] = useState<VoiceAssistantLanguage>(() =>
     resolveVoiceAssistantLanguage(language)
@@ -125,8 +122,6 @@ export const VoiceAssistantModal: React.FC<VoiceAssistantModalProps> = ({
 
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [apiError, setApiError] = useState("");
-  const [result, setResult] = useState<VoiceBackendResult | null>(null);
-  const [history, setHistory] = useState<Array<{ question: string; responseType: string }>>([]);
 
   const greetedLangRef = useRef<string | null>(null);
   const silenceTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -176,7 +171,7 @@ export const VoiceAssistantModal: React.FC<VoiceAssistantModalProps> = ({
     return () => clearSilenceTimer();
   }, []);
 
-  async function submitQuestionText(rawQuestion: string) {
+  function submitQuestionText(rawQuestion: string) {
     const q = rawQuestion.trim();
     if (!q || isSubmittingRef.current) return;
 
@@ -191,28 +186,15 @@ export const VoiceAssistantModal: React.FC<VoiceAssistantModalProps> = ({
     setIsSubmitting(true);
     setApiError("");
 
-    try {
-      const resolved = await resolveHeaderVoiceQuestion(q, voiceLang, result, history);
-      if (!resolved.ok || !resolved.result) {
-        setApiError(resolved.error || tVoice("ask.errorNetwork"));
-        return;
-      }
-
-      const extracted = resolved.result;
-      setResult(extracted);
-      setHistory((prev) => [
-        ...prev,
-        {
-          question: q,
-          responseType: extracted.phase3Answer?.responseType || "ANSWER",
-        },
-      ]);
-    } catch {
-      setApiError(tVoice("ask.errorNetwork"));
-    } finally {
-      isSubmittingRef.current = false;
-      setIsSubmitting(false);
+    onClose();
+    if (onSubmitQuestion) {
+      onSubmitQuestion(q);
+    } else {
+      router.push(`/ask?q=${encodeURIComponent(q)}&source=voice`);
     }
+
+    isSubmittingRef.current = false;
+    setIsSubmitting(false);
   }
 
   // 4-second silence auto-submit after final speech segment
@@ -256,6 +238,17 @@ export const VoiceAssistantModal: React.FC<VoiceAssistantModalProps> = ({
 
     return () => clearSilenceTimer();
   }, [open, isListening, finalTranscript, interimTranscript, finalResultSeq, voiceLang]);
+
+  function handleSubmitQuestion(e?: React.FormEvent) {
+    if (e) e.preventDefault();
+    const q = (finalTranscript || interimTranscript).trim();
+    if (!q || isSubmittingRef.current) return;
+    if (isUnclearVoiceTranscript(q)) {
+      setApiError("Could not clearly understand your question. Please repeat or type a clearer Ramayana question.");
+      return;
+    }
+    submitQuestionText(q);
+  }
 
   if (!open) return null;
 
@@ -302,33 +295,10 @@ export const VoiceAssistantModal: React.FC<VoiceAssistantModalProps> = ({
     }
   }
 
-  async function handleSubmitQuestion(e?: React.FormEvent) {
-    if (e) e.preventDefault();
-    const q = (finalTranscript || interimTranscript).trim();
-    if (!q || isSubmittingRef.current) return;
-    if (isUnclearVoiceTranscript(q)) {
-      setApiError("Could not clearly understand your question. Please repeat or type a clearer Ramayana question.");
-      return;
-    }
-    await submitQuestionText(q);
-  }
-
   function handleSelectExample(prompt: string) {
     if (isSubmittingRef.current) return;
     setFinalTranscript(prompt);
-    void submitQuestionText(prompt);
-  }
-
-  function handleAskAnother() {
-    clearSilenceTimer();
-    manualStopRef.current = true;
-    hasSpeechInSessionRef.current = false;
-    submittedSessionRef.current = false;
-    stopSpeaking();
-    stopListening();
-    clearTranscripts();
-    setResult(null);
-    setApiError("");
+    submitQuestionText(prompt);
   }
 
   return (
@@ -615,72 +585,6 @@ export const VoiceAssistantModal: React.FC<VoiceAssistantModalProps> = ({
             <div className="rounded-xl bg-red-50 border border-red-300 px-4 py-3 text-xs font-serif text-red-800">
               {apiError}
             </div>
-          )}
-
-          {/* Answer Display (Text Only — No Answer Audio) */}
-          {result && (
-            <section
-              data-testid="voice-answer-display"
-              dir={voiceLangOption.dir}
-              className="rounded-2xl bg-[#FAF5E9]/85 border border-[#B89550]/45 p-5 space-y-4"
-            >
-              <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#B89550]/25 pb-3">
-                <div className="flex items-center gap-2">
-                  <BookOpen className="w-4 h-4 text-[#B89550]" />
-                  <span className="font-cinzel text-xs font-bold uppercase tracking-wider text-maroon-900">
-                    {tVoice("nav.sourceTitle")}
-                  </span>
-                </div>
-              </div>
-
-              {result.citations.length > 0 && (
-                <div className="flex flex-wrap gap-1.5">
-                  {result.citations.map((c) => (
-                    <span
-                      key={c}
-                      className="px-2.5 py-0.5 rounded-full bg-[#FFFDF7] border border-[#B89550]/40 font-cinzel text-[11px] font-bold text-[#8C6A18]"
-                    >
-                      {c}
-                    </span>
-                  ))}
-                </div>
-              )}
-
-              {result.sanskrit && (
-                <div className="rounded-xl bg-[#FFFDF7] border border-[#B89550]/30 p-3.5">
-                  <p className="font-sanskrit text-sm sm:text-base text-maroon-950 whitespace-pre-line leading-relaxed">
-                    {result.sanskrit}
-                  </p>
-                </div>
-              )}
-
-              {voiceLang !== "en" && voiceLang !== "te" && (
-                <p className="text-[11px] font-serif italic text-[#8C6A18]">
-                  {tVoice("voiceModal.translationDisclaimer")}
-                </p>
-              )}
-
-              {result.translation && (
-                <p className="font-serif text-sm text-maroon-900 leading-relaxed">
-                  {result.translation}
-                </p>
-              )}
-
-              <p className="font-serif text-sm text-maroon-950/90 leading-relaxed whitespace-pre-line">
-                {result.spokenSummary}
-              </p>
-
-              <div className="pt-1">
-                <button
-                  type="button"
-                  onClick={handleAskAnother}
-                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#FFFDF7] border border-[#B89550]/50 text-xs font-cinzel font-bold text-maroon-900 hover:bg-[#F3E9D2]"
-                >
-                  <RotateCcw className="w-3.5 h-3.5 text-[#8C6A18]" />
-                  <span>{tVoice("voiceModal.askAnother")}</span>
-                </button>
-              </div>
-            </section>
           )}
 
           {/* Example Voice Prompts */}

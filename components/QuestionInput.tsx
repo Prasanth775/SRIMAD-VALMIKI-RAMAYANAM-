@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, forwardRef } from "react";
+import React, { useState, useEffect, forwardRef } from "react";
 import dynamic from "next/dynamic";
 import { ArrowRight, Loader2, Mic } from "lucide-react";
 import { useI18n } from "@/lib/i18n/I18nContext";
@@ -17,19 +17,30 @@ export interface AskSubmitOptions {
 interface QuestionInputProps {
   onAsk: (question: string, options?: AskSubmitOptions) => void;
   isLoading?: boolean;
+  externalQuestion?: string;
 }
 
 export const QuestionInput = forwardRef<HTMLInputElement, QuestionInputProps>(
-  ({ onAsk, isLoading }, ref) => {
-    const [question, setQuestion] = useState("");
+  ({ onAsk, isLoading, externalQuestion }, ref) => {
+    const [question, setQuestion] = useState(externalQuestion || "");
     const [voiceModalOpen, setVoiceModalOpen] = useState(false);
     const { languageOption, t } = useI18n();
 
+    useEffect(() => {
+      if (typeof externalQuestion === "string" && externalQuestion.trim().length > 0) {
+        setQuestion(externalQuestion);
+      }
+    }, [externalQuestion]);
+
+    const submitQuestion = (rawText: string, source: "text" | "voice") => {
+      const textToSubmit = rawText.trim();
+      if (!textToSubmit || isLoading) return;
+      onAsk(textToSubmit, { source });
+    };
+
     const handleSubmit = (e: React.FormEvent) => {
       e.preventDefault();
-      const textToSubmit = question.trim();
-      if (!textToSubmit || isLoading) return;
-      onAsk(textToSubmit, { source: "text" });
+      submitQuestion(question, "text");
     };
 
     return (
@@ -113,6 +124,10 @@ export const QuestionInput = forwardRef<HTMLInputElement, QuestionInputProps>(
         <VoiceAssistantModal
           open={voiceModalOpen}
           onClose={() => setVoiceModalOpen(false)}
+          onSubmitQuestion={(recognizedQuestion) => {
+            setQuestion(recognizedQuestion);
+            submitQuestion(recognizedQuestion, "voice");
+          }}
         />
       </div>
     );

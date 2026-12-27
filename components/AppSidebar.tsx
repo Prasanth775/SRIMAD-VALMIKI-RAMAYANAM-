@@ -22,10 +22,14 @@ import {
 } from "lucide-react";
 import { useI18n } from "@/lib/i18n/I18nContext";
 import type { TranslationKey } from "@/lib/i18n/translations";
-import { Header, OPEN_VOICE_ASSISTANT_EVENT } from "./Header";
+import { Header } from "./Header";
 
 const NityaPreranaPopup = dynamic(
   () => import("./NityaPreranaPopup").then((mod) => mod.NityaPreranaPopup),
+  { ssr: false }
+);
+const GlobalVoiceAssistantModal = dynamic(
+  () => import("./GlobalVoiceAssistantModal").then((mod) => mod.GlobalVoiceAssistantModal),
   { ssr: false }
 );
 
@@ -185,6 +189,7 @@ const SidebarNavLinks: React.FC<{ onNavigate: () => void }> = ({ onNavigate }) =
     return m ? m[1] : "ALL";
   });
   const { t } = useI18n();
+  const [globalVoiceOpen, setGlobalVoiceOpen] = useState(false);
 
   useEffect(() => {
     setPendingHref(null);
@@ -353,6 +358,7 @@ const SidebarNavLinks: React.FC<{ onNavigate: () => void }> = ({ onNavigate }) =
 export const AppSidebar: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [mobileOpen, setMobileOpen] = useState(false);
   const { t } = useI18n();
+  const [globalVoiceOpen, setGlobalVoiceOpen] = useState(false);
 
   // Lock background scrolling and support Escape key while mobile drawer is open
   useEffect(() => {
@@ -422,7 +428,7 @@ export const AppSidebar: React.FC<{ children: React.ReactNode }> = ({ children }
             type="button"
             onClick={() => {
               setMobileOpen(false);
-              window.dispatchEvent(new CustomEvent(OPEN_VOICE_ASSISTANT_EVENT));
+              setGlobalVoiceOpen(true);
             }}
             aria-label={t("sidebar.voiceAssistant")}
             title={t("sidebar.voiceAssistant")}
@@ -476,6 +482,12 @@ export const AppSidebar: React.FC<{ children: React.ReactNode }> = ({ children }
         <div className="flex-1 flex flex-col">{children}</div>
       </div>
       <NityaPreranaPopup />
+      {globalVoiceOpen && (
+        <GlobalVoiceAssistantModal
+          open={globalVoiceOpen}
+          onClose={() => setGlobalVoiceOpen(false)}
+        />
+      )}
     </div>
   );
 };

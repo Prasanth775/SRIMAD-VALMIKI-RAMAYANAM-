@@ -18663,7 +18663,7 @@
       "provider": "local_sanskrit_nlp",
       "providerVersion": "local-nlp-v7",
       "status": "unavailable",
-      "generatedAt": "2026-12-27T05:16:44.041Z",
+      "generatedAt": "2026-12-27T09:54:56.444Z",
       "reviewInfo": {
         "requiresHumanReview": true,
         "note": "Local NLP resolved 0/10 Sanskrit tokens."
@@ -18699,7 +18699,7 @@
       "provider": "local_sanskrit_nlp",
       "providerVersion": "local-nlp-v7",
       "status": "unavailable",
-      "generatedAt": "2026-12-27T05:16:44.231Z",
+      "generatedAt": "2026-12-27T09:54:56.634Z",
       "reviewInfo": {
         "requiresHumanReview": true,
         "note": "Local NLP resolved 0/10 Sanskrit tokens."
@@ -20649,7 +20649,7 @@
       "provider": "local_sanskrit_nlp",
       "providerVersion": "local-nlp-v7",
       "status": "partial",
-      "generatedAt": "2026-12-27T05:16:44.499Z",
+      "generatedAt": "2026-12-27T09:54:56.648Z",
       "reviewInfo": {
         "requiresHumanReview": true,
         "note": "Partial word-level gloss only (38% coverage; 9 unresolved words). Not a complete sentence translation."
@@ -20725,7 +20725,7 @@
       "provider": "local_sanskrit_nlp",
       "providerVersion": "local-nlp-v7",
       "status": "partial",
-      "generatedAt": "2026-12-27T05:16:44.524Z",
+      "generatedAt": "2026-12-27T09:54:56.611Z",
       "reviewInfo": {
         "requiresHumanReview": true,
         "note": "Partial word-level gloss only (38% coverage; 9 unresolved words). Not a complete sentence translation."

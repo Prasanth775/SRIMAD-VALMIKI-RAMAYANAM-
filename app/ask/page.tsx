@@ -41,6 +41,8 @@ export default function AskRamayanaPage() {
 
   const inputRef = useRef<HTMLInputElement>(null);
   const answerRef = useRef<HTMLDivElement>(null);
+  const handledInitialQueryRef = useRef<string | null>(null);
+  const [externalQuestion, setExternalQuestion] = useState<string>("");
 
   const handleAskQuestion = async (
     queryText: string,
@@ -93,6 +95,17 @@ export default function AskRamayanaPage() {
     handleAskQuestion(followUpQuery, true);
   };
 
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    const params = new URLSearchParams(window.location.search);
+    const qParam = (params.get("q") || "").trim();
+    if (!qParam || handledInitialQueryRef.current === qParam) return;
+    handledInitialQueryRef.current = qParam;
+    setExternalQuestion(qParam);
+    window.history.replaceState(null, "", "/ask");
+    void handleAskQuestion(qParam, { source: "voice" });
+  }, []);
+
   const handleFocusInput = () => {
     inputRef.current?.focus();
     inputRef.current?.scrollIntoView({ behavior: "smooth", block: "center" });
@@ -120,6 +133,7 @@ export default function AskRamayanaPage() {
               ref={inputRef}
               onAsk={handleAskQuestion}
               isLoading={isLoading}
+              externalQuestion={externalQuestion}
             />
           </div>
         </div>

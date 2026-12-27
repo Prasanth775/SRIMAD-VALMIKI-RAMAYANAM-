@@ -7,7 +7,7 @@ import { runPhase2Pipeline, Phase2PipelineOutput } from "@/lib/phase2/pipeline";
 import { runDeepSearchPipeline } from "@/lib/search/deep-search-engine";
 import { runSecondaryDeepFallback } from "@/lib/search/secondary-deep-fallback";
 import { DeepSearchDiagnostics } from "@/lib/search/deep-search-types";
-import { generatePhase3Answer } from "@/lib/phase3/answer-generator";
+import { generatePhase3Answer, classifyAnswerIntent } from "@/lib/phase3/answer-generator";
 import { evaluateExactMatchGate } from "@/lib/phase3/exact-match-gate";
 import { runPhase9SemanticFallback } from "@/lib/phase3/semantic-fallback";
 import { buildDefaultStoriesFallback } from "@/lib/phase3/default-stories";
@@ -146,17 +146,22 @@ export async function POST(req: NextRequest) {
     // (and did not abstain due to OUT_OF_DOMAIN, NOT_FOUND_IN_VALMIKI_SOURCE, AMBIGUOUS, or INVALID_INPUT).
     if (
       phase3Answer.responseType === "NO_MATCH" &&
+      phase3Answer.abstentionCategory !== "OUT_OF_DOMAIN" &&
+      phase3Answer.abstentionCategory !== "NOT_FOUND_IN_VALMIKI_SOURCE" &&
       phase2Analysis.status !== "AMBIGUOUS" &&
       phase2Analysis.status !== "INVALID_INPUT"
     ) {
       const secondaryAnswer = runSecondaryDeepFallback(sanitizedQuestion, phase3Answer);
       if (secondaryAnswer) {
+        if (!secondaryAnswer.answerIntent) {
+          secondaryAnswer.answerIntent = classifyAnswerIntent(
+            sanitizedQuestion,
+            phase2Analysis.understanding?.intent
+          );
+        }
         phase3Answer = secondaryAnswer;
         originallyAbstained = false;
-      } else if (
-        phase3Answer.abstentionCategory !== "OUT_OF_DOMAIN" &&
-        phase3Answer.abstentionCategory !== "NOT_FOUND_IN_VALMIKI_SOURCE"
-      ) {
+      } else {
         const p9 = runPhase9SemanticFallback(sanitizedQuestion, 3);
         if (p9 && p9.selectedIncidents.length > 0) {
           phase3Answer = generatePhase3Answer(sanitizedQuestion, {

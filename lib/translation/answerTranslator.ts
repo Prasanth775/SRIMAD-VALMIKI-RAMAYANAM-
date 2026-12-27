@@ -9,6 +9,7 @@ import mrAuthoringData from "@/data/translations/mr_authoring.json";
 import guAuthoringData from "@/data/translations/gu_authoring.json";
 import mlAuthoringData from "@/data/translations/ml_authoring.json";
 import paAuthoringData from "@/data/translations/pa_authoring.json";
+import characterTranslationsData from "@/data/knowledge/valmiki-character-translations.json";
 
 export type LocalFieldStatus = "verified" | "reviewed" | "unavailable";
 
@@ -99,6 +100,12 @@ const AUTHORING_PACKS: Partial<Record<SupportedLanguage, AuthoringPack>> = {
   ml: mlAuthoringData as AuthoringPack,
   pa: paAuthoringData as AuthoringPack,
 };
+
+const CHARACTER_TRANSLATIONS = (
+  characterTranslationsData as {
+    entries: Record<string, Record<string, { title: string; summary: string }>>;
+  }
+).entries || {};
 
 function isApprovedStatus(status?: string): "verified" | "reviewed" | null {
   if (status === "verified") return "verified";
@@ -203,6 +210,32 @@ export function resolveLocalAnswerTranslation(
             : "unavailable",
         },
       };
+    }
+
+    if (inc.incidentId.startsWith("FACT_")) {
+      const charTrans = CHARACTER_TRANSLATIONS[inc.incidentId]?.[targetLanguage];
+      if (charTrans) {
+        return {
+          incidentId: inc.incidentId,
+          incidentTitle: charTrans.title,
+          completeRelevantStory: charTrans.summary,
+          shlokaMeaning:
+            isTelugu && hasVerifiedTelugu ? inc.teluguMeaning : charTrans.summary,
+          shlokaMeaningAvailableInTarget: true,
+          shlokaMeaningIsVerifiedSource: isTelugu && hasVerifiedTelugu,
+          scripturalPrinciple: charTrans.summary,
+          modernPracticalSteps: [],
+          limitationNote: "",
+          fieldAvailability: {
+            incidentTitle: "reviewed",
+            story: "reviewed",
+            shlokaMeaning: isTelugu && hasVerifiedTelugu ? "verified" : "reviewed",
+            scripturalPrinciple: "reviewed",
+            modernPracticalSteps: "unavailable",
+            limitationNote: "unavailable",
+          },
+        };
+      }
     }
 
     const authoring = getAuthoringEntry(targetLanguage, inc.incidentId);

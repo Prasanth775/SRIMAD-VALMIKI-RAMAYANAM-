@@ -359,6 +359,131 @@ export const Phase3AnswerView: React.FC<Phase3AnswerViewProps> = ({
       {/* 2. LOCAL ANSWER LANGUAGE SELECTOR */}
       {renderTranslationControlBar()}
 
+      {/* 3. INTENT-BASED ANSWER RENDERING */}
+      {(effectivePhase3.answerIntent === "DIRECT_FACTUAL" ||
+        effectivePhase3.answerIntent === "PERSON_IDENTITY" ||
+        effectivePhase3.answerIntent === "PERSON_DESCRIPTION" ||
+        effectivePhase3.answerIntent === "CHARACTER_QUALITIES" ||
+        effectivePhase3.answerIntent === "RELATIONSHIP") &&
+      effectivePhase3.relevantIncidents.length > 0 ? (
+        (() => {
+          const inc = effectivePhase3.relevantIncidents[0];
+          const localInc = localTranslation.incidents[0];
+          const directBody = isEnglish
+            ? inc.whatActuallyHappened
+            : (localInc?.fieldAvailability.story !== "unavailable" &&
+                localInc?.completeRelevantStory) ||
+              (localInc?.shlokaMeaningAvailableInTarget && localInc?.shlokaMeaning) ||
+              unavailableLabel;
+          const hasNumericSarga = /\d+/.test(String(inc.sargaNumber || ""));
+          const sourceLabel = isEnglish
+            ? hasNumericSarga
+              ? `${inc.kandaName}, Sarga ${inc.sargaNumber}`
+              : inc.kandaName
+            : (localInc?.fieldAvailability.incidentTitle !== "unavailable" &&
+                localInc?.incidentTitle) ||
+              (hasNumericSarga
+                ? `${inc.kandaName}, Sarga ${inc.sargaNumber}`
+                : inc.kandaName);
+          return (
+            <article
+              data-testid="direct-factual-answer"
+              className="rounded-3xl bg-cream-50 border-2 border-gold-500/40 shadow-divine p-6 sm:p-8 space-y-4"
+            >
+              <div className="flex flex-wrap items-center gap-2.5 border-b border-gold-500/20 pb-3">
+                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-maroon-800/10 text-maroon-900 text-xs sm:text-sm font-bold">
+                  <BookOpen className="w-3.5 h-3.5" />
+                  <span>{sourceLabel}</span>
+                </span>
+                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-gold-500/15 text-maroon-900 text-xs sm:text-sm font-mono font-bold">
+                  <Sparkles className="w-3.5 h-3.5 text-gold-700" />
+                  <span>{inc.exactShlokaRef}</span>
+                </span>
+              </div>
+              <p
+                data-testid="direct-factual-answer-body"
+                className="text-sm sm:text-base font-serif text-maroon-950 leading-relaxed"
+              >
+                {directBody}
+              </p>
+            </article>
+          );
+        })()
+      ) : effectivePhase3.answerIntent === "SHLOKA_EXPLANATION" &&
+        effectivePhase3.relevantIncidents.length > 0 ? (
+        (() => {
+          const inc = effectivePhase3.relevantIncidents[0];
+          const localInc = localTranslation.incidents[0];
+          const primaryShloka = inc.mostRelevantShlokas?.[0];
+          const sanskritText =
+            primaryShloka?.originalSanskrit || inc.originalSanskritShloka;
+          const shlokaRef = primaryShloka
+            ? `${primaryShloka.kandaName} · Sarga ${primaryShloka.sargaNumber} · Shloka ${primaryShloka.shlokaNumber} (${primaryShloka.coordinate})`
+            : `${inc.kandaName} · Sarga ${inc.sargaNumber} · ${inc.exactShlokaRef}`;
+          const englishTrans =
+            primaryShloka?.englishMeaning || inc.englishMeaning;
+          const teluguExp =
+            (primaryShloka?.teluguAvailable && primaryShloka.teluguMeaning) ||
+            (inc.teluguMeaningStatus === "Available (Verified)" && inc.teluguMeaning) ||
+            (localInc?.shlokaMeaningAvailableInTarget && localInc.shlokaMeaning) ||
+            "";
+          return (
+            <article
+              data-testid="shloka-explanation-answer"
+              className="rounded-3xl bg-cream-50 border-2 border-gold-500/40 shadow-divine p-6 sm:p-8 space-y-5"
+            >
+              <div className="flex flex-wrap items-center gap-2 border-b border-gold-500/20 pb-3">
+                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-maroon-800/10 text-maroon-900 text-xs sm:text-sm font-bold">
+                  <BookOpen className="w-3.5 h-3.5" />
+                  <span>{shlokaRef}</span>
+                </span>
+              </div>
+
+              {sanskritText && (
+                <SanskritThreeScriptDisplay
+                  sanskrit={sanskritText}
+                  preferredLang={answerLang}
+                  compact
+                  sanskritTestId="incident-sanskrit-verse"
+                  heading={t("answer.originalSanskrit")}
+                />
+              )}
+
+              {englishTrans && (
+                <div className="space-y-1">
+                  <h4 className="text-xs font-bold uppercase tracking-wider text-maroon-700">
+                    {t("shloka.englishTranslation")}
+                  </h4>
+                  <p className="text-sm sm:text-base font-serif text-maroon-950 leading-relaxed">
+                    {englishTrans}
+                  </p>
+                </div>
+              )}
+
+              <div className="space-y-1">
+                <h4 className="text-xs font-bold uppercase tracking-wider text-maroon-700">
+                  {t("shloka.meaningExplanation")}
+                </h4>
+                <p className="text-sm sm:text-base font-serif text-maroon-950 leading-relaxed">
+                  {inc.whatActuallyHappened || inc.practicalSolutionGuidance?.scripturalPrinciple || inc.practicalLifeLesson}
+                </p>
+              </div>
+
+              {teluguExp && (
+                <div className="rounded-2xl bg-amber-50/70 border border-amber-300/60 p-4 space-y-1">
+                  <h4 className="text-xs font-bold uppercase tracking-wider text-maroon-900">
+                    తెలుగు వివరణ
+                  </h4>
+                  <p className="text-sm sm:text-base font-serif text-maroon-950 leading-relaxed">
+                    {teluguExp}
+                  </p>
+                </div>
+              )}
+            </article>
+          );
+        })()
+      ) : (
+      <>
       {/* 4–6. RELEVANT VALMIKI RAMAYANA INCIDENTS */}
       <div className="space-y-5">
         <h3 className="font-cinzel text-lg sm:text-xl font-bold text-maroon-900 px-1">
@@ -492,7 +617,9 @@ export const Phase3AnswerView: React.FC<Phase3AnswerViewProps> = ({
                 )
               )}
 
-              {/* E. Practical Solution & Guidance */}
+              {/* E. Practical Solution & Guidance (shown for Dharma / Life Guidance) */}
+              {(!effectivePhase3.answerIntent ||
+                effectivePhase3.answerIntent === "DHARMA_GUIDANCE") && (
               <div
                 data-testid="incident-practical-guidance"
                 className="rounded-2xl bg-emerald-50/50 border border-emerald-300/60 p-4 sm:p-5 space-y-3 text-sm font-serif text-maroon-950"
@@ -532,13 +659,16 @@ export const Phase3AnswerView: React.FC<Phase3AnswerViewProps> = ({
                   </p>
                 )}
               </div>
+              )}
             </article>
           );
         })}
       </div>
 
-      {/* 7. FINAL GUIDANCE — Clearly Distinct Final Section (Shown Once) */}
-      {localTranslation.finalGuidance && (
+      {/* 7. FINAL GUIDANCE — Clearly Distinct Final Section (Shown for Dharma / Life Guidance) */}
+      {(!effectivePhase3.answerIntent ||
+        effectivePhase3.answerIntent === "DHARMA_GUIDANCE") &&
+        localTranslation.finalGuidance && (
         <div
           data-testid="answer-final-guidance"
           className="rounded-3xl bg-cream-50 border-2 border-gold-500/50 p-6 sm:p-8 shadow-divine space-y-4"
@@ -610,6 +740,8 @@ export const Phase3AnswerView: React.FC<Phase3AnswerViewProps> = ({
             )}
           </div>
         </div>
+      )}
+      </>
       )}
     </section>
   );

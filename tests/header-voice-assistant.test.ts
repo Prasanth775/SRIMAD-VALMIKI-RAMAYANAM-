@@ -157,7 +157,7 @@ describe("Header Ramayana Voice Assistant — Dynamic Q&A & 4s Auto-Submit", () 
     expect(isUnclearVoiceTranscript("Tell me about Sita Devi")).toBe(false);
   });
 
-  it("configures 4-second silence auto-submit, continuous listening, and transcript clearing in VoiceAssistantModal", () => {
+  it("configures 4-second silence auto-submit, continuous listening, and normal Ask GPT routing in VoiceAssistantModal", () => {
     expect(VOICE_SILENCE_AUTO_SUBMIT_MS).toBe(4000);
     const modalSrc = fs.readFileSync(
       path.join(process.cwd(), "components", "VoiceAssistantModal.tsx"),
@@ -167,6 +167,8 @@ describe("Header Ramayana Voice Assistant — Dynamic Q&A & 4s Auto-Submit", () 
     expect(modalSrc).toContain("continuous: true");
     expect(modalSrc).toContain("clearTranscripts()");
     expect(modalSrc).toContain("clearSilenceTimer()");
-    expect(modalSrc).toContain("resolveHeaderVoiceQuestion");
+    expect(modalSrc).toContain("onSubmitQuestion");
+    expect(modalSrc).toContain("/ask?q=");
+    expect(modalSrc).not.toContain('data-testid="voice-answer-display"');
   });
 });

@@ -22,6 +22,14 @@
  *   - Important Numbers & Vows
  */
 
+import {
+  extractCharacterQueryTarget,
+  findCharacterInRegistry,
+  formatRegistryCharacterAnswer,
+  normalizeTranslitKey,
+  type CharacterQueryTarget,
+} from "./character-registry";
+
 export interface CharacterFact {
   id: string;
   name: string;
@@ -388,6 +396,84 @@ export const CHARACTERS_KNOWLEDGE_BASE: CharacterFact[] = [
     kandasAppearing: ["Aranya Kanda", "Yuddha Kanda", "Uttara Kanda"],
     primarySource: "Valmiki Ramayana, Aranya Kanda Sarga 12; Yuddha Kanda Sarga 107",
     summary: "Venerated Maharshi living south of the Vindhyas. Gifted Rama the Vaishnava bow, inexhaustible quivers, and golden arrow in Aranya Kanda. In Yuddha Kanda, when Rama was exhausted before the duel with Ravana, Agastya appeared on the battlefield and taught him the sacred *Aditya Hridaya Stotra*.",
+  },
+  {
+    id: "CHAR_URMILA",
+    name: "Urmila",
+    aliases: ["Oormila", "Princess Urmila", "ఊర్మిళ"],
+    role: "Princess of Mithila, younger sister of Sita, daughter of King Janaka, and wife of Lakshmana",
+    father: "Janaka (King of Mithila)",
+    mother: "Sunayana",
+    spouses: ["Lakshmana"],
+    siblings: ["Sita (elder sister)"],
+    children: ["Angada (son of Lakshmana)", "Chandraketu"],
+    keyAttributes: ["Virtuous (Sadhvi)", "Beloved princess of Mithila", "Devoted wife of Lakshmana"],
+    kandasAppearing: ["Bala Kanda", "Ayodhya Kanda"],
+    primarySource: "Valmiki Ramayana, Bala Kanda Sarga 73, Verse 30; Ayodhya Kanda Sarga 118, Verse 53",
+    verseRef: "1.73.30",
+    sanskritVerse: "अब्रवीत् जनको राजा हर्षेण अभिपरिप्लुत । लक्ष्मण आगच्छ भद्रम् ते ऊर्मिलाम् उद्यताम् मया ॥",
+    englishTranslation: "King Janaka, overwhelmed with joy, spoke to Lakshmana: 'Come, Lakshmana, may auspiciousness attend you; accept my daughter Urmila, whom I offer to you in marriage.'",
+    summary: "Princess of Mithila, daughter of King Janaka and Queen Sunayana, and younger sister of Sita. During the royal wedding in Mithila (Bala Kanda Sarga 73), King Janaka joyfully gave Urmila in marriage to Lakshmana. In Ayodhya Kanda Sarga 118, Sita also speaks of her virtuous younger sister Urmila's marriage to Lakshmana.",
+  },
+  {
+    id: "CHAR_MANDODARI",
+    name: "Mandodari",
+    aliases: ["Queen Mandodari", "మండోదరి"],
+    role: "Chief queen of Ravana, daughter of Mayasura and the apsara Hema, mother of Meghanada (Indrajit)",
+    father: "Mayasura",
+    mother: "Hema",
+    spouses: ["Ravana"],
+    children: ["Indrajit (Meghanada)"],
+    keyAttributes: ["Virtuous and discerning", "Chief queen of Lanka", "Grieved over Ravana's adharmic path"],
+    kandasAppearing: ["Sundara Kanda", "Yuddha Kanda", "Uttara Kanda"],
+    primarySource: "Valmiki Ramayana, Uttara Kanda Sarga 12, Verses 18 & 28; Yuddha Kanda Sarga 111",
+    verseRef: "7.12.18",
+    sanskritVerse: "इयं ममात्मजा राजन्हेमया ऽप्सरसा धृता । कन्या मन्दोदरी नाम पत्न्यर्थं प्रतिगृह्यताम् ॥",
+    englishTranslation: "Mayasura said to Ravana: 'O King, this daughter of mine, named Mandodari, borne by the apsara Hema, may be accepted by you as your wife.'",
+    summary: "Daughter of Mayasura and the apsara Hema, and chief queen of Ravana. She was the mother of the mighty warrior Meghanada (Indrajit). In Valmiki Ramayana, she is depicted as wise and sorrowful over Ravana's abduction of Sita and his resulting downfall.",
+  },
+  {
+    id: "CHAR_TARA",
+    name: "Tara",
+    aliases: ["Queen Tara", "తార"],
+    role: "Queen of Kishkindha, wife of Vali, and mother of Angada",
+    spouses: ["Vali"],
+    children: ["Angada"],
+    keyAttributes: ["Wise and far-sighted", "Gave sound counsel to Vali", "Devoted mother of Angada"],
+    kandasAppearing: ["Kishkindha Kanda"],
+    primarySource: "Valmiki Ramayana, Kishkindha Kanda Sarga 15, Verses 6 & 31",
+    verseRef: "4.15.31",
+    sanskritVerse: "तदा हि तारा हितम् एव वाक्यम् तम् वालिनम् पथ्यम् इदम् बभाषे । न रोचते तद् वचनम् हि तस्य काल अभिपन्नस्य विनाश काले ॥",
+    englishTranslation: "Tara spoke wholesome and beneficial words of counsel to Vali, yet overwhelmed by fate at the hour of his destruction, those words did not please him.",
+    summary: "Wise queen of Kishkindha, wife of Vali, and mother of Angada. In Kishkindha Kanda Sarga 15, she perceptively warned Vali against fighting Sugriva after Sugriva gained Sri Rama's alliance, though Vali disregarded her counsel.",
+  },
+  {
+    id: "CHAR_TRIJATA",
+    name: "Trijata",
+    aliases: ["Trijataa", "త్రిజట"],
+    role: "Elderly, compassionate Rakshasi in Ashoka Vatika who comforted and protected Sita",
+    keyAttributes: ["Compassionate", "Prophetic", "Protective toward Sita in Lanka"],
+    kandasAppearing: ["Sundara Kanda", "Yuddha Kanda"],
+    primarySource: "Valmiki Ramayana, Sundara Kanda Sarga 27, Verse 4; Yuddha Kanda Sarga 47",
+    verseRef: "5.27.4",
+    sanskritVerse: "सीतां ताभिरनार्याभिर्दृष्ट्वा सन्तर्जितां तदा । राक्षसी त्रिजटा वृद्धा शयाना वाक्यमब्रवीत् ॥",
+    englishTranslation: "Seeing Sita being harshly threatened by those ignoble Rakshasis, the elderly Rakshasi Trijata awoke and spoke words of restraint and comfort.",
+    summary: "Elderly, wise Rakshasi in Lanka who defended Sita when other Rakshasis intimidated her in Ashoka Vatika (Sundara Kanda Sarga 27). She recounted a prophetic dream foretelling Sri Rama's victory and Ravana's fall, and later accompanied Sita in Yuddha Kanda Sarga 47.",
+  },
+  {
+    id: "CHAR_AHALYA",
+    name: "Ahalya",
+    aliases: ["Ahalyaa", "అహల్య"],
+    role: "Wife of Sage Gautama, redeemed and purified by Sri Rama at Gautama's hermitage",
+    spouses: ["Gautama"],
+    children: ["Shatananda"],
+    keyAttributes: ["Austere penance", "Purified by Sri Rama's arrival", "Reunited with Sage Gautama"],
+    kandasAppearing: ["Bala Kanda", "Uttara Kanda"],
+    primarySource: "Valmiki Ramayana, Bala Kanda Sarga 48, Verses 17-33; Sarga 49",
+    verseRef: "1.48.17",
+    sanskritVerse: "स च अत्र तप आतिष्ठत् अहल्या सहितः पुरा । वर्ष पूगानि अनेकानि राजपुत्र महायशः ॥",
+    englishTranslation: "Vishwamitra told Rama: 'O illustrious prince, in former times Sage Gautama practiced severe penance here together with Ahalya for many thousands of years.'",
+    summary: "Wife of Sage Gautama. After being deceived by Indra in the guise of Gautama, she endured severe penance under Gautama's curse at his hermitage until Sri Rama arrived in Bala Kanda Sargas 48–49, purifying her and reuniting her with Sage Gautama.",
   },
 ];
 
@@ -1256,21 +1342,86 @@ export function matchFactualQuestion(query: string): FactualMatchResult | null {
     };
   }
 
-  // 7. General character inquiry: "Who was <character>?"
-  for (const char of CHARACTERS_KNOWLEDGE_BASE) {
-    const isDirectMatch = new RegExp(`^who\\s+(was|is)\\s+(${char.name}|${char.aliases.join("|")})\\??$`, "i").test(clean) ||
-                          new RegExp(`^tell\\s+me\\s+about\\s+(${char.name}|${char.aliases.join("|")})\\??$`, "i").test(clean);
-    if (isDirectMatch) {
+  // 7. General character inquiry: identity, description, qualities, relationships, role, actions, kandas, or standalone name-only
+  const trimmedNoPunct = (query || "")
+    .trim()
+    .replace(/^[\s"'.,?!:;()\[\]]+|[\s"'.,?!:;()\[\]]+$/g, "")
+    .replace(/\s+/g, " ");
+  const target =
+    extractCharacterQueryTarget(query) ||
+    (trimmedNoPunct && trimmedNoPunct.split(/\s+/).length <= 4
+      ? (() => {
+          const norm = normalizeTranslitKey(trimmedNoPunct);
+          const curated = CHARACTERS_KNOWLEDGE_BASE.find((char) =>
+            [char.name, ...char.aliases].some((n) => normalizeTranslitKey(n) === norm)
+          );
+          return curated
+            ? ({ characterName: trimmedNoPunct, questionKind: "identity", isNameOnly: true } as CharacterQueryTarget)
+            : null;
+        })()
+      : null);
+
+  if (target) {
+    if (target.isAmbiguous) {
+      return null;
+    }
+    const targetNorm = normalizeTranslitKey(target.characterName);
+    const curatedMatch = CHARACTERS_KNOWLEDGE_BASE.find((char) =>
+      [char.name, ...char.aliases].some((n) => normalizeTranslitKey(n) === targetNorm)
+    );
+    if (curatedMatch) {
+      const relationParts: string[] = [];
+      if (curatedMatch.father) relationParts.push(`Father: ${curatedMatch.father}`);
+      if (curatedMatch.mother) relationParts.push(`Mother: ${curatedMatch.mother}`);
+      if (curatedMatch.spouses?.length) relationParts.push(`Spouse: ${curatedMatch.spouses.join(", ")}`);
+      if (curatedMatch.siblings?.length) relationParts.push(`Siblings: ${curatedMatch.siblings.join(", ")}`);
+      if (curatedMatch.children?.length) relationParts.push(`Children: ${curatedMatch.children.join(", ")}`);
+      const qualitiesText = curatedMatch.keyAttributes?.length
+        ? `Key qualities: ${curatedMatch.keyAttributes.join(", ")}.`
+        : "";
+      const relationsText = relationParts.length ? `Family: ${relationParts.join("; ")}.` : "";
+      const kandasText =
+        target.questionKind === "kandas"
+          ? `Appears in: ${curatedMatch.kandasAppearing.join(", ")}.`
+          : "";
+      const directAnswer = [kandasText, curatedMatch.summary, relationsText, qualitiesText]
+        .filter(Boolean)
+        .join(" ");
+
       return {
         found: true,
-        questionType: "character",
-        directAnswer: char.summary,
-        sourceCitation: char.primarySource,
-        sanskritVerse: char.sanskritVerse,
-        englishMeaning: char.englishTranslation,
-        teluguMeaning: char.teluguTranslation,
-        kanda: char.kandasAppearing[0] || "Valmiki Ramayana",
-        matchedEntityName: char.name,
+        questionType:
+          target.questionKind === "parents" || target.questionKind === "relationship"
+            ? "relationship"
+            : "character",
+        directAnswer,
+        sourceCitation: curatedMatch.primarySource,
+        sanskritVerse: curatedMatch.sanskritVerse,
+        englishMeaning: curatedMatch.englishTranslation || directAnswer,
+        teluguMeaning: curatedMatch.teluguTranslation,
+        kanda: curatedMatch.kandasAppearing[0] || "Valmiki Ramayana",
+        matchedEntityName: curatedMatch.name,
+      };
+    }
+
+    // 8. Universal 7-Kanda Character Registry Lookup (277 discovered characters)
+    const regChar = findCharacterInRegistry(target.characterName);
+    if (regChar) {
+      const directAnswer = formatRegistryCharacterAnswer(regChar, target.questionKind);
+      return {
+        found: true,
+        questionType:
+          target.questionKind === "parents" || target.questionKind === "relationship"
+            ? "relationship"
+            : "character",
+        directAnswer,
+        sourceCitation: regChar.primarySource,
+        sanskritVerse: regChar.sanskritVerse,
+        englishMeaning: regChar.englishTranslation || directAnswer,
+        teluguMeaning: regChar.teluguTranslation,
+        kanda: regChar.kandasAppearing[0] || "Valmiki Ramayana",
+        sarga: regChar.sargaRefs[0],
+        matchedEntityName: regChar.name,
       };
     }
   }

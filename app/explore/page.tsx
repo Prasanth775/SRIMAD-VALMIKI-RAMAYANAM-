@@ -249,7 +249,7 @@ export default function ExplorePage() {
             {error}
           </div>
         )}
-        {loading && <p className="text-sm text-maroon-700 mb-4">Loading verified scriptural data...</p>}
+        {loading && <p className="text-sm text-maroon-700 mb-4">Loading Ramayana passages...</p>}
 
         {/* TAB 1: Kanda & Sarga Explorer */}
         {tab === "kanda" && (

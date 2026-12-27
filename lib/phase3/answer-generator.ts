@@ -19,6 +19,7 @@
 import { QueryLanguage } from "../nlp/question-understanding";
 import { runPhase2Pipeline, Phase2PipelineOutput, Phase2SelectedIncident } from "../phase2/pipeline";
 import {
+  AnswerIntentFormat,
   Phase3Answer,
   Phase3BestMatch,
   Phase3ConnectionExplanation,
@@ -31,7 +32,142 @@ import { devanagariToIAST } from "./iast";
 import { selectTopRelevantShlokasForIncident } from "./relevant-shlokas";
 import { validatePhase3Response } from "./response-validator";
 import { matchFactualQuestion } from "../knowledge/factual-knowledge-base";
+import { extractCharacterQueryTarget, findCharacterInRegistry } from "../knowledge/character-registry";
 import { buildDefaultStoriesFallback } from "./default-stories";
+
+const KNOWN_ENTITY_PATTERN =
+  "(?:sri\\s+|lord\\s+|mata\\s+|devi\\s+|king\\s+|queen\\s+|sage\\s+|princess\\s+)?(?:rama|sita|urmila|oormila|lakshmana|bharata|shatrughna|hanuman|ravana|mandodari|valmiki|dasharatha|kausalya|kaikeyi|sumitra|sugriva|vali|vibhishana|jatayu|shabari|vasishtha|vishwamitra|agastya|surya|janaka|kumbhakarna|indrajit|angada|jambavan|guha|tara|trijata|ahalya|manthara|shurpanakha|maricha|subahu|mandavi|shrutakirti)";
+
+export function classifyAnswerIntent(
+  rawQuery: string,
+  understandingIntent?: string
+): AnswerIntentFormat {
+  const q = (rawQuery || "").trim();
+  const lower = q.toLowerCase();
+
+  // 1. Shloka questions
+  if (
+    understandingIntent === "SHLOKA_REQUEST" ||
+    /\b(explain\s+(?:this\s+)?(?:[\w\s]{0,30}\s+)?(shloka|sloka|verse)|meaning\s+of\s+(?:this\s+)?(?:[\w\s]{0,30}\s+)?(shloka|sloka|verse)|(shloka|sloka)\s+(meaning|explanation)|give\s+(me\s+)?(the\s+)?(original\s+)?sanskrit\s+(shloka|verse))\b/i.test(
+      lower
+    ) ||
+    /(శ్లోక|श्लोक)/.test(q) ||
+    /[\u0900-\u097F]{10,}/.test(q)
+  ) {
+    return "SHLOKA_EXPLANATION";
+  }
+
+  // 2. Dynamic character registry & known entity intent classification
+  const charTarget = extractCharacterQueryTarget(q);
+  if (charTarget) {
+    const inRegistry = Boolean(findCharacterInRegistry(charTarget.characterName)) || Boolean(charTarget.isAmbiguous);
+    const inKnownPattern = new RegExp(`\\b${KNOWN_ENTITY_PATTERN}\\b`, "i").test(charTarget.characterName);
+    if (inRegistry || inKnownPattern || charTarget.questionKind === "identity") {
+      if (charTarget.questionKind === "qualities") return "CHARACTER_QUALITIES";
+      if (charTarget.questionKind === "parents" || charTarget.questionKind === "relationship") {
+        return "RELATIONSHIP";
+      }
+      if (
+        charTarget.questionKind === "description" ||
+        charTarget.questionKind === "role" ||
+        charTarget.questionKind === "actions"
+      ) {
+        return "PERSON_DESCRIPTION";
+      }
+      return "PERSON_IDENTITY";
+    }
+  }
+  if (!charTarget && q.split(/\s+/).length <= 4) {
+    const standaloneFact = matchFactualQuestion(q);
+    if (standaloneFact?.found && standaloneFact.questionType === "character") {
+      return "PERSON_IDENTITY";
+    }
+  }
+
+  // 2b. Character qualities (fallback regex)
+  if (
+    new RegExp(
+      `\\b(?:what\\s+(?:are|were)|describe|explain|how\\s+(?:is|are))\\s+${KNOWN_ENTITY_PATTERN}(?:'s)?\\s+(?:qualities|virtues|traits|attributes|character|nature)\\b`,
+      "i"
+    ).test(lower) ||
+    new RegExp(
+      `\\b(?:qualities|virtues|traits|attributes|character)\\s+of\\s+${KNOWN_ENTITY_PATTERN}\\b`,
+      "i"
+    ).test(lower)
+  ) {
+    return "CHARACTER_QUALITIES";
+  }
+
+  // 3. Relationship queries
+  if (
+    new RegExp(
+      `\\bwho\\s+(?:is|was|are|were)\\s+${KNOWN_ENTITY_PATTERN}(?:'s)\\s+(?:father|mother|wife|husband|spouse|brother|brothers|sister|son|sons|children|teacher|guru)\\b`,
+      "i"
+    ).test(lower) ||
+    new RegExp(`\\bhow\\s+(?:is|was)\\s+${KNOWN_ENTITY_PATTERN}\\s+related\\s+to\\b`, "i").test(lower)
+  ) {
+    return "RELATIONSHIP";
+  }
+
+  // 4. Person description ("How is Sri Rama?", "Describe Hanuman", "Tell me about Sita")
+  if (
+    new RegExp(
+      `^\\s*(?:how\\s+(?:is|was)\\s+${KNOWN_ENTITY_PATTERN}|describe\\s+${KNOWN_ENTITY_PATTERN}|tell\\s+me\\s+about\\s+${KNOWN_ENTITY_PATTERN})\\s*\\??$`,
+      "i"
+    ).test(lower)
+  ) {
+    return "PERSON_DESCRIPTION";
+  }
+
+  // 5. Person identity ("Who is Sri Rama?", "Who is Sita?", "Who is Hanuman?")
+  if (
+    new RegExp(`^\\s*who\\s+(?:is|was|are|were)\\s+${KNOWN_ENTITY_PATTERN}\\s*\\??$`, "i").test(lower)
+  ) {
+    return "PERSON_IDENTITY";
+  }
+
+  // 6. Explicit Dharma / Life guidance phrases
+  if (
+    understandingIntent === "LIFE_GUIDANCE" ||
+    understandingIntent === "ETHICAL_DILEMMA" ||
+    /\b(what\s+can\s+we\s+learn|life\s+lesson|moral\s+lesson|what\s+does\s+.*teach|how\s+(can|should)\s+i\s+(overcome|handle|deal|cope|face|control)|guidance|advice|should\s+i\s+do)\b/i.test(
+      lower
+    ) ||
+    /(నేర్చుకోవాలి|భయాన్ని|కోపాన్ని|పరిష్కారం)/.test(q)
+  ) {
+    return "DHARMA_GUIDANCE";
+  }
+
+  // 7. Story / Incident questions (checked before generic LIFE_PROBLEM fallback)
+  if (
+    understandingIntent === "STORY_REQUEST" ||
+    /\b(why\s+did|how\s+did|story\s+of|incident|episode|explain\s+the\s+.*(incident|story|episode)|narrate|tell\s+me\s+about|what\s+happened\s+(when|in|between|to))\b/i.test(
+      lower
+    ) ||
+    /(కథ|సంఘటన|ఎందుకు\s+వెళ్లారు)/.test(q)
+  ) {
+    return "STORY_INCIDENT";
+  }
+
+  // 8. Direct factual questions
+  if (
+    understandingIntent === "FACTUAL_QUESTION" ||
+    /^\s*(who\s+(is|was|are|were|wrote)|what\s+(is|are|was|were)|where\s+(is|was)|when\s+did|how\s+many|name\s+the)\b/i.test(
+      lower
+    ) ||
+    /(ఎవరు|ఏమిటి|कौन\s+है|क्या\s+है)/.test(q)
+  ) {
+    return "DIRECT_FACTUAL";
+  }
+
+  // 9. Remaining LIFE_PROBLEM understanding -> Dharma guidance
+  if (understandingIntent === "LIFE_PROBLEM") {
+    return "DHARMA_GUIDANCE";
+  }
+
+  // 10. General Ramayana questions
+  return "GENERAL_RAMAYANA";
+}
 
 const NO_MATCH_MESSAGE =
   "I could not verify a directly relevant incident in the available seven Kandas of Valmiki Ramayana for this specific situation.";
@@ -568,8 +704,18 @@ export function generatePhase3Answer(
   const lang: QueryLanguage = p2.understanding?.detectedLanguage || "english";
   const understood = buildUnderstoodSection(query, p2.understanding);
 
-  // Ambiguous or underspecified query -> ask 1 helpful clarification
-  if (p2.status === "AMBIGUOUS" || p2.status === "INVALID_INPUT" || p2.understanding?.isUnderspecified) {
+  const classifiedIntent = classifyAnswerIntent(rawQuery, p2.understanding?.intent);
+  const isCharacterIntent =
+    classifiedIntent === "PERSON_IDENTITY" ||
+    classifiedIntent === "PERSON_DESCRIPTION" ||
+    classifiedIntent === "CHARACTER_QUALITIES" ||
+    classifiedIntent === "RELATIONSHIP";
+
+  // Ambiguous or underspecified query -> ask 1 helpful clarification (unless it's a recognized character query)
+  if (
+    !isCharacterIntent &&
+    (p2.status === "AMBIGUOUS" || p2.status === "INVALID_INPUT" || p2.understanding?.isUnderspecified)
+  ) {
     return {
       responseType: "CLARIFICATION",
       detectedLanguage: lang,
@@ -583,16 +729,40 @@ export function generatePhase3Answer(
     };
   }
 
-  // If this is a factual Valmiki Ramayana question, check the verified factual knowledge base first
-  if (p2.understanding?.intent === "FACTUAL_QUESTION") {
+  // If this is a factual or person/entity Valmiki Ramayana question, check ambiguity & verified factual KB first
+  const isEntityOrFactualIntent =
+    p2.understanding?.intent === "FACTUAL_QUESTION" ||
+    isCharacterIntent ||
+    classifiedIntent === "DIRECT_FACTUAL";
+
+  if (isCharacterIntent) {
+    const charTarget = extractCharacterQueryTarget(query);
+    if (charTarget?.isAmbiguous && charTarget.ambiguousNames?.length) {
+      return {
+        responseType: "CLARIFICATION",
+        answerIntent: classifiedIntent,
+        detectedLanguage: lang,
+        yourQuestion: rawQuery,
+        whatSystemUnderstood: understood,
+        relevantIncidents: [],
+        explainTheConnection: [],
+        bestMatch: null,
+        finalGuidance: null,
+        clarificationQuestion: `Multiple Valmiki Ramayana characters match "${charTarget.characterName}": ${charTarget.ambiguousNames.join(", ")}. Which character would you like to know about?`,
+      };
+    }
+  }
+
+  if (isEntityOrFactualIntent) {
     const fact = matchFactualQuestion(query);
-    if (fact && fact.found && fact.sanskritVerse && fact.sourceCitation) {
+    if (fact && fact.found && fact.sourceCitation) {
       const kandaName = fact.kanda || "Valmiki Ramayana";
       const sargaNumber = fact.sarga || "Verified Sarga";
       const kMap: Record<string, number> = { bala: 1, ayodhya: 2, aranya: 3, kishkindha: 4, sundara: 5, yuddha: 6, uttara: 7 };
       const kKey = kandaName.toLowerCase().split(/\s+/)[0];
       const sM = fact.sourceCitation.match(/Sarga\s*(\d+).*?Verses?\s*(\d+)/i);
       const canonicalRef = kMap[kKey] && sM ? `${kMap[kKey]}.${sM[1]}.${sM[2]}` : fact.sourceCitation;
+      const sanskritVerse = fact.sanskritVerse || "";
       const card: Phase3IncidentCard = {
         rank: 1,
         incidentId: `FACT_${(fact.matchedEntityName || "RAMAYANA").toUpperCase().replace(/[^A-Z0-9]+/g, "_")}`,
@@ -609,10 +779,10 @@ export function generatePhase3Answer(
         backgroundContext: `Direct scriptural fact from ${fact.sourceCitation}.`,
         importantActionsAndDecisions: [fact.directAnswer],
         consequencesAndOutcome: fact.sourceCitation,
-        originalSanskritShloka: fact.sanskritVerse,
-        iastTransliteration: fact.iastVerse || devanagariToIAST(fact.sanskritVerse),
-        englishMeaning: fact.englishMeaning || "Unavailable in local source",
-        englishMeaningStatus: fact.englishMeaning ? "Available (Verified)" : "Unavailable in local source",
+        originalSanskritShloka: sanskritVerse,
+        iastTransliteration: sanskritVerse ? (fact.iastVerse || devanagariToIAST(sanskritVerse)) : "",
+        englishMeaning: fact.englishMeaning || fact.directAnswer,
+        englishMeaningStatus: "Available (Verified)",
         teluguMeaning: fact.teluguMeaning || "Unavailable in local source",
         teluguMeaningStatus: fact.teluguMeaning ? "Available (Verified)" : "Unavailable in local source",
         connectionToUserSituation: `Directly answers the factual Valmiki Ramayana question using ${fact.sourceCitation}.`,
@@ -652,6 +822,7 @@ export function generatePhase3Answer(
       };
       return {
         responseType: "GUIDANCE",
+        answerIntent: classifyAnswerIntent(rawQuery, p2.understanding?.intent),
         detectedLanguage: lang,
         yourQuestion: rawQuery,
         whatSystemUnderstood: understood,
@@ -666,6 +837,24 @@ export function generatePhase3Answer(
           strongestMatchAndWhy: `${card.incidentTitle} — direct factual match.`,
           combinedLimitations: [],
         },
+      };
+    }
+
+    // Never fall through to unrelated incident retrieval for a recognized character question without a verified factual entry.
+    if (isCharacterIntent) {
+      return {
+        responseType: "NO_MATCH",
+        answerIntent: classifiedIntent,
+        abstentionCategory: "NOT_FOUND_IN_VALMIKI_SOURCE",
+        detectedLanguage: lang,
+        yourQuestion: rawQuery,
+        whatSystemUnderstood: understood,
+        relevantIncidents: [],
+        explainTheConnection: [],
+        bestMatch: null,
+        finalGuidance: null,
+        noMatchMessage:
+          "No verified factual character biography was found in the local Valmiki Ramayana knowledge base for this character.",
       };
     }
   }
@@ -698,6 +887,7 @@ export function generatePhase3Answer(
 
   let answer: Phase3Answer = {
     responseType: "GUIDANCE",
+    answerIntent: classifyAnswerIntent(rawQuery, p2.understanding?.intent),
     detectedLanguage: lang,
     yourQuestion: rawQuery,
     whatSystemUnderstood: understood,

@@ -358,7 +358,7 @@ export const ShlokaDetailClient: React.FC<ShlokaDetailClientProps> = ({
               {t("shloka.transliterationShort")}
             </h3>
             <p className="font-serif text-sm sm:text-base text-maroon-900/90 whitespace-pre-line leading-relaxed">
-              {active.transliteration || "Transliteration unavailable in the local source."}
+              {active.transliteration || "Transliteration is not available yet."}
             </p>
           </div>
 
@@ -374,7 +374,7 @@ export const ShlokaDetailClient: React.FC<ShlokaDetailClientProps> = ({
               data-testid="shloka-translation-body"
               className="font-serif text-sm sm:text-base text-maroon-950 whitespace-pre-line leading-relaxed"
             >
-              {active.sourceTranslation || "English translation unavailable in the local source."}
+              {active.sourceTranslation || "English translation is not available yet."}
             </p>
           </div>
 
@@ -426,7 +426,7 @@ export const ShlokaDetailClient: React.FC<ShlokaDetailClientProps> = ({
             >
               {scriptLang === "te"
                 ? active.teluguExplanation || "తెలుగు అర్థం అందుబాటులో లేదు"
-                : active.sourceExplanation || "English explanation unavailable in the local source."}
+                : active.sourceExplanation || "English explanation is not available yet."}
             </p>
           </div>
 
